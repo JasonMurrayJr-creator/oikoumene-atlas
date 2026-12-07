@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Synodikon Atlas of Councils and Synods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style id="synodikon-theme">
+    :root {
+      --background: #f8f6f1;
+      --foreground: #1e2329;
+      --card: #ffffff;
+      --content: #f1ede4;
+      --border: #dcd6c8;
+      --primary: #7c2d2d;
+      --primary-foreground: #ffffff;
+      --secondary: #ebe5d8;
+      --secondary-foreground: #2c323b;
+      --muted-foreground: #5c6470;
+      --accent: #efe9dc;
+      --link: #7c2d2d;
+      --placeholder: #8c929c;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--background);
+      color: var(--foreground);
+    }
+    .font-serif-display {
+      font-family: var(--font-serif);
+    }
+    .site-nav {
+      background-color: #f3efe6;
+      border-bottom: 1px solid var(--border);
+      color: var(--foreground);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 1.25;
+      z-index: 30;
+    }
+    .site-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 16px;
+      min-height: 41px;
+    }
+    .site-nav-brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--foreground);
+      min-width: 0;
+    }
+    .site-nav-brand:hover .site-nav-title {
+      color: var(--primary);
+    }
+    .site-nav-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+      transition: color 0.15s ease;
+    }
+    .site-nav-subtitle {
+      font-size: 11px;
+      color: var(--muted-foreground);
+      white-space: nowrap;
+    }
+    .site-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .site-nav-link {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: var(--muted-foreground);
+      font-weight: 500;
+      font-size: 12.5px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .site-nav-link:hover {
+      background-color: var(--accent);
+      color: var(--foreground);
+    }
+    .site-nav-link[aria-current="page"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+    }
+    .council-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+    }
+    .council-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 8px 24px rgba(30, 35, 41, 0.06);
+      transform: translateY(-2px);
+    }
+    @media (max-width: 639px) {
+      .site-nav-subtitle { display: none; }
+      .site-nav-inner { padding: 7px 12px; }
+      .site-nav-link { padding: 4px 8px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen flex flex-col">
+
+  <nav class="site-nav" aria-label="Synodikon site navigation">
+    <div class="site-nav-inner">
+      <a href="index.html" class="site-nav-brand">
+        <span class="site-nav-title">Synodikon</span>
+        <span class="site-nav-subtitle">Atlas of Councils &amp; Synods</span>
+      </a>
+      <div class="site-nav-links">
+        <a href="index.html" class="site-nav-link" aria-current="page">Home</a>
+        <a href="nicaea-325.html" class="site-nav-link">Nicaea (325)</a>
+        <a href="dadisho-424.html" class="site-nav-link">Dadisho&#x02BF; (424)</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-1 w-full max-w-5xl mx-auto px-5 sm:px-8 py-10 sm:py-14">
+
+    <!-- Hero / Introduction -->
+    <section class="max-w-3xl">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--primary)] mb-3">
+        Historical Episcopal Geography · Open Spatial Dataset
+      </p>
+      <h1 class="font-serif-display text-3xl sm:text-4xl font-bold tracking-tight text-[var(--foreground)] leading-tight mb-5">
+        Synodikon Atlas of Councils and Synods
+      </h1>
+      <p class="text-[15px] sm:text-base leading-relaxed text-[var(--muted-foreground)]">
+        Synodikon maps the bishops and sees recorded at the councils and synods of the early Church, from the Council of Nicaea (325) to the synods of the Church of the East. Every entry is drawn from the surviving subscription lists and given a confidence tier, so the uncertainty in each identification stays visible instead of being hidden. The data is openly available, citable, and will grow one council at a time.
+      </p>
+    </section>
+
+    <!-- Confidence Tier Legend Strip -->
+    <section class="mt-8 pt-6 border-t border-[var(--border)] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[var(--muted-foreground)]">
+      <span class="font-semibold text-[var(--foreground)]">Localization Confidence Tiers:</span>
+      <span class="inline-flex items-center gap-1.5">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-700"></span>
+        <strong class="text-[var(--foreground)]">Tier A</strong> — Firmly localized site
+      </span>
+      <span class="inline-flex items-center gap-1.5">
+        <span class="inline-block w-2 h-2 rounded-sm bg-amber-600"></span>
+        <strong class="text-[var(--foreground)]">Tier B</strong> — Regional or micro-district identification
+      </span>
+      <span class="inline-flex items-center gap-1.5">
+        <span class="inline-block w-2 h-2 rotate-45 border border-rose-700"></span>
+        <strong class="text-[var(--foreground)]">Tier C</strong> — Uncertain, disputed, or approximate
+      </span>
+    </section>
+
+    <!-- Council Cards -->
+    <section class="mt-8" aria-labelledby="councils-heading">
+      <div class="flex items-baseline justify-between mb-4">
+        <h2 id="councils-heading" class="font-serif-display text-xl font-semibold text-[var(--foreground)]">
+          Published Councils &amp; Synods
+        </h2>
+        <span class="text-xs text-[var(--muted-foreground)] tabular-nums">
+          2 maps · 256 sees mapped
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <!-- Card 1: Council of Nicaea (325 AD) -->
+        <article class="council-card p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+                AD 325
+              </span>
+              <span class="text-xs font-medium text-[var(--muted-foreground)] tabular-nums">
+                206 sees
+              </span>
+            </div>
+            <h3 class="font-serif-display text-xl font-bold text-[var(--foreground)] leading-snug mb-2">
+              <a href="nicaea-325.html" class="hover:text-[var(--primary)] transition-colors no-underline text-inherit">
+                First Council of Nicaea
+              </a>
+            </h3>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed mb-5">
+              Episcopal subscriptions across the Roman oikoumene and eastern frontier, with civil dioceses, doctrinal factions, and contested sees.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 text-xs">
+            <a href="nicaea-325.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90 transition-opacity no-underline">
+              <span>Explore Interactive Map</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="data/nicaea_325_sees.geojson" download class="text-[var(--link)] hover:underline font-medium">
+              Download GeoJSON (206)
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Synod of Dadishoʿ (424 AD) -->
+        <article class="council-card p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+                AD 424
+              </span>
+              <span class="text-xs font-medium text-[var(--muted-foreground)] tabular-nums">
+                50 sees
+              </span>
+            </div>
+            <h3 class="font-serif-display text-xl font-bold text-[var(--foreground)] leading-snug mb-2">
+              <a href="dadisho-424.html" class="hover:text-[var(--primary)] transition-colors no-underline text-inherit">
+                Synod of Mar Dadisho&#x02BF;
+              </a>
+            </h3>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed mb-5">
+              Ecclesiastical geography of the Church of the East in Sasanian Persia, mapping loyalist and rebel bishops from the <em>Synodicon Orientale</em>.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 text-xs">
+            <a href="dadisho-424.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90 transition-opacity no-underline">
+              <span>Explore Interactive Map</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="data/synod_of_dadisho_424_sees.geojson" download class="text-[var(--link)] hover:underline font-medium">
+              Download GeoJSON (50)
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-[var(--border)] bg-[var(--content)] text-xs text-[var(--muted-foreground)] mt-auto">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-6 space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <p class="font-medium text-[var(--foreground)]">
+          Jason Murray · University of Notre Dame
+        </p>
+        <p>
+          <a href="https://github.com/JasonMurrayjr-Creator" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">
+            GitHub (@JasonMurrayjr-Creator)
+          </a>
+        </p>
+      </div>
+      <p class="leading-relaxed">
+        <strong class="text-[var(--foreground)]">How to cite:</strong>
+        Murray, Jason. <em>Synodikon Atlas of Councils and Synods</em>. University of Notre Dame, 2026.
+        <a href="https://jasonmurrayjr-creator.github.io/synodikon-atlas/" class="text-[var(--link)] hover:underline">https://jasonmurrayjr-creator.github.io/synodikon-atlas/</a>.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
