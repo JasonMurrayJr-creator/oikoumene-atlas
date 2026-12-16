@@ -157,6 +157,7 @@
     }
     .thin-scroll::-webkit-scrollbar-track { background: transparent; }
   </style>
+  <link rel="stylesheet" href="assets/mobile-maps.css" />
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen flex flex-col">
   <nav class="site-nav chrome-hide shrink-0" aria-label="Synodikon Oikoumenēs site navigation">
@@ -287,7 +288,7 @@
     </main>
 
     <!-- RIGHT EXPLORER & DOSSIER SIDEBAR -->
-    <aside class="chrome-hide w-full lg:w-[355px] xl:w-[375px] border-t lg:border-t-0 lg:border-l border-[var(--border)] bg-[var(--card)] flex flex-col shrink-0 lg:max-h-[calc(100vh-94px)]">
+    <aside id="explorer-panel" class="chrome-hide w-full lg:w-[355px] xl:w-[375px] border-t lg:border-t-0 lg:border-l border-[var(--border)] bg-[var(--card)] flex flex-col shrink-0 lg:max-h-[calc(100vh-94px)]">
 
       <!-- Sidebar Tabs -->
       <div class="grid grid-cols-3 border-b border-[var(--border)] text-xs font-medium shrink-0">
@@ -1482,8 +1483,31 @@
       renderDynamicLayers();
     }
 
+    // Phone mode: the map fills a taller frame (slice), so screen-to-map maths
+    // use the visible part of the 1200 x 675 drawing.
+    const phoneMQ = window.matchMedia("(max-width: 639px)");
+    function isPhone() { return phoneMQ.matches; }
+    function sliceInfo() {
+      const r = svg.getBoundingClientRect();
+      const s = Math.max(r.width / SVG_W, r.height / SVG_H) || 1;
+      const vw = r.width / s, vh = r.height / s;
+      return { r, s, vw, vh, vx0: (SVG_W - vw) / 2, vy0: (SVG_H - vh) / 2 };
+    }
+    function syncPhoneAspect() {
+      svg.setAttribute("preserveAspectRatio", isPhone() ? "xMidYMid slice" : "xMidYMid meet");
+    }
+    syncPhoneAspect();
+
     function clampView(v) {
       const k = Math.max(1, Math.min(8, v.k));
+      if (isPhone()) {
+        const i = sliceInfo(), m = 40;
+        return {
+          k,
+          tx: Math.max(i.vx0 + i.vw - SVG_W * k - m, Math.min(i.vx0 + m, v.tx)),
+          ty: Math.max(i.vy0 + i.vh - SVG_H * k - m, Math.min(i.vy0 + m, v.ty))
+        };
+      }
       const minTx = SVG_W - SVG_W * k - 120;
       const maxTx = 120;
       const minTy = SVG_H - SVG_H * k - 90;
@@ -1516,6 +1540,10 @@
     }
 
     function svgPointFromEvent(ev) {
+      if (isPhone()) {
+        const i = sliceInfo();
+        return [i.vx0 + (ev.clientX - i.r.left) / i.s, i.vy0 + (ev.clientY - i.r.top) / i.s];
+      }
       const rect = svg.getBoundingClientRect();
       const sx = ((ev.clientX - rect.left) / rect.width) * SVG_W;
       const sy = ((ev.clientY - rect.top) / rect.height) * SVG_H;
@@ -1545,8 +1573,9 @@
     svg.addEventListener("pointermove", (ev) => {
       if (!dragStart) return;
       const rect = svg.getBoundingClientRect();
-      const dx = ((ev.clientX - dragStart.x) / rect.width) * SVG_W;
-      const dy = ((ev.clientY - dragStart.y) / rect.height) * SVG_H;
+      const ph = isPhone() ? sliceInfo().s : 0;
+      const dx = ph ? (ev.clientX - dragStart.x) / ph : ((ev.clientX - dragStart.x) / rect.width) * SVG_W;
+      const dy = ph ? (ev.clientY - dragStart.y) / ph : ((ev.clientY - dragStart.y) / rect.height) * SVG_H;
       state.view = clampView({ k: state.view.k, tx: dragStart.tx + dx, ty: dragStart.ty + dy });
       applyTransform();
     });
@@ -1554,6 +1583,15 @@
       dragStart = null;
       svg.classList.remove("dragging");
     });
+
+    // Hooks for the phone helpers in assets/mobile-maps.js
+    window.__dadishoMobile = {
+      getView: () => ({ ...state.view }),
+      setView: (v) => { state.view = clampView(v); applyTransform(); },
+      toSvg: (x, y) => svgPointFromEvent({ clientX: x, clientY: y }),
+      cancelDrag: () => { dragStart = null; svg.classList.remove("dragging"); },
+      syncPhone: () => { syncPhoneAspect(); state.view = clampView(state.view); applyTransform(); }
+    };
 
     // Zoom buttons
     document.getElementById("zoom-in").addEventListener("click", () => {
@@ -1629,6 +1667,9 @@
       const feat = featureById.get(id);
       if (!feat) return;
       renderDossier(feat);
+      if (isPhone() && window.SynodikonMobile && window.SynodikonMobile.dadishoChip) {
+        window.SynodikonMobile.dadishoChip(feat.properties.see_name, feat.properties.bishop_name_en || "");
+      }
       switchTab("dossier");
       if (fly) {
         const targetK = Math.max(state.view.k, 3.2);
@@ -1992,5 +2033,6 @@
     refreshAll();
   })();
   </script>
+  <script src="assets/mobile-maps.js"></script>
 </body>
 </html>

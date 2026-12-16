@@ -1,0 +1,75 @@
+/* Phone layout for the council map pages. Everything here applies only on
+   narrow screens, so the desktop layout is untouched. */
+.m-legend-btn, .m-chip, .m-key-panel { display: none; }
+
+@media (max-width: 639px) {
+  /* Site bar: title on one line, council links in one scrollable row */
+  .site-nav-inner { flex-direction: column; align-items: stretch; gap: 6px; padding: 9px 12px 7px; min-height: 0; }
+  .site-nav-brand { align-items: baseline; }
+  .site-nav-title { font-size: 16px; }
+  .site-nav-links { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin: 0 -12px; padding: 0 12px 2px; }
+  .site-nav-links::-webkit-scrollbar { display: none; }
+  .site-nav-link { flex: 0 0 auto; padding: 7px 11px; font-size: 13px; }
+
+  /* Inputs at 16px so phones do not zoom the page when they are tapped */
+  input[type="text"], input[type="search"], select { font-size: 16px !important; }
+
+  /* Bigger touch targets */
+  .preset-btn, .quick-btn, .tab-btn { padding-top: 7px !important; padding-bottom: 7px !important; }
+  #toggle-controls-btn { padding: 7px 14px; font-size: 13px; }
+  #zoom-in, #zoom-out, #zoom-reset { width: 40px; height: 40px; font-size: 17px; }
+  #zoom-reset { font-size: 12px; }
+  label.inline-flex { padding: 3px 0; }
+  label.inline-flex input[type="checkbox"] { width: 17px; height: 17px; }
+
+  /* Filters panel (opened with the Filters button) */
+  #controls-bar > * + * { margin-top: 10px; }
+  #controls-bar select { flex: 1; min-width: 0; }
+  #controls-bar > .relative { width: 100%; max-width: none; min-width: 0; margin-left: 0; }
+
+  /* Map: a steady height that leaves room for the panel below */
+  #map-wrap { flex: none; height: 58svh; min-height: 340px; }
+  #map-shell { flex: none; height: 60svh; min-height: 340px; }
+
+  /* The hover card needs a mouse, so phones use the details panel instead */
+  #tooltip, #map-tooltip { display: none !important; }
+
+  /* Legend: folded behind a button, opens over the map */
+  #floating-legend { display: none; left: 12px; right: 12px; bottom: 60px; max-width: none; max-height: calc(100% - 76px); overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .m-legend-open #floating-legend { display: block; }
+  .m-legend-btn {
+    display: inline-flex; align-items: center; gap: 6px; position: absolute; left: 12px; bottom: 12px; z-index: 20;
+    height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--card, #fff); color: var(--foreground); font: 600 13px/1 var(--font-sans, system-ui);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  }
+  .m-legend-btn .m-dots { display: inline-flex; gap: 3px; }
+  .m-legend-btn .m-dots i { width: 7px; height: 7px; border-radius: 50%; display: block; }
+
+  /* Selected place: a card on the map that jumps to the full entry */
+  .m-chip {
+    position: absolute; right: 12px; bottom: 12px; z-index: 20; max-width: calc(100% - 140px);
+    align-items: center; gap: 8px; padding: 7px 8px 7px 12px; border-radius: 14px;
+    border: 1px solid var(--border); background: var(--card, #fff); color: var(--foreground);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.16); font: 13px/1.25 var(--font-sans, system-ui); text-align: left;
+  }
+  .m-chip.on { display: inline-flex; }
+  .m-chip .m-chip-txt { min-width: 0; display: flex; flex-direction: column; }
+  .m-chip b { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .m-chip small { color: var(--muted-foreground); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .m-chip .m-go { flex: 0 0 auto; padding: 6px 10px; border-radius: 999px; background: var(--primary); color: var(--primary-foreground); font-weight: 600; font-size: 12px; }
+
+  /* Details panel flows with the page instead of scrolling inside a box */
+  #inspector { max-height: none; overflow: visible; scroll-margin-top: 8px; }
+  #panel-wrap-anchor { scroll-margin-top: 8px; }
+
+  /* Dadisho: the slide title, key and scale move into the Key panel */
+  #map-svg #overlay-title, #map-svg #overlay-legend, #map-svg #overlay-scale { display: none; }
+  .m-key-open .m-key-panel {
+    display: block; position: absolute; left: 12px; right: 12px; bottom: 60px; z-index: 20; max-height: calc(100% - 76px);
+    overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--card, #fff); box-shadow: 0 6px 20px rgba(0,0,0,0.18); padding: 10px;
+  }
+  .m-key-panel svg { display: block; width: 100%; height: auto; }
+  .m-key-panel svg + svg { margin-top: 8px; }
+}
