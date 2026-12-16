@@ -1,271 +1,896 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Synodikon Atlas of Councils and Synods</title>
+  <title>Synodikon · Atlas of Councils and Synods</title>
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Chalcedon (451). 1,147 places across five councils, each with a confidence tier." />
+  <meta property="og:title" content="Synodikon · Atlas of Councils and Synods" />
+  <meta property="og:description" content="Every name on a council list was a place. 1,147 places across five councils and synods, AD 325 to 451." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
+  <meta name="theme-color" content="#ebe4d5" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <style id="synodikon-theme">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/lenis.css" />
+  <style>
     :root {
-      --background: #f8f6f1;
-      --foreground: #1e2329;
-      --card: #ffffff;
-      --content: #f1ede4;
-      --border: #dcd6c8;
-      --primary: #7c2d2d;
-      --primary-foreground: #ffffff;
-      --secondary: #ebe5d8;
-      --secondary-foreground: #2c323b;
-      --muted-foreground: #5c6470;
-      --accent: #efe9dc;
-      --link: #7c2d2d;
-      --placeholder: #8c929c;
-      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --paper: #ebe4d5;
+      --paper-2: #e3dac7;
+      --land: #d8cbb0;
+      --ink: #1c1915;
+      --ink-2: #4a443b;
+      --ink-3: #7a7264;
+      --rule: rgba(28, 25, 21, 0.14);
+      --night: #1a1713;
+      --night-2: #26221c;
+      --on-night: #ebe4d5;
+      --on-night-2: #b3a995;
+      --rubric: #9a2f22;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+      --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+      --pad: clamp(20px, 4vw, 64px);
+      --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .18 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; overflow-x: clip; }
+    html { background: var(--paper); -webkit-text-size-adjust: 100%; }
     body {
-      font-family: var(--font-sans);
-      background-color: var(--background);
-      color: var(--foreground);
+      font-family: var(--sans);
+      color: var(--ink);
+      background: var(--paper) var(--grain);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
-    .font-serif-display {
-      font-family: var(--font-serif);
+    a { color: inherit; }
+    em.s { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+    .mono { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 999px; text-decoration: none; }
+    .skip:focus { top: 12px; }
+    :focus-visible { outline: 2px solid var(--rubric); outline-offset: 3px; border-radius: 6px; }
+
+    /* ---------- nav ---------- */
+    .nav {
+      position: fixed; inset: 0 0 auto 0; z-index: 50;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 18px var(--pad);
+      color: #ebe4d5; mix-blend-mode: difference;
+      pointer-events: none;
     }
-    .site-nav {
-      background-color: #f3efe6;
-      border-bottom: 1px solid var(--border);
-      color: var(--foreground);
-      font-family: var(--font-sans);
-      font-size: 13px;
-      line-height: 1.25;
-      z-index: 30;
+    .nav a { pointer-events: auto; text-decoration: none; }
+    .brand { display: inline-flex; align-items: baseline; gap: 10px; font-weight: 600; font-size: 17px; letter-spacing: -0.02em; }
+    .brand .mono { font-size: 10px; opacity: 0.8; }
+    .nav-links { display: flex; gap: clamp(14px, 2.4vw, 32px); }
+    .nav-links a { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .nav-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    /* ---------- pills ---------- */
+    .pill {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 13px 22px; border-radius: 999px;
+      font-size: 14.5px; font-weight: 500; letter-spacing: -0.005em;
+      text-decoration: none; white-space: nowrap;
+      transition: transform 0.5s var(--ease), background-color 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease);
     }
-    .site-nav-inner {
-      display: flex;
+    .pill .arr { display: inline-block; transition: transform 0.5s var(--ease); }
+    .pill:hover .arr { transform: translateX(4px); }
+    .pill--ink { background: var(--ink); color: var(--paper); }
+    .pill--ink:hover { background: var(--rubric); }
+    .pill--line { border: 1px solid var(--ink); color: var(--ink); }
+    .pill--line:hover { background: var(--ink); color: var(--paper); }
+    .pill--small { padding: 9px 16px; font-size: 13px; }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative; min-height: 100svh;
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 72px);
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 8px 16px;
-      min-height: 41px;
+      padding: 110px var(--pad) 72px;
     }
-    .site-nav-brand {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 8px;
-      text-decoration: none;
-      color: var(--foreground);
-      min-width: 0;
+    .eyebrow { color: var(--rubric); margin: 0 0 22px; display: flex; align-items: center; gap: 12px; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; flex: none; }
+    .hero h1 {
+      margin: 0; font-weight: 600; letter-spacing: -0.045em; line-height: 0.94;
+      font-size: clamp(46px, 7.2vw, 122px);
+      text-wrap: balance;
     }
-    .site-nav-brand:hover .site-nav-title {
-      color: var(--primary);
+    .hero h1 em.s { font-size: 1.08em; letter-spacing: -0.02em; color: var(--rubric); }
+    .lede { max-width: 34em; margin: 30px 0 0; font-size: clamp(16px, 1.35vw, 19px); color: var(--ink-2); text-wrap: pretty; }
+    .lede strong { color: var(--ink); font-weight: 600; }
+    .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .byline { margin-top: 44px; color: var(--ink-3); }
+
+    .roll {
+      position: relative; align-self: stretch; max-height: min(78svh, 760px); min-height: 420px;
+      border-left: 1px solid var(--rule); padding-left: clamp(18px, 2.4vw, 36px);
+      display: flex; flex-direction: column;
     }
-    .site-nav-title {
-      font-family: var(--font-serif);
-      font-weight: 700;
-      font-size: 15px;
-      letter-spacing: -0.01em;
-      transition: color 0.15s ease;
+    .roll-head { display: flex; justify-content: space-between; gap: 12px; color: var(--ink-3); padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+    .roll-win {
+      position: relative; flex: 1; overflow: hidden;
+      -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 80%, transparent 100%);
+              mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 80%, transparent 100%);
     }
-    .site-nav-subtitle {
-      font-size: 11px;
-      color: var(--muted-foreground);
-      white-space: nowrap;
+    .roll-track { list-style: none; margin: 0; padding: 0; }
+    .js .roll-track { animation: roll 90s linear infinite; }
+    .roll-win:hover .roll-track { animation-play-state: paused; }
+    @keyframes roll { to { transform: translateY(-50%); } }
+    .roll-track li {
+      display: grid; grid-template-columns: 3.4em minmax(0, 1fr) auto; gap: 14px; align-items: baseline;
+      padding: 11px 0; border-bottom: 1px solid var(--rule);
     }
-    .site-nav-links {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      flex-wrap: wrap;
+    .roll-track .y { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; color: var(--rubric); }
+    .roll-track .n { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .roll-track .n i { font-family: var(--serif); font-size: 1.12em; color: var(--ink-3); padding: 0 0.22em; }
+    .roll-track .c { font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: 0.04em; white-space: nowrap; }
+    .scroll-cue { position: absolute; left: var(--pad); bottom: 26px; color: var(--ink-3); display: flex; align-items: center; gap: 10px; }
+    .scroll-cue span.l { width: 1px; height: 30px; background: var(--ink-3); transform-origin: top; animation: cue 2.4s var(--ease) infinite; }
+    @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform: scaleY(1); transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+    /* ---------- the journey (pinned stage) ---------- */
+    .stage { position: relative; height: 720svh; }
+    .no-js .stage { display: none; }
+    .stage__pin { position: sticky; top: 0; height: 100svh; overflow: hidden; background: var(--paper) var(--grain); }
+    .map { position: absolute; inset: 0; }
+    .map svg, .map canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .map canvas { pointer-events: none; }
+    .labels { position: absolute; inset: 0; pointer-events: none; }
+    .sea {
+      position: absolute; left: 0; top: 0;
+      font-family: var(--serif); font-style: italic; font-size: clamp(15px, 1.25vw, 20px);
+      letter-spacing: 0.16em; color: var(--ink-3); opacity: 0.6; white-space: nowrap;
     }
-    .site-nav-link {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 5px;
-      text-decoration: none;
-      color: var(--muted-foreground);
-      font-weight: 500;
-      font-size: 12.5px;
-      transition: background-color 0.15s ease, color 0.15s ease;
+    .seat { position: absolute; left: 0; top: 0; width: 0; height: 0; transition: opacity 0.4s var(--ease); }
+    .seat .ring {
+      position: absolute; left: -7px; top: -7px; width: 14px; height: 14px; border-radius: 50%;
+      border: 1.5px solid var(--rubric); background: rgba(235, 228, 213, 0.55);
     }
-    .site-nav-link:hover {
-      background-color: var(--accent);
-      color: var(--foreground);
+    .seat .ring::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: var(--rubric); }
+    .seat .nm {
+      position: absolute; left: 14px; top: -16px; white-space: nowrap;
+      font-family: var(--serif); font-style: italic; font-size: clamp(20px, 1.9vw, 30px); line-height: 1; color: var(--rubric);
+      text-shadow: 0 0 6px var(--paper), 0 0 2px var(--paper), 0 0 1px var(--paper);
+      opacity: 0; transform: translateY(6px); transition: opacity 0.6s var(--ease), transform 0.8s var(--ease);
     }
-    .site-nav-link[aria-current="page"] {
-      background-color: var(--primary);
-      color: var(--primary-foreground);
+    .seat .nm small { display: block; margin-top: 5px; font-family: var(--mono); font-style: normal; font-size: 10px; letter-spacing: 0.14em; color: var(--ink-2); }
+    .seat.is-on .nm { opacity: 1; transform: none; }
+    .seat.nm-left .nm { left: auto; right: 14px; text-align: right; }
+
+    .readout { position: absolute; top: clamp(70px, 9svh, 96px); right: var(--pad); text-align: right; pointer-events: none; }
+    .readout .yr { display: flex; align-items: baseline; justify-content: flex-end; gap: 10px; }
+    .readout .yr .mono { color: var(--rubric); }
+    .readout .num {
+      font-weight: 600; font-size: clamp(56px, 8.4vw, 132px); letter-spacing: -0.05em; line-height: 0.85;
+      font-variant-numeric: tabular-nums;
     }
-    .council-card {
-      background-color: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+    .readout .cnt { margin-top: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+    .cards {
+      position: absolute; left: var(--pad); top: 50%; transform: translateY(-46%);
+      width: min(400px, 34vw); display: grid;
     }
-    .council-card:hover {
-      border-color: var(--primary);
-      box-shadow: 0 8px 24px rgba(30, 35, 41, 0.06);
-      transform: translateY(-2px);
+    .card {
+      grid-area: 1 / 1; align-self: center;
+      background: rgba(239, 233, 220, 0.9);
+      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+      border: 1px solid var(--rule); border-radius: 28px;
+      padding: clamp(22px, 2.2vw, 32px);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) inset, 0 30px 60px -40px rgba(28, 25, 21, 0.45);
+      opacity: 0; visibility: hidden; transform: translateY(18px);
+      transition: opacity 0.6s var(--ease), transform 0.9s var(--ease), visibility 0s linear 0.6s;
     }
-    @media (max-width: 639px) {
-      .site-nav-subtitle { display: none; }
-      .site-nav-inner { padding: 7px 12px; }
-      .site-nav-link { padding: 4px 8px; font-size: 12px; }
+    .card.is-on { opacity: 1; visibility: visible; transform: none; transition: opacity 0.7s var(--ease) 0.1s, transform 1s var(--ease) 0.1s, visibility 0s; }
+    .card .mono { color: var(--rubric); }
+    .card h3 { margin: 12px 0 12px; font-weight: 600; font-size: clamp(26px, 2.5vw, 38px); letter-spacing: -0.035em; line-height: 1.02; }
+    .card p { margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+    .card .facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0 20px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--ink); }
+    .card .facts span { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+    .card .facts b { font-family: var(--sans); font-size: 15px; letter-spacing: -0.01em; font-weight: 600; margin-right: 6px; text-transform: none; }
+    .card .gap { height: 20px; }
+
+    .rail { position: absolute; left: var(--pad); right: var(--pad); bottom: 28px; height: 30px; pointer-events: none; }
+    .rail .track { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--rule); }
+    .rail .fill { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--ink); transform-origin: left; transform: scaleX(0); }
+    .rail .tick { position: absolute; top: -4px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--ink-3); transition: color 0.4s var(--ease); }
+    .rail .tick::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--paper); border: 1px solid currentColor; transition: background-color 0.4s var(--ease); }
+    .rail .tick.is-past { color: var(--ink); }
+    .rail .tick.is-past::before { background: var(--ink); }
+    .rail .tick.is-now { color: var(--rubric); }
+    .rail .tick.is-now::before { background: var(--rubric); }
+    .rail .tick .mono { font-size: 10px; letter-spacing: 0.12em; white-space: nowrap; }
+
+    /* ---------- sections ---------- */
+    .sec { position: relative; padding: clamp(96px, 14svh, 168px) var(--pad); }
+    .sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 56px; align-items: end; margin-bottom: clamp(48px, 7svh, 88px); }
+    .sec-head h2 { margin: 0; font-weight: 600; font-size: clamp(40px, 6vw, 96px); letter-spacing: -0.045em; line-height: 0.95; }
+    .sec-head p { margin: 0; color: var(--ink-2); max-width: 34em; font-size: clamp(15.5px, 1.2vw, 18px); }
+
+    .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+    .tier { padding: 28px 28px 32px 0; border-right: 1px solid var(--rule); }
+    .tier + .tier { padding-left: 28px; }
+    .tier:last-child { border-right: 0; }
+    .tier .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 30px; }
+    .tier .glyph { width: 34px; height: 34px; }
+    .tier .big { font-weight: 600; font-size: clamp(56px, 7vw, 112px); letter-spacing: -0.05em; line-height: 0.85; font-variant-numeric: tabular-nums; }
+    .tier h3 { margin: 16px 0 8px; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; }
+    .tier p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 26em; }
+    .tier .bar { margin-top: 22px; height: 3px; background: var(--rule); border-radius: 999px; overflow: hidden; }
+    .tier .bar i { display: block; height: 100%; background: var(--ink); transform-origin: left; transform: scaleX(var(--w)); }
+    .js .tier .bar i { transform: scaleX(0); transition: transform 1.4s var(--ease) 0.2s; }
+    .js .tier.is-in .bar i { transform: scaleX(var(--w)); }
+    .note {
+      margin-top: clamp(40px, 6svh, 64px); display: flex; gap: 18px; align-items: flex-start;
+      padding: 22px 26px; border-radius: 28px; background: var(--paper-2); max-width: 760px;
+    }
+    .note .mono { color: var(--rubric); flex: none; padding-top: 3px; }
+    .note p { margin: 0; color: var(--ink-2); font-size: 15px; }
+
+    /* council index */
+    .index { border-top: 1px solid var(--ink); }
+    .row {
+      display: grid; grid-template-columns: minmax(150px, 0.6fr) minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 48px);
+      align-items: center; padding: clamp(28px, 4svh, 44px) 0; border-bottom: 1px solid var(--rule);
+    }
+    .row .yr { font-weight: 600; font-size: clamp(64px, 8.6vw, 148px); letter-spacing: -0.06em; line-height: 0.8; font-variant-numeric: tabular-nums; transition: color 0.5s var(--ease); }
+    .row .yr sup { font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: 0.14em; vertical-align: top; margin-left: 8px; color: var(--ink-3); }
+    .row:hover .yr { color: var(--rubric); }
+    .row h3 { margin: 8px 0 10px; font-size: clamp(24px, 2.4vw, 36px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; }
+    .row h3 a { text-decoration: none; }
+    .row .where { color: var(--rubric); }
+    .row p { margin: 0; color: var(--ink-2); max-width: 36em; font-size: 15.5px; }
+    .row .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 20px; }
+    .row .dl { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); text-underline-offset: 4px; }
+    .row .dl:hover { color: var(--rubric); }
+    .mini { width: 100%; aspect-ratio: 16 / 10; display: block; border-radius: 18px; background: var(--paper-2); }
+    .mini-wrap { position: relative; display: block; }
+    .mini-wrap .mono { position: absolute; right: 14px; bottom: 12px; font-size: 10px; color: var(--ink-3); }
+
+    /* reveals */
+    .js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease), transform 1.2s var(--ease); }
+    .js [data-reveal].is-in { opacity: 1; transform: none; }
+    .js [data-reveal][data-d="1"] { transition-delay: 0.08s; }
+    .js [data-reveal][data-d="2"] { transition-delay: 0.16s; }
+
+    /* ---------- data, citation, close (night) ---------- */
+    .night { background: var(--night); color: var(--on-night); }
+    .night .sec-head p { color: var(--on-night-2); }
+    .night .eyebrow { color: #d9806f; }
+    .dls { display: flex; flex-wrap: wrap; gap: 10px; }
+    .dls a { border: 1px solid rgba(235, 228, 213, 0.28); color: var(--on-night); }
+    .dls a:hover { background: var(--on-night); color: var(--night); border-color: var(--on-night); }
+    .dls a .mono { font-size: 10.5px; opacity: 0.7; }
+    .cite {
+      margin-top: clamp(48px, 7svh, 80px); border-radius: 28px; background: var(--night-2);
+      padding: clamp(22px, 3vw, 40px); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px 32px; align-items: end;
+    }
+    .cite .mono { color: var(--on-night-2); }
+    .cite blockquote { margin: 14px 0 0; font-size: clamp(17px, 1.6vw, 23px); line-height: 1.5; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+    .cite blockquote i { font-family: var(--serif); font-size: 1.12em; }
+    .cite blockquote a { color: #e9b8ac; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .copy { cursor: pointer; font: inherit; font-size: 13px; background: var(--on-night); color: var(--night); border: 0; justify-self: start; }
+    .copy:hover { background: #fff8ea; }
+    .close { padding: clamp(80px, 12svh, 140px) var(--pad) 36px; overflow: hidden; }
+    .wm-box { width: 100%; }
+    .wordmark { display: inline-block; white-space: nowrap; line-height: 0.8; letter-spacing: -0.06em; font-weight: 600; font-size: 18vw; }
+    .wordmark .dot { color: #c2543f; }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 32px; margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(235, 228, 213, 0.18); color: var(--on-night-2); }
+    .foot a { text-decoration: none; }
+    .foot a:hover { color: var(--on-night); }
+    .foot nav { display: flex; flex-wrap: wrap; gap: 12px 26px; }
+
+    /* ---------- tablet & phone ---------- */
+    @media (max-width: 1020px) {
+      .row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .row .yr { grid-column: 1 / -1; }
+    }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: minmax(0, 1fr); padding-top: 104px; align-content: start; }
+      .roll { border-left: 0; border-top: 1px solid var(--rule); padding: 18px 0 0; min-height: 0; height: 300px; }
+      .scroll-cue { display: none; }
+      .sec-head { grid-template-columns: minmax(0, 1fr); }
+      .tiers { grid-template-columns: minmax(0, 1fr); }
+      .tier, .tier + .tier { padding: 26px 0 30px; border-right: 0; border-bottom: 1px solid var(--rule); }
+      .tier .top { margin-bottom: 18px; }
+      .row { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+      .cite { grid-template-columns: minmax(0, 1fr); }
+      .nav-links .opt { display: none; }
+
+      .cards { left: 12px; right: 12px; width: auto; top: auto; bottom: 70px; transform: none; }
+      .card { align-self: end; border-radius: 22px; padding: 18px 20px 20px; }
+      .card h3 { font-size: 25px; margin: 8px 0 8px; }
+      .card p { font-size: 14px; }
+      .card .facts { margin: 12px 0 14px; padding-top: 12px; }
+      .card .gap { height: 14px; }
+      .readout { top: 62px; left: var(--pad); right: auto; text-align: left; }
+      .readout .yr { justify-content: flex-start; }
+      .readout .num { font-size: 58px; }
+      .readout .cnt { margin-top: 6px; }
+      .rail { bottom: 18px; left: 22px; right: 22px; }
+      .rail .tick .nm-l { display: none; }
+      .sea { font-size: 13px; letter-spacing: 0.1em; }
+      .seat .nm { font-size: 20px; top: -13px; }
+    }
+    @media (max-width: 420px) {
+      .card p { font-size: 13.5px; }
+      .roll-track .c { display: none; }
+      .roll-track li { grid-template-columns: 3.4em minmax(0, 1fr); }
+    }
+    @media (max-height: 640px) and (max-width: 860px) {
+      .card p { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js .roll-track { animation: none; }
+      .scroll-cue span.l { animation: none; }
+      .js [data-reveal] { opacity: 1; transform: none; transition: none; }
+      .js .tier .bar i { transform: scaleX(var(--w)); transition: none; }
+      .card, .card.is-on, .seat .nm { transition: none; }
+      .pill, .pill .arr { transition: none; }
     }
   </style>
 </head>
-<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen flex flex-col">
+<body>
+  <a class="skip" href="#maps">Skip to the maps</a>
 
-  <nav class="site-nav" aria-label="Synodikon site navigation">
-    <div class="site-nav-inner">
-      <a href="index.html" class="site-nav-brand">
-        <span class="site-nav-title">Synodikon</span>
-        <span class="site-nav-subtitle">Atlas of Councils &amp; Synods</span>
-      </a>
-      <div class="site-nav-links">
-        <a href="index.html" class="site-nav-link" aria-current="page">Home</a>
-        <a href="nicaea-325.html" class="site-nav-link">Nicaea (325)</a>
-        <a href="dadisho-424.html" class="site-nav-link">Dadisho&#x02BF; (424)</a>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Synodikon, back to the top">Synodikon <span class="mono">Atlas</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a class="opt" href="#journey">Journey</a>
+      <a href="#maps">Maps</a>
+      <a class="opt" href="#data">Data</a>
+      <a href="#cite">Cite</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow mono">An open atlas of episcopal geography · AD 325 to 451</p>
+        <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon</strong> reads those lists as geography: <strong>1,147 places across five councils and synods</strong>, from Nicaea to Chalcedon, each one placed on the map with its level of certainty in plain view.</p>
+        <div class="ctas">
+          <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
+          <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </div>
+        <p class="byline mono">Jason Murray · University of Notre Dame</p>
       </div>
+
+      <aside class="roll" aria-label="A sample of entries from the subscription lists">
+        <div class="roll-head mono"><span>From the lists</span><span>Bishop · see · position</span></div>
+        <div class="roll-win">
+          <ul class="roll-track" id="roll"></ul>
+        </div>
+      </aside>
+      <div class="scroll-cue mono" aria-hidden="true"><span class="l"></span>Scroll</div>
+    </section>
+
+    <!-- ================= JOURNEY (pinned) ================= -->
+    <section class="stage" id="journey" aria-labelledby="journey-title">
+      <div class="stage__pin">
+        <h2 class="sr" id="journey-title">The journey from Nicaea to Chalcedon</h2>
+        <div class="map" aria-hidden="true">
+          <svg id="map-svg" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                <line x1="0" y1="0" x2="0" y2="7" stroke="#1c1915" stroke-opacity="0.07" stroke-width="1.1" />
+              </pattern>
+              <linearGradient id="fadeL" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+              <linearGradient id="fadeR" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+              <linearGradient id="fadeT" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+              <linearGradient id="fadeB" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+            </defs>
+            <g id="cam"></g>
+          </svg>
+          <canvas id="dots"></canvas>
+          <div class="labels" id="labels"></div>
+        </div>
+
+        <div class="readout" aria-hidden="true">
+          <div class="yr"><span class="mono">AD</span><span class="num" id="yr">325</span></div>
+          <div class="cnt mono" id="cnt">0 sees</div>
+        </div>
+
+        <div class="cards" id="cards" aria-live="polite"></div>
+
+        <div class="rail" id="rail" aria-hidden="true"><div class="track"></div><div class="fill" id="rail-fill"></div></div>
+      </div>
+    </section>
+
+    <!-- ================= TIERS ================= -->
+    <section class="sec" id="read" aria-labelledby="read-title">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>How to read a point</p>
+          <h2 id="read-title" data-reveal>Three degrees of <em class="s">certainty</em></h2>
+        </div>
+        <p data-reveal data-d="1">Ancient sees do not always map cleanly onto modern ground. Rather than hide the doubt, every point carries a confidence tier, and the maps draw each tier differently so you can see at a glance how firm a placement is.</p>
+      </div>
+      <div class="tiers">
+        <article class="tier" data-reveal style="--w: 0.702">
+          <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="8" fill="#1c1915" /></svg><span class="mono">Tier A</span></div>
+          <div class="big">805</div>
+          <h3>Firmly localized</h3>
+          <p>A known site, securely identified with its ancient see.</p>
+          <div class="bar"><i></i></div>
+        </article>
+        <article class="tier" data-reveal data-d="1" style="--w: 0.158">
+          <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="8" fill="#1c1915" fill-opacity="0.5" /></svg><span class="mono">Tier B</span></div>
+          <div class="big">181</div>
+          <h3>Regional placement</h3>
+          <p>Placed within its region or micro-district rather than at an exact site.</p>
+          <div class="bar"><i></i></div>
+        </article>
+        <article class="tier" data-reveal data-d="2" style="--w: 0.140">
+          <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="7" fill="none" stroke="#1c1915" stroke-width="1.6" /></svg><span class="mono">Tier C</span></div>
+          <div class="big">161</div>
+          <h3>Uncertain or disputed</h3>
+          <p>Approximate, contested, or resting on a disputed identification.</p>
+          <div class="bar"><i></i></div>
+        </article>
+      </div>
+      <div class="note" data-reveal>
+        <span class="mono">Layer</span>
+        <p>On the Constantinople, Ephesus and Chalcedon maps, a party layer shows where each bishop stood, drawn from current scholarship. It stays off until you switch it on, so the geography comes first.</p>
+      </div>
+    </section>
+
+    <!-- ================= MAPS INDEX ================= -->
+    <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>Five interactive maps</p>
+          <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
+        </div>
+        <p data-reveal data-d="1">Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
+      </div>
+      <div class="index" id="index"></div>
+    </section>
+
+    <!-- ================= DATA & CITE ================= -->
+    <div class="night">
+      <section class="sec" id="data" aria-labelledby="data-title">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow mono" data-reveal>Open data</p>
+            <h2 id="data-title" data-reveal>Take the <em class="s">data</em> with you</h2>
+          </div>
+          <p data-reveal data-d="1">Every map ships with its data as GeoJSON: one point per see, with the bishop, the province, the sources, Pleiades and Barrington Atlas references where they exist, and the confidence tier.</p>
+        </div>
+        <div class="dls" id="dls" data-reveal></div>
+
+        <div class="cite" id="cite" data-reveal>
+          <div>
+            <span class="mono">How to cite</span>
+            <blockquote id="cite-text">Murray, Jason. <i>Synodikon Atlas of Councils and Synods</i>. University of Notre Dame, 2026. <a href="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/">https://jasonmurrayjr-creator.github.io/oikoumene-atlas/</a>.</blockquote>
+          </div>
+          <button class="pill copy" type="button" id="copy">Copy citation</button>
+        </div>
+      </section>
+
+      <footer class="close">
+        <div class="wm-box"><span class="wordmark" id="wordmark">Synodikon<span class="dot">.</span></span></div>
+        <div class="foot mono">
+          <span>Jason Murray · University of Notre Dame · 2026</span>
+          <nav aria-label="Footer">
+            <a href="#maps">The maps</a>
+            <a href="https://github.com/JasonMurrayjr-Creator/oikoumene-atlas" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+            <a href="#top">Back to top</a>
+          </nav>
+        </div>
+      </footer>
     </div>
-  </nav>
-
-  <main class="flex-1 w-full max-w-5xl mx-auto px-5 sm:px-8 py-10 sm:py-14">
-
-    <!-- Hero / Introduction -->
-    <section class="max-w-3xl">
-      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--primary)] mb-3">
-        Historical Episcopal Geography · Open Spatial Dataset
-      </p>
-      <h1 class="font-serif-display text-3xl sm:text-4xl font-bold tracking-tight text-[var(--foreground)] leading-tight mb-5">
-        Synodikon Atlas of Councils and Synods
-      </h1>
-      <p class="text-[15px] sm:text-base leading-relaxed text-[var(--muted-foreground)]">
-        Synodikon maps the bishops and sees recorded at the councils and synods of the early Church, from the Council of Nicaea (325) to the synods of the Church of the East. Every entry is drawn from the surviving subscription lists and given a confidence tier, so the uncertainty in each identification stays visible instead of being hidden. The data is openly available, citable, and will grow one council at a time.
-      </p>
-    </section>
-
-    <!-- Confidence Tier Legend Strip -->
-    <section class="mt-8 pt-6 border-t border-[var(--border)] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[var(--muted-foreground)]">
-      <span class="font-semibold text-[var(--foreground)]">Localization Confidence Tiers:</span>
-      <span class="inline-flex items-center gap-1.5">
-        <span class="inline-block w-2 h-2 rounded-full bg-emerald-700"></span>
-        <strong class="text-[var(--foreground)]">Tier A</strong> — Firmly localized site
-      </span>
-      <span class="inline-flex items-center gap-1.5">
-        <span class="inline-block w-2 h-2 rounded-sm bg-amber-600"></span>
-        <strong class="text-[var(--foreground)]">Tier B</strong> — Regional or micro-district identification
-      </span>
-      <span class="inline-flex items-center gap-1.5">
-        <span class="inline-block w-2 h-2 rotate-45 border border-rose-700"></span>
-        <strong class="text-[var(--foreground)]">Tier C</strong> — Uncertain, disputed, or approximate
-      </span>
-    </section>
-
-    <!-- Council Cards -->
-    <section class="mt-8" aria-labelledby="councils-heading">
-      <div class="flex items-baseline justify-between mb-4">
-        <h2 id="councils-heading" class="font-serif-display text-xl font-semibold text-[var(--foreground)]">
-          Published Councils &amp; Synods
-        </h2>
-        <span class="text-xs text-[var(--muted-foreground)] tabular-nums">
-          2 maps · 256 sees mapped
-        </span>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-
-        <!-- Card 1: Council of Nicaea (325 AD) -->
-        <article class="council-card p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">
-                AD 325
-              </span>
-              <span class="text-xs font-medium text-[var(--muted-foreground)] tabular-nums">
-                206 sees
-              </span>
-            </div>
-            <h3 class="font-serif-display text-xl font-bold text-[var(--foreground)] leading-snug mb-2">
-              <a href="nicaea-325.html" class="hover:text-[var(--primary)] transition-colors no-underline text-inherit">
-                First Council of Nicaea
-              </a>
-            </h3>
-            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed mb-5">
-              Episcopal subscriptions across the Roman oikoumene and eastern frontier, with civil dioceses, doctrinal factions, and contested sees.
-            </p>
-          </div>
-          <div class="pt-4 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 text-xs">
-            <a href="nicaea-325.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90 transition-opacity no-underline">
-              <span>Explore Interactive Map</span>
-              <span aria-hidden="true">&rarr;</span>
-            </a>
-            <a href="data/nicaea_325_sees.geojson" download class="text-[var(--link)] hover:underline font-medium">
-              Download GeoJSON (206)
-            </a>
-          </div>
-        </article>
-
-        <!-- Card 2: Synod of Dadishoʿ (424 AD) -->
-        <article class="council-card p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">
-                AD 424
-              </span>
-              <span class="text-xs font-medium text-[var(--muted-foreground)] tabular-nums">
-                50 sees
-              </span>
-            </div>
-            <h3 class="font-serif-display text-xl font-bold text-[var(--foreground)] leading-snug mb-2">
-              <a href="dadisho-424.html" class="hover:text-[var(--primary)] transition-colors no-underline text-inherit">
-                Synod of Mar Dadisho&#x02BF;
-              </a>
-            </h3>
-            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed mb-5">
-              Ecclesiastical geography of the Church of the East in Sasanian Persia, mapping loyalist and rebel bishops from the <em>Synodicon Orientale</em>.
-            </p>
-          </div>
-          <div class="pt-4 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 text-xs">
-            <a href="dadisho-424.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90 transition-opacity no-underline">
-              <span>Explore Interactive Map</span>
-              <span aria-hidden="true">&rarr;</span>
-            </a>
-            <a href="data/synod_of_dadisho_424_sees.geojson" download class="text-[var(--link)] hover:underline font-medium">
-              Download GeoJSON (50)
-            </a>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer class="border-t border-[var(--border)] bg-[var(--content)] text-xs text-[var(--muted-foreground)] mt-auto">
-    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-6 space-y-2.5">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <p class="font-medium text-[var(--foreground)]">
-          Jason Murray · University of Notre Dame
-        </p>
-        <p>
-          <a href="https://github.com/JasonMurrayjr-Creator" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline">
-            GitHub (@JasonMurrayjr-Creator)
-          </a>
-        </p>
-      </div>
-      <p class="leading-relaxed">
-        <strong class="text-[var(--foreground)]">How to cite:</strong>
-        Murray, Jason. <em>Synodikon Atlas of Councils and Synods</em>. University of Notre Dame, 2026.
-        <a href="https://jasonmurrayjr-creator.github.io/synodikon-atlas/" class="text-[var(--link)] hover:underline">https://jasonmurrayjr-creator.github.io/synodikon-atlas/</a>.
-      </p>
-    </div>
-  </footer>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs><path id="land-shape" fill-rule="evenodd" /></defs>
+  </svg>
 
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/lenis.min.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    var doc = document.documentElement;
+    doc.classList.remove("no-js");
+    doc.classList.add("js");
+    var A = window.ATLAS;
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var SVGNS = "http://www.w3.org/2000/svg";
+    var PAPER = "#ebe4d5", INK = "28,25,21", RUBRIC = "154,47,34";
+
+    /* ---------------- content ---------------- */
+    var COUNCILS = [
+      { year: 325, title: ["First Council of ", "Nicaea"], where: "Nicaea, Bithynia", seat: "Nicaea",
+        href: "nicaea-325.html", geo: "data/nicaea_325_sees.geojson", n: 206, unit: "sees", tierA: 151,
+        text: "Episcopal subscriptions across the Roman oikoumene and eastern frontier, with civil dioceses, doctrinal factions, and contested sees.",
+        region: [-7, 46, 26, 47] },
+      { year: 381, title: ["First Council of ", "Constantinople"], where: "Constantinople, Thrace", seat: "Constantinople",
+        href: "constantinople-381.html", geo: "data/constantinople_381_sees.geojson", n: 147, unit: "sees", tierA: 96,
+        text: "The eastern bishops who confirmed the Nicene faith under Theodosius, from the Syriac subscription list of AD 501, with presiding bishops, proxies, and the Macedonian withdrawal.",
+        region: [23, 41.5, 28, 45] },
+      { year: 424, title: ["Synod of Mar ", "Dadisho\u02BF"], where: "Markabta of the Arabs, Beth Aramaye", seat: "Markabta",
+        href: "dadisho-424.html", geo: "data/synod_of_dadisho_424_sees.geojson", n: 50, unit: "sites", tierA: 25,
+        text: "Ecclesiastical geography of the Church of the East in Sasanian Persia, mapping loyalist and rebel bishops from the <i>Synodicon Orientale</i>.",
+        region: [38.5, 63, 23.5, 41] },
+      { year: 431, title: ["Council of ", "Ephesus"], where: "Ephesus, Asia", seat: "Ephesus",
+        href: "ephesus-431.html", geo: "data/ephesus_431_sees.geojson", n: 269, unit: "sees", tierA: 212,
+        text: "Both rival assemblies of 431, from the lists in Price and Graumann's translation: Cyril's council, John of Antioch's synod, the Roman legates, and the bishops who changed sides.",
+        region: [10, 41, 27, 45.5] },
+      { year: 451, title: ["Council of ", "Chalcedon"], where: "Chalcedon, Bithynia", seat: "Chalcedon",
+        href: "chalcedon-451.html", geo: "data/chalcedon_451_sees.geojson", n: 475, unit: "sees", tierA: 321,
+        text: "The bishops at Chalcedon from Price and Gaddis's translation of the Acts: signatories, proxies, the absent named by their metropolitans, and where each stood on Ephesus II (449).",
+        region: [10, 42, 27, 46] }
+    ];
+    var FULL = [-8, 63, 22.5, 48.5];
+    var TOTAL = 1147;
+    var SEAS = [
+      ["Mare Internum", 17.5, 34.6], ["Pontus Euxinus", 34.5, 43.3], ["Mare Caspium", 50.8, 42.3],
+      ["Sinus Persicus", 51.2, 27.2], ["Aegaeum", 25.0, 38.9]
+    ];
+
+    /* timeline, as fractions of the stage's scroll */
+    var ARR = [0.075, 0.245, 0.415, 0.585, 0.755];
+    var LEG = 0.095, BLOOM = 0.075, FIN0 = 0.86, FIN1 = 0.935;
+
+    /* ---------------- helpers ---------------- */
+    function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+    function win(p, a, b) { return clamp((p - a) / (b - a), 0, 1); }
+    function smooth(t) { return t * t * (3 - 2 * t); }
+    function outCubic(t) { return 1 - Math.pow(1 - t, 3); }
+    function mix(a, b, t) { return a + (b - a) * t; }
+    function proj(lon, lat) {
+      var P = A.proj;
+      return [(lon - P.lon0) * P.c * P.s, (P.lat1 - lat) * P.s];
+    }
+    function el(tag, attrs, parent, ns) {
+      var e = ns ? document.createElementNS(SVGNS, tag) : document.createElement(tag);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (parent) parent.appendChild(e);
+      return e;
+    }
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+    document.getElementById("land-shape").setAttribute("d", A.land);
+
+    /* ---------------- hero roll ---------------- */
+    (function () {
+      var ul = document.getElementById("roll");
+      var lists = {};
+      A.list.forEach(function (r) { (lists[r[0]] = lists[r[0]] || []).push(r); });
+      var years = Object.keys(lists), rows = [], more = true, i = 0;
+      while (more) {
+        more = false;
+        years.forEach(function (y) { if (lists[y][i]) { rows.push(lists[y][i]); more = true; } });
+        i++;
+      }
+      function fmt(v, pos, neg) { return Math.abs(v).toFixed(2) + "\u00B0" + (v >= 0 ? pos : neg); }
+      var html = rows.map(function (r) {
+        return '<li><span class="y">' + r[0] + '</span><span class="n">' + esc(r[1]) + "<i>of</i>" + esc(r[2]) +
+          '</span><span class="c">' + fmt(r[3], "N", "S") + " " + fmt(r[4], "E", "W") + "</span></li>";
+      }).join("");
+      ul.innerHTML = html + html.replace(/<li>/g, '<li aria-hidden="true">');
+    })();
+
+    /* ---------------- stage: the map ---------------- */
+    var cam = document.getElementById("cam");
+    var grat = el("g", { fill: "none", stroke: "rgba(" + INK + ",0.1)" }, cam, true);
+    var gd = "";
+    for (var lon = -10; lon <= 65; lon += 5) { var a1 = proj(lon, 50), b1 = proj(lon, 19); gd += "M" + a1[0].toFixed(1) + "," + a1[1].toFixed(1) + "L" + b1[0].toFixed(1) + "," + b1[1].toFixed(1); }
+    for (var lat = 20; lat <= 50; lat += 5) { var a2 = proj(-12, lat), b2 = proj(66, lat); gd += "M" + a2[0].toFixed(1) + "," + a2[1].toFixed(1) + "L" + b2[0].toFixed(1) + "," + b2[1].toFixed(1); }
+    el("path", { d: gd, "stroke-width": "0.7", "vector-effect": "non-scaling-stroke", "stroke-dasharray": "2 5" }, grat, true);
+    el("use", { href: "#land-shape", fill: "#d8cbb0" }, cam, true);
+    el("use", { href: "#land-shape", fill: "url(#hatch)" }, cam, true);
+    el("use", { href: "#land-shape", fill: "none", stroke: "rgba(" + INK + ",0.5)", "stroke-width": "0.8", "stroke-linejoin": "round", "vector-effect": "non-scaling-stroke" }, cam, true);
+    el("path", { d: A.lakes, fill: PAPER, stroke: "rgba(" + INK + ",0.35)", "stroke-width": "0.6", "vector-effect": "non-scaling-stroke" }, cam, true);
+    el("path", { d: A.rivers, fill: "none", stroke: "rgba(" + INK + ",0.22)", "stroke-width": "0.7", "stroke-linecap": "round", "vector-effect": "non-scaling-stroke" }, cam, true);
+    // feather the edges of the plate into the paper
+    (function () {
+      var tl = proj(-12, 50), br = proj(66, 19), FE = 150, M = 2000;
+      var g = el("g", {}, cam, true);
+      var W0 = br[0] - tl[0] + 2 * M, H0 = br[1] - tl[1] + 2 * M;
+      el("rect", { x: tl[0] - M, y: tl[1] - M, width: M, height: H0, fill: PAPER }, g, true);
+      el("rect", { x: br[0], y: tl[1] - M, width: M, height: H0, fill: PAPER }, g, true);
+      el("rect", { x: tl[0] - M, y: tl[1] - M, width: W0, height: M, fill: PAPER }, g, true);
+      el("rect", { x: tl[0] - M, y: br[1], width: W0, height: M, fill: PAPER }, g, true);
+      el("rect", { x: tl[0] - 0.5, y: tl[1] - M, width: FE, height: H0, fill: "url(#fadeL)" }, g, true);
+      el("rect", { x: br[0] - FE + 0.5, y: tl[1] - M, width: FE, height: H0, fill: "url(#fadeR)" }, g, true);
+      el("rect", { x: tl[0] - M, y: tl[1] - 0.5, width: W0, height: FE, fill: "url(#fadeT)" }, g, true);
+      el("rect", { x: tl[0] - M, y: br[1] - FE + 0.5, width: W0, height: FE, fill: "url(#fadeB)" }, g, true);
+    })();
+    // the route, one leg per journey, bowed like a sailing line
+    var legs = [], ghosts = [];
+    for (var k = 1; k < A.seats.length; k++) {
+      var p0 = A.seats[k - 1], p1 = A.seats[k];
+      var dx = p1[0] - p0[0], dy = p1[1] - p0[1], len = Math.hypot(dx, dy);
+      var bend = Math.min(0.32, 14 / Math.max(len, 1) + 0.16);
+      var mx = (p0[0] + p1[0]) / 2, my = (p0[1] + p1[1]) / 2;
+      var cx = mx + dy * bend, cy = my - dx * bend;
+      if (cy > my) { cx = mx - dy * bend; cy = my + dx * bend; }
+      var d = "M" + p0[0] + "," + p0[1] + "Q" + cx.toFixed(1) + "," + cy.toFixed(1) + " " + p1[0] + "," + p1[1];
+      ghosts.push(el("path", { d: d, fill: "none", stroke: "rgba(" + RUBRIC + ",0.28)", "stroke-linecap": "round" }, cam, true));
+      legs.push(el("path", { d: d, fill: "none", stroke: "rgb(" + RUBRIC + ")", "stroke-linecap": "round", "pathLength": "1", "stroke-dasharray": "1 1", "stroke-dashoffset": "1" }, cam, true));
+    }
+
+    /* labels layer */
+    var labels = document.getElementById("labels");
+    var seaEls = SEAS.map(function (s) {
+      var e = el("div", { class: "sea" }, labels); e.textContent = s[0]; var p = proj(s[1], s[2]); e._x = p[0]; e._y = p[1]; return e;
+    });
+    var seatEls = COUNCILS.map(function (c, i) {
+      var e = el("div", { class: "seat" + (i === 2 ? " nm-left" : "") }, labels);
+      e.innerHTML = '<span class="ring"></span><span class="nm">' + esc(c.seat) + "<small>AD " + c.year + "</small></span>";
+      e._x = A.seats[i][0]; e._y = A.seats[i][1];
+      return e;
+    });
+
+    /* cards */
+    var cardsBox = document.getElementById("cards");
+    var CARDS = [
+      { eb: "126 years · 5 assemblies", h: 'Follow the <em class="s">summons</em>', p: "Scroll to travel from Nicaea to Chalcedon. At each stop, the sees on that council's list appear on the map, spreading out from the place where the bishops met.", facts: [] }
+    ];
+    COUNCILS.forEach(function (c) {
+      CARDS.push({ eb: "AD " + c.year + " · " + c.where, h: esc(c.title[0]) + '<em class="s">' + esc(c.title[1]) + "</em>", p: c.text,
+        facts: [[c.n, c.unit], [c.tierA, "Tier A"]], href: c.href, link: "Open the map" });
+    });
+    CARDS.push({ eb: "AD 325 to 451", h: '1,147 places, one <em class="s">oikoumene</em>', p: "Read together, the five lists show how the map of the church shifted over 126 years. On each council's map, every point opens to its bishop, its province, its sources and how sure the placement is.", facts: [], href: "#maps", link: "Choose a map" });
+    var cardEls = CARDS.map(function (c) {
+      var e = el("article", { class: "card" }, cardsBox);
+      var f = c.facts.length ? '<div class="facts">' + c.facts.map(function (x) { return "<span><b>" + x[0] + "</b>" + x[1] + "</span>"; }).join("") + "</div>" : '<div class="gap"></div>';
+      e.innerHTML = '<span class="mono">' + esc(c.eb) + "</span><h3>" + c.h + "</h3><p>" + c.p + "</p>" + f +
+        (c.href ? '<a class="pill pill--ink pill--small" href="' + c.href + '">' + c.link + ' <span class="arr" aria-hidden="true">&rarr;</span></a>' : "");
+      return e;
+    });
+
+    /* rail */
+    var rail = document.getElementById("rail"), railFill = document.getElementById("rail-fill");
+    var ticks = COUNCILS.map(function (c, i) {
+      var t = el("div", { class: "tick" }, rail);
+      t.style.left = (ARR[i] * 100) + "%";
+      t.innerHTML = '<span class="mono">' + c.year + '<span class="nm-l"> ' + esc(c.seat) + "</span></span>";
+      return t;
+    });
+
+    /* ---------------- camera ---------------- */
+    var stage = document.getElementById("journey");
+    var pin = stage.querySelector(".stage__pin");
+    var canvas = document.getElementById("dots"), ctx = canvas.getContext("2d");
+    var yrEl = document.getElementById("yr"), cntEl = document.getElementById("cnt");
+    var VW = 0, VH = 0, DPR = 1, FREE = null, KEYS = null;
+    var last = -1, capNow = -1, tickNow = "";
+
+    function camFor(region) {
+      var a = proj(region[0], region[3]), b = proj(region[1], region[2]);
+      var rw = b[0] - a[0], rh = b[1] - a[1];
+      var fw = FREE[2] - FREE[0], fh = FREE[3] - FREE[1];
+      return { cx: (a[0] + b[0]) / 2, cy: (a[1] + b[1]) / 2, s: Math.min(fw / rw, fh / rh) };
+    }
+    function layout() {
+      VW = pin.clientWidth; VH = pin.clientHeight;
+      DPR = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(VW * DPR); canvas.height = Math.round(VH * DPR);
+      if (VW <= 860) {
+        var tallest = 0;
+        cardEls.forEach(function (c) { tallest = Math.max(tallest, c.offsetHeight); });
+        FREE = [12, 150, VW - 12, Math.max(300, VH - 70 - tallest - 10)];
+      } else {
+        var cr = cardsBox.getBoundingClientRect(), pr = pin.getBoundingClientRect();
+        FREE = [cr.right - pr.left + 28, 110, VW - 28, VH - 70];
+      }
+      var cams = COUNCILS.map(function (c) { return camFor(c.region); });
+      var full = camFor(FULL);
+      if (reduced.matches) KEYS = [[0, full], [1, full]];
+      else {
+        KEYS = [[0, full], [0.02, full], [ARR[0] + 0.01, cams[0]]];
+        for (var i = 1; i < 5; i++) { KEYS.push([ARR[i] - LEG, cams[i - 1]]); KEYS.push([ARR[i] + 0.01, cams[i]]); }
+        KEYS.push([FIN0, cams[4]]); KEYS.push([FIN1, full]); KEYS.push([1, full]);
+      }
+      last = -1;
+    }
+    function camAt(p) {
+      for (var i = 1; i < KEYS.length; i++) {
+        if (p <= KEYS[i][0]) {
+          var a = KEYS[i - 1], b = KEYS[i], t = smooth(win(p, a[0], b[0]));
+          return { cx: mix(a[1].cx, b[1].cx, t), cy: mix(a[1].cy, b[1].cy, t), s: Math.exp(mix(Math.log(a[1].s), Math.log(b[1].s), t)) };
+        }
+      }
+      return KEYS[KEYS.length - 1][1];
+    }
+
+    /* ---------------- render ---------------- */
+    function capIndex(p) {
+      if (p >= FIN0 + 0.025) return 6;
+      var idx = 0;
+      for (var i = 0; i < 5; i++) if (p >= (i === 0 ? 0.045 : ARR[i] - LEG * 0.45)) idx = i + 1;
+      return idx;
+    }
+    function render(p) {
+      var rm = reduced.matches;
+      var c = camAt(p), s = c.s;
+      var tx = (FREE[0] + FREE[2]) / 2 - c.cx * s, ty = (FREE[1] + FREE[3]) / 2 - c.cy * s;
+      cam.setAttribute("transform", "translate(" + tx.toFixed(2) + " " + ty.toFixed(2) + ") scale(" + s.toFixed(5) + ")");
+
+      var gw = (1.2 / s).toFixed(3), lw = (2 / s).toFixed(3), gda = (0.1 / s).toFixed(3) + " " + (7 / s).toFixed(3);
+      for (var i = 0; i < legs.length; i++) {
+        ghosts[i].setAttribute("stroke-width", gw); ghosts[i].setAttribute("stroke-dasharray", gda);
+        legs[i].setAttribute("stroke-width", lw);
+        var lt = rm ? (p >= ARR[i + 1] - LEG * 0.5 ? 1 : 0) : outCubic(win(p, ARR[i + 1] - LEG, ARR[i + 1]));
+        legs[i].setAttribute("stroke-dashoffset", (1 - lt).toFixed(4));
+      }
+
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      ctx.clearRect(0, 0, VW, VH);
+      var r0 = clamp(0.9 + s * 1.0, 1.5, 3.3);
+      var finT = smooth(win(p, FIN0, FIN1));
+      for (var k = 0; k < 5; k++) {
+        var bt = win(p, ARR[k], ARR[k] + BLOOM);
+        if (bt <= 0) continue;
+        var fade = k < 4 ? smooth(win(p, ARR[k + 1] - LEG, ARR[k + 1] - LEG * 0.3)) : 0;
+        var level = mix(mix(1, 0.15, fade), 0.62, finT);
+        var arr = A.sees[k];
+        for (var j = 0; j < arr.length; j += 4) {
+          var lp = rm ? 1 : clamp((bt - arr[j + 3] * 0.72) / 0.28, 0, 1);
+          if (lp <= 0) continue;
+          var X = tx + arr[j] * s, Y = ty + arr[j + 1] * s;
+          if (X < -10 || Y < -10 || X > VW + 10 || Y > VH + 10) continue;
+          var e = outCubic(lp), rr = r0 * (1 + (1 - e) * 1.8), tier = arr[j + 2], alpha = e * level;
+          ctx.beginPath(); ctx.arc(X, Y, rr, 0, 6.2832);
+          if (tier === 2) { ctx.lineWidth = 1.1; ctx.strokeStyle = "rgba(" + INK + "," + (alpha * 0.85).toFixed(3) + ")"; ctx.stroke(); }
+          else { ctx.fillStyle = "rgba(" + INK + "," + (alpha * (tier === 0 ? 0.9 : 0.5)).toFixed(3) + ")"; ctx.fill(); }
+        }
+        // the summons going out from the place of meeting
+        if (!rm && bt < 1) {
+          var sx = tx + A.seats[k][0] * s, sy = ty + A.seats[k][1] * s, maxR = Math.max(VW, VH) * 0.9;
+          for (var w2 = 0; w2 < 2; w2++) {
+            var q = clamp(bt * 1.15 - w2 * 0.18, 0, 1);
+            if (q <= 0 || q >= 1) continue;
+            ctx.beginPath(); ctx.arc(sx, sy, 6 + outCubic(q) * maxR, 0, 6.2832);
+            ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(" + RUBRIC + "," + (Math.pow(1 - q, 1.6) * 0.5).toFixed(3) + ")"; ctx.stroke();
+          }
+        }
+      }
+
+      for (var m = 0; m < seaEls.length; m++) {
+        var se = seaEls[m], X2 = tx + se._x * s, Y2 = ty + se._y * s;
+        se.style.transform = "translate(" + X2.toFixed(1) + "px," + Y2.toFixed(1) + "px) translate(-50%,-50%)";
+        se.style.visibility = (X2 < -200 || X2 > VW + 200 || Y2 < -60 || Y2 > VH + 60) ? "hidden" : "visible";
+      }
+      var ci = capIndex(p);
+      for (var n = 0; n < seatEls.length; n++) {
+        var st = seatEls[n];
+        var vis = p >= ARR[n] - (n === 0 ? 0.03 : 0.004);
+        st.style.transform = "translate(" + (tx + st._x * s).toFixed(1) + "px," + (ty + st._y * s).toFixed(1) + "px)";
+        st.style.opacity = vis ? (ci === n + 1 ? 1 : 0.5) : 0;
+        st.classList.toggle("is-on", ci === n + 1 && vis);
+      }
+
+      var yr = 325;
+      for (var y = 1; y < 5; y++) yr = mix(yr, COUNCILS[y].year, smooth(win(p, ARR[y] - LEG, ARR[y])));
+      yrEl.textContent = Math.round(yr);
+      if (finT > 0) cntEl.textContent = Math.round(mix(COUNCILS[4].n, TOTAL, finT)).toLocaleString("en-US") + " places, five councils";
+      else {
+        var kk = clamp(ci - 1, 0, 4), b2 = win(p, ARR[kk], ARR[kk] + BLOOM);
+        cntEl.textContent = Math.round(COUNCILS[kk].n * (rm ? (b2 > 0 ? 1 : 0) : b2)) + " " + COUNCILS[kk].unit;
+      }
+
+      if (ci !== capNow) {
+        capNow = ci;
+        cardEls.forEach(function (e, idx) { e.classList.toggle("is-on", idx === ci); });
+      }
+      railFill.style.transform = "scaleX(" + p.toFixed(4) + ")";
+      var tk = "";
+      for (var t2 = 0; t2 < 5; t2++) tk += (ci === t2 + 1 ? "n" : p >= ARR[t2] ? "p" : "f");
+      if (tk !== tickNow) {
+        tickNow = tk;
+        ticks.forEach(function (t, idx) { t.classList.toggle("is-now", tk[idx] === "n"); t.classList.toggle("is-past", tk[idx] === "p"); });
+      }
+    }
+    function progress() {
+      var r = stage.getBoundingClientRect();
+      var span = r.height - window.innerHeight;
+      return span > 0 ? clamp(-r.top / span, 0, 1) : 0;
+    }
+
+    /* ---------------- council index & mini maps ---------------- */
+    (function () {
+      var box = document.getElementById("index"), dls = document.getElementById("dls");
+      COUNCILS.forEach(function (c, i) {
+        var row = el("article", { class: "row", "data-reveal": "" }, box);
+        var a = proj(c.region[0], c.region[3]), b = proj(c.region[1], c.region[2]);
+        var vw = b[0] - a[0], vh = b[1] - a[1], ar = 16 / 10;
+        if (vw / vh < ar) vw = vh * ar; else vh = vw / ar;
+        var vx = (a[0] + b[0]) / 2 - vw / 2, vy = (a[1] + b[1]) / 2 - vh / 2;
+        var rad = vw / 190, dots = "", arr = A.sees[i];
+        for (var j = 0; j < arr.length; j += 4) {
+          var t = arr[j + 2];
+          dots += t === 2
+            ? '<circle cx="' + arr[j] + '" cy="' + arr[j + 1] + '" r="' + (rad * 0.9).toFixed(2) + '" fill="none" stroke="#1c1915" stroke-opacity=".75" stroke-width="' + (rad * 0.4).toFixed(2) + '"/>'
+            : '<circle cx="' + arr[j] + '" cy="' + arr[j + 1] + '" r="' + rad.toFixed(2) + '" fill="#1c1915" fill-opacity="' + (t === 0 ? 0.85 : 0.45) + '"/>';
+        }
+        var st = A.seats[i];
+        var mini = '<svg class="mini" viewBox="' + vx.toFixed(1) + " " + vy.toFixed(1) + " " + vw.toFixed(1) + " " + vh.toFixed(1) + '" aria-hidden="true">' +
+          '<use href="#land-shape" fill="#d8cbb0" stroke="rgba(28,25,21,.35)" stroke-width="' + (vw / 900).toFixed(2) + '"/>' + dots +
+          '<circle cx="' + st[0] + '" cy="' + st[1] + '" r="' + (rad * 3).toFixed(2) + '" fill="none" stroke="#9a2f22" stroke-width="' + (rad * 0.7).toFixed(2) + '"/>' +
+          '<circle cx="' + st[0] + '" cy="' + st[1] + '" r="' + (rad * 1.2).toFixed(2) + '" fill="#9a2f22"/></svg>';
+        row.innerHTML =
+          '<div class="yr">' + c.year + "<sup>AD</sup></div>" +
+          '<div><span class="mono where">' + esc(c.where) + "</span>" +
+          '<h3><a href="' + c.href + '">' + esc(c.title[0] + c.title[1]) + "</a></h3>" +
+          "<p>" + c.text + "</p>" +
+          '<div class="acts"><a class="pill pill--ink pill--small" href="' + c.href + '">Open the map <span class="arr" aria-hidden="true">&rarr;</span></a>' +
+          '<a class="dl" href="' + c.geo + '" download>GeoJSON · ' + c.n + " " + c.unit + "</a></div></div>" +
+          '<a class="mini-wrap" href="' + c.href + '" tabindex="-1" aria-hidden="true">' + mini + '<span class="mono">' + c.n + " " + c.unit + "</span></a>";
+        var dl = el("a", { class: "pill pill--small", href: c.geo, download: "" }, dls);
+        dl.innerHTML = esc(c.title[1]) + ' <span class="mono">' + c.year + " · GeoJSON</span>";
+      });
+    })();
+
+    /* ---------------- reveals ---------------- */
+    (function () {
+      var items = document.querySelectorAll("[data-reveal]");
+      if (!("IntersectionObserver" in window) || reduced.matches) { items.forEach(function (e) { e.classList.add("is-in"); }); return; }
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+      }, { rootMargin: "0px 0px -10% 0px" });
+      items.forEach(function (e) { io.observe(e); });
+    })();
+
+    /* ---------------- wordmark fit ---------------- */
+    (function () {
+      var wm = document.getElementById("wordmark"), box = wm.parentElement;
+      function fit() {
+        wm.style.fontSize = "100px";
+        var natural = wm.offsetWidth;
+        if (natural > 0) wm.style.fontSize = (100 * box.clientWidth / natural) * 0.995 + "px";
+      }
+      fit();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      if ("ResizeObserver" in window) new ResizeObserver(fit).observe(box);
+    })();
+
+    /* ---------------- copy citation ---------------- */
+    document.getElementById("copy").addEventListener("click", function () {
+      var btn = this, txt = document.getElementById("cite-text").textContent.replace(/\s+/g, " ").trim();
+      function done(ok) { btn.textContent = ok ? "Copied" : "Select the text to copy"; setTimeout(function () { btn.textContent = "Copy citation"; }, 2200); }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(function () { done(true); }, function () { done(false); });
+      else done(false);
+    });
+
+    /* ---------------- one loop ---------------- */
+    var lenis = null;
+    function startLenis() {
+      if (lenis || reduced.matches || typeof window.Lenis !== "function") return;
+      lenis = new window.Lenis({ lerp: 0.09, smoothWheel: true, anchors: true });
+    }
+    startLenis();
+    if (reduced.addEventListener) reduced.addEventListener("change", function () {
+      if (reduced.matches && lenis) { lenis.destroy(); lenis = null; } else startLenis();
+      dirty = true;
+    });
+    var dirty = true;
+    window.addEventListener("resize", function () { dirty = true; });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { dirty = true; });
+
+    function frame(t) {
+      if (lenis) lenis.raf(t);
+      if (dirty) { layout(); dirty = false; }
+      var r = stage.getBoundingClientRect();
+      if (r.bottom > -50 && r.top < window.innerHeight + 50) {
+        var p = progress();
+        if (Math.abs(p - last) > 0.00005) { last = p; render(p); }
+      }
+      requestAnimationFrame(frame);
+    }
+    layout(); dirty = false;
+    render(progress());
+    requestAnimationFrame(frame);
+  })();
+  </script>
 </body>
 </html>
