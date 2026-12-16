@@ -2,6 +2,16 @@
    narrow screens, so the desktop layout is untouched. */
 .m-legend-btn, .m-chip, .m-key-panel { display: none; }
 
+/* Site bar on wider screens: the council links stay on one row and scroll
+   sideways if the window is too narrow for all of them. */
+@media (min-width: 640px) {
+  .site-nav-links { flex-wrap: nowrap; overflow-x: auto; min-width: 0; scrollbar-width: thin; }
+  .site-nav-link { flex: 0 0 auto; padding: 4px 8px; }
+}
+@media (min-width: 640px) and (max-width: 1599px) {
+  .site-nav-subtitle { display: none; }
+}
+
 @media (max-width: 639px) {
   /* Site bar: title on one line, council links in one scrollable row */
   .site-nav-inner { flex-direction: column; align-items: stretch; gap: 6px; padding: 9px 12px 7px; min-height: 0; }

@@ -10,14 +10,18 @@ An open, citable digital humanities atlas mapping the bishops and episcopal sees
 
 ```text
 oikoumene-atlas/
-├── index.html                           # Scroll homepage: the journey from Nicaea to Chalcedon, the map index, data and citation
+├── index.html                           # Scroll homepage: the journey from Nicaea (325) to Nicaea II (787), the map index, data and citation
 ├── nicaea-325.html                      # First Council of Nicaea (AD 325), 206 sees (self-contained)
 ├── constantinople-381.html              # First Council of Constantinople (AD 381), 147 sees (self-contained)
 ├── dadisho-424.html                     # Synod of Mar Dadishoʿ (AD 424), 50 sites (self-contained)
 ├── ephesus-431.html                     # Council of Ephesus (AD 431), both assemblies, 269 sees (self-contained)
 ├── chalcedon-451.html                   # Council of Chalcedon (AD 451), 475 sees (self-contained)
+├── constantinople-553.html              # Second Council of Constantinople (AD 553), 164 sees (self-contained)
+├── constantinople-681.html              # Third Council of Constantinople (AD 680-681), 166 sees (self-contained)
+├── nicaea-787.html                      # Second Council of Nicaea (AD 787), 292 sees (self-contained)
 ├── assets/
 │   ├── atlas-data.js                    # Coastline and see positions for the homepage journey, generated from data/
+│   ├── mobile-maps.css / mobile-maps.js # Phone layout for the map pages (same data, compact controls)
 │   ├── lenis.min.js                     # Lenis 1.3.11 smooth scrolling (MIT licence)
 │   └── lenis.css
 ├── data/
@@ -25,7 +29,10 @@ oikoumene-atlas/
 │   ├── constantinople_381_sees.geojson  # Open GeoJSON dataset for Constantinople I (147 features)
 │   ├── synod_of_dadisho_424_sees.geojson # Open GeoJSON dataset for Dadishoʿ (50 features)
 │   ├── ephesus_431_sees.geojson         # Open GeoJSON dataset for Ephesus (269 features)
-│   └── chalcedon_451_sees.geojson       # Open GeoJSON dataset for Chalcedon (475 features)
+│   ├── chalcedon_451_sees.geojson       # Open GeoJSON dataset for Chalcedon (475 features)
+│   ├── constantinople_553_sees.geojson  # Open GeoJSON dataset for Constantinople II (164 features)
+│   ├── constantinople_681_sees.geojson  # Open GeoJSON dataset for Constantinople III (166 features)
+│   └── nicaea_787_sees.geojson          # Open GeoJSON dataset for Nicaea II (292 features)
 └── README.md                            # Project overview
 ```
 
@@ -33,7 +40,7 @@ Each map page is self-contained (its basemap and dataset are embedded in the pag
 
 ## The Homepage
 
-The homepage is a scroll-driven journey. As you scroll, a pinned map travels through the five assemblies in order (325, 381, 424, 431, 451): the route draws itself from one meeting place to the next, the year counts forward, and each council's sees appear on the map, spreading outward from where the bishops met, drawn by confidence tier. It ends on all five lists together, then leads into the map index, the GeoJSON downloads and the citation. Visitors who have reduced motion switched on get a still map with no camera movement.
+The homepage is a scroll-driven journey. As you scroll, a pinned map travels through the eight assemblies in order (325, 381, 424, 431, 451, 553, 680-681, 787): the route draws itself from one meeting place to the next, the year counts forward, and each council's sees appear on the map, spreading outward from where the bishops met, drawn by confidence tier. It ends on all eight lists together, then leads into the map index, the GeoJSON downloads and the citation. Visitors who have reduced motion switched on get a still map with no camera movement.
 
 ## Publishing Updates
 
@@ -41,12 +48,18 @@ The site is served by GitHub Pages from the `main` branch of `oikoumene-atlas`, 
 
 ## Theological Parties Layer
 
-The Constantinople, Ephesus and Chalcedon maps have a **Theological Parties** switch in the layer controls. It is off by default. When on, it recolours the sees by party and swaps the legend; clicking a see shows the party, whether the assignment is *Documented* (an individual source) or *Group-level*, and the source behind it. Sees with no recorded individual stance are left unassigned rather than guessed. The same fields (`party`, `party_certainty`, `party_basis`) are in each GeoJSON file, and each file's `metadata` states its sources and what was not checked.
+Every council map after Nicaea except the Synod of Dadishoʿ has a **Theological Parties** switch in the layer controls. It is off by default. When on, it recolours the sees by party and swaps the legend; clicking a see shows the party, whether the assignment is *Documented* (an individual source) or *Group-level*, and the source behind it. Sees with no recorded individual stance are left unassigned rather than guessed. The same fields (`party`, `party_certainty`, `party_basis`) are in each GeoJSON file, and each file's `metadata` states its sources and what was not checked.
 
 ### Sources for Ephesus (431) and Chalcedon (451)
 
 - **Ephesus (431):** R. Price and T. Graumann, *The Council of Ephesus of 431: Documents and Proceedings* (Translated Texts for Historians 72, Liverpool 2020). Each bishop is placed by the lists he appears in, read through the translators' index of bishops and Appendix 1. Bishops who signed the protest of 21 June and later appear in Cyril's lists are shown as having changed sides. Three bishops listed on both sides, and Rabbula of Edessa, whose presence the translators doubt, are flagged.
 - **Chalcedon (451):** R. Price and M. Gaddis, *The Acts of the Council of Chalcedon* (Translated Texts for Historians 45, Liverpool 2005). The map takes the signatures to the Definition (session VI), Dionysius Exiguus' Latin list, the attendance list of session I, and the absent bishops named by their metropolitans (VI.9 nos 342-450), read through the translators' index of bishops and Appendix 2. Party colours follow the Acts: the presidents of 449 (I.1068), the crossings in session I (I.282-98), attendance at Ephesus II (I.78, 884, 1067), and the Egyptian bishops of session IV.
+### Sources for Constantinople II (553), Constantinople III (680-681) and Nicaea II (787)
+
+- **Lists:** the subscriptions to the sentence of session VIII of 553 (ed. J. Straub, ACO IV.1, 1971, pp. 220-231); the subscriptions to the definition of session XVIII of 681 (ed. R. Riedinger, ACO ser. 2 II.2, 1992, pp. 778-797); and the Latin subscriptions to the horos of session VII of 787 (Mansi XIII, cols. 379-398; critical edition E. Lamberz, ACO ser. 2 III).
+- **Transcription:** these three maps start from the open transcription and placements in I. Lazaridis' *ecumenical-councils* dataset (github.com/iosiflazaridis/ecumenical-councils). They have not yet been checked line by line against the editions or against R. Price's translations of 553 and 787, and each map says so. Signatories whose see cannot be identified are not drawn; they are listed in the GeoJSON `metadata` under `unmapped_signatories` (2 for 553, 11 for 787).
+- **Party layers:** 553 marks the patriarchs and those signing for Jerusalem, Theodore Askidas, and the sees of Illyricum and Africa that signed while Pope Vigilius stayed away. 680-681 marks the Roman legation and the patriarchs, and adds Macarius of Antioch, deposed as a monothelete, who did not sign. 787 marks Tarasius, the papal legates and the monks for the eastern patriarchs; the former iconoclast bishops received back in sessions I-III are not yet marked.
+- **Regions:** from 553 on, the colour key is labelled by region (the late Roman dioceses) rather than as a civil diocese of that year, and the 4th-century limes layer is off by default.
 - Locations come from the Pleiades Gazetteer and the Barrington Atlas. Sees that could not be located are placed at the centre of their province and marked Tier C.
 
 ## Adding Future Councils

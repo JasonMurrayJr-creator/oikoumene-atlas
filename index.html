@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Synodikon Oikoumenēs · An Atlas of Synods and Councils</title>
-  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Chalcedon (451). 1,147 places across five councils, each with a confidence tier." />
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to the Second Council of Nicaea (787). 1,769 places across eight councils, each with a confidence tier." />
   <meta property="og:title" content="Synodikon Oikoumenēs · An Atlas of Synods and Councils" />
-  <meta property="og:description" content="Every name on a council list was a place. 1,147 places across five councils and synods, AD 325 to 451." />
+  <meta property="og:description" content="Every name on a council list was a place. 1,769 places across eight councils and synods, AD 325 to 787." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
   <meta name="theme-color" content="#ebe4d5" />
@@ -134,7 +134,7 @@
     @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform: scaleY(1); transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
 
     /* ---------- the journey (pinned stage) ---------- */
-    .stage { position: relative; height: 720svh; }
+    .stage { position: relative; height: 1000svh; }
     .no-js .stage { display: none; }
     .stage__pin { position: sticky; top: 0; height: 100svh; overflow: hidden; background: var(--paper) var(--grain); }
     .map { position: absolute; inset: 0; }
@@ -204,6 +204,8 @@
     .rail .tick.is-now { color: var(--rubric); }
     .rail .tick.is-now::before { background: var(--rubric); }
     .rail .tick .mono { font-size: 10px; letter-spacing: 0.12em; white-space: nowrap; }
+    .rail .tick .nm-l { display: none; }
+    .rail .tick.is-now .nm-l { display: inline; }
 
     /* ---------- sections ---------- */
     .sec { position: relative; padding: clamp(96px, 14svh, 168px) var(--pad); }
@@ -312,7 +314,7 @@
       .readout .num { font-size: 58px; }
       .readout .cnt { margin-top: 6px; }
       .rail { bottom: 18px; left: 22px; right: 22px; }
-      .rail .tick .nm-l { display: none; }
+      .rail .tick .nm-l, .rail .tick.is-now .nm-l { display: none; }
       .sea { font-size: 13px; letter-spacing: 0.1em; }
       .seat .nm { font-size: 20px; top: -13px; }
     }
@@ -352,9 +354,9 @@
     <!-- ================= HERO ================= -->
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow mono">An atlas of synods and councils · AD 325 to 451</p>
+        <p class="eyebrow mono">An atlas of synods and councils · AD 325 to 787</p>
         <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
-        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>1,147 places across five councils and synods</strong>, from Nicaea to Chalcedon, each one placed on the map with its level of certainty in plain view.</p>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>1,769 places across eight councils and synods</strong>, from Nicaea in 325 to Nicaea again in 787, each one placed on the map with its level of certainty in plain view.</p>
         <div class="ctas">
           <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
           <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -374,7 +376,7 @@
     <!-- ================= JOURNEY (pinned) ================= -->
     <section class="stage" id="journey" aria-labelledby="journey-title">
       <div class="stage__pin">
-        <h2 class="sr" id="journey-title">The journey from Nicaea to Chalcedon</h2>
+        <h2 class="sr" id="journey-title">The journey from Nicaea to Nicaea II</h2>
         <div class="map" aria-hidden="true">
           <svg id="map-svg" xmlns="http://www.w3.org/2000/svg">
             <defs>
@@ -413,23 +415,23 @@
         <p data-reveal data-d="1">Ancient sees do not always map cleanly onto modern ground. Rather than hide the doubt, every point carries a confidence tier, and the maps draw each tier differently so you can see at a glance how firm a placement is.</p>
       </div>
       <div class="tiers">
-        <article class="tier" data-reveal style="--w: 0.702">
+        <article class="tier" data-reveal style="--w: 0.729">
           <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="8" fill="#1c1915" /></svg><span class="mono">Tier A</span></div>
-          <div class="big">805</div>
+          <div class="big">1,289</div>
           <h3>Firmly localized</h3>
           <p>A known site, securely identified with its ancient see.</p>
           <div class="bar"><i></i></div>
         </article>
-        <article class="tier" data-reveal data-d="1" style="--w: 0.158">
+        <article class="tier" data-reveal data-d="1" style="--w: 0.135">
           <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="8" fill="#1c1915" fill-opacity="0.5" /></svg><span class="mono">Tier B</span></div>
-          <div class="big">181</div>
+          <div class="big">239</div>
           <h3>Regional placement</h3>
           <p>Placed within its region or micro-district rather than at an exact site.</p>
           <div class="bar"><i></i></div>
         </article>
-        <article class="tier" data-reveal data-d="2" style="--w: 0.140">
+        <article class="tier" data-reveal data-d="2" style="--w: 0.136">
           <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="7" fill="none" stroke="#1c1915" stroke-width="1.6" /></svg><span class="mono">Tier C</span></div>
-          <div class="big">161</div>
+          <div class="big">241</div>
           <h3>Uncertain or disputed</h3>
           <p>Approximate, contested, or resting on a disputed identification.</p>
           <div class="bar"><i></i></div>
@@ -437,7 +439,7 @@
       </div>
       <div class="note" data-reveal>
         <span class="mono">Layer</span>
-        <p>On the Constantinople, Ephesus and Chalcedon maps, a party layer shows where each bishop stood, drawn from current scholarship. It stays off until you switch it on, so the geography comes first.</p>
+        <p>On every council map after Nicaea except the Synod of Dadisho&#x02BF;, a party layer shows where each bishop stood, drawn from current scholarship. It stays off until you switch it on, so the geography comes first.</p>
       </div>
     </section>
 
@@ -445,7 +447,7 @@
     <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
       <div class="sec-head">
         <div>
-          <p class="eyebrow mono" data-reveal>Five interactive maps</p>
+          <p class="eyebrow mono" data-reveal>Eight interactive maps</p>
           <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
         </div>
         <p data-reveal data-d="1">Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
@@ -526,18 +528,30 @@
       { year: 451, title: ["Council of ", "Chalcedon"], where: "Chalcedon, Bithynia", seat: "Chalcedon",
         href: "chalcedon-451.html", geo: "data/chalcedon_451_sees.geojson", n: 475, unit: "sees", tierA: 321,
         text: "The bishops at Chalcedon from Price and Gaddis's translation of the Acts: signatories, proxies, the absent named by their metropolitans, and where each stood on Ephesus II (449).",
-        region: [10, 42, 27, 46] }
+        region: [10, 42, 27, 46] },
+      { year: 553, title: ["Second Council of ", "Constantinople"], where: "Constantinople, Thrace", seat: "Constantinople",
+        href: "constantinople-553.html", geo: "data/constantinople_553_sees.geojson", n: 164, unit: "sees", tierA: 132,
+        text: "The bishops who condemned the Three Chapters under Justinian, from the subscriptions to session VIII, with the sees of Illyricum and Africa that signed while Pope Vigilius stayed away.",
+        region: [5, 42, 25.5, 45] },
+      { year: 681, title: ["Third Council of ", "Constantinople"], where: "Constantinople, Thrace", seat: "Constantinople",
+        href: "constantinople-681.html", geo: "data/constantinople_681_sees.geojson", n: 166, unit: "sees", tierA: 141,
+        text: "The signatories of the two-wills definition of 680&ndash;81, with Pope Agatho&#x2019;s legates, the Roman synod&#x2019;s bishops, and Macarius of Antioch, deposed as a monothelete.",
+        region: [9, 41, 30.5, 46] },
+      { year: 787, title: ["Second Council of ", "Nicaea"], where: "Nicaea, Bithynia", seat: "Nicaea",
+        href: "nicaea-787.html", geo: "data/nicaea_787_sees.geojson", n: 292, unit: "sees", tierA: 211,
+        text: "The bishops who restored the veneration of icons, from the Latin subscriptions to session VII, with Pope Hadrian&#x2019;s legates and the monks who stood for the eastern patriarchs.",
+        region: [9, 41, 31, 45.5] }
     ];
     var FULL = [-8, 63, 22.5, 48.5];
-    var TOTAL = 1147;
+    var TOTAL = COUNCILS.reduce(function (a, c) { return a + c.n; }, 0), NC = COUNCILS.length;
     var SEAS = [
       ["Mare Internum", 17.5, 34.6], ["Pontus Euxinus", 34.5, 43.3], ["Mare Caspium", 50.8, 42.3],
       ["Sinus Persicus", 51.2, 27.2], ["Aegaeum", 25.0, 38.9]
     ];
 
     /* timeline, as fractions of the stage's scroll */
-    var ARR = [0.075, 0.245, 0.415, 0.585, 0.755];
-    var LEG = 0.095, BLOOM = 0.075, FIN0 = 0.86, FIN1 = 0.935;
+    var ARR = COUNCILS.map(function (c, i) { return 0.055 + i * (0.82 - 0.055) / (NC - 1); });
+    var LEG = 0.068, BLOOM = 0.054, FIN0 = 0.875, FIN1 = 0.935;
 
     /* ---------------- helpers ---------------- */
     function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
@@ -633,13 +647,13 @@
     /* cards */
     var cardsBox = document.getElementById("cards");
     var CARDS = [
-      { eb: "126 years · 5 assemblies", h: 'Follow the <em class="s">summons</em>', p: "Scroll to travel from Nicaea to Chalcedon. At each stop, the sees on that council's list appear on the map, spreading out from the place where the bishops met.", facts: [] }
+      { eb: "462 years · 8 assemblies", h: 'Follow the <em class="s">summons</em>', p: "Scroll to travel from Nicaea in 325 to Nicaea again in 787. At each stop, the sees on that council's list appear on the map, spreading out from the place where the bishops met.", facts: [] }
     ];
     COUNCILS.forEach(function (c) {
       CARDS.push({ eb: "AD " + c.year + " · " + c.where, h: esc(c.title[0]) + '<em class="s">' + esc(c.title[1]) + "</em>", p: c.text,
         facts: [[c.n, c.unit], [c.tierA, "Tier A"]], href: c.href, link: "Open the map" });
     });
-    CARDS.push({ eb: "AD 325 to 451", h: '1,147 places, one <em class="s">oikoumene</em>', p: "Read together, the five lists show how the map of the church shifted over 126 years. On each council's map, every point opens to its bishop, its province, its sources and how sure the placement is.", facts: [], href: "#maps", link: "Choose a map" });
+    CARDS.push({ eb: "AD 325 to 787", h: TOTAL.toLocaleString("en-US") + ' places, one <em class="s">oikoumene</em>', p: "Read together, the eight lists show how the map of the church shifted over 462 years. On each council's map, every point opens to its bishop, its province, its sources and how sure the placement is.", facts: [], href: "#maps", link: "Choose a map" });
     var cardEls = CARDS.map(function (c) {
       var e = el("article", { class: "card" }, cardsBox);
       var f = c.facts.length ? '<div class="facts">' + c.facts.map(function (x) { return "<span><b>" + x[0] + "</b>" + x[1] + "</span>"; }).join("") + "</div>" : '<div class="gap"></div>';
@@ -688,8 +702,8 @@
       if (reduced.matches) KEYS = [[0, full], [1, full]];
       else {
         KEYS = [[0, full], [0.02, full], [ARR[0] + 0.01, cams[0]]];
-        for (var i = 1; i < 5; i++) { KEYS.push([ARR[i] - LEG, cams[i - 1]]); KEYS.push([ARR[i] + 0.01, cams[i]]); }
-        KEYS.push([FIN0, cams[4]]); KEYS.push([FIN1, full]); KEYS.push([1, full]);
+        for (var i = 1; i < NC; i++) { KEYS.push([ARR[i] - LEG, cams[i - 1]]); KEYS.push([ARR[i] + 0.01, cams[i]]); }
+        KEYS.push([FIN0, cams[NC - 1]]); KEYS.push([FIN1, full]); KEYS.push([1, full]);
       }
       last = -1;
     }
@@ -705,9 +719,9 @@
 
     /* ---------------- render ---------------- */
     function capIndex(p) {
-      if (p >= FIN0 + 0.025) return 6;
+      if (p >= FIN0 + 0.025) return NC + 1;
       var idx = 0;
-      for (var i = 0; i < 5; i++) if (p >= (i === 0 ? 0.045 : ARR[i] - LEG * 0.45)) idx = i + 1;
+      for (var i = 0; i < NC; i++) if (p >= (i === 0 ? 0.033 : ARR[i] - LEG * 0.45)) idx = i + 1;
       return idx;
     }
     function render(p) {
@@ -728,10 +742,10 @@
       ctx.clearRect(0, 0, VW, VH);
       var r0 = clamp(0.9 + s * 1.0, 1.5, 3.3);
       var finT = smooth(win(p, FIN0, FIN1));
-      for (var k = 0; k < 5; k++) {
+      for (var k = 0; k < NC; k++) {
         var bt = win(p, ARR[k], ARR[k] + BLOOM);
         if (bt <= 0) continue;
-        var fade = k < 4 ? smooth(win(p, ARR[k + 1] - LEG, ARR[k + 1] - LEG * 0.3)) : 0;
+        var fade = k < NC - 1 ? smooth(win(p, ARR[k + 1] - LEG, ARR[k + 1] - LEG * 0.3)) : 0;
         var level = mix(mix(1, 0.15, fade), 0.62, finT);
         var arr = A.sees[k];
         for (var j = 0; j < arr.length; j += 4) {
@@ -765,17 +779,18 @@
       for (var n = 0; n < seatEls.length; n++) {
         var st = seatEls[n];
         var vis = p >= ARR[n] - (n === 0 ? 0.03 : 0.004);
+        for (var n2 = n + 1; n2 < seatEls.length; n2++) if (COUNCILS[n2].seat === COUNCILS[n].seat && p >= ARR[n2] - 0.004) vis = false;
         st.style.transform = "translate(" + (tx + st._x * s).toFixed(1) + "px," + (ty + st._y * s).toFixed(1) + "px)";
         st.style.opacity = vis ? (ci === n + 1 ? 1 : 0.5) : 0;
         st.classList.toggle("is-on", ci === n + 1 && vis);
       }
 
       var yr = 325;
-      for (var y = 1; y < 5; y++) yr = mix(yr, COUNCILS[y].year, smooth(win(p, ARR[y] - LEG, ARR[y])));
+      for (var y = 1; y < NC; y++) yr = mix(yr, COUNCILS[y].year, smooth(win(p, ARR[y] - LEG, ARR[y])));
       yrEl.textContent = Math.round(yr);
-      if (finT > 0) cntEl.textContent = Math.round(mix(COUNCILS[4].n, TOTAL, finT)).toLocaleString("en-US") + " places, five councils";
+      if (finT > 0) cntEl.textContent = Math.round(mix(COUNCILS[NC - 1].n, TOTAL, finT)).toLocaleString("en-US") + " places, eight councils";
       else {
-        var kk = clamp(ci - 1, 0, 4), b2 = win(p, ARR[kk], ARR[kk] + BLOOM);
+        var kk = clamp(ci - 1, 0, NC - 1), b2 = win(p, ARR[kk], ARR[kk] + BLOOM);
         cntEl.textContent = Math.round(COUNCILS[kk].n * (rm ? (b2 > 0 ? 1 : 0) : b2)) + " " + COUNCILS[kk].unit;
       }
 
@@ -785,7 +800,7 @@
       }
       railFill.style.transform = "scaleX(" + p.toFixed(4) + ")";
       var tk = "";
-      for (var t2 = 0; t2 < 5; t2++) tk += (ci === t2 + 1 ? "n" : p >= ARR[t2] ? "p" : "f");
+      for (var t2 = 0; t2 < NC; t2++) tk += (ci === t2 + 1 ? "n" : p >= ARR[t2] ? "p" : "f");
       if (tk !== tickNow) {
         tickNow = tk;
         ticks.forEach(function (t, idx) { t.classList.toggle("is-now", tk[idx] === "n"); t.classList.toggle("is-past", tk[idx] === "p"); });

@@ -11,8 +11,9 @@
   // ---- Site bar: bring the current council into view in the scrolling row
   function revealActiveLink() {
     var act = document.querySelector('.site-nav-link[aria-current="page"]');
-    if (!act || !phone()) return;
+    if (!act) return;
     var row = act.parentElement;
+    if (row.scrollWidth <= row.clientWidth + 1) return;
     row.scrollLeft += act.getBoundingClientRect().left - row.getBoundingClientRect().left - 12;
   }
   revealActiveLink();
