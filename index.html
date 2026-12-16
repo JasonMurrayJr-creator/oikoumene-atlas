@@ -250,6 +250,36 @@
     .row .dl { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); text-underline-offset: 4px; }
     .row .dl:hover { color: var(--rubric); }
     .mini { width: 100%; aspect-ratio: 16 / 10; display: block; border-radius: 18px; background: var(--paper-2); }
+    /* collections */
+    .jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 clamp(40px, 6svh, 72px); }
+    .jump a { display: inline-flex; align-items: baseline; gap: 10px; padding: 10px 16px; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; font-size: 14px; color: var(--ink); transition: border-color 0.3s var(--ease), color 0.3s var(--ease); }
+    .jump a:hover { border-color: var(--ink); color: var(--rubric); }
+    .jump .mono { font-size: 10.5px; color: var(--ink-3); letter-spacing: 0.1em; }
+    .jump .mono b { color: var(--rubric); font-weight: 400; }
+    .coll { scroll-margin-top: 80px; }
+    .coll + .coll { margin-top: clamp(72px, 11svh, 132px); }
+    .coll-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px clamp(18px, 3vw, 40px); align-items: baseline; padding-bottom: 22px; }
+    .coll-num { font-family: var(--serif); font-style: italic; font-size: clamp(34px, 4vw, 58px); line-height: 1; color: var(--rubric); min-width: 1.4em; }
+    .coll-head h3 { margin: 0; font-size: clamp(28px, 3.4vw, 50px); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+    .coll-head p { margin: 12px 0 0; color: var(--ink-2); max-width: 40em; font-size: 15.5px; }
+    .coll-count { color: var(--ink-3); font-size: 11px; white-space: nowrap; }
+    .recv { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 6px; margin-top: 14px; }
+    .recv .lbl { font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); margin-right: 4px; }
+    .tag { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; line-height: 1.4; border: 1px solid var(--rule); color: var(--ink-2); background: rgba(255, 255, 255, 0.18); white-space: nowrap; }
+    .tag--eo { border-color: rgba(154, 47, 34, 0.45); color: var(--rubric); }
+    .tag--cath { border-color: rgba(28, 25, 21, 0.4); color: var(--ink); }
+    .tag--oo { border-color: rgba(122, 82, 20, 0.45); color: #7a5214; }
+    .tag--coe { border-color: rgba(31, 84, 99, 0.45); color: #1f5463; }
+    .tag sup { font-size: 0.8em; margin-left: 1px; }
+    .fn { margin: 18px 0 0; color: var(--ink-3); font-size: 13.5px; max-width: 52em; }
+    .soon { border: 1px dashed rgba(28, 25, 21, 0.38); border-radius: 22px; padding: clamp(22px, 3vw, 34px); display: grid; gap: 10px; }
+    .soon .mono { color: var(--rubric); font-size: 10.5px; letter-spacing: 0.16em; }
+    .soon h4 { margin: 0; font-size: clamp(20px, 2vw, 26px); font-weight: 600; letter-spacing: -0.03em; }
+    .soon p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 38em; }
+    .soon p i { font-family: var(--serif); font-size: 1.06em; }
+    .soons { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; border-top: 1px solid var(--ink); padding-top: 26px; }
+    .soons--one { grid-template-columns: minmax(0, 1fr); }
+    .index + .soons { border-top: 0; }
     .mini-wrap { position: relative; display: block; }
     .mini-wrap .mono { position: absolute; right: 14px; bottom: 12px; font-size: 10px; color: var(--ink-3); }
 
@@ -300,6 +330,9 @@
       .tier, .tier + .tier { padding: 26px 0 30px; border-right: 0; border-bottom: 1px solid var(--rule); }
       .tier .top { margin-bottom: 18px; }
       .row { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+      .soons { grid-template-columns: minmax(0, 1fr); }
+      .coll-head { grid-template-columns: auto minmax(0, 1fr); }
+      .coll-count { grid-column: 2; }
       .cite { grid-template-columns: minmax(0, 1fr); }
       .nav-links .opt { display: none; }
 
@@ -447,12 +480,13 @@
     <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
       <div class="sec-head">
         <div>
-          <p class="eyebrow mono" data-reveal>Eight interactive maps</p>
+          <p class="eyebrow mono" data-reveal>Eight maps in four collections</p>
           <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
         </div>
-        <p data-reveal data-d="1">Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
+        <p data-reveal data-d="1">The councils are gathered by the churches whose history they belong to. Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
       </div>
-      <div class="index" id="index"></div>
+      <nav class="jump" id="jump" aria-label="Collections" data-reveal></nav>
+      <div id="colls"></div>
     </section>
 
     <!-- ================= DATA & CITE ================= -->
@@ -543,6 +577,30 @@
         region: [9, 41, 31, 45.5] }
     ];
     var FULL = [-8, 63, 22.5, 48.5];
+    var CH = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };
+    var RECV = { 325: ["eo", "cath", "oo", "coe"], 381: ["eo", "cath", "oo", "coe*"], 424: ["coe"], 431: ["eo", "cath", "oo"],
+      451: ["eo", "cath"], 553: ["eo", "cath"], 681: ["eo", "cath"], 787: ["eo", "cath"] };
+    var COLLS = [
+      { id: "ecumenical", num: "I", title: "Ecumenical Councils", short: "Ecumenical",
+        text: "The seven councils received as ecumenical by the Eastern Orthodox and Catholic churches, from Nicaea in 325 to Nicaea II in 787. The tags show which other churches receive each one.",
+        years: [325, 381, 431, 451, 553, 681, 787],
+        fn: "* The Church of the East formally received Nicaea, with its creed and canons, at the synod of Seleucia-Ctesiphon in 410. It is usually counted as receiving the first two councils, and is tagged that way here." },
+      { id: "latin-byzantine", num: "II", title: "Latin and Byzantine Councils", short: "Latin &amp; Byzantine",
+        text: "Councils held after 787, in the West and in the Byzantine and Orthodox East.",
+        years: [],
+        soon: [
+          { h: "Latin councils", p: "The councils of the Latin West after the division of the churches, for example the Lateran councils and Lyons." },
+          { h: "Byzantine and Eastern Orthodox councils", p: "The councils the Orthodox Church holds as dogmatic after 787, for example Constantinople in 879&ndash;80 and the Palamite synods of the fourteenth century." }],
+        fn: "A council that belongs to both histories, such as Ferrara-Florence (1438&ndash;45), will appear under both." },
+      { id: "oriental", num: "III", title: "Oriental Orthodox Councils", short: "Oriental Orthodox",
+        text: "Councils of the Syriac, Coptic, Armenian and Ethiopian churches, which receive Nicaea, Constantinople and Ephesus but not Chalcedon.",
+        years: [],
+        soon: [{ h: "Councils of the non-Chalcedonian churches", p: "For example the second council of Ephesus (449) and the Armenian synods of Dvin." }] },
+      { id: "east", num: "IV", title: "Synods of the Church of the East", short: "Church of the East",
+        text: "The synods of the Church in Sasanian Persia, recorded in the <i>Synodicon Orientale</i>.",
+        years: [424],
+        soon: [{ h: "More synods of the Church of the East", p: "For example the synods of Isaac (410) and Mar Aba (544)." }] }
+    ];
     var TOTAL = COUNCILS.reduce(function (a, c) { return a + c.n; }, 0), NC = COUNCILS.length;
     var SEAS = [
       ["Mare Internum", 17.5, 34.6], ["Pontus Euxinus", 34.5, 43.3], ["Mare Caspium", 50.8, 42.3],
@@ -814,8 +872,39 @@
 
     /* ---------------- council index & mini maps ---------------- */
     (function () {
-      var box = document.getElementById("index"), dls = document.getElementById("dls");
-      COUNCILS.forEach(function (c, i) {
+      var dls = document.getElementById("dls"), wrap = document.getElementById("colls"), jump = document.getElementById("jump");
+      var boxOf = {};
+      COLLS.forEach(function (g) {
+        var n = g.years.length;
+        var j = el("a", { href: "#" + g.id }, jump);
+        j.innerHTML = '<span class="mono"><b>' + g.num + "</b></span>" + g.short + ' <span class="mono">' + (n ? n + (n === 1 ? " map" : " maps") : "forthcoming") + "</span>";
+        var sec = el("section", { class: "coll", id: g.id, "aria-labelledby": g.id + "-t" }, wrap);
+        var head = el("header", { class: "coll-head", "data-reveal": "" }, sec);
+        head.innerHTML = '<span class="coll-num" aria-hidden="true">' + g.num + "</span>" +
+          '<div><h3 id="' + g.id + '-t">' + g.title + "</h3><p>" + g.text + "</p></div>" +
+          '<span class="coll-count mono">' + (n ? n + (n === 1 ? " map" : " maps") : "Forthcoming") + "</span>";
+        if (n) { var box = el("div", { class: "index" }, sec); g.years.forEach(function (y) { boxOf[y] = box; }); }
+        if (g.soon) {
+          var sw = el("div", { class: "soons" + (g.soon.length === 1 ? " soons--one" : ""), "data-reveal": "" }, sec);
+          g.soon.forEach(function (s) {
+            var d = el("div", { class: "soon" }, sw);
+            d.innerHTML = '<span class="mono">Forthcoming</span><h4>' + s.h + "</h4><p>" + s.p + "</p>";
+          });
+        }
+        if (g.fn) { var f = el("p", { class: "fn", "data-reveal": "" }, sec); f.innerHTML = g.fn; }
+      });
+      function tags(y) {
+        var t = RECV[y] || [];
+        var lbl = y === 424 ? "Synod of" : "Received by";
+        return '<div class="recv"><span class="lbl">' + lbl + "</span>" + t.map(function (k) {
+          var star = k.slice(-1) === "*", key = star ? k.slice(0, -1) : k;
+          return '<span class="tag tag--' + key + '">' + CH[key] + (star ? "<sup>*</sup>" : "") + "</span>";
+        }).join("") + "</div>";
+      }
+      var order = [];
+      COLLS.forEach(function (g) { g.years.forEach(function (y) { COUNCILS.forEach(function (c, i) { if (c.year === y) order.push(i); }); }); });
+      order.forEach(function (i) {
+        var c = COUNCILS[i], box = boxOf[c.year];
         var row = el("article", { class: "row", "data-reveal": "" }, box);
         var a = proj(c.region[0], c.region[3]), b = proj(c.region[1], c.region[2]);
         var vw = b[0] - a[0], vh = b[1] - a[1], ar = 16 / 10;
@@ -837,10 +926,12 @@
           '<div class="yr">' + c.year + "<sup>AD</sup></div>" +
           '<div><span class="mono where">' + esc(c.where) + "</span>" +
           '<h3><a href="' + c.href + '">' + esc(c.title[0] + c.title[1]) + "</a></h3>" +
-          "<p>" + c.text + "</p>" +
+          "<p>" + c.text + "</p>" + tags(c.year) +
           '<div class="acts"><a class="pill pill--ink pill--small" href="' + c.href + '">Open the map <span class="arr" aria-hidden="true">&rarr;</span></a>' +
           '<a class="dl" href="' + c.geo + '" download>GeoJSON · ' + c.n + " " + c.unit + "</a></div></div>" +
           '<a class="mini-wrap" href="' + c.href + '" tabindex="-1" aria-hidden="true">' + mini + '<span class="mono">' + c.n + " " + c.unit + "</span></a>";
+      });
+      COUNCILS.forEach(function (c) {
         var dl = el("a", { class: "pill pill--small", href: c.geo, download: "" }, dls);
         dl.innerHTML = esc(c.title[1]) + ' <span class="mono">' + c.year + " · GeoJSON</span>";
       });

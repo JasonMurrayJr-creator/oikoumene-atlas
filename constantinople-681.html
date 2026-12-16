@@ -103,6 +103,11 @@
       .site-nav-inner { padding: 7px 12px; }
       .site-nav-link { padding: 4px 8px; font-size: 12px; }
     }
+    .site-nav-sep { flex: 0 0 auto; width: 1px; height: 18px; background: var(--border); margin: 0 6px; }
+    .site-nav-group { display: contents; }
+    .recv-line { margin-top: 3px; font-size: 11px; color: var(--muted-foreground); display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+    .recv-line .recv-tag { display: inline-block; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; line-height: 17px; color: var(--foreground); white-space: nowrap; }
+    @media (max-width: 639px) { .site-nav-sep { margin: 0 2px; } .recv-line { font-size: 10.5px; } }
   </style>
   <style>
     * { box-sizing: border-box; }
@@ -139,17 +144,24 @@
       </a>
       <div class="site-nav-links">
         <a href="index.html" class="site-nav-link">Home</a>
-        <a href="nicaea-325.html" class="site-nav-link">Nicaea (325)</a>
-        <a href="constantinople-381.html" class="site-nav-link">Constantinople (381)</a>
-        <a href="dadisho-424.html" class="site-nav-link">Dadisho&#x02BF; (424)</a>
-        <a href="ephesus-431.html" class="site-nav-link">Ephesus (431)</a>
-        <a href="chalcedon-451.html" class="site-nav-link">Chalcedon (451)</a>
-        <a href="constantinople-553.html" class="site-nav-link">Constantinople II (553)</a>
-        <a href="constantinople-681.html" class="site-nav-link" aria-current="page">Constantinople III (681)</a>
-        <a href="nicaea-787.html" class="site-nav-link">Nicaea II (787)</a>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Ecumenical councils">
+          <a href="nicaea-325.html" class="site-nav-link">Nicaea (325)</a>
+          <a href="constantinople-381.html" class="site-nav-link">Constantinople (381)</a>
+          <a href="ephesus-431.html" class="site-nav-link">Ephesus (431)</a>
+          <a href="chalcedon-451.html" class="site-nav-link">Chalcedon (451)</a>
+          <a href="constantinople-553.html" class="site-nav-link">Constantinople II (553)</a>
+          <a href="constantinople-681.html" class="site-nav-link" aria-current="page">Constantinople III (681)</a>
+          <a href="nicaea-787.html" class="site-nav-link">Nicaea II (787)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Synods of the Church of the East">
+          <a href="dadisho-424.html" class="site-nav-link">Dadisho&#x02BF; (424)</a>
+        </div>
       </div>
     </div>
   </nav>
+  <script data-nav-scroll>(function(){var l=document.querySelector(".site-nav-links"),c=l&&l.querySelector("[aria-current]");if(c&&l.scrollWidth>l.clientWidth){l.scrollLeft=Math.max(0,c.offsetLeft-l.offsetLeft-(l.clientWidth-c.offsetWidth)/2);}})();</script>
     <!-- Top Header -->
     <header class="border-b border-[var(--border)] bg-[var(--card)] px-3 sm:px-5 py-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
@@ -160,6 +172,7 @@
           <p class="text-xs text-[var(--muted-foreground)]">
             166 Sees / 166 Signatures · Subscriptions to the definition of session XVIII, ed. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, checked against the Greek and Latin of the edition · Pleiades &amp; Barrington Atlas (WGS 84)
           </p>
+          <p class="recv-line" data-recv><span>Received as ecumenical by</span><span class="recv-tag">Eastern Orthodox</span><span class="recv-tag">Catholic</span></p>
         </div>
         <div class="flex items-center gap-2 text-xs">
           <span id="visible-counter" class="px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium tabular-nums">
