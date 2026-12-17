@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Synodikon Oikoumenēs · An Atlas of Synods and Councils</title>
-  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Constantinople (1590). 3,414 places on 23 maps, each with a confidence tier." />
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Carthage (256) to Constantinople (1590). 3,623 places on 27 maps, each with a confidence tier." />
   <meta property="og:title" content="Synodikon Oikoumenēs · An Atlas of Synods and Councils" />
-  <meta property="og:description" content="Every name on a council list was a place. 3,414 places on 23 maps of councils and synods, AD 325 to 1590." />
+  <meta property="og:description" content="Every name on a council list was a place. 3,623 places on 27 maps of councils and synods, AD 256 to 1590." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
   <meta name="theme-color" content="#ebe4d5" />
@@ -395,9 +395,9 @@
     <!-- ================= HERO ================= -->
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow mono">An atlas of synods and councils · AD 325 to 1590</p>
+        <p class="eyebrow mono">An atlas of synods and councils · AD 256 to 1590</p>
         <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
-        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>3,414 places on 23 maps of councils and synods</strong>, from Nicaea in 325 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>3,623 places on 27 maps of councils and synods</strong>, from Carthage in 256 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
         <div class="ctas">
           <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
           <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -488,7 +488,7 @@
     <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
       <div class="sec-head">
         <div>
-          <p class="eyebrow mono" data-reveal>23 maps in four collections</p>
+          <p class="eyebrow mono" data-reveal>27 maps in four collections</p>
           <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
         </div>
         <p data-reveal data-d="1">The councils are gathered by the churches whose history they belong to. Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
@@ -650,7 +650,23 @@
       { key: "gregory-605.html", year: 605, title: ["Synod of ", "Gregory I"], where: "Seleucia-Ctesiphon \u00b7 605",
         href: "gregory-605.html", geo: "data/synod_of_gregory_605_sees.geojson", n: 29, unit: "bishops",
         text: "The synod of Gregory I, from the 30 seals and signatures in Chabot&rsquo;s edition.",
-        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" }
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "ancyra-314.html", year: 314, title: ["Council ", "of Ancyra"], where: "Ancyra \u00b7 314",
+        href: "ancyra-314.html", geo: "data/ancyra_314_sees.geojson", n: 13, unit: "sees",
+        text: "A council of bishops of Asia Minor and Syria after the persecution, from the 13 names of the oldest list of its members.",
+        region: [26, 39, 34.6, 42.6], recv: ["eo", "cath"], rlbl: "Canons received by" },
+      { key: "serdica-343.html", year: 343, title: ["Council ", "of Serdica"], where: "Serdica and Philippopolis \u00b7 343",
+        href: "serdica-343.html", geo: "data/serdica_343_sees.geojson", n: 97, unit: "sees",
+        text: "The council that split in two over Athanasius, with the western bishops at Serdica and the eastern bishops at Philippopolis, each side mapped from its own list.",
+        region: [-10, 40, 28.5, 50], recv: ["eo", "cath"], note: "the eastern bishops met apart at Philippopolis", rlbl: "Canons received by" },
+      { key: "arles-314.html", year: 314, title: ["Council ", "of Arles"], where: "Arles \u00b7 August 314",
+        href: "arles-314.html", geo: "data/arles_314_sees.geojson", n: 39, unit: "churches",
+        text: "The western council Constantine called against the Donatists, from the list of churches and the clergy each one sent, with three bishops from Britain.",
+        region: [-9, 19, 35, 56.5], recv: ["cath"], rlbl: "Canons received by" },
+      { key: "carthage-256.html", year: 256, title: ["Council ", "of Carthage"], where: "Carthage \u00b7 1 September 256",
+        href: "carthage-256.html", geo: "data/carthage_256_sees.geojson", n: 60, unit: "sees",
+        text: "Cyprian's council on the baptism of heretics, from the opinions of its 87 bishops, each given in turn.",
+        region: [4.5, 15, 31.8, 37.8], recv: ["eo"], note: "named in canon 2 of the Quinisext council; Rome rejected its ruling on rebaptism", rlbl: "Received by" }
     ];
     var CH = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };
     var RECV = { 325: ["eo", "cath", "oo", "coe"], 381: ["eo", "cath", "oo", "coe*"], 424: ["coe"], 431: ["eo", "cath", "oo"],
@@ -661,9 +677,11 @@
         years: [325, 381, 431, 451, 553, 681, 787],
         fn: "* The Church of the East formally received Nicaea, with its creed and canons, at the synod of Seleucia-Ctesiphon in 410. It is usually counted as receiving the first two councils, and is tagged that way here." },
       { id: "latin-byzantine", num: "II", title: "Latin and Byzantine Councils", short: "Latin &amp; Byzantine",
-        text: "Councils held after 787, in the Byzantine and Orthodox East and in the Latin West. The lists come from published editions, most as transcribed in the open dataset of I. Lazaridis. Each map says which edition it follows and how far this atlas has checked it.",
+        text: "Local councils of the early Church, and the councils of the Byzantine and Orthodox East and of the Latin West. The lists come from published editions, most as transcribed in the open dataset of I. Lazaridis. Each map says which edition it follows and how far this atlas has checked it.",
         years: [],
         groups: [
+          { h: "Local councils of the early Church", items: ["carthage-256.html", "ancyra-314.html", "arles-314.html", "serdica-343.html"],
+            soon: { h: "More early councils", p: "Neocaesarea, Gangra and Antioch (341) are not mapped, because their lists give the bishops&rsquo; names without their sees. The African councils of Carthage (411 and 484) follow." } },
           { h: "Byzantine and Eastern Orthodox councils", items: ["quinisext-692.html", "constantinople-879.html", "constantinople-1351.html", "constantinople-1590.html"],
             soon: { h: "More Orthodox councils", p: "Blachernae (1285), the Palamite synod of 1347, Constantinople (1484), Jassy (1642), Jerusalem (1672) and Constantinople (1872), as their lists of those present are checked. Constantinople 843 is held back because no list of its members survives." } },
           { h: "Latin councils", items: ["constantinople-869.html", "lateran-1215.html", "florence-1439.html"],
