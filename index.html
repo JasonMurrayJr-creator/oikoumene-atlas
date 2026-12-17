@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Synodikon Oikoumenēs · An Atlas of Synods and Councils</title>
-  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Carthage (256) to Constantinople (1590). 3,623 places on 27 maps, each with a confidence tier." />
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Carthage (256) to Constantinople (1590). 3,726 places on 28 maps, each with a confidence tier." />
   <meta property="og:title" content="Synodikon Oikoumenēs · An Atlas of Synods and Councils" />
-  <meta property="og:description" content="Every name on a council list was a place. 3,623 places on 27 maps of councils and synods, AD 256 to 1590." />
+  <meta property="og:description" content="Every name on a council list was a place. 3,726 places on 28 maps of councils and synods, AD 256 to 1590." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
   <meta name="theme-color" content="#ebe4d5" />
@@ -397,7 +397,7 @@
       <div>
         <p class="eyebrow mono">An atlas of synods and councils · AD 256 to 1590</p>
         <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
-        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>3,623 places on 27 maps of councils and synods</strong>, from Carthage in 256 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>3,726 places on 28 maps of councils and synods</strong>, from Carthage in 256 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
         <div class="ctas">
           <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
           <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -488,7 +488,7 @@
     <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
       <div class="sec-head">
         <div>
-          <p class="eyebrow mono" data-reveal>27 maps in four collections</p>
+          <p class="eyebrow mono" data-reveal>28 maps in four collections</p>
           <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
         </div>
         <p data-reveal data-d="1">The councils are gathered by the churches whose history they belong to. Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
@@ -666,7 +666,11 @@
       { key: "carthage-256.html", year: 256, title: ["Council ", "of Carthage"], where: "Carthage \u00b7 1 September 256",
         href: "carthage-256.html", geo: "data/carthage_256_sees.geojson", n: 60, unit: "sees",
         text: "Cyprian's council on the baptism of heretics, from the opinions of its 87 bishops, each given in turn.",
-        region: [4.5, 15, 31.8, 37.8], recv: ["eo"], note: "named in canon 2 of the Quinisext council; Rome rejected its ruling on rebaptism", rlbl: "Received by" }
+        region: [4.5, 15, 31.8, 37.8], recv: ["eo"], note: "named in canon 2 of the Quinisext council; Rome rejected its ruling on rebaptism", rlbl: "Received by" },
+      { key: "lateran-649.html", year: 649, title: ["Lateran ", "Synod"], where: "Rome \u00b7 October 649",
+        href: "lateran-649.html", geo: "data/lateran_649_sees.geojson", n: 103, unit: "sees",
+        text: "Pope Martin's synod against Monothelitism, from the 110 subscriptions in its acts, with Stephen of Dor among the Italian bishops.",
+        region: [6, 36.5, 30.5, 47.5], recv: ["eo", "cath"], note: "confirmed by the sixth ecumenical council (680&ndash;81)", rlbl: "Its teaching received by" }
     ];
     var CH = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };
     var RECV = { 325: ["eo", "cath", "oo", "coe"], 381: ["eo", "cath", "oo", "coe*"], 424: ["coe"], 431: ["eo", "cath", "oo"],
@@ -680,7 +684,7 @@
         text: "Local councils of the early Church, and the councils of the Byzantine and Orthodox East and of the Latin West. The lists come from published editions, most as transcribed in the open dataset of I. Lazaridis. Each map says which edition it follows and how far this atlas has checked it.",
         years: [],
         groups: [
-          { h: "Local councils of the early Church", items: ["carthage-256.html", "ancyra-314.html", "arles-314.html", "serdica-343.html"],
+          { h: "Local councils of the early Church", items: ["carthage-256.html", "ancyra-314.html", "arles-314.html", "serdica-343.html", "lateran-649.html"],
             soon: { h: "More early councils", p: "Neocaesarea, Gangra and Antioch (341) are not mapped, because their lists give the bishops&rsquo; names without their sees. The African councils of Carthage (411 and 484) follow." } },
           { h: "Byzantine and Eastern Orthodox councils", items: ["quinisext-692.html", "constantinople-879.html", "constantinople-1351.html", "constantinople-1590.html"],
             soon: { h: "More Orthodox councils", p: "Blachernae (1285), the Palamite synod of 1347, Constantinople (1484), Jassy (1642), Jerusalem (1672) and Constantinople (1872), as their lists of those present are checked. Constantinople 843 is held back because no list of its members survives." } },
