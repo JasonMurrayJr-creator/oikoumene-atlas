@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Synodikon Oikoumenēs · An Atlas of Synods and Councils</title>
-  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Ferrara-Florence (1439). 2,634 places on twelve maps, each with a confidence tier." />
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Constantinople (1590). 3,047 places on fifteen maps, each with a confidence tier." />
   <meta property="og:title" content="Synodikon Oikoumenēs · An Atlas of Synods and Councils" />
-  <meta property="og:description" content="Every name on a council list was a place. 2,634 places on twelve maps of councils and synods, AD 325 to 1439." />
+  <meta property="og:description" content="Every name on a council list was a place. 3,047 places on fifteen maps of councils and synods, AD 325 to 1590." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
   <meta name="theme-color" content="#ebe4d5" />
@@ -397,7 +397,7 @@
       <div>
         <p class="eyebrow mono">An atlas of synods and councils · AD 325 to 1439</p>
         <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
-        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>2,634 places on twelve maps of councils and synods</strong>, from Nicaea in 325 to Florence in 1439, each one placed on the map with its level of certainty in plain view.</p>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>3,047 places on fifteen maps of councils and synods</strong>, from Nicaea in 325 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
         <div class="ctas">
           <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
           <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -488,7 +488,7 @@
     <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
       <div class="sec-head">
         <div>
-          <p class="eyebrow mono" data-reveal>Twelve maps in four collections</p>
+          <p class="eyebrow mono" data-reveal>Fifteen maps in four collections</p>
           <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
         </div>
         <p data-reveal data-d="1">The councils are gathered by the churches whose history they belong to. Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
@@ -606,7 +606,19 @@
       { key: "florence-1439.html", year: 1439, title: ["Council of ", "Ferrara-Florence"], where: "Florence \u00b7 1438\u20131445",
         href: "florence-1439.html", geo: "data/florence_1439_sees.geojson", n: 86, unit: "bishops",
         text: "The bishops who signed the decree of union <i>Laetentur caeli</i> on 6 July 1439 (Mansi XXXI), Latin and Greek, with St Mark of Ephesus and the others who refused.",
-        region: [-10, 35, 30, 55], recv: ["cath"], note: "rejected by the Orthodox at Constantinople in 1484" }
+        region: [-10, 35, 30, 55], recv: ["cath"], note: "rejected by the Orthodox at Constantinople in 1484" },
+      { key: "quinisext-692.html", year: 692, title: ["Quinisext Council ", "in Trullo"], where: "Constantinople \u00b7 691\u2013692",
+        href: "quinisext-692.html", geo: "data/quinisext_692_sees.geojson", n: 218, unit: "sees",
+        text: "The council that issued the canons of the fifth and sixth councils, from the signatures in H. Ohme&#x2019;s edition (1990), with the patriarchs, the proxies and the places left blank for Rome and the West.",
+        region: [18, 44.5, 30, 45.6], recv: ["eo"], note: "its canons are counted with the sixth ecumenical council" },
+      { key: "constantinople-869.html", year: 869, title: ["Council of ", "Constantinople"], where: "Constantinople \u00b7 869\u2013870",
+        href: "constantinople-869.html", geo: "data/constantinople_869_sees.geojson", n: 102, unit: "sees",
+        text: "The council that condemned Photius under the legates of Pope Hadrian II, from the 109 signatures in the Latin acts (Mansi XVI). The Orthodox do not receive it; the council of 879&ndash;80 set it aside.",
+        region: [11.5, 41.5, 31, 45.6], recv: ["cath"], note: "counted as the eighth ecumenical council by the Catholic Church" },
+      { key: "constantinople-1590.html", year: 1590, title: ["Synod of ", "Constantinople"], where: "Constantinople \u00b7 May 1590",
+        href: "constantinople-1590.html", geo: "data/constantinople_1590_sees.geojson", n: 93, unit: "sees",
+        text: "The synod that confirmed the patriarchate of Moscow, from the signatures of the patriarchs and bishops of the Ottoman lands edited by W. Regel (1891).",
+        region: [18.5, 45, 30.5, 47.8], recv: ["eo"] }
     ];
     var CH = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };
     var RECV = { 325: ["eo", "cath", "oo", "coe"], 381: ["eo", "cath", "oo", "coe*"], 424: ["coe"], 431: ["eo", "cath", "oo"],
@@ -617,12 +629,12 @@
         years: [325, 381, 431, 451, 553, 681, 787],
         fn: "* The Church of the East formally received Nicaea, with its creed and canons, at the synod of Seleucia-Ctesiphon in 410. It is usually counted as receiving the first two councils, and is tagged that way here." },
       { id: "latin-byzantine", num: "II", title: "Latin and Byzantine Councils", short: "Latin &amp; Byzantine",
-        text: "Councils held after 787, in the Byzantine and Orthodox East and in the Latin West. These lists come from published editions as transcribed in the open dataset of I. Lazaridis or, for the Palamite Tomes, from the Greek text in Migne. They are not yet checked against the critical editions.",
+        text: "Councils held after 787, in the Byzantine and Orthodox East and in the Latin West. The lists come from published editions, most as transcribed in the open dataset of I. Lazaridis. Each map says which edition it follows and how far this atlas has checked it.",
         years: [],
         groups: [
-          { h: "Byzantine and Eastern Orthodox councils", items: ["constantinople-879.html", "constantinople-1351.html"],
+          { h: "Byzantine and Eastern Orthodox councils", items: ["quinisext-692.html", "constantinople-879.html", "constantinople-1351.html", "constantinople-1590.html"],
             soon: { h: "More Orthodox councils", p: "Blachernae (1285), the Palamite synod of 1347, Constantinople (1484), Jassy (1642), Jerusalem (1672) and Constantinople (1872), as their lists of those present are checked. Constantinople 843 is held back because no list of its members survives." } },
-          { h: "Latin councils", items: ["lateran-1215.html", "florence-1439.html"],
+          { h: "Latin councils", items: ["constantinople-869.html", "lateran-1215.html", "florence-1439.html"],
             soon: { h: "More Latin councils", p: "Carthage (411 and 418), Orange (529), the Lateran synod of 649, and the general councils from Lyons I to Vatican II, as their lists of those present are checked. Frankfurt (794) is held back because no list of its members survives." } }
         ],
         fn: "The union councils of Lyons II (1274) and Ferrara-Florence (1438&ndash;45) are received by the Catholic Church and appear under Latin councils only. The Orthodox rejected both: Lyons in the synods held at Constantinople in 1283&ndash;85, and Florence at the Synod of Constantinople in 1484." },
