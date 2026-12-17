@@ -585,7 +585,11 @@
         text: "The bishops who restored the veneration of icons, from the subscriptions to session VII, with Pope Hadrian&#x2019;s legates, the monks who stood for the eastern patriarchs, and the former iconoclasts received back.",
         region: [9, 41, 31, 45.5] }
     ];
-    var FULL = [-8, 63, 22.5, 48.5];
+    /* the scroll journey follows the seven ecumenical councils; every map stays in the index */
+    var ALLC = COUNCILS, ALLS = A.sees, ALLT = A.seats;
+    COUNCILS = []; A.sees = []; A.seats = [];
+    ALLC.forEach(function (c, i) { if (c.year !== 424) { COUNCILS.push(c); A.sees.push(ALLS[i]); A.seats.push(ALLT[i]); } });
+    var FULL = [-8, 48, 22.5, 48.5];
     var LATER = [
       { key: "constantinople-879.html", year: 879, title: ["Council of ", "Constantinople"], where: "Constantinople \u00b7 879\u2013880",
         href: "constantinople-879.html", geo: "data/constantinople_879_sees.geojson", n: 309, unit: "sees",
@@ -633,8 +637,7 @@
     ];
     var TOTAL = COUNCILS.reduce(function (a, c) { return a + c.n; }, 0), NC = COUNCILS.length;
     var SEAS = [
-      ["Mare Internum", 17.5, 34.6], ["Pontus Euxinus", 34.5, 43.3], ["Mare Caspium", 50.8, 42.3],
-      ["Sinus Persicus", 51.2, 27.2], ["Aegaeum", 25.0, 38.9]
+      ["Mare Internum", 17.5, 34.6], ["Pontus Euxinus", 34.5, 43.3], ["Aegaeum", 25.0, 38.9]
     ];
 
     /* timeline, as fractions of the stage's scroll */
@@ -726,7 +729,7 @@
       var e = el("div", { class: "sea" }, labels); e.textContent = s[0]; var p = proj(s[1], s[2]); e._x = p[0]; e._y = p[1]; return e;
     });
     var seatEls = COUNCILS.map(function (c, i) {
-      var e = el("div", { class: "seat" + (i === 2 ? " nm-left" : "") }, labels);
+      var e = el("div", { class: "seat" }, labels);
       e.innerHTML = '<span class="ring"></span><span class="nm">' + esc(c.seat) + "<small>AD " + c.year + "</small></span>";
       e._x = A.seats[i][0]; e._y = A.seats[i][1];
       return e;
@@ -735,13 +738,13 @@
     /* cards */
     var cardsBox = document.getElementById("cards");
     var CARDS = [
-      { eb: "462 years · 8 assemblies", h: 'Follow the <em class="s">summons</em>', p: "Scroll to travel from Nicaea in 325 to Nicaea again in 787. At each stop, the sees on that council's list appear on the map, spreading out from the place where the bishops met.", facts: [] }
+      { eb: "462 years · 7 councils", h: 'Follow the <em class="s">summons</em>', p: "Scroll to travel from Nicaea in 325 to Nicaea again in 787. At each stop, the sees on that council's list appear on the map, spreading out from the place where the bishops met.", facts: [] }
     ];
     COUNCILS.forEach(function (c) {
       CARDS.push({ eb: "AD " + c.year + " · " + c.where, h: esc(c.title[0]) + '<em class="s">' + esc(c.title[1]) + "</em>", p: c.text,
         facts: [[c.n, c.unit], [c.tierA, "Tier A"]], href: c.href, link: "Open the map" });
     });
-    CARDS.push({ eb: "AD 325 to 787", h: TOTAL.toLocaleString("en-US") + ' places, one <em class="s">oikoumene</em>', p: "Read together, the eight lists show how the map of the church shifted over 462 years. On each council's map, every point opens to its bishop, its province, its sources and how sure the placement is.", facts: [], href: "#maps", link: "Choose a map" });
+    CARDS.push({ eb: "AD 325 to 787", h: TOTAL.toLocaleString("en-US") + ' places, one <em class="s">oikoumene</em>', p: "Read together, the seven lists show how the map of the church shifted over 462 years. On each council's map, every point opens to its bishop, its province, its sources and how sure the placement is.", facts: [], href: "#maps", link: "Choose a map" });
     var cardEls = CARDS.map(function (c) {
       var e = el("article", { class: "card" }, cardsBox);
       var f = c.facts.length ? '<div class="facts">' + c.facts.map(function (x) { return "<span><b>" + x[0] + "</b>" + x[1] + "</span>"; }).join("") + "</div>" : '<div class="gap"></div>';
@@ -876,7 +879,7 @@
       var yr = 325;
       for (var y = 1; y < NC; y++) yr = mix(yr, COUNCILS[y].year, smooth(win(p, ARR[y] - LEG, ARR[y])));
       yrEl.textContent = Math.round(yr);
-      if (finT > 0) cntEl.textContent = Math.round(mix(COUNCILS[NC - 1].n, TOTAL, finT)).toLocaleString("en-US") + " places, eight councils";
+      if (finT > 0) cntEl.textContent = Math.round(mix(COUNCILS[NC - 1].n, TOTAL, finT)).toLocaleString("en-US") + " places, seven councils";
       else {
         var kk = clamp(ci - 1, 0, NC - 1), b2 = win(p, ARR[kk], ARR[kk] + BLOOM);
         cntEl.textContent = Math.round(COUNCILS[kk].n * (rm ? (b2 > 0 ? 1 : 0) : b2)) + " " + COUNCILS[kk].unit;
@@ -947,7 +950,7 @@
         }).join("") + (note ? '<span class="rnote">' + note + "</span>" : "") + "</div>";
       }
       var order = [];
-      COLLS.forEach(function (g) { g.years.forEach(function (y) { COUNCILS.forEach(function (c, i) { if (c.year === y) order.push(i); }); }); });
+      COLLS.forEach(function (g) { g.years.forEach(function (y) { ALLC.forEach(function (c, i) { if (c.year === y) order.push(i); }); }); });
       function drawRow(box, c, arr, st, P, landId, tagHtml) {
         var row = el("article", { class: "row", "data-reveal": "" }, box);
         var a = P(c.region[0], c.region[3]), b = P(c.region[1], c.region[2]);
@@ -975,8 +978,8 @@
           '<a class="mini-wrap" href="' + c.href + '" tabindex="-1" aria-hidden="true">' + mini + '<span class="mono">' + c.n + " " + c.unit + "</span></a>";
       }
       order.forEach(function (i) {
-        var c = COUNCILS[i];
-        drawRow(boxOf[c.year], c, A.sees[i], A.seats[i], proj, "land-shape", tags(c.year));
+        var c = ALLC[i];
+        drawRow(boxOf[c.year], c, ALLS[i], ALLT[i], proj, "land-shape", tags(c.year));
       });
       var A2 = window.ATLAS2;
       if (A2) {
@@ -987,7 +990,7 @@
           drawRow(pr[1], c, A2.sees[c.key], A2.seats[c.key], P2, "land-shape-2", tags(c.year, c.recv, c.note));
         });
       }
-      COUNCILS.concat(LATER).forEach(function (c) {
+      ALLC.concat(LATER).forEach(function (c) {
         var dl = el("a", { class: "pill pill--small", href: c.geo, download: "" }, dls);
         dl.innerHTML = esc(c.title[1]) + ' <span class="mono">' + c.year + " · GeoJSON</span>";
       });
