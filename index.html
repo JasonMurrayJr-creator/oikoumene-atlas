@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Synodikon Oikoumenēs · An Atlas of Synods and Councils</title>
-  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to the Second Council of Nicaea (787). 1,790 places across eight councils, each with a confidence tier." />
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Ferrara-Florence (1439). 2,634 places on twelve maps, each with a confidence tier." />
   <meta property="og:title" content="Synodikon Oikoumenēs · An Atlas of Synods and Councils" />
-  <meta property="og:description" content="Every name on a council list was a place. 1,790 places across eight councils and synods, AD 325 to 787." />
+  <meta property="og:description" content="Every name on a council list was a place. 2,634 places on twelve maps of councils and synods, AD 325 to 1439." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
   <meta name="theme-color" content="#ebe4d5" />
@@ -280,6 +280,14 @@
     .soons { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; border-top: 1px solid var(--ink); padding-top: 26px; }
     .soons--one { grid-template-columns: minmax(0, 1fr); }
     .index + .soons { border-top: 0; }
+    .grp + .grp { margin-top: clamp(44px, 7svh, 80px); }
+    .grp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 6px 0 14px; }
+    .grp-head h4 { margin: 0; font-size: clamp(20px, 2vw, 28px); font-weight: 600; letter-spacing: -0.03em; }
+    .grp-head h4 .mono { display: block; margin-bottom: 6px; font-size: 10.5px; font-weight: 400; letter-spacing: 0.16em; color: var(--rubric); }
+    .grp-head > .mono { color: var(--ink-3); font-size: 11px; white-space: nowrap; }
+    .grp .soons { border-top: 0; padding-top: 18px; }
+    .row .yr.yr--long { font-size: clamp(54px, 6.6vw, 116px); }
+    .recv .rnote { font-family: var(--serif); font-style: italic; font-size: 14.5px; color: var(--ink-2); margin-left: 4px; }
     .mini-wrap { position: relative; display: block; }
     .mini-wrap .mono { position: absolute; right: 14px; bottom: 12px; font-size: 10px; color: var(--ink-3); }
 
@@ -387,9 +395,9 @@
     <!-- ================= HERO ================= -->
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow mono">An atlas of synods and councils · AD 325 to 787</p>
+        <p class="eyebrow mono">An atlas of synods and councils · AD 325 to 1439</p>
         <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
-        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>1,790 places across eight councils and synods</strong>, from Nicaea in 325 to Nicaea again in 787, each one placed on the map with its level of certainty in plain view.</p>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>2,634 places on twelve maps of councils and synods</strong>, from Nicaea in 325 to Florence in 1439, each one placed on the map with its level of certainty in plain view.</p>
         <div class="ctas">
           <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
           <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -480,7 +488,7 @@
     <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
       <div class="sec-head">
         <div>
-          <p class="eyebrow mono" data-reveal>Eight maps in four collections</p>
+          <p class="eyebrow mono" data-reveal>Twelve maps in four collections</p>
           <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
         </div>
         <p data-reveal data-d="1">The councils are gathered by the churches whose history they belong to. Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
@@ -525,10 +533,11 @@
   </main>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <defs><path id="land-shape" fill-rule="evenodd" /></defs>
+    <defs><path id="land-shape" fill-rule="evenodd" /><path id="land-shape-2" fill-rule="evenodd" /></defs>
   </svg>
 
   <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-data-2.js"></script>
   <script src="assets/lenis.min.js"></script>
   <script>
   (function () {
@@ -577,6 +586,24 @@
         region: [9, 41, 31, 45.5] }
     ];
     var FULL = [-8, 63, 22.5, 48.5];
+    var LATER = [
+      { key: "constantinople-879.html", year: 879, title: ["Council of ", "Constantinople"], where: "Constantinople \u00b7 879\u2013880",
+        href: "constantinople-879.html", geo: "data/constantinople_879_sees.geojson", n: 309, unit: "sees",
+        text: "The council that restored Photius to the patriarchal throne with the agreement of Pope John VIII&#x2019;s legates, from the attendance list of the first session (Mansi XVII). 75 of the 384 names are not yet identified.",
+        region: [12, 41, 31, 46.5], recv: ["eo"], note: "many Orthodox count it as the eighth ecumenical council" },
+      { key: "constantinople-1351.html", year: 1351, title: ["Palamite Councils of ", "Constantinople"], where: "Constantinople \u00b7 1341 and 1351",
+        href: "constantinople-1351.html", geo: "data/constantinople_1341_1351_sees.geojson", n: 45, unit: "entries",
+        text: "The bishops who signed the Tomes upholding the teaching of St Gregory Palamas, read from the Greek text in Migne (PG 151), with those who voted, signed later, or were condemned. The 1341 list is partial.",
+        region: [19.5, 41, 36, 45.8], recv: ["eo"] },
+      { key: "lateran-1215.html", year: 1215, title: ["Fourth Council of the ", "Lateran"], where: "Rome \u00b7 November 1215",
+        href: "lateran-1215.html", geo: "data/lateran_1215_sees.geojson", n: 404, unit: "sees",
+        text: "Innocent III&#x2019;s council, from the attendance list of the prelates edited by J. Werner (1906): the curia, the bishops of the Latin West, and the Latin East with the Maronite patriarch.",
+        region: [-11, 37, 30.5, 59.5], recv: ["cath"] },
+      { key: "florence-1439.html", year: 1439, title: ["Council of ", "Ferrara-Florence"], where: "Florence \u00b7 1438\u20131445",
+        href: "florence-1439.html", geo: "data/florence_1439_sees.geojson", n: 86, unit: "bishops",
+        text: "The bishops who signed the decree of union <i>Laetentur caeli</i> on 6 July 1439 (Mansi XXXI), Latin and Greek, with St Mark of Ephesus and the others who refused.",
+        region: [-10, 35, 30, 55], recv: ["cath"], note: "rejected by the Orthodox at Constantinople in 1484" }
+    ];
     var CH = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };
     var RECV = { 325: ["eo", "cath", "oo", "coe"], 381: ["eo", "cath", "oo", "coe*"], 424: ["coe"], 431: ["eo", "cath", "oo"],
       451: ["eo", "cath"], 553: ["eo", "cath"], 681: ["eo", "cath"], 787: ["eo", "cath"] };
@@ -586,12 +613,15 @@
         years: [325, 381, 431, 451, 553, 681, 787],
         fn: "* The Church of the East formally received Nicaea, with its creed and canons, at the synod of Seleucia-Ctesiphon in 410. It is usually counted as receiving the first two councils, and is tagged that way here." },
       { id: "latin-byzantine", num: "II", title: "Latin and Byzantine Councils", short: "Latin &amp; Byzantine",
-        text: "Councils held after 787, in the West and in the Byzantine and Orthodox East.",
+        text: "Councils held after 787, in the Byzantine and Orthodox East and in the Latin West. These lists come from published editions as transcribed in the open dataset of I. Lazaridis or, for the Palamite Tomes, from the Greek text in Migne. They are not yet checked against the critical editions.",
         years: [],
-        soon: [
-          { h: "Latin councils", p: "The councils of the Latin West after the division of the churches, for example the Lateran councils, Lyons II and Florence." },
-          { h: "Byzantine and Eastern Orthodox councils", p: "The councils the Orthodox Church holds as dogmatic after 787, for example Constantinople in 879&ndash;80 and the Palamite synods of the fourteenth century." }],
-        fn: "The union councils of Lyons II (1274) and Ferrara-Florence (1438&ndash;45) are received by the Catholic Church and will appear under Latin councils only. The Orthodox rejected both: Lyons in the synods held at Constantinople in 1283&ndash;85, and Florence at the Synod of Constantinople in 1484." },
+        groups: [
+          { h: "Byzantine and Eastern Orthodox councils", items: ["constantinople-879.html", "constantinople-1351.html"],
+            soon: { h: "More Orthodox councils", p: "Blachernae (1285), the Palamite synod of 1347, Constantinople (1484), Jassy (1642), Jerusalem (1672) and Constantinople (1872), as their lists of those present are checked. Constantinople 843 is held back because no list of its members survives." } },
+          { h: "Latin councils", items: ["lateran-1215.html", "florence-1439.html"],
+            soon: { h: "More Latin councils", p: "Carthage (411 and 418), Orange (529), the Lateran synod of 649, and the general councils from Lyons I to Vatican II, as their lists of those present are checked. Frankfurt (794) is held back because no list of its members survives." } }
+        ],
+        fn: "The union councils of Lyons II (1274) and Ferrara-Florence (1438&ndash;45) are received by the Catholic Church and appear under Latin councils only. The Orthodox rejected both: Lyons in the synods held at Constantinople in 1283&ndash;85, and Florence at the Synod of Constantinople in 1484." },
       { id: "oriental", num: "III", title: "Oriental Orthodox Councils", short: "Oriental Orthodox",
         text: "Councils of the Syriac, Coptic, Armenian and Ethiopian churches, which receive Nicaea, Constantinople and Ephesus but not Chalcedon.",
         years: [],
@@ -874,8 +904,11 @@
     (function () {
       var dls = document.getElementById("dls"), wrap = document.getElementById("colls"), jump = document.getElementById("jump");
       var boxOf = {};
+      var LATERBY = {}; LATER.forEach(function (c) { LATERBY[c.key] = c; });
+      var laterBox = [];
       COLLS.forEach(function (g) {
         var n = g.years.length;
+        if (g.groups) g.groups.forEach(function (gr) { n += gr.items.length; });
         var j = el("a", { href: "#" + g.id }, jump);
         j.innerHTML = '<span class="mono"><b>' + g.num + "</b></span>" + g.short + ' <span class="mono">' + (n ? n + (n === 1 ? " map" : " maps") : "forthcoming") + "</span>";
         var sec = el("section", { class: "coll", id: g.id, "aria-labelledby": g.id + "-t" }, wrap);
@@ -883,7 +916,19 @@
         head.innerHTML = '<span class="coll-num" aria-hidden="true">' + g.num + "</span>" +
           '<div><h3 id="' + g.id + '-t">' + g.title + "</h3><p>" + g.text + "</p></div>" +
           '<span class="coll-count mono">' + (n ? n + (n === 1 ? " map" : " maps") : "Forthcoming") + "</span>";
-        if (n) { var box = el("div", { class: "index" }, sec); g.years.forEach(function (y) { boxOf[y] = box; }); }
+        if (g.years.length) { var box = el("div", { class: "index" }, sec); g.years.forEach(function (y) { boxOf[y] = box; }); }
+        if (g.groups) g.groups.forEach(function (gr) {
+          var gw = el("div", { class: "grp" }, sec);
+          var gh = el("div", { class: "grp-head", "data-reveal": "" }, gw);
+          gh.innerHTML = "<h4>" + gr.h + "</h4>" + '<span class="mono">' + gr.items.length + (gr.items.length === 1 ? " map" : " maps") + "</span>";
+          var ib = el("div", { class: "index" }, gw);
+          gr.items.forEach(function (k) { laterBox.push([LATERBY[k], ib]); });
+          if (gr.soon) {
+            var sw2 = el("div", { class: "soons soons--one", "data-reveal": "" }, gw);
+            var d2 = el("div", { class: "soon" }, sw2);
+            d2.innerHTML = '<span class="mono">Forthcoming</span><h4>' + gr.soon.h + "</h4><p>" + gr.soon.p + "</p>";
+          }
+        });
         if (g.soon) {
           var sw = el("div", { class: "soons" + (g.soon.length === 1 ? " soons--one" : ""), "data-reveal": "" }, sec);
           g.soon.forEach(function (s) {
@@ -893,45 +938,56 @@
         }
         if (g.fn) { var f = el("p", { class: "fn", "data-reveal": "" }, sec); f.innerHTML = g.fn; }
       });
-      function tags(y) {
-        var t = RECV[y] || [];
+      function tags(y, list, note) {
+        var t = list || RECV[y] || [];
         var lbl = y === 424 ? "Synod of" : "Received by";
         return '<div class="recv"><span class="lbl">' + lbl + "</span>" + t.map(function (k) {
           var star = k.slice(-1) === "*", key = star ? k.slice(0, -1) : k;
           return '<span class="tag tag--' + key + '">' + CH[key] + (star ? "<sup>*</sup>" : "") + "</span>";
-        }).join("") + "</div>";
+        }).join("") + (note ? '<span class="rnote">' + note + "</span>" : "") + "</div>";
       }
       var order = [];
       COLLS.forEach(function (g) { g.years.forEach(function (y) { COUNCILS.forEach(function (c, i) { if (c.year === y) order.push(i); }); }); });
-      order.forEach(function (i) {
-        var c = COUNCILS[i], box = boxOf[c.year];
+      function drawRow(box, c, arr, st, P, landId, tagHtml) {
         var row = el("article", { class: "row", "data-reveal": "" }, box);
-        var a = proj(c.region[0], c.region[3]), b = proj(c.region[1], c.region[2]);
+        var a = P(c.region[0], c.region[3]), b = P(c.region[1], c.region[2]);
         var vw = b[0] - a[0], vh = b[1] - a[1], ar = 16 / 10;
         if (vw / vh < ar) vw = vh * ar; else vh = vw / ar;
         var vx = (a[0] + b[0]) / 2 - vw / 2, vy = (a[1] + b[1]) / 2 - vh / 2;
-        var rad = vw / 190, dots = "", arr = A.sees[i];
+        var rad = vw / 190, dots = "";
         for (var j = 0; j < arr.length; j += 4) {
           var t = arr[j + 2];
           dots += t === 2
             ? '<circle cx="' + arr[j] + '" cy="' + arr[j + 1] + '" r="' + (rad * 0.9).toFixed(2) + '" fill="none" stroke="#1c1915" stroke-opacity=".75" stroke-width="' + (rad * 0.4).toFixed(2) + '"/>'
             : '<circle cx="' + arr[j] + '" cy="' + arr[j + 1] + '" r="' + rad.toFixed(2) + '" fill="#1c1915" fill-opacity="' + (t === 0 ? 0.85 : 0.45) + '"/>';
         }
-        var st = A.seats[i];
         var mini = '<svg class="mini" viewBox="' + vx.toFixed(1) + " " + vy.toFixed(1) + " " + vw.toFixed(1) + " " + vh.toFixed(1) + '" aria-hidden="true">' +
-          '<use href="#land-shape" fill="#d8cbb0" stroke="rgba(28,25,21,.35)" stroke-width="' + (vw / 900).toFixed(2) + '"/>' + dots +
+          '<use href="#' + landId + '" fill="#d8cbb0" stroke="rgba(28,25,21,.35)" stroke-width="' + (vw / 900).toFixed(2) + '"/>' + dots +
           '<circle cx="' + st[0] + '" cy="' + st[1] + '" r="' + (rad * 3).toFixed(2) + '" fill="none" stroke="#9a2f22" stroke-width="' + (rad * 0.7).toFixed(2) + '"/>' +
           '<circle cx="' + st[0] + '" cy="' + st[1] + '" r="' + (rad * 1.2).toFixed(2) + '" fill="#9a2f22"/></svg>';
         row.innerHTML =
-          '<div class="yr">' + c.year + "<sup>AD</sup></div>" +
+          '<div class="yr' + (c.year > 999 ? " yr--long" : "") + '">' + c.year + "<sup>AD</sup></div>" +
           '<div><span class="mono where">' + esc(c.where) + "</span>" +
           '<h3><a href="' + c.href + '">' + esc(c.title[0] + c.title[1]) + "</a></h3>" +
-          "<p>" + c.text + "</p>" + tags(c.year) +
+          "<p>" + c.text + "</p>" + tagHtml +
           '<div class="acts"><a class="pill pill--ink pill--small" href="' + c.href + '">Open the map <span class="arr" aria-hidden="true">&rarr;</span></a>' +
           '<a class="dl" href="' + c.geo + '" download>GeoJSON · ' + c.n + " " + c.unit + "</a></div></div>" +
           '<a class="mini-wrap" href="' + c.href + '" tabindex="-1" aria-hidden="true">' + mini + '<span class="mono">' + c.n + " " + c.unit + "</span></a>";
+      }
+      order.forEach(function (i) {
+        var c = COUNCILS[i];
+        drawRow(boxOf[c.year], c, A.sees[i], A.seats[i], proj, "land-shape", tags(c.year));
       });
-      COUNCILS.forEach(function (c) {
+      var A2 = window.ATLAS2;
+      if (A2) {
+        document.getElementById("land-shape-2").setAttribute("d", A2.land);
+        var P2 = function (lon, lat) { var q = A2.proj; return [(lon - q.lon0) * q.c * q.s, (q.lat1 - lat) * q.s]; };
+        laterBox.forEach(function (pr) {
+          var c = pr[0];
+          drawRow(pr[1], c, A2.sees[c.key], A2.seats[c.key], P2, "land-shape-2", tags(c.year, c.recv, c.note));
+        });
+      }
+      COUNCILS.concat(LATER).forEach(function (c) {
         var dl = el("a", { class: "pill pill--small", href: c.geo, download: "" }, dls);
         dl.innerHTML = esc(c.title[1]) + ' <span class="mono">' + c.year + " · GeoJSON</span>";
       });
