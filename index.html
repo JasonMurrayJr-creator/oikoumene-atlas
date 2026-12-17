@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Synodikon Oikoumenēs · An Atlas of Synods and Councils</title>
-  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Constantinople (1590). 3,047 places on fifteen maps, each with a confidence tier." />
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Nicaea (325) to Constantinople (1590). 3,199 places on sixteen maps, each with a confidence tier." />
   <meta property="og:title" content="Synodikon Oikoumenēs · An Atlas of Synods and Councils" />
-  <meta property="og:description" content="Every name on a council list was a place. 3,047 places on fifteen maps of councils and synods, AD 325 to 1590." />
+  <meta property="og:description" content="Every name on a council list was a place. 3,199 places on sixteen maps of councils and synods, AD 325 to 1590." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
   <meta name="theme-color" content="#ebe4d5" />
@@ -397,7 +397,7 @@
       <div>
         <p class="eyebrow mono">An atlas of synods and councils · AD 325 to 1439</p>
         <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
-        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>3,047 places on fifteen maps of councils and synods</strong>, from Nicaea in 325 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>3,199 places on sixteen maps of councils and synods</strong>, from Nicaea in 325 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
         <div class="ctas">
           <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
           <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -488,7 +488,7 @@
     <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
       <div class="sec-head">
         <div>
-          <p class="eyebrow mono" data-reveal>Fifteen maps in four collections</p>
+          <p class="eyebrow mono" data-reveal>Sixteen maps in four collections</p>
           <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
         </div>
         <p data-reveal data-d="1">The councils are gathered by the churches whose history they belong to. Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
@@ -618,7 +618,11 @@
       { key: "constantinople-1590.html", year: 1590, title: ["Synod of ", "Constantinople"], where: "Constantinople \u00b7 May 1590",
         href: "constantinople-1590.html", geo: "data/constantinople_1590_sees.geojson", n: 93, unit: "sees",
         text: "The synod that confirmed the patriarchate of Moscow, from the signatures of the patriarchs and bishops of the Ottoman lands edited by W. Regel (1891).",
-        region: [18.5, 45, 30.5, 47.8], recv: ["eo"] }
+        region: [18.5, 45, 30.5, 47.8], recv: ["eo"] },
+      { key: "ephesus-449.html", year: 449, title: ["Second Council ", "of Ephesus"], where: "Ephesus \u00b7 August 449",
+        href: "ephesus-449.html", geo: "data/ephesus_449_sees.geojson", n: 152, unit: "sees",
+        text: "The council that restored Eutyches and deposed Flavian, from the attendance list and the 140 signatures read back at Chalcedon, with the bishops condemned at its second session.",
+        region: [12, 42, 26.5, 46.5], recv: ["oo"], note: "annulled at Chalcedon in 451; Pope Leo called it a robber council", rlbl: "Upheld by" }
     ];
     var CH = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };
     var RECV = { 325: ["eo", "cath", "oo", "coe"], 381: ["eo", "cath", "oo", "coe*"], 424: ["coe"], 431: ["eo", "cath", "oo"],
@@ -641,7 +645,10 @@
       { id: "oriental", num: "III", title: "Oriental Orthodox Councils", short: "Oriental Orthodox",
         text: "Councils of the Syriac, Coptic, Armenian and Ethiopian churches, which receive Nicaea, Constantinople and Ephesus but not Chalcedon.",
         years: [],
-        soon: [{ h: "Councils of the non-Chalcedonian churches", p: "For example the second council of Ephesus (449) and the Armenian synods of Dvin." }] },
+        groups: [
+          { h: "Councils of the non-Chalcedonian churches", items: ["ephesus-449.html"],
+            soon: { h: "More Oriental Orthodox councils", p: "Further synods of the Syriac, Coptic and Armenian churches, such as the Armenian synods of Dvin, as editions of their lists of those present are found." } }
+        ] },
       { id: "east", num: "IV", title: "Synods of the Church of the East", short: "Church of the East",
         text: "The synods of the Church in Sasanian Persia, recorded in the <i>Synodicon Orientale</i>.",
         years: [424],
@@ -953,9 +960,9 @@
         }
         if (g.fn) { var f = el("p", { class: "fn", "data-reveal": "" }, sec); f.innerHTML = g.fn; }
       });
-      function tags(y, list, note) {
+      function tags(y, list, note, rlbl) {
         var t = list || RECV[y] || [];
-        var lbl = y === 424 ? "Synod of" : "Received by";
+        var lbl = rlbl || (y === 424 ? "Synod of" : "Received by");
         return '<div class="recv"><span class="lbl">' + lbl + "</span>" + t.map(function (k) {
           var star = k.slice(-1) === "*", key = star ? k.slice(0, -1) : k;
           return '<span class="tag tag--' + key + '">' + CH[key] + (star ? "<sup>*</sup>" : "") + "</span>";
@@ -999,7 +1006,7 @@
         var P2 = function (lon, lat) { var q = A2.proj; return [(lon - q.lon0) * q.c * q.s, (q.lat1 - lat) * q.s]; };
         laterBox.forEach(function (pr) {
           var c = pr[0];
-          drawRow(pr[1], c, A2.sees[c.key], A2.seats[c.key], P2, "land-shape-2", tags(c.year, c.recv, c.note));
+          drawRow(pr[1], c, A2.sees[c.key], A2.seats[c.key], P2, "land-shape-2", tags(c.year, c.recv, c.note, c.rlbl));
         });
       }
       ALLC.concat(LATER).forEach(function (c) {
