@@ -1,0 +1,1026 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Bishops at the Council of Epaone (AD 517)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 25,
+  "total_representatives": 25,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 25,
+   "Tier B - Probable Identification": 0,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 25,
+  "party_counts": {
+   "metro": 5,
+   "bishop": 19,
+   "deputy": 1
+  },
+  "primary_textual_basis": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, read name by name by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas; sees that cannot be identified are listed and not placed.",
+  "party_method": "Every signer individually: bishops of provincial metropolises, other bishops, and clergy who signed in place of a bishop or were named for a city.",
+  "unmapped_entries": [],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "E517-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.87598,
+     45.52451
+    ]
+   },
+   "properties": {
+    "id": "E517-001",
+    "list_number": "1",
+    "name_english": "Avitus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Vienne",
+    "see_variants": "Uienninsis (provincia)",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 45.52451,
+    "longitude": 4.87598,
+    "pleiades_id": "167719",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167719",
+    "barrington_ref": "BAtlas 17 D2 Col. Vienna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 1; Pleiades 167719; BAtlas 17 D2 Col. Vienna",
+    "notes": "The see as written: Uienninsis (provincia). He presided; his subscription gives the date and the place, Epaone.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.81948,
+     45.75887
+    ]
+   },
+   "properties": {
+    "id": "E517-002",
+    "list_number": "2",
+    "name_english": "Viventiolus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lyon",
+    "see_variants": "Lugduninsis",
+    "province_or_country": "Lugdunensis I",
+    "region": "The Lyonnais and the Loire",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 45.75887,
+    "longitude": 4.81948,
+    "pleiades_id": "167717",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167717",
+    "barrington_ref": "BAtlas 17 D2 Col. Lugdunum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 2; Pleiades 167717; BAtlas 17 D2 Col. Lugdunum",
+    "notes": "The see as written: Lugduninsis. He signed \"with my fellow bishops of the province\".",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.85601,
+     46.78337
+    ]
+   },
+   "properties": {
+    "id": "E517-003",
+    "list_number": "3",
+    "name_english": "Silvester",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Chalon-sur-Saône",
+    "see_variants": "Cabalonensis",
+    "province_or_country": "Lugdunensis I",
+    "region": "The Lyonnais and the Loire",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 46.78337,
+    "longitude": 4.85601,
+    "pleiades_id": "177485",
+    "pleiades_uri": "https://pleiades.stoa.org/places/177485",
+    "barrington_ref": "BAtlas 18 B3 Cabilonnum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 3; Pleiades 177485; BAtlas 18 B3 Cabilonnum",
+    "notes": "The see as written: Cabalonensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.07335,
+     44.24039
+    ]
+   },
+   "properties": {
+    "id": "E517-004",
+    "list_number": "4",
+    "name_english": "Gemellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Vaison-la-Romaine",
+    "see_variants": "Uasensis",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.24039,
+    "longitude": 5.07335,
+    "pleiades_id": "148228",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148228",
+    "barrington_ref": "BAtlas 15 E1 Vasio",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 4; Pleiades 148228; BAtlas 15 E1 Vasio",
+    "notes": "The see as written: Uasensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8897,
+     44.93072
+    ]
+   },
+   "properties": {
+    "id": "E517-005",
+    "list_number": "5",
+    "name_english": "Apollinaris",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Valence",
+    "see_variants": "Ualentine",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.93072,
+    "longitude": 4.8897,
+    "pleiades_id": "167718",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167718",
+    "barrington_ref": "BAtlas 17 D4 Col. Valentia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 5; Pleiades 167718; BAtlas 17 D4 Col. Valentia",
+    "notes": "The see as written: Ualentine. Brother of Avitus of Vienne.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.94352,
+     44.19704
+    ]
+   },
+   "properties": {
+    "id": "E517-006",
+    "list_number": "6",
+    "name_english": "Valerius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sisteron",
+    "see_variants": "Segistericae",
+    "province_or_country": "Narbonensis II",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.19704,
+    "longitude": 5.94352,
+    "pleiades_id": "157925",
+    "pleiades_uri": "https://pleiades.stoa.org/places/157925",
+    "barrington_ref": "BAtlas 16 A1 Segustero",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 6; Pleiades 157925; BAtlas 16 A1 Segustero",
+    "notes": "The see as written: Segistericae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.7317,
+     45.19253
+    ]
+   },
+   "properties": {
+    "id": "E517-007",
+    "list_number": "7",
+    "name_english": "Victorius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Grenoble",
+    "see_variants": "Gratianopolitanae",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 45.19253,
+    "longitude": 5.7317,
+    "pleiades_id": "167734",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167734",
+    "barrington_ref": "BAtlas 17 F3 Cularo/Gratianopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 7; Pleiades 167734; BAtlas 17 F3 Cularo/Gratianopolis",
+    "notes": "The see as written: Gratianopolitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.02792,
+     47.23724
+    ]
+   },
+   "properties": {
+    "id": "E517-008",
+    "list_number": "8",
+    "name_english": "Claudius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Besançon",
+    "see_variants": "Uisensionensis",
+    "province_or_country": "Maxima Sequanorum",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 47.23724,
+    "longitude": 6.02792,
+    "pleiades_id": "177657",
+    "pleiades_uri": "https://pleiades.stoa.org/places/177657",
+    "barrington_ref": "BAtlas 18 D2 Vesontio",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 8; Pleiades 177657; BAtlas 18 D2 Vesontio",
+    "notes": "The see as written: Uisensionensis.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.33521,
+     47.86422
+    ]
+   },
+   "properties": {
+    "id": "E517-009",
+    "list_number": "9",
+    "name_english": "Gregorius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Langres",
+    "see_variants": "Lingonicae",
+    "province_or_country": "Lugdunensis I",
+    "region": "The Lyonnais and the Loire",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 47.86422,
+    "longitude": 5.33521,
+    "pleiades_id": "177441",
+    "pleiades_uri": "https://pleiades.stoa.org/places/177441",
+    "barrington_ref": "BAtlas 18 C2 Andematunnum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 9; Pleiades 177441; BAtlas 18 C2 Andematunnum",
+    "notes": "The see as written: Lingonicae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.29918,
+     46.94724
+    ]
+   },
+   "properties": {
+    "id": "E517-010",
+    "list_number": "10",
+    "name_english": "Pragmatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Autun",
+    "see_variants": "Agustae",
+    "province_or_country": "Lugdunensis I",
+    "region": "The Lyonnais and the Loire",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 46.94724,
+    "longitude": 4.29918,
+    "pleiades_id": "177460",
+    "pleiades_uri": "https://pleiades.stoa.org/places/177460",
+    "barrington_ref": "BAtlas 18 B3 Augustodunum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 10; Pleiades 177460; BAtlas 18 B3 Augustodunum",
+    "notes": "The see as written: Agustae. Most manuscripts write Augustodunensis, Autun.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.07392,
+     46.10085
+    ]
+   },
+   "properties": {
+    "id": "E517-011",
+    "list_number": "11",
+    "name_english": "Constantius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Martigny",
+    "see_variants": "Octodorensis",
+    "province_or_country": "Alpes Graiae et Poeninae",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Switzerland",
+    "latitude": 46.10085,
+    "longitude": 7.07392,
+    "pleiades_id": "167859",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167859",
+    "barrington_ref": "BAtlas 17 I1 Octodurus/Forum Claudii Vallensium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 11; Pleiades 167859; BAtlas 17 I1 Octodurus/Forum Claudii Vallensium",
+    "notes": "The see as written: Octodorensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.49571,
+     44.56399
+    ]
+   },
+   "properties": {
+    "id": "E517-012",
+    "list_number": "12",
+    "name_english": "Catulinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Embrun",
+    "see_variants": "Ebreduninsis",
+    "province_or_country": "Alpes Maritimae",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.56399,
+    "longitude": 6.49571,
+    "pleiades_id": "167750",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167750",
+    "barrington_ref": "BAtlas 17 G4 Eburodunum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 12; Pleiades 167750; BAtlas 17 G4 Eburodunum",
+    "notes": "The see as written: Ebreduninsis.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.53214,
+     45.484
+    ]
+   },
+   "properties": {
+    "id": "E517-013",
+    "list_number": "13",
+    "name_english": "Sanctus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Moûtiers",
+    "see_variants": "Darandasiensis",
+    "province_or_country": "Alpes Graiae et Poeninae",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 45.484,
+    "longitude": 6.53214,
+    "pleiades_id": "167736",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167736",
+    "barrington_ref": "BAtlas 17 H3 Darantasia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 13; Pleiades 167736; BAtlas 17 H3 Darantasia",
+    "notes": "The see as written: Darandasiensis.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1438,
+     46.20196
+    ]
+   },
+   "properties": {
+    "id": "E517-014",
+    "list_number": "14",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Geneva",
+    "see_variants": "Genuensis",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Switzerland",
+    "latitude": 46.20196,
+    "longitude": 6.1438,
+    "pleiades_id": "177528",
+    "pleiades_uri": "https://pleiades.stoa.org/places/177528",
+    "barrington_ref": "BAtlas 18 D3 Genava",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 14; Pleiades 177528; BAtlas 18 D3 Genava",
+    "notes": "The see as written: Genuensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.2202,
+     47.47849
+    ]
+   },
+   "properties": {
+    "id": "E517-015",
+    "list_number": "15",
+    "name_english": "Bubulcus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Windisch",
+    "see_variants": "Uindoninsis",
+    "province_or_country": "Maxima Sequanorum",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Switzerland",
+    "latitude": 47.47849,
+    "longitude": 8.2202,
+    "pleiades_id": "177661",
+    "pleiades_uri": "https://pleiades.stoa.org/places/177661",
+    "barrington_ref": "BAtlas 18 F2 Vindonissa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 15; Pleiades 177661; BAtlas 18 F2 Vindonissa",
+    "notes": "The see as written: Uindoninsis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.37041,
+     44.75236
+    ]
+   },
+   "properties": {
+    "id": "E517-016",
+    "list_number": "16",
+    "name_english": "Saeculatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Die",
+    "see_variants": "Deensis",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.75236,
+    "longitude": 5.37041,
+    "pleiades_id": "167716",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167716",
+    "barrington_ref": "BAtlas 17 E4 Col. Dea Vocontiorum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 16; Pleiades 167716; BAtlas 17 E4 Col. Dea Vocontiorum",
+    "notes": "The see as written: Deensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.04756,
+     44.05206
+    ]
+   },
+   "properties": {
+    "id": "E517-017",
+    "list_number": "17",
+    "name_english": "Julianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Carpentras",
+    "see_variants": "Carpentoratinsis",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.05206,
+    "longitude": 5.04756,
+    "pleiades_id": "148036",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148036",
+    "barrington_ref": "BAtlas 15 E1 Carpentorate/*Forum Neronis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 17; Pleiades 148036; BAtlas 15 E1 Carpentorate/*Forum Neronis",
+    "notes": "The see as written: Carpentoratinsis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0759,
+     44.55988
+    ]
+   },
+   "properties": {
+    "id": "E517-018",
+    "list_number": "18",
+    "name_english": "Constantius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Gap",
+    "see_variants": "Uappincensis",
+    "province_or_country": "Narbonensis II",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.55988,
+    "longitude": 6.0759,
+    "pleiades_id": "167954",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167954",
+    "barrington_ref": "BAtlas 17 G4 Vappincum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 18; Pleiades 167954; BAtlas 17 G4 Vappincum",
+    "notes": "The see as written: Uappincensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.80792,
+     44.13679
+    ]
+   },
+   "properties": {
+    "id": "E517-019",
+    "list_number": "19",
+    "name_english": "Florentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Orange",
+    "see_variants": "Arausicae",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.13679,
+    "longitude": 4.80792,
+    "pleiades_id": "148054",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148054",
+    "barrington_ref": "BAtlas 15 D1 Col. Arausio",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 19; Pleiades 148054; BAtlas 15 D1 Col. Arausio",
+    "notes": "The see as written: Arausicae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.76699,
+     44.34954
+    ]
+   },
+   "properties": {
+    "id": "E517-020",
+    "list_number": "20",
+    "name_english": "Florentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Saint-Paul-Trois-Châteaux",
+    "see_variants": "Trecastininsis",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.34954,
+    "longitude": 4.76699,
+    "pleiades_id": "167855",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167855",
+    "barrington_ref": "BAtlas 17 D5 Noiomagos/Col. Augusta Tricastinorum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 20; Pleiades 167855; BAtlas 17 D5 Noiomagos/Col. Augusta Tricastinorum",
+    "notes": "The see as written: Trecastininsis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.03417,
+     43.82988
+    ]
+   },
+   "properties": {
+    "id": "E517-021",
+    "list_number": "21",
+    "name_english": "Philagrius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cavaillon",
+    "see_variants": "Cauellicae",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.82988,
+    "longitude": 5.03417,
+    "pleiades_id": "148027",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148027",
+    "barrington_ref": "BAtlas 15 E2 Cabellio",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 21; Pleiades 148027; BAtlas 15 E2 Cabellio",
+    "notes": "The see as written: Cauellicae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.68964,
+     44.48216
+    ]
+   },
+   "properties": {
+    "id": "E517-022",
+    "list_number": "22",
+    "name_english": "Venantius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Viviers",
+    "see_variants": "Uiuarensis",
+    "province_or_country": "Viennensis",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.48216,
+    "longitude": 4.68964,
+    "pleiades_id": "167974",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167974",
+    "barrington_ref": "BAtlas 17 D5 Vivarium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 22; Pleiades 167974; BAtlas 17 D5 Vivarium",
+    "notes": "The see as written: Uiuarensis. Other manuscripts write Albensium, from Alba, the older seat of the same see.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39368,
+     43.87657
+    ]
+   },
+   "properties": {
+    "id": "E517-023",
+    "list_number": "23",
+    "name_english": "Praetextatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Apt",
+    "see_variants": "Aptinsis",
+    "province_or_country": "Narbonensis II",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.87657,
+    "longitude": 5.39368,
+    "pleiades_id": "147993",
+    "pleiades_uri": "https://pleiades.stoa.org/places/147993",
+    "barrington_ref": "BAtlas 15 E2 Apta Iulia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 23; Pleiades 147993; BAtlas 15 E2 Apta Iulia",
+    "notes": "The see as written: Aptinsis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.15955,
+     46.98717
+    ]
+   },
+   "properties": {
+    "id": "E517-024",
+    "list_number": "24",
+    "name_english": "Tauricianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Nevers",
+    "see_variants": "Niuerninsium",
+    "province_or_country": "Lugdunensis IV",
+    "region": "The Lyonnais and the Loire",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 46.98717,
+    "longitude": 3.15955,
+    "pleiades_id": "138495",
+    "pleiades_uri": "https://pleiades.stoa.org/places/138495",
+    "barrington_ref": "BAtlas 14 I1 Noviodunum?/Nevirnum?",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 24; Pleiades 138495; BAtlas 14 I1 Noviodunum?/Nevirnum?",
+    "notes": "The see as written: Niuerninsium.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "E517-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.04071,
+     46.88008
+    ]
+   },
+   "properties": {
+    "id": "E517-025",
+    "list_number": "25",
+    "name_english": "Peladius (for Salutaris)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Presbyter",
+    "council_role": "Signed for his bishop",
+    "contested_or_dual_claim": "",
+    "see": "Avenches",
+    "see_variants": "(Salutaris of Auennica)",
+    "province_or_country": "Maxima Sequanorum",
+    "region": "The Rhône, Provence and the Alps",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Switzerland",
+    "latitude": 46.88008,
+    "longitude": 7.04071,
+    "pleiades_id": "177495",
+    "pleiades_uri": "https://pleiades.stoa.org/places/177495",
+    "barrington_ref": "BAtlas 18 E3 Col. Aventicum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 25; Pleiades 177495; BAtlas 18 E3 Col. Aventicum",
+    "notes": "The see as written: (Salutaris of Auennica). A presbyter who signed at the order of his bishop Salutaris; the line is bracketed by Maassen, and two manuscripts instead give Salutaris's own subscription, civitatis Auennicae.",
+    "party": "deputy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: a cleric who signed in place of his bishop."
+   }
+  }
+ ]
+}
