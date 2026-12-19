@@ -278,8 +278,9 @@
       .acts-main { display: flex; flex-direction: column; }
       .stage { height: 56svh; min-height: 340px; border-right: 0; border-bottom: 1px solid var(--border); }
       .reader { max-height: none; overflow: visible; }
-      .timeline { position: sticky; bottom: 0; order: -1; }
-      .acts-main { order: 0; }
+      .timeline { position: sticky; top: 0; }
+      .reader { display: flex; flex-direction: column; }
+      .r-head { order: 1; } .r-moments { order: 2; } .r-summary { order: 3; border-top: 1px solid var(--border); } .r-list { order: 4; margin-bottom: 14px; } .r-foot { order: 5; }
     }
     @media (max-width: 639px) {
       .acts-head { padding: 9px 12px; }

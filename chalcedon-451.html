@@ -128,6 +128,12 @@
       border-color: var(--primary);
     }
     .thin-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .view-switch { display: inline-flex; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; background: var(--background); flex: 0 0 auto; }
+    .view-switch a { padding: 4px 10px; font-size: 12px; font-weight: 600; text-decoration: none; color: var(--muted-foreground); white-space: nowrap; }
+    .view-switch a + a { border-left: 1px solid var(--border); }
+    .view-switch a[aria-current="page"] { background: var(--primary); color: var(--primary-foreground); }
+    .view-switch a:not([aria-current]):hover { background: var(--accent); color: var(--foreground); }
+    @media (max-width: 639px) { .view-switch a { padding: 7px 11px; font-size: 13px; } }
     .thin-scroll::-webkit-scrollbar-thumb {
       background: var(--border);
       border-radius: 3px;
@@ -216,6 +222,7 @@
           <p class="recv-line" data-recv><span>Received as ecumenical by</span><span class="recv-tag">Eastern Orthodox</span><span class="recv-tag">Catholic</span></p>
         </div>
         <div class="flex items-center gap-2 text-xs">
+          <nav class="view-switch" aria-label="Chalcedon views"><a href="chalcedon-451.html" aria-current="page">Map</a><a href="chalcedon-451-acts.html">Play the acts</a></nav>
           <span id="visible-counter" class="px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium tabular-nums">
             Showing 475 / 475 sees
           </span>
