@@ -1319,7 +1319,9 @@
        "prov": [
         "Phoenice"
        ],
-       "to": "CHA-025"
+       "to": "CHA-025",
+       "c": "teal",
+       "label": "Sees of Phoenice, under Tyre"
       },
       "hl": [
        {
@@ -1670,7 +1672,7 @@
     {
      "t": "The two Phoenices and Arabia, the three Palestines",
      "ref": "VII. 4–5",
-     "text": "Lines join each province's sees to the see that now held it.",
+     "text": "Lines join the sees of each province known from the council's lists to the see that now held it.",
      "quote": {
       "q": "the see of the great city of Antioch, that of Saint Peter, should have the two Phoenices and Arabia, while the see of Jerusalem should have the three Palestines",
       "para": "4",
@@ -1691,7 +1693,8 @@
          "Arabia"
         ],
         "to": "CHA-004",
-        "c": "teal"
+        "c": "teal",
+        "label": "Phoenice I, Phoenice Libanensis, Arabia: to Antioch"
        },
        {
         "prov": [
@@ -1700,7 +1703,8 @@
          "Palaestina III"
         ],
         "to": "CHA-005",
-        "c": "gold"
+        "c": "gold",
+        "label": "The three Palestines: to Jerusalem"
        }
       ],
       "fit": [
@@ -2098,7 +2102,7 @@
     {
      "t": "One metropolis for Bithynia",
      "ref": "XIII. 39",
-     "text": "Lines join the Bithynian sees on the map to Nicomedia.",
+     "text": "Lines join the Bithynian sees known from the council's lists to Nicomedia.",
      "quote": {
       "q": "while the bishop of Nicaea is to hold only the honour of metropolitan",
       "para": "39",
@@ -2115,7 +2119,9 @@
        "prov": [
         "Bithynia"
        ],
-       "to": "CHA-015"
+       "to": "CHA-015",
+       "c": "teal",
+       "label": "Sees of Bithynia, under Nicomedia"
       },
       "hl": [
        {
@@ -2325,7 +2331,8 @@
        ],
        "rank": "Provincial Metropolitan",
        "to": "CHA-003",
-       "c": "gold"
+       "c": "gold",
+       "label": "Metropolitans of Pontica, Asiana, Thrace"
       },
       "fit": [
        20,
