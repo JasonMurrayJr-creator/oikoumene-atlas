@@ -846,7 +846,7 @@ const ACTS = {"flags":["I3","II1","III2","III96","III97","IV1","IV9","IV25","PE2
     let h = `<div class="r-head"><div class="r-num">${esc(S.label)}</div><div class="r-title">${esc(S.title)}</div><div class="r-date">${esc(S.date)}</div>`;
     if (S.datenote) h += `<div class="r-datenote">${esc(S.datenote)}</div>`;
     h += `<dl class="r-meta"><dt>Chair</dt><dd>${esc(S.chair)}</dd><dt>Numbering</dt><dd>Latin ${esc(n.lat)} · Greek ${esc(n.gk)} · Liberatus ${esc(n.lib)}</dd></dl></div>`;
-    h += `<div class="r-summary">${esc(S.summary)}<span class="src">After Price &amp; Gaddis, vol. ${S.intro[0]}, pp. ${esc(S.intro[1])} (introduction)</span></div>`;
+    h += `<div class="r-summary">${esc(S.summary)}<span class="src">After Price &amp; Gaddis, vol. ${S.intro[0]}, ${/[–-]/.test(S.intro[1])?'pp.':'p.'} ${esc(S.intro[1])} (introduction)</span></div>`;
     if (S.list) {
       const k = LISTKIND[S.list.kind];
       h += `<div class="r-list"><div class="row"><span class="big">${S.list.mapped}</span><span class="lbl">sees on the map from the list at ${esc(S.list.ref)}${S.list.n ? `, which has ${S.list.n} entries` : ""}</span></div><span class="tag${S.list.kind === "authentic" ? " ok" : ""}">${esc(k[0])}</span><div class="why">${esc(k[1])}</div></div>`;
