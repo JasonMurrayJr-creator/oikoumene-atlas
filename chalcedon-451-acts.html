@@ -688,7 +688,7 @@ const ACTS = {"flags":["I3","II1","III2","III96","III97","IV1","IV9","IV25","PE2
     const lk = m.links ? (Array.isArray(m.links) ? m.links : [m.links]) : [];
     lk.forEach(L => rows.push([COL[L.c] || COL.teal, L.label || ""]));
     if (m.absent) rows.push(["hollow", "Absent; signed for by his metropolitan"]);
-    rows.push(["ghost", m.ghost === "VI9" ? "Signed the Definition, not this decree" : "In the Session I list, not in this one"]);
+    if (m.ghost) rows.push(["ghost", m.ghost === "VI9" ? "Signed the Definition, not this decree" : "In the Session I list, not in this one"]);
     const GL = { ROME: "Roman legates", SIX: "Suspended at I. 1068", FIVE: "The five readmitted (IV. 14–18)", E449: "Also listed at Ephesus II in 449", IV9: "Spoke on the Tome (IV. 9)", IV25: "Egyptian petitioners (IV. 25)", III96: "Gave a verdict (III. 96)", D291: "Spoke for Flavian; no crossing recorded", ILLPAL: "Illyrian and Palestinian bishops", COMMITTEE: "Committee in the oratory (V. 29)", EGYPT_NS: "Egyptian bishops: did not sign" };
     const seen = new Set();
     (m.hl || []).forEach(h => {
