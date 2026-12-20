@@ -7,6 +7,8 @@
 @media (min-width: 640px) {
   .site-nav-links { flex-wrap: nowrap; overflow-x: auto; min-width: 0; scrollbar-width: thin; }
   .site-nav-link { flex: 0 0 auto; padding: 4px 8px; }
+  .site-nav-brand { flex: 0 0 auto; }
+  .site-nav-title { white-space: nowrap; }
 }
 @media (min-width: 640px) and (max-width: 1599px) {
   .site-nav-subtitle { display: none; }
