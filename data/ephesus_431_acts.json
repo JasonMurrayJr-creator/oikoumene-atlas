@@ -11,6 +11,7 @@
    "date": "21 June 431",
    "day": 0,
    "title": "The protest of the 68",
+   "asmlabel": "The protesters",
    "place": "Ephesus",
    "presided": "No session: a written protest",
    "docs": "doc. 37",
@@ -94,7 +95,8 @@
    },
    "diag": {
     "c": "A22J",
-    "e": "P37"
+    "e": "P37",
+    "etitle": "The protesters"
    },
    "summary": "On Monday 22 June the bishops met in the church named after Mary. Candidianus came with some of the protesting bishops to stop them, was persuaded to read the emperor's letter, and was then sent out; the minutes say nothing of this. Nestorius refused three summonses. Cyril's Second Letter was approved as agreeing with Nicaea, Nestorius' reply was condemned, witnesses said he had not changed his mind, and the council deposed him. The minutes list 154 bishops; 197 signatures follow the verdict.",
    "beats": [
