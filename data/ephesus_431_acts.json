@@ -1,0 +1,6417 @@
+{
+ "title": "Council of Ephesus (431): the Acts, moment by moment",
+ "source": "Price & Graumann, The Council of Ephesus of 431: Documents and Proceedings (TTH 72, 2020)",
+ "note": "lists: documents in which the translators’ index of bishops (pp. 675–86) places the bishop. P37 = protest of 21 June (doc. 37); A22J = attendance list of 22 June (doc. 39); VC, VN = verdicts on Cyril’s and Nestorius’ letters, 22 June; S22J = signatures to the deposition of Nestorius (doc. 39); N49 = Nestorius’ report to the emperor (doc. 49); E53 = signatures to the Easterners’ decree of 26 June (doc. 53); E62 = letter of the Easterners to Hierapolis (doc. 62); C362 = names sent to the emperor by Cyril’s council, 1 July (doc. 66); ROMESIG = the legates’ signatures, 11 July (doc. 69); C397 = bishops excluded on 17 July (docs 73–4); A22Jul, S22Jul = attendance list and signatures of the ‘22 July’ minutes (doc. 86); E91 = Easterners’ letter to Antioch (doc. 91); M108 = mandate of Cyril’s council (doc. 108); E114 = letter of the Easterners at Ephesus (doc. 114). P&G judge the 22 July attendance list derivative (p. 621); it is not used in the playback.",
+ "sessions": [
+  {
+   "id": "P",
+   "short": "21 Jun",
+   "label": "The eve of the council",
+   "assembly": "E",
+   "date": "21 June 431",
+   "day": 0,
+   "title": "The protest of the 68",
+   "place": "Ephesus",
+   "presided": "No session: a written protest",
+   "docs": "doc. 37",
+   "intro": "47–8",
+   "list": {
+    "key": "P37",
+    "ref": "doc. 37",
+    "n": 68,
+    "kind": "protest",
+    "mapped": 69
+   },
+   "diag": {
+    "c": null,
+    "e": "P37",
+    "etitle": "The protesters"
+   },
+   "summary": "Pentecost, 7 June, had been set for the opening, and the bishops were still waiting. On Sunday 21 June two bishops sent ahead by John of Antioch reported that his party was a few days away. Cyril, with Memnon of Ephesus and Juvenal of Jerusalem, at once sent round invitations to a session the next morning. Count Candidianus, the emperor's envoy, objected, and 68 bishops, many of them metropolitans, signed a note asking Cyril to wait for John.",
+   "beats": [
+    {
+     "t": "Invitations for the next day",
+     "ref": "pp. 47–8",
+     "text": "The three bishops who called the session are marked. P&G note that Cyril always claimed John's letter had in effect told them to go ahead; John always denied it.",
+     "src": "47",
+     "diag": {
+      "e": null
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-005",
+         "EPH-006",
+         "EPH-009"
+        ],
+        "c": "blue",
+        "g": "CALLERS"
+       }
+      ],
+      "fit": "lit"
+     }
+    },
+    {
+     "t": "Sixty-eight bishops ask him to wait",
+     "ref": "doc. 37",
+     "text": "The signatories of the protest are lit. At this point all of them stand together against opening the council without John.",
+     "quote": {
+      "q": "who wanted to wait for John of Antioch and for the council to be held then in his presence",
+      "who": "Heading of the protest in the collection",
+      "page": "210",
+      "doc": 37
+     },
+     "map": {
+      "lit": "P37",
+      "color": "party",
+      "bec": 0,
+      "fit": "lit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "short": "22 Jun",
+   "label": "Cyril's council",
+   "assembly": "C",
+   "date": "22 June 431",
+   "day": 1,
+   "title": "Nestorius deposed",
+   "place": "The church called Mary",
+   "presided": "Cyril of Alexandria",
+   "docs": "doc. 39",
+   "intro": "217–22",
+   "list": {
+    "key": "A22J",
+    "ref": "doc. 39 (heading)",
+    "n": 155,
+    "kind": "att",
+    "mapped": 155
+   },
+   "diag": {
+    "c": "A22J",
+    "e": "P37"
+   },
+   "summary": "On Monday 22 June the bishops met in the church named after Mary. Candidianus came with some of the protesting bishops to stop them, was persuaded to read the emperor's letter, and was then sent out; the minutes say nothing of this. Nestorius refused three summonses. Cyril's Second Letter was approved as agreeing with Nicaea, Nestorius' reply was condemned, witnesses said he had not changed his mind, and the council deposed him. The minutes list 154 bishops; 197 signatures follow the verdict.",
+   "beats": [
+    {
+     "t": "Candidianus is sent out",
+     "ref": "doc. 53.3",
+     "text": "The minutes begin after this. Candidianus told John's council four days later that he had been made to read the emperor's letter and then expelled. The bishops who had come in with him left too (p. 48).",
+     "quote": {
+      "q": "they drove me out as well from the assembly, on the grounds that I ought not to take part in their decisions",
+      "who": "Count Candidianus, 26 June",
+      "page": "325",
+      "doc": 53
+     },
+     "map": {
+      "lit": "A22J",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-006"
+        ],
+        "c": "blue",
+        "g": "EPHESUS"
+       }
+      ],
+      "fit": "lit"
+     }
+    },
+    {
+     "t": "Seated in the church called Mary",
+     "ref": "doc. 39 (heading)",
+     "text": "The 154 names of the attendance list are lit. P&G find nothing suspicious in this list (p. 621). Cyril is listed first, ‘also representing’ Pope Celestine, whose legates had not yet arrived.",
+     "quote": {
+      "q": "There were seated in the holy church called [after] Mary the most God-beloved and most religious bishops",
+      "page": "223",
+      "doc": 39
+     },
+     "map": {
+      "lit": "A22J",
+      "color": "party",
+      "fit": "full"
+     }
+    },
+    {
+     "t": "Three summonses",
+     "ref": "doc. 39 (CV 38–42)",
+     "text": "Bishops were sent to Nestorius the day before and twice more on the day. The third delegation found soldiers in his doorway and was not let in. The envoys of the first summons are ringed.",
+     "quote": {
+      "q": "I shall think about it for a while, and I shall come if I need to.",
+      "who": "Nestorius, as reported by Hermogenes of Rhinocolura",
+      "page": "228",
+      "doc": 39
+     },
+     "map": {
+      "lit": "A22J",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-008"
+        ],
+        "c": "orange",
+        "g": "NESTORIUS"
+       },
+       {
+        "ids": [
+         "EPH-114",
+         "EPH-131",
+         "EPH-043",
+         "EPH-056"
+        ],
+        "c": "blue",
+        "ring": 1,
+        "g": "SUMMONS1"
+       }
+      ],
+      "fit": [
+       22,
+       34,
+       36,
+       42.5
+      ]
+     }
+    },
+    {
+     "t": "Cyril's Second Letter approved",
+     "ref": "doc. 39 (CV 45–6)",
+     "text": "Bishop after bishop said the letter agreed with the creed of Nicaea. Lit: the sees of 124 of the 126 bishops whose verdicts are recorded (p. 219).",
+     "quote": {
+      "q": "the teaching of the holy council has been found to be in accord [with that of Cyril]",
+      "who": "Juvenal of Jerusalem, the first verdict",
+      "page": "232",
+      "doc": 39
+     },
+     "map": {
+      "lit": "VC",
+      "color": "party",
+      "ghost": "A22J",
+      "fit": "full"
+     }
+    },
+    {
+     "t": "Nestorius' reply condemned",
+     "ref": "doc. 39 (CV 47–8)",
+     "text": "His letter to Cyril was read and judged contrary to Nicaea in 35 statements; 33 of those sees are placed.",
+     "quote": {
+      "q": "It is in no way in accord with the pious creed issued by the holy fathers at Nicaea",
+      "who": "Juvenal of Jerusalem",
+      "page": "250",
+      "doc": 39
+     },
+     "map": {
+      "lit": "VN",
+      "color": "party",
+      "ghost": "A22J",
+      "fit": "full"
+     }
+    },
+    {
+     "t": "Two witnesses from Ephesus",
+     "ref": "doc. 39 (CV 52–3)",
+     "text": "Theodotus of Ancyra and Acacius of Melitene reported what Nestorius had said to them in Ephesus in the shortly before, to show that he had not recanted.",
+     "quote": {
+      "q": "I am pained on behalf of a friend, but I honour piety more than all friendship.",
+      "who": "Theodotus of Ancyra",
+      "page": "257",
+      "doc": 39
+     },
+     "map": {
+      "lit": "A22J",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-011",
+         "EPH-226"
+        ],
+        "c": "blue",
+        "g": "WITNESSES"
+       }
+      ],
+      "fit": [
+       26,
+       40,
+       36,
+       42
+      ]
+     }
+    },
+    {
+     "t": "A letter from Carthage",
+     "ref": "doc. 39 (CV 61)",
+     "text": "Capreolus of Carthage wrote that the Vandal invasion kept the African bishops away; his deacon Bessulas is the last name in the attendance list. Cyril drew one lesson from the letter.",
+     "quote": {
+      "q": "For he wants the ancient doctrines of the faith to be confirmed and the novel ones, perversely concocted and impiously uttered, to be rejected and condemned.",
+      "who": "Cyril of Alexandria",
+      "page": "279",
+      "doc": 39
+     },
+     "map": {
+      "lit": "A22J",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-004"
+        ],
+        "c": "gold",
+        "g": "CARTHAGE"
+       }
+      ],
+      "fit": [
+       5,
+       30,
+       33,
+       42
+      ]
+     }
+    },
+    {
+     "t": "The sentence and 197 signatures",
+     "ref": "doc. 39 (CV 62)",
+     "text": "The signatures are lit. P&G show the list was kept open for days, perhaps to the end of the council, so it holds names that later stand with John of Antioch (p. 222). The bishops went home in a torchlit procession (p. 48).",
+     "quote": {
+      "q": "has decreed through the present most holy council that the same Nestorius is expelled from episcopal dignity and the whole priestly fellowship",
+      "who": "The verdict of the council",
+      "page": "280",
+      "doc": 39
+     },
+     "diag": {
+      "c": "S22J"
+     },
+     "map": {
+      "lit": "S22J",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-008"
+        ],
+        "c": "red",
+        "x": 1,
+        "g": "NESTORIUS"
+       }
+      ],
+      "fit": "full"
+     }
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "short": "26 Jun",
+   "label": "The Easterners",
+   "assembly": "E",
+   "date": "26 June 431",
+   "day": 5,
+   "title": "Cyril and Memnon deposed",
+   "place": "John of Antioch's lodgings",
+   "presided": "John of Antioch",
+   "docs": "docs 53, 62",
+   "intro": "321–3",
+   "list": {
+    "key": "E53",
+    "ref": "doc. 53.16",
+    "n": 54,
+    "kind": "esubs",
+    "mapped": 54
+   },
+   "diag": {
+    "c": "S22J",
+    "e": "E53"
+   },
+   "summary": "John of Antioch arrived with the bishops of Syria and Mesopotamia on 26 June and at once met, in his lodgings, with them and the opponents of Cyril already in Ephesus. Candidianus gave his account of 22 June. The meeting deposed Cyril and Memnon for their lawless conduct and for the heresy it found in Cyril's Twelve Chapters, and excommunicated the rest of Cyril's council until they repented. More than 50 bishops signed.",
+   "beats": [
+    {
+     "t": "John arrives",
+     "ref": "doc. 53.9",
+     "text": "John complained that Cyril's side came to harass his party the moment it arrived.",
+     "quote": {
+      "q": "covered with dust",
+      "who": "John of Antioch",
+      "page": "326",
+      "doc": 53
+     },
+     "map": {
+      "lit": "E53",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-007"
+        ],
+        "c": "orange",
+        "g": "JOHN"
+       }
+      ],
+      "fit": "lit"
+     }
+    },
+    {
+     "t": "Half of the 68 have gone over",
+     "ref": "pp. 49, 622",
+     "text": "The protest of 21 June again. Teal: signatories who never joined John's council and later appear on Cyril's side; orange: those who stayed. P&G count 30 of the 68 as ‘persuaded’ to join Cyril (p. 49) and the signatories of 26 June as half of the 68 plus John's party (p. 622).",
+     "map": {
+      "lit": "P37",
+      "color": "party",
+      "bec": 1,
+      "fit": "lit"
+     }
+    },
+    {
+     "t": "The decree",
+     "ref": "doc. 53.15",
+     "text": "Cyril and Memnon are declared deposed; everyone who joined them is excommunicated. The 54 signatories are lit (the two versions of the list differ, p. 622).",
+     "quote": {
+      "q": "you, Cyril of Alexandria and you Memnon of this city, have been deposed and stripped of episcopal office",
+      "who": "The decree of the Easterners",
+      "page": "328",
+      "doc": 53
+     },
+     "map": {
+      "lit": "E53",
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-005",
+         "EPH-006"
+        ],
+        "c": "red",
+        "x": 1,
+        "g": "CYRMEM"
+       }
+      ],
+      "fit": "full"
+     }
+    },
+    {
+     "t": "A few more names",
+     "ref": "doc. 62",
+     "text": "A slightly later letter from John's council to the clergy of Hierapolis adds six names; P&G reach a figure of about 60 bishops on John's side in all (pp. 218, 622).",
+     "map": {
+      "lit": "E62",
+      "color": "party",
+      "ghost": "E53",
+      "fit": "lit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "J1",
+   "short": "1 Jul",
+   "label": "The emperor writes",
+   "assembly": "I",
+   "date": "1 July 431",
+   "day": 10,
+   "title": "Two answers to one letter",
+   "place": "Ephesus",
+   "presided": "No session",
+   "docs": "docs 65–67",
+   "intro": "352–4",
+   "list": {
+    "key": "C362",
+    "ref": "doc. 66.6",
+    "n": 33,
+    "kind": "claimed",
+    "mapped": 32
+   },
+   "diag": {
+    "c": "S22J",
+    "e": "E62"
+   },
+   "summary": "Theodosius, who had so far heard only from Candidianus, wrote on 29 June warning against partisan meetings. His courier Palladius arrived on 1 July and took back separate answers from both councils the same day. Cyril's council told the emperor that John was left with a small band and sent the names.",
+   "beats": [
+    {
+     "t": "‘Left with 37’",
+     "ref": "doc. 66",
+     "text": "The names Cyril's council sent the emperor are lit. P&G show the claim was an exaggeration: a letter of mid-September still carries over 40 eastern signatures, with eight more bishops away at Chalcedon (p. 622).",
+     "quote": {
+      "q": "with the result that Nestorius and the most devout Bishop John of Antioch are left with 37 [bishops], more or less",
+      "who": "Report of Cyril's council to the emperor",
+      "page": "360",
+      "doc": 66
+     },
+     "src": "49",
+     "map": {
+      "lit": "C362",
+      "color": "party",
+      "ghost": "E62",
+      "fit": "lit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "short": "10 Jul",
+   "label": "Cyril's council",
+   "assembly": "C",
+   "date": "10 July 431",
+   "day": 19,
+   "title": "The Roman legates arrive",
+   "place": "The episcopal palace of Memnon",
+   "presided": "Not stated; Cyril heads the list",
+   "docs": "doc. 68",
+   "intro": "367–8",
+   "list": null,
+   "diag": {
+    "c": "S22J",
+    "e": "E62"
+   },
+   "summary": "The legates of Pope Celestine, the bishops Arcadius and Projectus and the presbyter Philip, were received with ceremony. Celestine's letter was read in Latin and then in Greek. The legates asked to be shown the minutes of 22 June, which they read overnight. The minutes name only the leading bishops and refer to the rest as ‘listed in the firm record of the minutes’.",
+   "beats": [
+    {
+     "t": "‘Albeit tardily’",
+     "ref": "doc. 68.1–2",
+     "text": "The legation is marked at Rome; the sees of the 22 June signatures are shown faintly.",
+     "quote": {
+      "q": "albeit tardily",
+      "who": "Philip, presbyter and legate",
+      "page": "369",
+      "doc": 68
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-001",
+         "EPH-002",
+         "EPH-003"
+        ],
+        "c": "gold",
+        "g": "ROME"
+       }
+      ],
+      "fit": [
+       8,
+       36,
+       33,
+       45
+      ]
+     }
+    },
+    {
+     "t": "Celestine's letter",
+     "ref": "doc. 68.12",
+     "text": "The bishops asked for the Latin letter to be translated; the Greek version was read by Peter of Alexandria.",
+     "quote": {
+      "q": "An assembly of priests is evidence of the presence of the Holy Spirit.",
+      "who": "Pope Celestine",
+      "page": "370",
+      "doc": 68
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-001",
+         "EPH-002",
+         "EPH-003"
+        ],
+        "c": "gold",
+        "g": "ROME"
+       },
+       {
+        "ids": [
+         "EPH-005"
+        ],
+        "c": "blue",
+        "ring": 1,
+        "g": "ALEX"
+       }
+      ],
+      "fit": "full"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "short": "11 Jul",
+   "label": "Cyril's council",
+   "assembly": "C",
+   "date": "11 July 431",
+   "day": 20,
+   "title": "Rome confirms the verdict",
+   "place": "The episcopal palace of Memnon",
+   "presided": "Juvenal of Jerusalem opens; Cyril speaks",
+   "docs": "doc. 69",
+   "intro": "367",
+   "list": null,
+   "diag": {
+    "c": "S22J",
+    "e": "E62"
+   },
+   "summary": "The minutes of 22 June were read a second time, for form's sake, since the legates already knew them. Philip confirmed the deposition of Nestorius in a statement full of Petrine language, the other two legates followed, and all three signed.",
+   "beats": [
+    {
+     "t": "Peter and his successors",
+     "ref": "doc. 69.31",
+     "text": "Philip spoke in Latin; the Greek translation is what survives.",
+     "quote": {
+      "q": "he lives and performs judgement, until now and always, through his successors",
+      "who": "Philip, presbyter and legate",
+      "page": "378",
+      "doc": 69
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-001",
+         "EPH-002",
+         "EPH-003"
+        ],
+        "c": "gold",
+        "g": "ROME"
+       }
+      ],
+      "fit": [
+       8,
+       36,
+       33,
+       45
+      ]
+     }
+    },
+    {
+     "t": "The legates sign",
+     "ref": "doc. 69.37–9",
+     "text": "Cyril asked them to sign as representatives of the see of Rome and of the western bishops; their signatures close the minutes.",
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-001",
+         "EPH-002",
+         "EPH-003"
+        ],
+        "c": "gold",
+        "g": "ROME"
+       },
+       {
+        "ids": [
+         "EPH-005"
+        ],
+        "c": "blue",
+        "ring": 1,
+        "g": "ALEX"
+       }
+      ],
+      "fit": "full"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "short": "16 Jul",
+   "label": "Cyril's council",
+   "assembly": "C",
+   "date": "16 July 431",
+   "day": 25,
+   "title": "The deposition of Cyril annulled",
+   "place": "The church called Mary",
+   "presided": "Juvenal of Jerusalem",
+   "docs": "doc. 72",
+   "intro": "385–6",
+   "list": null,
+   "diag": {
+    "c": "S22J",
+    "e": "E62"
+   },
+   "summary": "Cyril and Memnon petitioned the council to summon John of Antioch to account for deposing them. Juvenal of Jerusalem led the meeting. Two summonses were sent; John would not receive the envoys, since he held them excommunicate. The council declared the proceedings of 26 June void.",
+   "beats": [
+    {
+     "t": "Juvenal presides",
+     "ref": "doc. 72.6",
+     "text": "Juvenal gave the first verdict. P&G read his claim over Antioch together with the absence of the three Palestinian metropolitans as an ambition to control the church of Palestine (p. 627 n. 7).",
+     "quote": {
+      "q": "to obey the apostolic see of God’s holy church of Jerusalem",
+      "who": "Juvenal of Jerusalem",
+      "page": "390",
+      "doc": 72
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-009"
+        ],
+        "c": "blue",
+        "g": "JUVENAL"
+       },
+       {
+        "ids": [
+         "EPH-007"
+        ],
+        "c": "orange",
+        "ring": 1,
+        "g": "JOHN"
+       }
+      ],
+      "fit": [
+       26,
+       38,
+       30,
+       40
+      ]
+     }
+    },
+    {
+     "t": "Void from the start",
+     "ref": "doc. 72.12",
+     "text": "The council ruled that the decree of 26 June had no force.",
+     "quote": {
+      "q": "the holy council declares them invalid, and incapable of prejudicing any of the persons wronged",
+      "who": "The council",
+      "page": "392",
+      "doc": 72
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "E53",
+      "hl": [
+       {
+        "ids": [
+         "EPH-005",
+         "EPH-006"
+        ],
+        "c": "blue",
+        "g": "CYRMEM"
+       }
+      ],
+      "fit": "full"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "short": "17 Jul",
+   "label": "Cyril's council",
+   "assembly": "C",
+   "date": "17 July 431",
+   "day": 26,
+   "title": "John of Antioch excluded",
+   "place": "The church called Mary",
+   "presided": "Juvenal of Jerusalem",
+   "docs": "docs 73–4",
+   "intro": "385–6",
+   "list": {
+    "key": "C397",
+    "ref": "doc. 73.90 and doc. 74",
+    "n": null,
+    "kind": "condemned",
+    "mapped": 47
+   },
+   "diag": {
+    "c": "S22J",
+    "e": "E62"
+   },
+   "summary": "A third summons went to John. His archdeacon refused the message at the door. The council barred John and his allies from all episcopal and priestly functions and declared again that their acts against Cyril and Memnon were invalid. The Greek list names 33 or 34 bishops, the Latin 37; P&G put John's real support at about double (p. 386 n. 245).",
+   "beats": [
+    {
+     "t": "The third summons",
+     "ref": "doc. 73.15–17",
+     "text": "Daniel of Colonia, Commodus of Tripolis and Timothy of Germe (ringed) went to John's residence.",
+     "quote": {
+      "q": "Do not send to us, and we won’t send to you.",
+      "who": "John's archdeacon, as reported by Daniel",
+      "page": "396",
+      "doc": 73
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-033",
+         "EPH-264",
+         "EPH-205"
+        ],
+        "c": "blue",
+        "ring": 1,
+        "g": "SUMMONS17"
+       },
+       {
+        "ids": [
+         "EPH-007"
+        ],
+        "c": "orange",
+        "g": "JOHN"
+       }
+      ],
+      "fit": [
+       25,
+       38,
+       35,
+       41
+      ]
+     }
+    },
+    {
+     "t": "The sentence",
+     "ref": "doc. 73.90",
+     "text": "The bishops named in the sentence or in the encyclical that followed are lit.",
+     "quote": {
+      "q": "let there be excluded John himself and those who joined him in this criminality",
+      "who": "The council",
+      "page": "397",
+      "doc": 73
+     },
+     "map": {
+      "lit": "C397",
+      "color": "party",
+      "ghost": "E62",
+      "hl": [
+       {
+        "ids": [
+         "EPH-007"
+        ],
+        "c": "red",
+        "x": 1,
+        "g": "JOHN"
+       }
+      ],
+      "fit": "lit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "short": "22 Jul",
+   "label": "Cyril's council",
+   "assembly": "C",
+   "date": "22 July 431",
+   "day": 31,
+   "title": "Charisius and the creed of Nicaea",
+   "place": "The episcopal residence of Memnon",
+   "presided": "Not stated; Cyril heads the list",
+   "docs": "doc. 86",
+   "datenote": "P&G doubt that this session happened as minuted (pp. 431–3, 621).",
+   "intro": "431–3",
+   "list": {
+    "key": "S22Jul",
+    "ref": "doc. 86.79",
+    "n": 197,
+    "kind": "subs2",
+    "mapped": 197
+   },
+   "diag": {
+    "c": "S22Jul",
+    "e": "E62"
+   },
+   "summary": "The minutes dated 22 July record a reading of the Nicene Creed, the plaint of Charisius, a presbyter of Philadelphia, against a creed that clergy sent from Constantinople had made converts sign, and a decree, later counted as Canon 7, forbidding any other creed. P&G treat the text as largely compiled from earlier material: its attendance list is copied from 22 June, but its signatures are an independent list.",
+   "beats": [
+    {
+     "t": "A plaint from Philadelphia",
+     "ref": "doc. 86.1",
+     "text": "Philadelphia in Lydia is ringed. Its bishop Theophanius stood with John of Antioch, and is also among the 22 June signatures.",
+     "map": {
+      "lit": "S22Jul",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-238"
+        ],
+        "c": "ember",
+        "ring": 1,
+        "g": "PHILADELPHIA"
+       }
+      ],
+      "fit": [
+       24,
+       33,
+       35.5,
+       41
+      ]
+     }
+    },
+    {
+     "t": "No other creed",
+     "ref": "doc. 86.77",
+     "text": "The signatures to the minutes are lit; P&G give them authority even though the date and setting are uncertain (p. 621).",
+     "quote": {
+      "q": "no one is allowed to produce or write or compose another creed beside the one laid down with [the aid of] the Holy Spirit by the holy fathers assembled at Nicaea",
+      "who": "The decree",
+      "page": "469",
+      "doc": 86
+     },
+     "map": {
+      "lit": "S22Jul",
+      "color": "party",
+      "fit": "full"
+     }
+    }
+   ]
+  },
+  {
+   "id": "A",
+   "short": "Aug",
+   "label": "The emperor's envoy",
+   "assembly": "I",
+   "date": "Early August 431",
+   "day": 44,
+   "title": "Count John arrests the leaders",
+   "place": "Count John's lodgings",
+   "presided": "Count John",
+   "docs": "docs 87–91",
+   "datenote": "The day is not given; P&G place Count John's arrival in early August (p. 489).",
+   "intro": "489–90",
+   "list": null,
+   "diag": {
+    "c": "S22J",
+    "e": "E62"
+   },
+   "summary": "Theodosius sent John, Count of the Sacred Largesses, with a letter that accepted the depositions of Nestorius, Cyril and Memnon alike. The two sides would not listen to it together. Count John separated Cyril and Nestorius from the rest, read the letter to the others, and placed both under guard; Memnon surrendered that evening. Juvenal of Jerusalem now led Cyril's side.",
+   "beats": [
+    {
+     "t": "All of them herded together",
+     "ref": "doc. 88.3",
+     "text": "Both camps' latest lists are shown in their colours.",
+     "quote": {
+      "q": "So with all of them herded together, I read out the venerable letter in which Nestorius, Cyril, and Memnon are deposed.",
+      "who": "Count John to the emperor",
+      "page": "494",
+      "doc": 88
+     },
+     "map": {
+      "lit": [
+       "S22J",
+       "E62"
+      ],
+      "color": "party",
+      "fit": "full"
+     }
+    },
+    {
+     "t": "Three bishops under guard",
+     "ref": "doc. 88.4–5",
+     "text": "Nestorius went into Candidianus' custody, Cyril and Memnon into that of Count James.",
+     "quote": {
+      "q": "the most God-beloved bishops are utterly implacable and irreconcilable towards each other",
+      "who": "Count John",
+      "page": "495",
+      "doc": 88
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": [
+       "S22J",
+       "E62"
+      ],
+      "hl": [
+       {
+        "ids": [
+         "EPH-005",
+         "EPH-006",
+         "EPH-008"
+        ],
+        "c": "red",
+        "g": "ARRESTED"
+       }
+      ],
+      "fit": [
+       23,
+       33,
+       30,
+       42
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "short": "31 Aug",
+   "label": "Cyril's council",
+   "assembly": "C",
+   "date": "31 August 431",
+   "day": 71,
+   "title": "Cyprus and the see of Antioch",
+   "place": "The church called Mary",
+   "presided": "Not named (‘the holy council’)",
+   "docs": "doc. 103",
+   "datenote": "P&G note that the date has been questioned; some read 31 July (p. 525 n. 79).",
+   "intro": "524–5",
+   "list": null,
+   "diag": {
+    "c": "S22J",
+    "e": "E62"
+   },
+   "summary": "Reginus of Constantia, Zeno of Curium and Evagrius of Soli petitioned against attempts by the see of Antioch to control the consecration of the metropolitan of Cyprus. The council upheld the island's right to consecrate its own bishops, and made the same rule for every province. P&G see here why most Cypriot bishops would not follow John (p. 626).",
+   "beats": [
+    {
+     "t": "‘Take control of our island’",
+     "ref": "doc. 103",
+     "text": "The three Cypriot petitioners and Antioch are marked.",
+     "quote": {
+      "q": "He is trying to take control of our island and arrogate the consecrations to himself",
+      "who": "Evagrius of Soli",
+      "page": "529",
+      "doc": 103
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "S22J",
+      "hl": [
+       {
+        "ids": [
+         "EPH-098",
+         "EPH-097",
+         "EPH-099"
+        ],
+        "c": "blue",
+        "g": "CYPRUS"
+       },
+       {
+        "ids": [
+         "EPH-007"
+        ],
+        "c": "orange",
+        "ring": 1,
+        "g": "JOHN"
+       }
+      ],
+      "fit": [
+       31,
+       37,
+       34,
+       37
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "short": "Sep",
+   "label": "Both councils",
+   "assembly": "B",
+   "date": "Early September 431",
+   "day": 75,
+   "title": "Envoys to Chalcedon",
+   "place": "Ephesus",
+   "presided": "Juvenal of Jerusalem; John of Antioch",
+   "docs": "docs 108–9",
+   "datenote": "P&G date the mandates to early September (p. 621).",
+   "intro": "541–2",
+   "list": {
+    "key": "M108",
+    "ref": "doc. 108",
+    "n": 140,
+    "kind": "mandate",
+    "mapped": 120
+   },
+   "diag": {
+    "c": "M108",
+    "e": "E62"
+   },
+   "summary": "The emperor called delegations from both sides to the court; they were held at Chalcedon and met there with the emperor and his consistory. Cyril's council gave its eight envoys a mandate signed by 140 bishops; John's party sent eight of its own, led by John.",
+   "beats": [
+    {
+     "t": "Cyril's council chooses eight",
+     "ref": "doc. 108",
+     "text": "The 140 signatures are lit where the index places them; envoys are ringed. P&G note that 34 of the 148 signatories and envoys had not attended on 22 June (p. 621).",
+     "quote": {
+      "q": "you are to do nothing that contravenes them",
+      "who": "The mandate of Cyril's council",
+      "page": "545",
+      "doc": 108
+     },
+     "map": {
+      "lit": "M108",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-001",
+         "EPH-003",
+         "EPH-009",
+         "EPH-010",
+         "EPH-012",
+         "EPH-011",
+         "EPH-226",
+         "EPH-115"
+        ],
+        "c": "blue",
+        "ring": 1,
+        "g": "ENV_C"
+       }
+      ],
+      "fit": "full"
+     }
+    },
+    {
+     "t": "And so do the Easterners",
+     "ref": "doc. 109",
+     "text": "John of Antioch and seven others went for the Easterners (ringed).",
+     "map": {
+      "lit": null,
+      "color": "party",
+      "ghost": "E62",
+      "hl": [
+       {
+        "ids": [
+         "EPH-007",
+         "EPH-190",
+         "EPH-231",
+         "EPH-198",
+         "EPH-217",
+         "EPH-181",
+         "EPH-187",
+         "EPH-243"
+        ],
+        "c": "orange",
+        "ring": 1,
+        "g": "ENV_E"
+       }
+      ],
+      "fit": "lit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K",
+   "short": "Mid-Sep",
+   "label": "The Easterners",
+   "assembly": "E",
+   "date": "Mid-September 431",
+   "day": 85,
+   "title": "Waiting in Ephesus",
+   "place": "Ephesus and Chalcedon",
+   "presided": "No session",
+   "docs": "doc. 114",
+   "intro": "543–4",
+   "list": {
+    "key": "E114",
+    "ref": "doc. 114",
+    "n": 42,
+    "kind": "letter",
+    "mapped": 42
+   },
+   "diag": {
+    "c": "M108",
+    "e": "E114"
+   },
+   "summary": "The eastern delegates at Chalcedon reported a first hearing before the emperor and the news that Nestorius had retired. Their colleagues still at Ephesus sent back the signed copies asked for, with 42 signatures, and asked to be allowed home.",
+   "beats": [
+    {
+     "t": "Forty-two signatures",
+     "ref": "doc. 114",
+     "text": "The signatories still in Ephesus are lit; the delegates at Chalcedon are ringed.",
+     "quote": {
+      "q": "ready to lay down our lives rather than accept any of the heretical chapters of Cyril of Alexandria",
+      "who": "The Easterners at Ephesus",
+      "page": "557",
+      "doc": 114
+     },
+     "map": {
+      "lit": "E114",
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-007",
+         "EPH-190",
+         "EPH-231",
+         "EPH-198",
+         "EPH-217",
+         "EPH-181",
+         "EPH-187",
+         "EPH-243"
+        ],
+        "c": "orange",
+        "ring": 1,
+        "g": "ENV_E"
+       }
+      ],
+      "fit": "lit"
+     }
+    },
+    {
+     "t": "Winter is coming",
+     "ref": "doc. 114.4",
+     "text": "They end by asking to be released.",
+     "quote": {
+      "q": "especially since winter is drawing near",
+      "who": "The Easterners at Ephesus",
+      "page": "558",
+      "doc": 114
+     },
+     "map": {
+      "lit": "E114",
+      "color": "party",
+      "fit": "lit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "short": "25 Oct",
+   "label": "The end",
+   "assembly": "I",
+   "date": "25 October 431",
+   "day": 126,
+   "title": "A new bishop, and the council dissolved",
+   "place": "Constantinople",
+   "presided": "The emperor",
+   "docs": "docs 119, 124",
+   "datenote": "Maximian was consecrated on 25 October; the final letter dissolving the council followed (p. 590).",
+   "intro": "572–6, 590",
+   "list": null,
+   "diag": {
+    "c": null,
+    "e": null
+   },
+   "summary": "Theodosius entered Constantinople with Cyril's envoys, and Maximian was consecrated bishop of the city on 25 October. A last imperial letter dissolved the council: the Easterners were to go home, Cyril to Alexandria, Memnon to stay at Ephesus. Cyril reached Alexandria on 31 October.",
+   "beats": [
+    {
+     "t": "‘The council at Ephesus is to be dissolved’",
+     "ref": "doc. 124",
+     "text": "Constantinople, Alexandria and Ephesus are marked.",
+     "quote": {
+      "q": "the council at Ephesus is to be dissolved, with Cyril going to Alexandria and Memnon remaining at Ephesus",
+      "who": "Theodosius II",
+      "page": "590",
+      "doc": 124
+     },
+     "map": {
+      "lit": null,
+      "color": "party",
+      "hl": [
+       {
+        "ids": [
+         "EPH-008"
+        ],
+        "c": "gold",
+        "g": "CPLE"
+       },
+       {
+        "ids": [
+         "EPH-005",
+         "EPH-006"
+        ],
+        "c": "blue",
+        "g": "CYRMEM"
+       }
+      ],
+      "fit": [
+       23,
+       33,
+       30,
+       42
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "groups": {
+  "CALLERS": [
+   "EPH-005",
+   "EPH-006",
+   "EPH-009"
+  ],
+  "EPHESUS": [
+   "EPH-006"
+  ],
+  "NESTORIUS": [
+   "EPH-008"
+  ],
+  "SUMMONS1": [
+   "EPH-114",
+   "EPH-131",
+   "EPH-043",
+   "EPH-056"
+  ],
+  "WITNESSES": [
+   "EPH-011",
+   "EPH-226"
+  ],
+  "CARTHAGE": [
+   "EPH-004"
+  ],
+  "JOHN": [
+   "EPH-007"
+  ],
+  "CYRMEM": [
+   "EPH-005",
+   "EPH-006"
+  ],
+  "ROME": [
+   "EPH-001",
+   "EPH-002",
+   "EPH-003"
+  ],
+  "ALEX": [
+   "EPH-005"
+  ],
+  "JUVENAL": [
+   "EPH-009"
+  ],
+  "SUMMONS17": [
+   "EPH-033",
+   "EPH-264",
+   "EPH-205"
+  ],
+  "PHILADELPHIA": [
+   "EPH-238"
+  ],
+  "ARRESTED": [
+   "EPH-005",
+   "EPH-006",
+   "EPH-008"
+  ],
+  "CYPRUS": [
+   "EPH-098",
+   "EPH-097",
+   "EPH-099"
+  ],
+  "ENV_C": [
+   "EPH-001",
+   "EPH-003",
+   "EPH-009",
+   "EPH-010",
+   "EPH-012",
+   "EPH-011",
+   "EPH-226",
+   "EPH-115"
+  ],
+  "ENV_E": [
+   "EPH-007",
+   "EPH-190",
+   "EPH-231",
+   "EPH-198",
+   "EPH-217",
+   "EPH-181",
+   "EPH-187",
+   "EPH-243"
+  ],
+  "CPLE": [
+   "EPH-008"
+  ]
+ },
+ "sees": [
+  {
+   "id": "EPH-001",
+   "see": "Rome",
+   "bishop": "Arcadius",
+   "province": "Rome",
+   "diocese": "Italia",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Envoys from the West (Rome; Carthage)",
+   "lists": [
+    "ROMESIG",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 12.4917,
+   "latitude": 41.8899
+  },
+  {
+   "id": "EPH-002",
+   "see": "Rome",
+   "bishop": "Projectus",
+   "province": "Rome",
+   "diocese": "Italia",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Envoys from the West (Rome; Carthage)",
+   "lists": [
+    "ROMESIG",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 12.4917,
+   "latitude": 41.8899
+  },
+  {
+   "id": "EPH-003",
+   "see": "Rome",
+   "bishop": "Philip",
+   "province": "Rome",
+   "diocese": "Italia",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Envoys from the West (Rome; Carthage)",
+   "lists": [
+    "ROMESIG",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 12.4917,
+   "latitude": 41.8899
+  },
+  {
+   "id": "EPH-004",
+   "see": "Carthage",
+   "bishop": "Bessulas",
+   "province": "Africa",
+   "diocese": "Africa",
+   "rank": "Deacon",
+   "tier": "A",
+   "allegiance": "Envoys from the West (Rome; Carthage)",
+   "lists": [
+    "A22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 10.3231,
+   "latitude": 36.8531
+  },
+  {
+   "id": "EPH-005",
+   "see": "Alexandria",
+   "bishop": "Cyril",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 29.9098,
+   "latitude": 31.2014
+  },
+  {
+   "id": "EPH-006",
+   "see": "Ephesus",
+   "bishop": "Memnon",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 27.3424,
+   "latitude": 37.9402
+  },
+  {
+   "id": "EPH-007",
+   "see": "Antioch",
+   "bishop": "John",
+   "province": "Syria I",
+   "diocese": "Oriens",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91"
+   ],
+   "longitude": 36.1768,
+   "latitude": 36.2159
+  },
+  {
+   "id": "EPH-008",
+   "see": "Constantinople",
+   "bishop": "Nestorius",
+   "province": "Constantinople",
+   "diocese": "Thracia",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "N49"
+   ],
+   "longitude": 28.97,
+   "latitude": 41.01
+  },
+  {
+   "id": "EPH-009",
+   "see": "Jerusalem",
+   "bishop": "Juvenal",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 35.235,
+   "latitude": 31.7772
+  },
+  {
+   "id": "EPH-010",
+   "see": "Philippi",
+   "bishop": "Flavian",
+   "province": "Macedonia",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 24.2846,
+   "latitude": 41.0127
+  },
+  {
+   "id": "EPH-011",
+   "see": "Ancyra",
+   "bishop": "Theodotus",
+   "province": "Galatia I",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 32.8593,
+   "latitude": 39.9438
+  },
+  {
+   "id": "EPH-012",
+   "see": "Caesarea",
+   "bishop": "Firmus",
+   "province": "Cappadocia I",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 35.4744,
+   "latitude": 38.7264
+  },
+  {
+   "id": "EPH-013",
+   "see": "Gortyna",
+   "bishop": "Iconius",
+   "province": "Crete",
+   "diocese": "Macedonia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 24.9469,
+   "latitude": 35.0621
+  },
+  {
+   "id": "EPH-014",
+   "see": "Corinth",
+   "bishop": "Perigenes",
+   "province": "Achaea",
+   "diocese": "Macedonia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 22.8786,
+   "latitude": 37.9056
+  },
+  {
+   "id": "EPH-015",
+   "see": "Aphrodisias",
+   "bishop": "Cyrus",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.7238,
+   "latitude": 37.7085
+  },
+  {
+   "id": "EPH-016",
+   "see": "Iconium",
+   "bishop": "Valerianus",
+   "province": "Lycaonia",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.4923,
+   "latitude": 37.8725
+  },
+  {
+   "id": "EPH-017",
+   "see": "Parium",
+   "bishop": "Hesychius",
+   "province": "Hellespont",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.0703,
+   "latitude": 40.4237
+  },
+  {
+   "id": "EPH-018",
+   "see": "Rhodes",
+   "bishop": "Hellanicus",
+   "province": "Islands",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.2276,
+   "latitude": 36.4431
+  },
+  {
+   "id": "EPH-019",
+   "see": "Nicopolis",
+   "bishop": "Dynatus",
+   "province": "Epirus Vetus",
+   "diocese": "Macedonia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 20.7317,
+   "latitude": 39.0112
+  },
+  {
+   "id": "EPH-020",
+   "see": "Dyrrachium",
+   "bishop": "Eucharius",
+   "province": "Epirus Nova",
+   "diocese": "Macedonia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 19.4474,
+   "latitude": 41.3163
+  },
+  {
+   "id": "EPH-021",
+   "see": "Pharmalus or the Thessalian Saltus",
+   "bishop": "Perrebius",
+   "province": "Thessaly",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 22.5739,
+   "latitude": 39.223
+  },
+  {
+   "id": "EPH-022",
+   "see": "Choma",
+   "bishop": "Eudoxius",
+   "province": "Lycia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 29.8361,
+   "latitude": 36.6422
+  },
+  {
+   "id": "EPH-023",
+   "see": "Ceretapa",
+   "bishop": "Silvanus",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 29.926,
+   "latitude": 37.4937
+  },
+  {
+   "id": "EPH-024",
+   "see": "Side",
+   "bishop": "Amphilochius",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.3922,
+   "latitude": 36.7684
+  },
+  {
+   "id": "EPH-025",
+   "see": "Creteia",
+   "bishop": "Epiphanius",
+   "province": "Honorias",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.1649,
+   "latitude": 40.8121
+  },
+  {
+   "id": "EPH-026",
+   "see": "Cerasus",
+   "bishop": "Gregory",
+   "province": "Pontus Polemoniacus",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 38.3979,
+   "latitude": 40.9191
+  },
+  {
+   "id": "EPH-027",
+   "see": "Comana",
+   "bishop": "Prothymius",
+   "province": "Pontus Polemoniacus",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "A22Jul"
+   ],
+   "longitude": 36.6387,
+   "latitude": 40.3576
+  },
+  {
+   "id": "EPH-028",
+   "see": "Amaseia",
+   "bishop": "Palladius",
+   "province": "Helenopontus",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 35.8279,
+   "latitude": 40.6668
+  },
+  {
+   "id": "EPH-029",
+   "see": "Scodra",
+   "bishop": "Senecion",
+   "province": "Praevalitana",
+   "diocese": "Dacia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 19.5129,
+   "latitude": 42.0602
+  },
+  {
+   "id": "EPH-030",
+   "see": "Arca",
+   "bishop": "Acacius",
+   "province": "Armenia II",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J"
+   ],
+   "longitude": 37.9711,
+   "latitude": 38.3345
+  },
+  {
+   "id": "EPH-031",
+   "see": "Maronea",
+   "bishop": "Docimasius",
+   "province": "Rhodope",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 25.5114,
+   "latitude": 40.8738
+  },
+  {
+   "id": "EPH-032",
+   "see": "Proconnesus",
+   "bishop": "John",
+   "province": "Hellespont",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul"
+   ],
+   "longitude": 27.5557,
+   "latitude": 40.5917
+  },
+  {
+   "id": "EPH-033",
+   "see": "Colonia",
+   "bishop": "Daniel",
+   "province": "Cappadocia II",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 34.0269,
+   "latitude": 38.3705
+  },
+  {
+   "id": "EPH-034",
+   "see": "Raphia",
+   "bishop": "Romanus",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 34.2425,
+   "latitude": 31.2907
+  },
+  {
+   "id": "EPH-035",
+   "see": "Maiuma",
+   "bishop": "Paulianus",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 34.433,
+   "latitude": 31.531
+  },
+  {
+   "id": "EPH-036",
+   "see": "Anthedon",
+   "bishop": "Paul",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 34.4798,
+   "latitude": 31.5363
+  },
+  {
+   "id": "EPH-037",
+   "see": "Joppa",
+   "bishop": "Fidus",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 34.7499,
+   "latitude": 32.0531
+  },
+  {
+   "id": "EPH-038",
+   "see": "Sycamazon",
+   "bishop": "Aeanes",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 34.7537,
+   "latitude": 31.6291
+  },
+  {
+   "id": "EPH-039",
+   "see": "Gadara",
+   "bishop": "Theodore",
+   "province": "Palaestina II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 35.6773,
+   "latitude": 32.6561
+  },
+  {
+   "id": "EPH-040",
+   "see": "Livias",
+   "bishop": "Letoeus",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 35.6725,
+   "latitude": 31.8339
+  },
+  {
+   "id": "EPH-041",
+   "see": "Elusa",
+   "bishop": "Theodulus",
+   "province": "Palaestina III",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 34.6551,
+   "latitude": 31.0969
+  },
+  {
+   "id": "EPH-042",
+   "see": "Arindela",
+   "bishop": "Theodore",
+   "province": "Palaestina III",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 35.6507,
+   "latitude": 30.7293
+  },
+  {
+   "id": "EPH-043",
+   "see": "Parembolae",
+   "bishop": "Peter",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 34.9,
+   "latitude": 31.7
+  },
+  {
+   "id": "EPH-044",
+   "see": "Augustopolis",
+   "bishop": "John",
+   "province": "Palaestina III",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 35.5959,
+   "latitude": 30.3321
+  },
+  {
+   "id": "EPH-045",
+   "see": "Phaeno",
+   "bishop": "Saidas",
+   "province": "Palaestina III",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 35.494,
+   "latitude": 30.6273
+  },
+  {
+   "id": "EPH-046",
+   "see": "Gabae",
+   "bishop": "Rufinus",
+   "province": "Palaestina II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 35.1069,
+   "latitude": 32.7304
+  },
+  {
+   "id": "EPH-047",
+   "see": "Thebes",
+   "bishop": "Anysius",
+   "province": "Achaea",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 23.3177,
+   "latitude": 38.3199
+  },
+  {
+   "id": "EPH-048",
+   "see": "Naupactus",
+   "bishop": "Callicrates",
+   "province": "Achaea",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 21.8313,
+   "latitude": 38.3997
+  },
+  {
+   "id": "EPH-049",
+   "see": "Opus",
+   "bishop": "Domninus",
+   "province": "Achaea",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 23.0479,
+   "latitude": 38.6306
+  },
+  {
+   "id": "EPH-050",
+   "see": "Megara",
+   "bishop": "Nicias",
+   "province": "Achaea",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 23.3402,
+   "latitude": 37.9851
+  },
+  {
+   "id": "EPH-051",
+   "see": "Coronaea",
+   "bishop": "Agathocles",
+   "province": "Achaea",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 22.9571,
+   "latitude": 38.3912
+  },
+  {
+   "id": "EPH-052",
+   "see": "Apollonia and Byllis",
+   "bishop": "Felix",
+   "province": "Epirus Nova",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 19.4693,
+   "latitude": 40.7202
+  },
+  {
+   "id": "EPH-053",
+   "see": "Dodona",
+   "bishop": "Theodore",
+   "province": "Epirus Vetus",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul"
+   ],
+   "longitude": 20.7877,
+   "latitude": 39.5464
+  },
+  {
+   "id": "EPH-054",
+   "see": "Chersonesus",
+   "bishop": "Anderius",
+   "province": "Crete",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 25.3886,
+   "latitude": 35.3192
+  },
+  {
+   "id": "EPH-055",
+   "see": "Coela",
+   "bishop": "Cyril",
+   "province": "Europa",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 26.368,
+   "latitude": 40.207
+  },
+  {
+   "id": "EPH-056",
+   "see": "Lappa",
+   "bishop": "Paul",
+   "province": "Crete",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 24.3361,
+   "latitude": 35.2866
+  },
+  {
+   "id": "EPH-057",
+   "see": "Cnossus",
+   "bishop": "Zenobius",
+   "province": "Crete",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 25.1631,
+   "latitude": 35.2978
+  },
+  {
+   "id": "EPH-058",
+   "see": "Topirus",
+   "bishop": "Lucian",
+   "province": "Rhodope",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 24.7731,
+   "latitude": 41.0796
+  },
+  {
+   "id": "EPH-059",
+   "see": "Maximianopolis",
+   "bishop": "Ennepius",
+   "province": "Rhodope",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 25.3254,
+   "latitude": 41.1284
+  },
+  {
+   "id": "EPH-060",
+   "see": "Lamia",
+   "bishop": "Secundianus",
+   "province": "Thessaly",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 22.4426,
+   "latitude": 38.903
+  },
+  {
+   "id": "EPH-061",
+   "see": "Thebes",
+   "bishop": "Dio",
+   "province": "Achaea",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 23.3177,
+   "latitude": 38.3199
+  },
+  {
+   "id": "EPH-062",
+   "see": "Echinus",
+   "bishop": "Theodore",
+   "province": "Thessaly",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 22.7239,
+   "latitude": 38.8934
+  },
+  {
+   "id": "EPH-063",
+   "see": "Ilistra",
+   "bishop": "Martyrius",
+   "province": "Lycaonia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 33.0272,
+   "latitude": 37.1979
+  },
+  {
+   "id": "EPH-064",
+   "see": "Derbe",
+   "bishop": "Thomas",
+   "province": "Lycaonia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 33.3618,
+   "latitude": 37.3492
+  },
+  {
+   "id": "EPH-065",
+   "see": "Paros",
+   "bishop": "Athanasius",
+   "province": "Islands",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 25.1507,
+   "latitude": 37.0858
+  },
+  {
+   "id": "EPH-066",
+   "see": "Iasus",
+   "bishop": "Themistius",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 27.5849,
+   "latitude": 37.2792
+  },
+  {
+   "id": "EPH-067",
+   "see": "Heraclea Latmi",
+   "bishop": "Aphthonetus",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.525,
+   "latitude": 37.5018
+  },
+  {
+   "id": "EPH-068",
+   "see": "Amyzon",
+   "bishop": "Philetus",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.711,
+   "latitude": 37.6088
+  },
+  {
+   "id": "EPH-069",
+   "see": "Cibyra",
+   "bishop": "Apellas",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 29.4921,
+   "latitude": 37.1594
+  },
+  {
+   "id": "EPH-070",
+   "see": "Ceramus",
+   "bishop": "Spudasius",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.9562,
+   "latitude": 37.0417
+  },
+  {
+   "id": "EPH-071",
+   "see": "Myndus",
+   "bishop": "Archelaus",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.2341,
+   "latitude": 37.0556
+  },
+  {
+   "id": "EPH-072",
+   "see": "Harpasa",
+   "bishop": "Phanias",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 28.3561,
+   "latitude": 37.8007
+  },
+  {
+   "id": "EPH-073",
+   "see": "Alinda",
+   "bishop": "Promachius",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.8264,
+   "latitude": 37.5586
+  },
+  {
+   "id": "EPH-074",
+   "see": "Pergamum",
+   "bishop": "Philip",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.1842,
+   "latitude": 39.1325
+  },
+  {
+   "id": "EPH-075",
+   "see": "Cyme",
+   "bishop": "Maximus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 26.9383,
+   "latitude": 38.7602
+  },
+  {
+   "id": "EPH-076",
+   "see": "Myrina",
+   "bishop": "Dorotheus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 26.9802,
+   "latitude": 38.847
+  },
+  {
+   "id": "EPH-077",
+   "see": "Assus",
+   "bishop": "Maximus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 26.3363,
+   "latitude": 39.4901
+  },
+  {
+   "id": "EPH-078",
+   "see": "Hypaepa",
+   "bishop": "Euporus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.9629,
+   "latitude": 38.2485
+  },
+  {
+   "id": "EPH-079",
+   "see": "Arcadiopolis",
+   "bishop": "Alexander",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.3849,
+   "latitude": 38.3441
+  },
+  {
+   "id": "EPH-080",
+   "see": "Theodosiopolis",
+   "bishop": "Eutychius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 27.6,
+   "latitude": 38.4
+  },
+  {
+   "id": "EPH-081",
+   "see": "Palaeopolis",
+   "bishop": "Rhodo",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.2171,
+   "latitude": 38.0852
+  },
+  {
+   "id": "EPH-082",
+   "see": "Euaza",
+   "bishop": "Eutropius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 27.6,
+   "latitude": 38.4
+  },
+  {
+   "id": "EPH-083",
+   "see": "Coloe",
+   "bishop": "Aphobius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.208,
+   "latitude": 38.2259
+  },
+  {
+   "id": "EPH-084",
+   "see": "Sion",
+   "bishop": "Nestorius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.6,
+   "latitude": 38.4
+  },
+  {
+   "id": "EPH-085",
+   "see": "Tralles",
+   "bishop": "Heracleon",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.8346,
+   "latitude": 37.8598
+  },
+  {
+   "id": "EPH-086",
+   "see": "Nysa",
+   "bishop": "Theodotus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.145,
+   "latitude": 37.9034
+  },
+  {
+   "id": "EPH-087",
+   "see": "Aninetus",
+   "bishop": "Theodore",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 28.4436,
+   "latitude": 37.9334
+  },
+  {
+   "id": "EPH-088",
+   "see": "Briulla",
+   "bishop": "Timothy",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.6496,
+   "latitude": 37.961
+  },
+  {
+   "id": "EPH-089",
+   "see": "Mastaura",
+   "bishop": "Theodosius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.3528,
+   "latitude": 37.9504
+  },
+  {
+   "id": "EPH-090",
+   "see": "Erythrae",
+   "bishop": "Tychicus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 26.4808,
+   "latitude": 38.3828
+  },
+  {
+   "id": "EPH-091",
+   "see": "Clazomenae",
+   "bishop": "Eusebius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 26.7866,
+   "latitude": 38.373
+  },
+  {
+   "id": "EPH-092",
+   "see": "Colophon",
+   "bishop": "Euthalius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.1483,
+   "latitude": 38.1082
+  },
+  {
+   "id": "EPH-093",
+   "see": "Anaea",
+   "bishop": "Modestus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.2703,
+   "latitude": 37.7915
+  },
+  {
+   "id": "EPH-094",
+   "see": "Priene",
+   "bishop": "Theosebius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.2966,
+   "latitude": 37.6608
+  },
+  {
+   "id": "EPH-095",
+   "see": "Magnesia by Sipylus",
+   "bishop": "Eusebius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 27.4334,
+   "latitude": 38.6126
+  },
+  {
+   "id": "EPH-096",
+   "see": "Paphos",
+   "bishop": "Sapricius",
+   "province": "Cyprus",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 32.4066,
+   "latitude": 34.7572
+  },
+  {
+   "id": "EPH-097",
+   "see": "Curium",
+   "bishop": "Zeno",
+   "province": "Cyprus",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 32.8859,
+   "latitude": 34.6654
+  },
+  {
+   "id": "EPH-098",
+   "see": "Constantia",
+   "bishop": "Reginus",
+   "province": "Cyprus",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 33.9029,
+   "latitude": 35.1796
+  },
+  {
+   "id": "EPH-099",
+   "see": "Soli",
+   "bishop": "Evagrius",
+   "province": "Cyprus",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.8131,
+   "latitude": 35.1382
+  },
+  {
+   "id": "EPH-100",
+   "see": "Arca",
+   "bishop": "Caesarius chorepiscopus",
+   "province": "Armenia II",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 37.9711,
+   "latitude": 38.3345
+  },
+  {
+   "id": "EPH-101",
+   "see": "Aspendus and Primupolis",
+   "bishop": "Tribonianus",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.1697,
+   "latitude": 36.9404
+  },
+  {
+   "id": "EPH-102",
+   "see": "Selge",
+   "bishop": "Nunechius",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 31.1263,
+   "latitude": 37.2254
+  },
+  {
+   "id": "EPH-103",
+   "see": "Carallia",
+   "bishop": "Solon",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.898,
+   "latitude": 36.6685
+  },
+  {
+   "id": "EPH-104",
+   "see": "Cotenna",
+   "bishop": "Acacius",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.6479,
+   "latitude": 37.0242
+  },
+  {
+   "id": "EPH-105",
+   "see": "Colybrassus",
+   "bishop": "Nesius",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.9581,
+   "latitude": 36.7324
+  },
+  {
+   "id": "EPH-106",
+   "see": "Coracesium",
+   "bishop": "Matidianus",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.994,
+   "latitude": 36.534
+  },
+  {
+   "id": "EPH-107",
+   "see": "Sennea and Casae",
+   "bishop": "Nectarius",
+   "province": "Pamphylia II",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.9598,
+   "latitude": 36.8496
+  },
+  {
+   "id": "EPH-108",
+   "see": "Etenna",
+   "bishop": "Eutropius",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "A22Jul"
+   ],
+   "longitude": 31.4428,
+   "latitude": 36.9973
+  },
+  {
+   "id": "EPH-109",
+   "see": "Lyrbe",
+   "bishop": "Tarianus",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.4759,
+   "latitude": 36.874
+  },
+  {
+   "id": "EPH-110",
+   "see": "Aspona",
+   "bishop": "Eusebius",
+   "province": "Galatia I",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 33.3078,
+   "latitude": 39.3022
+  },
+  {
+   "id": "EPH-111",
+   "see": "Cinna",
+   "bishop": "Philumenus",
+   "province": "Galatia I",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 33.033,
+   "latitude": 39.2269
+  },
+  {
+   "id": "EPH-112",
+   "see": "Heraclea Pontica",
+   "bishop": "Eusebius",
+   "province": "Honorias",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 31.4174,
+   "latitude": 41.2833
+  },
+  {
+   "id": "EPH-113",
+   "see": "Andrapa",
+   "bishop": "Paralius",
+   "province": "Helenopontus",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 35.4621,
+   "latitude": 41.1536
+  },
+  {
+   "id": "EPH-114",
+   "see": "Rhinocolura",
+   "bishop": "Hermogenes",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 33.7969,
+   "latitude": 31.1118
+  },
+  {
+   "id": "EPH-115",
+   "see": "Ptolemais",
+   "bishop": "Euoptius",
+   "province": "Libya Superior",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 20.9538,
+   "latitude": 32.7071
+  },
+  {
+   "id": "EPH-116",
+   "see": "Pelusium",
+   "bishop": "Eusebius",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 32.5471,
+   "latitude": 31.0426
+  },
+  {
+   "id": "EPH-117",
+   "see": "Terenuthis",
+   "bishop": "Eulogius",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.8158,
+   "latitude": 30.4324
+  },
+  {
+   "id": "EPH-118",
+   "see": "Onuphris",
+   "bishop": "Adelphius",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 30.9277,
+   "latitude": 30.8773
+  },
+  {
+   "id": "EPH-119",
+   "see": "Phlabonis",
+   "bishop": "Paul",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 30.9345,
+   "latitude": 31.2479
+  },
+  {
+   "id": "EPH-120",
+   "see": "Coptos",
+   "bishop": "Phoebammon",
+   "province": "Thebaid",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.8159,
+   "latitude": 25.9964
+  },
+  {
+   "id": "EPH-121",
+   "see": "Cabasa",
+   "bishop": "Theopemptus",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul"
+   ],
+   "longitude": 30.7446,
+   "latitude": 31.0906
+  },
+  {
+   "id": "EPH-122",
+   "see": "Metelis",
+   "bishop": "Macarius",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.3754,
+   "latitude": 31.1204
+  },
+  {
+   "id": "EPH-123",
+   "see": "Sais",
+   "bishop": "Adelphius",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 30.7744,
+   "latitude": 30.9672
+  },
+  {
+   "id": "EPH-124",
+   "see": "Xois",
+   "bishop": "Macedonius",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.9373,
+   "latitude": 31.109
+  },
+  {
+   "id": "EPH-125",
+   "see": "Heliopolis",
+   "bishop": "Marinus",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 31.3075,
+   "latitude": 30.1294
+  },
+  {
+   "id": "EPH-126",
+   "see": "Leontopolis",
+   "bishop": "Metrodorus",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.3555,
+   "latitude": 30.683
+  },
+  {
+   "id": "EPH-127",
+   "see": "Antaeopolis",
+   "bishop": "Macarius",
+   "province": "Thebaid",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.5174,
+   "latitude": 26.8993
+  },
+  {
+   "id": "EPH-128",
+   "see": "Apollonopolis",
+   "bishop": "Paviscus",
+   "province": "Thebaid",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.7366,
+   "latitude": 25.8851
+  },
+  {
+   "id": "EPH-129",
+   "see": "Oxyrhynchus",
+   "bishop": "Peter",
+   "province": "Arcadia",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 30.6517,
+   "latitude": 28.5426
+  },
+  {
+   "id": "EPH-130",
+   "see": "Athribis",
+   "bishop": "Strategius",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 31.1842,
+   "latitude": 30.4707
+  },
+  {
+   "id": "EPH-131",
+   "see": "Paralus",
+   "bishop": "Athanasius",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 30.681,
+   "latitude": 31.0246
+  },
+  {
+   "id": "EPH-132",
+   "see": "Coprithis",
+   "bishop": "Silvanus",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.6686,
+   "latitude": 30.961
+  },
+  {
+   "id": "EPH-133",
+   "see": "Hephaestus",
+   "bishop": "John",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.8503,
+   "latitude": 31.2106
+  },
+  {
+   "id": "EPH-134",
+   "see": "Thmuis",
+   "bishop": "Aristobulus",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.5169,
+   "latitude": 30.9356
+  },
+  {
+   "id": "EPH-135",
+   "see": "Sethroites",
+   "bishop": "Theon",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.1676,
+   "latitude": 30.9821
+  },
+  {
+   "id": "EPH-136",
+   "see": "Casium",
+   "bishop": "Lampetius",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 33.0779,
+   "latitude": 31.2116
+  },
+  {
+   "id": "EPH-137",
+   "see": "Achaea",
+   "bishop": "Cyrus",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.0,
+   "latitude": 30.9
+  },
+  {
+   "id": "EPH-138",
+   "see": "Olbia",
+   "bishop": "Publius",
+   "province": "Pamphylia I",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 30.6086,
+   "latitude": 36.8729
+  },
+  {
+   "id": "EPH-139",
+   "see": "Dysthis",
+   "bishop": "Samuel",
+   "province": "Libya Superior",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 21.3,
+   "latitude": 32.5
+  },
+  {
+   "id": "EPH-140",
+   "see": "Barca",
+   "bishop": "Zenobius",
+   "province": "Libya Superior",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 20.872,
+   "latitude": 32.5
+  },
+  {
+   "id": "EPH-141",
+   "see": "Taucheira",
+   "bishop": "Zeno",
+   "province": "Libya Superior",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 20.5673,
+   "latitude": 32.5364
+  },
+  {
+   "id": "EPH-142",
+   "see": "Darnis",
+   "bishop": "Daniel",
+   "province": "Libya Inferior",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul"
+   ],
+   "longitude": 22.6405,
+   "latitude": 32.7661
+  },
+  {
+   "id": "EPH-143",
+   "see": "Septimiace",
+   "bishop": "Sopater",
+   "province": "Libya Inferior",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 24.0,
+   "latitude": 31.6
+  },
+  {
+   "id": "EPH-144",
+   "see": "Nilopolis",
+   "bishop": "Eusebius",
+   "province": "Arcadia",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 30.9169,
+   "latitude": 28.9739
+  },
+  {
+   "id": "EPH-145",
+   "see": "Heracleopolis",
+   "bishop": "Heraclides",
+   "province": "Arcadia",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.9346,
+   "latitude": 29.0855
+  },
+  {
+   "id": "EPH-146",
+   "see": "Aphroditopolis",
+   "bishop": "Chrysaorius",
+   "province": "Arcadia",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.2517,
+   "latitude": 29.4084
+  },
+  {
+   "id": "EPH-147",
+   "see": "Hermopolis Magna",
+   "bishop": "Andrew",
+   "province": "Thebaid",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.8038,
+   "latitude": 27.7814
+  },
+  {
+   "id": "EPH-148",
+   "see": "Panopolis",
+   "bishop": "Sabinus",
+   "province": "Thebaid",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.7452,
+   "latitude": 26.5649
+  },
+  {
+   "id": "EPH-149",
+   "see": "Ostracine",
+   "bishop": "Abraham",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 33.4306,
+   "latitude": 31.1159
+  },
+  {
+   "id": "EPH-150",
+   "see": "Aphnaeum",
+   "bishop": "Hieracis",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.173,
+   "latitude": 30.86
+  },
+  {
+   "id": "EPH-151",
+   "see": "Sele",
+   "bishop": "Alypius",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.33,
+   "latitude": 30.869
+  },
+  {
+   "id": "EPH-152",
+   "see": "Cleopatris",
+   "bishop": "Alexander",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.7038,
+   "latitude": 30.9778
+  },
+  {
+   "id": "EPH-153",
+   "see": "Tava",
+   "bishop": "Isaac",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.0046,
+   "latitude": 30.7709
+  },
+  {
+   "id": "EPH-154",
+   "see": "Buto",
+   "bishop": "Ammon",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.7431,
+   "latitude": 31.1957
+  },
+  {
+   "id": "EPH-155",
+   "see": "Thinis",
+   "bishop": "Heraclius",
+   "province": "Thebaid",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 31.8419,
+   "latitude": 26.3415
+  },
+  {
+   "id": "EPH-156",
+   "see": "Helearchia",
+   "bishop": "Isaac",
+   "province": "Egypt",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.6,
+   "latitude": 31.0
+  },
+  {
+   "id": "EPH-157",
+   "see": "Tamiathis",
+   "bishop": "Heraclius",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 31.8126,
+   "latitude": 31.4171
+  },
+  {
+   "id": "EPH-158",
+   "see": "Psinches",
+   "bishop": "Theonas",
+   "province": "Thebaid",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 32.0,
+   "latitude": 26.5
+  },
+  {
+   "id": "EPH-159",
+   "see": "Panephysis",
+   "bishop": "Ammonius",
+   "province": "Augustamnica",
+   "diocese": "Aegyptus",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.936,
+   "latitude": 31.1581
+  },
+  {
+   "id": "EPH-160",
+   "see": "Abrittus",
+   "bishop": "Marcianus",
+   "province": "Moesia II",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "E114"
+   ],
+   "longitude": 26.5521,
+   "latitude": 43.5221
+  },
+  {
+   "id": "EPH-161",
+   "see": "Adana",
+   "bishop": "Cyril",
+   "province": "Cilicia I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397",
+    "E114"
+   ],
+   "longitude": 35.3325,
+   "latitude": 36.995
+  },
+  {
+   "id": "EPH-162",
+   "see": "Adramyttium",
+   "bishop": "Helladius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "VC",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 26.9361,
+   "latitude": 39.4986
+  },
+  {
+   "id": "EPH-163",
+   "see": "Amida",
+   "bishop": "Asterius",
+   "province": "Mesopotamia",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91",
+    "E114"
+   ],
+   "longitude": 40.2334,
+   "latitude": 37.9123
+  },
+  {
+   "id": "EPH-164",
+   "see": "Amorium",
+   "bishop": "Ablabius",
+   "province": "Galatia Salutaris",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.2956,
+   "latitude": 39.0202
+  },
+  {
+   "id": "EPH-165",
+   "see": "Anazarbus",
+   "bishop": "Maximin",
+   "province": "Cilicia II",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 35.8984,
+   "latitude": 37.256
+  },
+  {
+   "id": "EPH-166",
+   "see": "Antioch",
+   "bishop": "Tranquillinus",
+   "province": "Syria I",
+   "diocese": "Oriens",
+   "rank": "Bishop of a Major See",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 36.1768,
+   "latitude": 36.2159
+  },
+  {
+   "id": "EPH-167",
+   "see": "Apamea",
+   "bishop": "Alexander",
+   "province": "Syria II",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91",
+    "E114"
+   ],
+   "longitude": 36.4024,
+   "latitude": 35.4214
+  },
+  {
+   "id": "EPH-168",
+   "see": "Apamea",
+   "bishop": "Callinicus",
+   "province": "Bithynia",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 28.8827,
+   "latitude": 40.3756
+  },
+  {
+   "id": "EPH-169",
+   "see": "Apollonia",
+   "bishop": "Eugenius",
+   "province": "Epirus Nova",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 19.4693,
+   "latitude": 40.7202
+  },
+  {
+   "id": "EPH-170",
+   "see": "Aradus and Antaradus",
+   "bishop": "Musaeus",
+   "province": "Phoenice",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91",
+    "E114"
+   ],
+   "longitude": 35.8594,
+   "latitude": 34.8576
+  },
+  {
+   "id": "EPH-171",
+   "see": "Arca",
+   "bishop": "Marcellinus",
+   "province": "Phoenice",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 36.0428,
+   "latitude": 34.5331
+  },
+  {
+   "id": "EPH-172",
+   "see": "Attaleia",
+   "bishop": "Theodore",
+   "province": "Pamphylia II",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 30.7,
+   "latitude": 36.8903
+  },
+  {
+   "id": "EPH-173",
+   "see": "Attuda",
+   "bishop": "Hermolaus",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.8069,
+   "latitude": 37.8391
+  },
+  {
+   "id": "EPH-174",
+   "see": "Augusta",
+   "bishop": "Tarianus",
+   "province": "Cilicia II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C397",
+    "E114"
+   ],
+   "longitude": 35.3441,
+   "latitude": 37.2452
+  },
+  {
+   "id": "EPH-175",
+   "see": "Aureliopolis",
+   "bishop": "John",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.8778,
+   "latitude": 38.4762
+  },
+  {
+   "id": "EPH-176",
+   "see": "Bizye and Arcadiopolis",
+   "bishop": "Euprepius",
+   "province": "Europa",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.7653,
+   "latitude": 41.5727
+  },
+  {
+   "id": "EPH-177",
+   "see": "Bostra",
+   "bishop": "Antiochus",
+   "province": "Arabia",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91",
+    "E114"
+   ],
+   "longitude": 36.4813,
+   "latitude": 32.5204
+  },
+  {
+   "id": "EPH-178",
+   "see": "Caesarea",
+   "bishop": "Theoctistus",
+   "province": "Cappadocia I",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E114"
+   ],
+   "longitude": 35.4744,
+   "latitude": 38.7264
+  },
+  {
+   "id": "EPH-179",
+   "see": "Carpasia",
+   "bishop": "Olympius",
+   "province": "Cyprus",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C397"
+   ],
+   "longitude": 34.3699,
+   "latitude": 35.6262
+  },
+  {
+   "id": "EPH-180",
+   "see": "Castabala",
+   "bishop": "Hesychius",
+   "province": "Cilicia II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397",
+    "E114"
+   ],
+   "longitude": 36.1874,
+   "latitude": 37.1764
+  },
+  {
+   "id": "EPH-181",
+   "see": "Chalcis",
+   "bishop": "Apringius",
+   "province": "Syria I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "C362",
+    "C397",
+    "E91"
+   ],
+   "longitude": 37.0097,
+   "latitude": 36.008
+  },
+  {
+   "id": "EPH-182",
+   "see": "Cius",
+   "bishop": "Theosebius",
+   "province": "Bithynia",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C362",
+    "C397"
+   ],
+   "longitude": 29.1564,
+   "latitude": 40.4325
+  },
+  {
+   "id": "EPH-183",
+   "see": "Claudiopolis",
+   "bishop": "Gerontius",
+   "province": "Isauria (?)",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 33.3,
+   "latitude": 36.65
+  },
+  {
+   "id": "EPH-184",
+   "see": "Claudiopolis",
+   "bishop": "Olympius",
+   "province": "Honorias",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22Jul"
+   ],
+   "longitude": 31.5859,
+   "latitude": 40.7562
+  },
+  {
+   "id": "EPH-185",
+   "see": "Corycus",
+   "bishop": "Sallustius",
+   "province": "Isauria",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397",
+    "E114"
+   ],
+   "longitude": 34.1542,
+   "latitude": 36.4653
+  },
+  {
+   "id": "EPH-186",
+   "see": "Cotiaeum",
+   "bishop": "Domninus",
+   "province": "Phrygia Salutaris",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 29.985,
+   "latitude": 39.418
+  },
+  {
+   "id": "EPH-187",
+   "see": "Cyrrhus",
+   "bishop": "Theodoret",
+   "province": "Euphratensis",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C362",
+    "C397"
+   ],
+   "longitude": 36.9597,
+   "latitude": 36.7451
+  },
+  {
+   "id": "EPH-188",
+   "see": "Cyzicus",
+   "bishop": "Dalmatius",
+   "province": "Hellespont",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "N49",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.8832,
+   "latitude": 40.3856
+  },
+  {
+   "id": "EPH-189",
+   "see": "Daldis",
+   "bishop": "Paul",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 28.1426,
+   "latitude": 38.6684
+  },
+  {
+   "id": "EPH-190",
+   "see": "Damascus",
+   "bishop": "John",
+   "province": "Phoenice Libanensis",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91"
+   ],
+   "longitude": 36.3091,
+   "latitude": 33.5116
+  },
+  {
+   "id": "EPH-191",
+   "see": "Demetrias",
+   "bishop": "Maximus",
+   "province": "Thessaly",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397"
+   ],
+   "longitude": 22.924,
+   "latitude": 39.3435
+  },
+  {
+   "id": "EPH-192",
+   "see": "Deultum",
+   "bishop": "Athanasius",
+   "province": "Haemimontus",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J"
+   ],
+   "longitude": 27.2811,
+   "latitude": 42.3878
+  },
+  {
+   "id": "EPH-193",
+   "see": "Diocleia",
+   "bishop": "Constantius",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "VC",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 29.8881,
+   "latitude": 38.6638
+  },
+  {
+   "id": "EPH-194",
+   "see": "Diocletianopolis",
+   "bishop": "Cyriacus",
+   "province": "Thessaly",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E114"
+   ],
+   "longitude": 22.5075,
+   "latitude": 39.2166
+  },
+  {
+   "id": "EPH-195",
+   "see": "Docimium",
+   "bishop": "Eustathius",
+   "province": "Phrygia Salutaris",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.752,
+   "latitude": 38.862
+  },
+  {
+   "id": "EPH-196",
+   "see": "Durostolus",
+   "bishop": "James",
+   "province": "Moesia II",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 27.2601,
+   "latitude": 44.1191
+  },
+  {
+   "id": "EPH-197",
+   "see": "Edessa",
+   "bishop": "Rabbula",
+   "province": "Osrhoene",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "E114"
+   ],
+   "longitude": 38.7867,
+   "latitude": 37.1486
+  },
+  {
+   "id": "EPH-198",
+   "see": "Emesa",
+   "bishop": "Paul",
+   "province": "Phoenice Libanensis",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91"
+   ],
+   "longitude": 36.7193,
+   "latitude": 34.7377
+  },
+  {
+   "id": "EPH-199",
+   "see": "Epiphaneia",
+   "bishop": "Polychronius",
+   "province": "Syria II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "E114"
+   ],
+   "longitude": 36.7488,
+   "latitude": 35.133
+  },
+  {
+   "id": "EPH-200",
+   "see": "Erymna",
+   "bishop": "Paul",
+   "province": "Pamphylia II",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 31.5841,
+   "latitude": 37.0734
+  },
+  {
+   "id": "EPH-201",
+   "see": "Esbus",
+   "bishop": "Zosys",
+   "province": "Arabia",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397"
+   ],
+   "longitude": 35.809,
+   "latitude": 31.8007
+  },
+  {
+   "id": "EPH-202",
+   "see": "Faustinopolis",
+   "bishop": "Daniel",
+   "province": "Cappadocia II",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397",
+    "E114"
+   ],
+   "longitude": 34.7236,
+   "latitude": 37.6594
+  },
+  {
+   "id": "EPH-203",
+   "see": "Gangra",
+   "bishop": "Bosporius",
+   "province": "Paphlagonia",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "S22J",
+    "E62",
+    "E114"
+   ],
+   "longitude": 33.6134,
+   "latitude": 40.6013
+  },
+  {
+   "id": "EPH-204",
+   "see": "Gaza",
+   "bishop": "Natiras",
+   "province": "Palaestina I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 34.4517,
+   "latitude": 31.5202
+  },
+  {
+   "id": "EPH-205",
+   "see": "Germe",
+   "bishop": "Timothy",
+   "province": "Hellespont",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.6907,
+   "latitude": 39.3687
+  },
+  {
+   "id": "EPH-206",
+   "see": "Gratianopolis",
+   "bishop": "Philadelphus",
+   "province": "Rhodope",
+   "diocese": "Thracia",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 25.0,
+   "latitude": 41.1
+  },
+  {
+   "id": "EPH-207",
+   "see": "Hemerium",
+   "bishop": "Ausonius",
+   "province": "Osrhoene",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62"
+   ],
+   "longitude": 38.6,
+   "latitude": 36.9
+  },
+  {
+   "id": "EPH-208",
+   "see": "Heraclea",
+   "bishop": "Phritilas",
+   "province": "Europa",
+   "diocese": "Thracia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 27.953,
+   "latitude": 40.971
+  },
+  {
+   "id": "EPH-209",
+   "see": "Heraclea Salbacae",
+   "bishop": "Polychronius",
+   "province": "Caria",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "C397",
+    "E114"
+   ],
+   "longitude": 29.0035,
+   "latitude": 37.6329
+  },
+  {
+   "id": "EPH-210",
+   "see": "Hierapolis",
+   "bishop": "Alexander",
+   "province": "Euphratensis",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91",
+    "E114"
+   ],
+   "longitude": 37.9555,
+   "latitude": 36.5262
+  },
+  {
+   "id": "EPH-211",
+   "see": "Hierapolis",
+   "bishop": "Venantius",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 29.1279,
+   "latitude": 37.9269
+  },
+  {
+   "id": "EPH-212",
+   "see": "Hypata",
+   "bishop": "Pausianus",
+   "province": "Thessaly",
+   "diocese": "Macedonia",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "C397",
+    "E114"
+   ],
+   "longitude": 22.2521,
+   "latitude": 38.8714
+  },
+  {
+   "id": "EPH-213",
+   "see": "Ionopolis",
+   "bishop": "Diogenes",
+   "province": "Paphlagonia",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "S22J",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 33.766,
+   "latitude": 41.974
+  },
+  {
+   "id": "EPH-214",
+   "see": "Irenopolis",
+   "bishop": "Aurelius",
+   "province": "Cilicia II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397"
+   ],
+   "longitude": 36.467,
+   "latitude": 37.2514
+  },
+  {
+   "id": "EPH-215",
+   "see": "Isinda",
+   "bishop": "Aedesius",
+   "province": "Pamphylia II",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.1672,
+   "latitude": 37.0808
+  },
+  {
+   "id": "EPH-216",
+   "see": "Laodicea",
+   "bishop": "Aristonicus",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 29.1074,
+   "latitude": 37.8359
+  },
+  {
+   "id": "EPH-217",
+   "see": "Laodicea Major",
+   "bishop": "Macarius",
+   "province": "Syria I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397"
+   ],
+   "longitude": 35.7766,
+   "latitude": 35.5189
+  },
+  {
+   "id": "EPH-218",
+   "see": "Laodicea",
+   "bishop": "Placo",
+   "province": "Syria or Phoenice",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 36.6,
+   "latitude": 34.6
+  },
+  {
+   "id": "EPH-219",
+   "see": "Larissa",
+   "bishop": "Basil",
+   "province": "Syria II",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 36.5665,
+   "latitude": 35.2663
+  },
+  {
+   "id": "EPH-220",
+   "see": "Larissa",
+   "bishop": "Julian",
+   "province": "Syria II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "E114"
+   ],
+   "longitude": 36.5665,
+   "latitude": 35.2663
+  },
+  {
+   "id": "EPH-221",
+   "see": "Lesbos",
+   "bishop": "John",
+   "province": "Islands",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 26.5032,
+   "latitude": 39.1769
+  },
+  {
+   "id": "EPH-222",
+   "see": "Magnesia on the Maeander",
+   "bishop": "Daphnus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 27.5232,
+   "latitude": 37.8499
+  },
+  {
+   "id": "EPH-223",
+   "see": "Mallus",
+   "bishop": "Valentinus",
+   "province": "Cilicia I",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397",
+    "E114"
+   ],
+   "longitude": 35.4852,
+   "latitude": 36.7562
+  },
+  {
+   "id": "EPH-224",
+   "see": "Marcianopolis",
+   "bishop": "Dorotheus",
+   "province": "Moesia II",
+   "diocese": "Thracia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 27.585,
+   "latitude": 43.225
+  },
+  {
+   "id": "EPH-225",
+   "see": "Marcopolis",
+   "bishop": "Cyrus",
+   "province": "Osrhoene",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "E114"
+   ],
+   "longitude": 38.4244,
+   "latitude": 36.9764
+  },
+  {
+   "id": "EPH-226",
+   "see": "Melitene",
+   "bishop": "Acacius",
+   "province": "Armenia II",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "A22J",
+    "VC",
+    "VN",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 38.3612,
+   "latitude": 38.3822
+  },
+  {
+   "id": "EPH-227",
+   "see": "Myra",
+   "bishop": "Erennianus",
+   "province": "Lycia",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 29.9855,
+   "latitude": 36.2586
+  },
+  {
+   "id": "EPH-228",
+   "see": "Neocaesarea",
+   "bishop": "Eleusius",
+   "province": "Pontus Polemoniacus",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "VC"
+   ],
+   "longitude": 37.0201,
+   "latitude": 40.5892
+  },
+  {
+   "id": "EPH-229",
+   "see": "Neocaesarea",
+   "bishop": "Meletius",
+   "province": "Euphratensis (?)",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91",
+    "E114"
+   ],
+   "longitude": 37.6,
+   "latitude": 36.9
+  },
+  {
+   "id": "EPH-230",
+   "see": "Neve",
+   "bishop": "Petronius",
+   "province": "Arabia",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62"
+   ],
+   "longitude": 36.0422,
+   "latitude": 32.8892
+  },
+  {
+   "id": "EPH-231",
+   "see": "Nicomedia",
+   "bishop": "Himerius",
+   "province": "Bithynia",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397"
+   ],
+   "longitude": 29.9199,
+   "latitude": 40.7652
+  },
+  {
+   "id": "EPH-232",
+   "see": "Olympus",
+   "bishop": "Aristocritus",
+   "province": "Lycia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.4734,
+   "latitude": 36.3953
+  },
+  {
+   "id": "EPH-233",
+   "see": "Orcistus",
+   "bishop": "Domnus",
+   "province": "Galatia Salutaris",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.2573,
+   "latitude": 39.2556
+  },
+  {
+   "id": "EPH-234",
+   "see": "Palaeopolis",
+   "bishop": "Libanius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 28.2171,
+   "latitude": 38.0852
+  },
+  {
+   "id": "EPH-235",
+   "see": "Parnassus",
+   "bishop": "Eustathius",
+   "province": "Cappadocia I",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E62",
+    "C397"
+   ],
+   "longitude": 33.5701,
+   "latitude": 38.9918
+  },
+  {
+   "id": "EPH-236",
+   "see": "Perge",
+   "bishop": "Verinianus",
+   "province": "Pamphylia II",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "N49",
+    "A22Jul",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.8533,
+   "latitude": 36.9645
+  },
+  {
+   "id": "EPH-237",
+   "see": "Pessinus",
+   "bishop": "Pius",
+   "province": "Galatia Salutaris",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 31.5836,
+   "latitude": 39.3329
+  },
+  {
+   "id": "EPH-238",
+   "see": "Philadelphia",
+   "bishop": "Theophanius",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "S22J",
+    "E53",
+    "E62",
+    "C397",
+    "E114"
+   ],
+   "longitude": 28.5166,
+   "latitude": 38.3504
+  },
+  {
+   "id": "EPH-239",
+   "see": "Phocaea",
+   "bishop": "Theoctistus",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 26.7566,
+   "latitude": 38.6703
+  },
+  {
+   "id": "EPH-240",
+   "see": "Pionia",
+   "bishop": "Aetius",
+   "province": "Hellespont",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.5796,
+   "latitude": 39.6262
+  },
+  {
+   "id": "EPH-241",
+   "see": "Pompeiopolis",
+   "bishop": "Arginus",
+   "province": "Paphlagonia",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J"
+   ],
+   "longitude": 34.2141,
+   "latitude": 41.5184
+  },
+  {
+   "id": "EPH-242",
+   "see": "Prusa",
+   "bishop": "Peter",
+   "province": "Bithynia",
+   "diocese": "Pontica",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "A22Jul",
+    "S22Jul"
+   ],
+   "longitude": 29.0638,
+   "latitude": 40.1829
+  },
+  {
+   "id": "EPH-243",
+   "see": "Ptolemais",
+   "bishop": "Helladius",
+   "province": "Phoenice",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91"
+   ],
+   "longitude": 35.0798,
+   "latitude": 32.9213
+  },
+  {
+   "id": "EPH-244",
+   "see": "Saittae",
+   "bishop": "Limenius",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.624,
+   "latitude": 38.703
+  },
+  {
+   "id": "EPH-245",
+   "see": "Sardica",
+   "bishop": "Julian",
+   "province": "Dacia Mediterranea",
+   "diocese": "Dacia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 23.3429,
+   "latitude": 42.7228
+  },
+  {
+   "id": "EPH-246",
+   "see": "Sardis",
+   "bishop": "Maeonius",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "N49",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.0403,
+   "latitude": 38.4883
+  },
+  {
+   "id": "EPH-247",
+   "see": "Scepsis",
+   "bishop": "Athanasius",
+   "province": "Hellespont",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 26.7029,
+   "latitude": 39.8074
+  },
+  {
+   "id": "EPH-248",
+   "see": "Seleucia",
+   "bishop": "Dexianus",
+   "province": "Isauria",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E91",
+    "E114"
+   ],
+   "longitude": 33.9215,
+   "latitude": 36.3793
+  },
+  {
+   "id": "EPH-249",
+   "see": "Seleucobelus",
+   "bishop": "Diogenes",
+   "province": "Syria II",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "B",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53",
+    "E114"
+   ],
+   "longitude": 36.328,
+   "latitude": 35.8369
+  },
+  {
+   "id": "EPH-250",
+   "see": "Smyrna",
+   "bishop": "Idduas",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.1414,
+   "latitude": 38.4172
+  },
+  {
+   "id": "EPH-251",
+   "see": "Sozopolis",
+   "bishop": "Severus",
+   "province": "Pisidia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.4638,
+   "latitude": 38.0757
+  },
+  {
+   "id": "EPH-252",
+   "see": "Stratonicea",
+   "bishop": "Eutherius",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.83,
+   "latitude": 39.05
+  },
+  {
+   "id": "EPH-253",
+   "see": "Synnada",
+   "bishop": "Severus",
+   "province": "Phrygia Salutaris",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.5461,
+   "latitude": 38.534
+  },
+  {
+   "id": "EPH-254",
+   "see": "Tarsus",
+   "bishop": "Helladius",
+   "province": "Cilicia I",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 34.8965,
+   "latitude": 36.914
+  },
+  {
+   "id": "EPH-255",
+   "see": "Tenedos",
+   "bishop": "Anastasius",
+   "province": "Islands",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 26.0696,
+   "latitude": 39.8343
+  },
+  {
+   "id": "EPH-256",
+   "see": "Teos",
+   "bishop": "Stephen",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "VC",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 26.785,
+   "latitude": 38.1773
+  },
+  {
+   "id": "EPH-257",
+   "see": "Termessus and Eudocias",
+   "bishop": "Timothy",
+   "province": "Pamphylia II",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 30.4629,
+   "latitude": 36.9837
+  },
+  {
+   "id": "EPH-258",
+   "see": "Theodosiana",
+   "bishop": "Philip",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "C397"
+   ],
+   "longitude": 29.2007,
+   "latitude": 38.0414
+  },
+  {
+   "id": "EPH-259",
+   "see": "Theodosiopolis",
+   "bishop": "Philtatius",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E53"
+   ],
+   "longitude": 27.6,
+   "latitude": 38.4
+  },
+  {
+   "id": "EPH-260",
+   "see": "Thyatira",
+   "bishop": "Fuscus",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 27.8362,
+   "latitude": 38.92
+  },
+  {
+   "id": "EPH-261",
+   "see": "Tomi",
+   "bishop": "Timothy",
+   "province": "Scythia",
+   "diocese": "Thracia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 28.6497,
+   "latitude": 44.1729
+  },
+  {
+   "id": "EPH-262",
+   "see": "Traianopolis",
+   "bishop": "Peter",
+   "province": "Rhodope",
+   "diocese": "Thracia",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 26.0572,
+   "latitude": 40.8588
+  },
+  {
+   "id": "EPH-263",
+   "see": "Trapezopolis",
+   "bishop": "Asclepiades",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul"
+   ],
+   "longitude": 28.9291,
+   "latitude": 37.8544
+  },
+  {
+   "id": "EPH-264",
+   "see": "Tripolis",
+   "bishop": "Commodus",
+   "province": "Lydia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Came over to Cyril during the council",
+   "lists": [
+    "P37",
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 28.9609,
+   "latitude": 38.0505
+  },
+  {
+   "id": "EPH-265",
+   "see": "Tyana",
+   "bishop": "Eutherius",
+   "province": "Cappadocia II",
+   "diocese": "Pontica",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "N49",
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 34.5722,
+   "latitude": 37.8231
+  },
+  {
+   "id": "EPH-266",
+   "see": "Tyre",
+   "bishop": "Cyrus",
+   "province": "Phoenice",
+   "diocese": "Oriens",
+   "rank": "Provincial Metropolitan",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "N49",
+    "E53",
+    "E62",
+    "E114"
+   ],
+   "longitude": 35.2018,
+   "latitude": 33.2693
+  },
+  {
+   "id": "EPH-267",
+   "see": "Valentia",
+   "bishop": "Evagrius",
+   "province": "Phrygia Pacatiana",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "P37",
+    "E62"
+   ],
+   "longitude": 29.1991,
+   "latitude": 38.0506
+  },
+  {
+   "id": "EPH-268",
+   "see": "Valentinianopolis",
+   "bishop": "Thomas",
+   "province": "Asia",
+   "diocese": "Asiana",
+   "rank": "Bishop",
+   "tier": "C",
+   "allegiance": "Cyril's council from the start",
+   "lists": [
+    "S22J",
+    "S22Jul",
+    "M108"
+   ],
+   "longitude": 27.4325,
+   "latitude": 38.3397
+  },
+  {
+   "id": "EPH-269",
+   "see": "Zeugma",
+   "bishop": "Heliades",
+   "province": "Euphratensis",
+   "diocese": "Oriens",
+   "rank": "Bishop",
+   "tier": "A",
+   "allegiance": "Nestorius' supporters and John of Antioch's council",
+   "lists": [
+    "E53",
+    "E62",
+    "C362",
+    "C397",
+    "E114"
+   ],
+   "longitude": 37.8702,
+   "latitude": 37.0577
+  }
+ ]
+}
