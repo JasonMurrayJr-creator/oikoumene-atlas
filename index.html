@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Synodikon Oikoumenēs · An Atlas of Synods and Councils</title>
+  <title>Oikoumene: A Historical Atlas of the Christian World</title>
   <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Carthage (256) to Constantinople (1590). 4,370 places on 36 maps, each with a confidence tier." />
-  <meta property="og:title" content="Synodikon Oikoumenēs · An Atlas of Synods and Councils" />
+  <meta property="og:title" content="Oikoumene: A Historical Atlas of the Christian World" />
   <meta property="og:description" content="Every name on a council list was a place. 4,370 places on 36 maps of councils and synods, AD 256 to 1590." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
@@ -291,6 +291,45 @@
     .mini-wrap { position: relative; display: block; }
     .mini-wrap .mono { position: absolute; right: 14px; bottom: 12px; font-size: 10px; color: var(--ink-3); }
 
+
+    /* ---------- beyond the councils (roadmap) ---------- */
+    .beyond { padding-top: 0; }
+    .road { position: relative; --rx: clamp(46px, 5.4vw, 84px); }
+    .road::before { content: ""; position: absolute; left: 10px; top: 18px; bottom: 30px; border-left: 1px dashed rgba(28, 25, 21, 0.38); }
+    .stop { position: relative; padding-left: var(--rx); }
+    .stop + .stop { margin-top: clamp(56px, 8svh, 96px); }
+    .stop .node { position: absolute; left: 2px; top: 6px; width: 15px; height: 15px; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--paper); }
+    .stop--live .node { background: var(--rubric); border-color: var(--rubric); box-shadow: 0 0 0 6px rgba(154, 47, 34, 0.14); }
+    .stop--graph .node { border-color: var(--rubric); box-shadow: 0 0 0 4px var(--paper), 0 0 0 5.5px var(--rubric); }
+    .stop-lbl { display: block; color: var(--rubric); margin: 0 0 14px; }
+    .stop h3 { margin: 0; font-size: clamp(28px, 3.4vw, 50px); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+    .stop > p, .stop-text > p { margin: 14px 0 0; color: var(--ink-2); max-width: 40em; font-size: clamp(15.5px, 1.2vw, 18px); }
+    .found { margin-top: 26px; border-radius: 28px; background: var(--paper-2); padding: clamp(22px, 3vw, 36px); }
+    .found > p { margin: 0; color: var(--ink-2); max-width: 46em; font-size: 15.5px; }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 26px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
+    .stats li { padding: 20px 20px 4px 0; border-right: 1px solid var(--rule); }
+    .stats li + li { padding-left: 20px; }
+    .stats li:last-child { border-right: 0; }
+    .stats b { display: block; font-weight: 600; font-size: clamp(40px, 4.6vw, 72px); letter-spacing: -0.05em; line-height: 0.9; font-variant-numeric: tabular-nums; }
+    .stats span { display: block; margin-top: 10px; color: var(--ink-2); font-size: 14px; line-height: 1.45; max-width: 18em; }
+    .found .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .strands { list-style: none; margin: 30px 0 0; padding: 0; border-top: 1px solid var(--ink); }
+    .strand { position: relative; display: grid; grid-template-columns: 3.4em minmax(0, 1.05fr) minmax(0, 1fr); gap: 10px clamp(20px, 3vw, 48px); padding: clamp(24px, 3.4svh, 36px) 0; border-bottom: 1px solid var(--rule); }
+    .strand::before { content: ""; position: absolute; left: calc(5px - var(--rx)); top: clamp(31px, 3.4svh + 7px, 43px); width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--ink-3); background: var(--paper); }
+    .strand .num { font-family: var(--serif); font-style: italic; font-size: clamp(26px, 2.6vw, 38px); line-height: 1; color: var(--rubric); }
+    .strand h4 { margin: 2px 0 10px; font-size: clamp(21px, 2vw, 28px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+    .strand .what { margin: 0; color: var(--ink-2); font-size: 15.5px; max-width: 32em; }
+    .strand .base { margin: 0; padding-left: 18px; border-left: 1px solid var(--rule); color: var(--ink-2); font-size: 14.5px; line-height: 1.55; }
+    .strand .base .mono { display: block; margin-bottom: 8px; color: var(--ink-3); font-size: 10.5px; }
+    .strand .base i { font-family: var(--serif); font-size: 1.06em; }
+    .graph { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 24px clamp(28px, 4vw, 64px); align-items: center; }
+    .graph-svg { width: 100%; max-width: 460px; height: auto; display: block; justify-self: end; }
+    .graph-svg text { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; fill: var(--ink-2); }
+    .graph .base { margin: 22px 0 0; padding: 18px 22px; border-radius: 22px; border: 1px dashed rgba(28, 25, 21, 0.38); color: var(--ink-2); font-size: 14.5px; max-width: 40em; }
+    .graph .base .mono { display: block; margin-bottom: 8px; color: var(--rubric); font-size: 10.5px; }
+    .coda { margin: clamp(64px, 10svh, 120px) 0 0; font-weight: 600; font-size: clamp(34px, 5.6vw, 92px); letter-spacing: -0.045em; line-height: 0.98; text-wrap: balance; max-width: 14em; }
+    .coda em.s { color: var(--rubric); font-size: 1.06em; letter-spacing: -0.02em; }
+
     /* reveals */
     .js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease), transform 1.2s var(--ease); }
     .js [data-reveal].is-in { opacity: 1; transform: none; }
@@ -343,6 +382,14 @@
       .coll-count { grid-column: 2; }
       .cite { grid-template-columns: minmax(0, 1fr); }
       .nav-links .opt { display: none; }
+      .brand .mono { display: none; }
+      .stats { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .stats li, .stats li + li { padding: 18px 14px 14px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
+      .stats li:nth-child(2n) { padding-left: 14px; border-left: 1px solid var(--rule); }
+      .strand { grid-template-columns: 2.4em minmax(0, 1fr); }
+      .strand .base { grid-column: 2; margin-top: 6px; }
+      .graph { grid-template-columns: minmax(0, 1fr); }
+      .graph-svg { justify-self: start; max-width: 420px; }
 
       .cards { left: 12px; right: 12px; width: auto; top: auto; bottom: 70px; transform: none; }
       .card { align-self: end; border-radius: 22px; padding: 18px 20px 20px; }
@@ -360,6 +407,10 @@
       .seat .nm { font-size: 20px; top: -13px; }
     }
     @media (max-width: 420px) {
+      .road { --rx: 34px; }
+      .strand { grid-template-columns: minmax(0, 1fr); }
+      .strand .num { font-size: 24px; }
+      .strand .base { grid-column: 1; }
       .card p { font-size: 13.5px; }
       .roll-track .c { display: none; }
       .roll-track li { grid-template-columns: 3.4em minmax(0, 1fr); }
@@ -382,10 +433,11 @@
   <a class="skip" href="#maps">Skip to the maps</a>
 
   <header class="nav">
-    <a class="brand" href="#top" aria-label="Synodikon Oikoumenēs, back to the top">Synodikon <span class="mono">Oikoumenēs</span></a>
+    <a class="brand" href="#top" aria-label="Oikoumene, back to the top">Oikoumene <span class="mono">A Historical Atlas of the Christian World</span></a>
     <nav class="nav-links" aria-label="Sections">
       <a class="opt" href="#journey">Journey</a>
       <a href="#maps">Maps</a>
+      <a class="opt" href="#beyond">Roadmap</a>
       <a class="opt" href="#data">Data</a>
       <a href="#cite">Cite</a>
     </nav>
@@ -395,9 +447,9 @@
     <!-- ================= HERO ================= -->
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow mono">An atlas of synods and councils · AD 256 to 1590</p>
+        <p class="eyebrow mono">Councils and synods · AD 256 to 1590</p>
         <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
-        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Synodikon Oikoumenēs</strong> reads those lists as geography: <strong>4,370 places on 36 maps of councils and synods</strong>, from Carthage in 256 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Oikoumene</strong> begins by reading those lists as geography: <strong>4,370 places on 36 maps of councils and synods</strong>, from Carthage in 256 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
         <div class="ctas">
           <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
           <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -497,6 +549,118 @@
       <div id="colls"></div>
     </section>
 
+    <!-- ================= BEYOND THE COUNCILS (roadmap) ================= -->
+    <section class="sec beyond" id="beyond" aria-labelledby="beyond-title">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>Research roadmap</p>
+          <h2 id="beyond-title" data-reveal>Beyond the <em class="s">Councils</em></h2>
+        </div>
+        <p data-reveal data-d="1">Oikoumene is expanding into a comprehensive historical research environment for the study of Christianity. Its next stage will connect the people, places, institutions, texts, movements, and controversies that shaped the Christian world across centuries.</p>
+      </div>
+
+      <div class="road">
+        <!-- the foundation that is live now -->
+        <div class="stop stop--live" data-reveal>
+          <span class="node" aria-hidden="true"></span>
+          <span class="stop-lbl mono">The foundation · Live now</span>
+          <h3>The atlas of councils and <em class="s">synods</em></h3>
+          <div class="found">
+            <p>Each part of the roadmap starts from the council atlas as it stands: the same places, the same documentation of sources, and the same rule that every placement shows how certain it is.</p>
+            <ul class="stats">
+              <li><b>36</b><span>maps of councils and synods, AD 256 to 1590</span></li>
+              <li><b>4,370</b><span>entries, each with a stable identifier and a confidence tier</span></li>
+              <li><b>1,171</b><span>distinct ancient places identified in Pleiades, 726 of them on more than one map</span></li>
+              <li><b>2</b><span>councils, Ephesus (431) and Chalcedon (451), played back through their acts</span></li>
+            </ul>
+            <div class="links">
+              <a class="pill pill--line pill--small" href="#maps">Open the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
+              <a class="pill pill--line pill--small" href="#data">Download the data <span class="arr" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- coming soon -->
+        <div class="stop" data-reveal>
+          <span class="node" aria-hidden="true"></span>
+          <span class="stop-lbl mono">Next</span>
+          <h3>Coming <em class="s">Soon</em></h3>
+          <p>Each entry below names the part of the present atlas it will build on.</p>
+          <ol class="strands">
+            <li class="strand">
+              <span class="num" aria-hidden="true">01</span>
+              <div><h4>Ecclesiastical Prosopography</h4><p class="what">The lives, careers, and relationships of Christianity's historical figures.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The names already on the maps: 4,369 of the 4,370 entries record a named person and the see they answered for. The Ephesus and Chalcedon playbacks already map attendance at each session, as far as the acts record it.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">02</span>
+              <div><h4>Ecclesiastical Geography</h4><p class="what">The development of patriarchates, dioceses, jurisdictions, and ecclesiastical boundaries.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The placed sees: coordinates for every entry, Pleiades and Barrington Atlas references where they exist, and the Roman province and civil diocese of every see at the seven ecumenical councils.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">03</span>
+              <div><h4>Monastic Networks</h4><p class="what">Monasteries, religious orders, spiritual lineages, and institutional relationships.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The abbots and monks the lists already record, from the abbot of Canterbury at Paris in 614 to the monks who stood for the eastern patriarchs at Nicaea II, placed with the same tiers of certainty.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">04</span>
+              <div><h4>The Expansion of Christianity</h4><p class="what">Missionary movements, Christianization, and the geographical spread of Christian communities.</p></div>
+              <p class="base"><span class="mono">Builds on</span>Thirty-six dated lists, from the bishops of York, London and Lincoln at Arles in 314 to the synods of the Church in Sasanian Persia. Each list is a dated witness to where the Church had bishops.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">05</span>
+              <div><h4>Theological Networks</h4><p class="what">Councils, controversies, theological traditions, and intellectual relationships.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The party layers that show where bishops stood, such as the Catholic and Donatist roll calls of Carthage (411) and the rival assemblies of Ephesus (431), and the tags showing which churches receive each council.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">06</span>
+              <div><h4>Manuscripts and Documentary Networks</h4><p class="what">The texts, documents, and transmission histories through which Christian traditions developed.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The source line on every map, which names the text its list is read from and, on most maps, how far it has been checked, from Chabot's <i>Synodicon orientale</i> to the Diessen manuscript behind the list of Paris (614).</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">07</span>
+              <div><h4>The Historical Time Machine</h4><p class="what">Explore the changing geography and institutional landscape of Christianity across time.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The journey at the top of this page, which already moves through the seven ecumenical councils from 325 to 787 on one map, and the dated lists behind all 36 maps.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- the knowledge graph -->
+        <div class="stop stop--graph" data-reveal>
+          <span class="node" aria-hidden="true"></span>
+          <span class="stop-lbl mono">Where the strands meet</span>
+          <div class="graph">
+            <div class="stop-text">
+              <h3>The Oikoumene Knowledge <em class="s">Graph</em></h3>
+              <p>Ultimately, these resources will form a unified historical network, connecting individuals, institutions, geographical locations, historical events, and documentary sources into a single research environment.</p>
+              <p class="base"><span class="mono">Already in place</span>Every entry on every map has its own identifier and is published as open GeoJSON, and its Pleiades and Barrington Atlas references tie each place to the wider scholarly record.</p>
+            </div>
+            <svg class="graph-svg" viewBox="0 0 470 336" role="img" aria-label="Individuals, institutions, geographical locations, historical events and documentary sources, each linked to the others">
+              <g transform="translate(15 0)">
+                <g fill="none" stroke="rgba(28,25,21,0.28)" stroke-width="1" stroke-dasharray="3 4">
+                  <path d="M220 62L338 148M220 62L293 287M220 62L147 287M220 62L102 148M338 148L293 287M338 148L147 287M338 148L102 148M293 287L147 287M293 287L102 148M147 287L102 148" />
+                </g>
+                <g stroke="rgba(154,47,34,0.55)" stroke-width="1"><path d="M220 186L220 71M220 186L329 151M220 186L286 280M220 186L154 280M220 186L111 151" /></g>
+                <g fill="#ebe4d5" stroke="#1c1915" stroke-width="1.4">
+                  <circle cx="220" cy="62" r="9" /><circle cx="338" cy="148" r="9" /><circle cx="293" cy="287" r="9" /><circle cx="147" cy="287" r="9" /><circle cx="102" cy="148" r="9" />
+                </g>
+                <circle cx="220" cy="186" r="6" fill="#9a2f22" />
+                <text x="220" y="40" text-anchor="middle">Individuals</text>
+                <text x="354" y="152" text-anchor="start">Institutions</text>
+                <text x="86" y="145" text-anchor="end">Geographical</text>
+                <text x="86" y="160" text-anchor="end">locations</text>
+                <text x="293" y="311" text-anchor="middle">Historical</text>
+                <text x="293" y="326" text-anchor="middle">events</text>
+                <text x="147" y="311" text-anchor="middle">Documentary</text>
+                <text x="147" y="326" text-anchor="middle">sources</text>
+              </g>
+            </svg>
+          </div>
+          <p class="coda">One connected history of the <em class="s">Christian world.</em></p>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= DATA & CITE ================= -->
     <div class="night">
       <section class="sec" id="data" aria-labelledby="data-title">
@@ -512,14 +676,14 @@
         <div class="cite" id="cite" data-reveal>
           <div>
             <span class="mono">How to cite</span>
-            <blockquote id="cite-text">Murray, Jason. <i>Synodikon Oikoumenēs: An Atlas of Synods and Councils</i>. University of Notre Dame, 2026. <a href="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/">https://jasonmurrayjr-creator.github.io/oikoumene-atlas/</a>.</blockquote>
+            <blockquote id="cite-text">Murray, Jason. <i>Oikoumene: A Historical Atlas of the Christian World</i>. University of Notre Dame, 2026. <a href="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/">https://jasonmurrayjr-creator.github.io/oikoumene-atlas/</a>.</blockquote>
           </div>
           <button class="pill copy" type="button" id="copy">Copy citation</button>
         </div>
       </section>
 
       <footer class="close">
-        <div class="wm-box"><span class="wordmark" id="wordmark">Synodikon <em class="s">Oikoumenēs</em><span class="dot">.</span></span></div>
+        <div class="wm-box"><span class="wordmark" id="wordmark">Oikoumene<span class="dot">.</span></span></div>
         <div class="foot mono">
           <span>Jason Murray · University of Notre Dame · 2026</span>
           <nav aria-label="Footer">

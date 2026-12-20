@@ -1,6 +1,6 @@
-# Synodikon Oikoumenēs: An Atlas of Synods and Councils
+# Oikoumene: A Historical Atlas of the Christian World
 
-An open, citable digital humanities atlas mapping the bishops and episcopal sees recorded in the surviving subscription lists of early Christian councils and synods.
+An open, citable digital humanities atlas of the Christian world. Its first part maps the bishops and episcopal sees recorded in the surviving subscription lists of early Christian councils and synods. The homepage section "Beyond the Councils" sets out the research roadmap.
 
 - **Author:** Jason Murray, University of Notre Dame
 - **Live site:** https://jasonmurrayjr-creator.github.io/oikoumene-atlas/
@@ -73,4 +73,4 @@ To add a new council map later:
 
 ## How to Cite
 
-> Murray, Jason. *Synodikon Oikoumenēs: An Atlas of Synods and Councils*. University of Notre Dame, 2026. https://jasonmurrayjr-creator.github.io/oikoumene-atlas/.
+> Murray, Jason. *Oikoumene: A Historical Atlas of the Christian World*. University of Notre Dame, 2026. https://jasonmurrayjr-creator.github.io/oikoumene-atlas/.
