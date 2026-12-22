@@ -1,0 +1,29 @@
+import { FIRST_YEAR, LAST_YEAR, route } from "./atlas-data";
+
+export const SPEEDS = [{ rate: 0.5, label: "Slow" }, { rate: 1, label: "Normal" }, { rate: 2, label: "Fast" }];
+
+/* Quiet years pass at a steady pace. Short stays and the roads between them are held long enough to read. */
+const YEARS_PER_SECOND = 0.4;
+const STAY_SECONDS = 4;
+const ROAD_SECONDS = 1.2;
+
+interface Stretch { from: number; to: number; seconds: number }
+const stretch = (from: number, to: number, least: number): Stretch => ({ from, to, seconds: Math.max((to - from) / YEARS_PER_SECOND, least) });
+const stretches = route.flatMap((s, i) => {
+  const next = route[i + 1];
+  return [stretch(Math.max(s.time.from, FIRST_YEAR), s.time.to, STAY_SECONDS), ...(next ? [stretch(s.time.to, next.time.from, ROAD_SECONDS)] : [])];
+}).filter((s) => s.to > s.from);
+stretches.push(stretch(stretches.at(-1)!.to, LAST_YEAR, 0));
+
+/* The moment reached after some seconds of play. It never jumps over a stay, however short. */
+export function advance(t: number, seconds: number): number {
+  for (const s of stretches) {
+    if (t >= s.to) continue;
+    const pace = (s.to - s.from) / s.seconds;
+    const need = (s.to - t) / pace;
+    if (seconds < need) return t + seconds * pace;
+    seconds -= need;
+    t = s.to;
+  }
+  return t;
+}

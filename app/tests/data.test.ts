@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, test } from "vitest";
+import { advance } from "../src/playback";
 import { check, CouncilRecord, type Dataset } from "../src/schema";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
@@ -53,6 +54,24 @@ describe("the data in the repository", () => {
   });
   test("has the fields the pages need in every council record", () => {
     for (const r of records) expect(CouncilRecord.safeParse(r).error?.issues, r.id).toBeUndefined();
+  });
+});
+
+describe("playback", () => {
+  const stays: Row[] = json("palamas/route.json").map((id: string) => json("palamas/stays.json").find((s: Row) => s.id === id));
+  test("holds every stay after 1330 for four seconds or more", () => {
+    for (const { id, time } of stays.filter((s) => s.time.from > 1330)) expect(advance(time.from, 3.99), id).toBeLessThanOrEqual(time.to);
+  });
+  test("reaches the end, and one long step equals many short ones", () => {
+    let t = 1335;
+    for (let i = 0; i < 6000; i++) t = advance(t, 1 / 60);
+    expect(t).toBeCloseTo(advance(1335, 100), 6);
+    expect(advance(1335, 1000)).toBeGreaterThan(1368);
+  });
+  test("follows autumn 1350, with Rigo and Russell on Lemnos kept beside it", () => {
+    const route = stays.map((s) => s.id);
+    expect(route).toContain("claim:palamas-at-enters-autumn-1350");
+    expect(route.filter((id) => /-(rigo|russell)$/.test(id))).toEqual([]);
   });
 });
 

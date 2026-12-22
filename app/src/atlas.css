@@ -134,9 +134,13 @@
 .names ul { padding-top: 6px; display: grid; gap: 3px; font-size: 14px; }
 .entries { display: grid; gap: 10px; }
 
-.timeline { left: 300px; right: 72px; bottom: 16px; max-width: 1080px; padding: 11px 18px 7px 14px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 14px; align-items: center; }
+.timeline { left: 300px; right: 72px; bottom: 16px; max-width: 1080px; padding: 11px 18px 7px 14px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 6px 14px; align-items: center; }
 .play { width: 44px; height: 44px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
 .play path { fill: currentColor; }
+.speed { display: flex; }
+.speed button { border-radius: 0; margin-left: -1px; }
+.speed button:first-child { border-radius: 6px 0 0 6px; margin: 0; }
+.speed button:last-child { border-radius: 0 6px 6px 0; }
 .moment { display: grid; }
 .moment b { font: 600 19px/1.2 var(--serif); font-variant-numeric: tabular-nums; }
 .moment span { color: var(--soft); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -170,6 +174,9 @@
   .layers ul { gap: 12px; }
   .panel { left: 0; right: 0; top: auto; bottom: 0; width: auto; max-height: 58%; border-radius: 16px 16px 0 0; z-index: 8; background: var(--panel-solid); }
   .timeline { left: 10px; right: 10px; bottom: 10px; padding: 9px 14px 4px 10px; }
+  .timeline { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .speed { grid-column: 1 / -1; grid-row: 3; }
+  .speed button { flex: 1; padding-block: 4px; }
   .zoom-pair { display: none; }
   .face > span { transform: scale(0.84); }
   .face.self > span { transform: scale(0.8); }

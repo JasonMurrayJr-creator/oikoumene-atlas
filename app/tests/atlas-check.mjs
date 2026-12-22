@@ -25,14 +25,28 @@ async function walk(browser, name, width, height, theme, map) {
 
   const range = page.getByRole("slider", { name: "Year" });
   const seen = {};
-  for (const year of [1344.9, 1351.5, 1354.4, 1362]) {
+  for (const year of [1344.9, 1349.9, 1350.9, 1351.5, 1354.4, 1362]) {
     await range.fill(String(Math.round((year - 1330) / 0.02) * 0.02 + 1330));
     seen[year] = { caption: await page.locator(".moment span").innerText(), people: await page.locator(".face").count() };
   }
   expect(/Blachernai/.test(seen[1344.9].caption), `${name}: in prison in 1344`);
+  expect(/Lemnos/.test(seen[1349.9].caption), `${name}: on Lemnos at the end of 1349`);
+  expect(/Thessalonica/.test(seen[1350.9].caption), `${name}: in Thessalonica at the end of 1350`);
   expect(/Pegai/.test(seen[1354.4].caption), `${name}: at Pegai in 1354`);
   expect(/After the death/.test(seen[1362].caption), `${name}: after his death in 1362`);
   expect(seen[1351.5].people < 29, `${name}: fewer people in one year`);
+  await range.fill("1345");
+  const speeds = {};
+  for (const speed of ["Slow", "Fast"]) {
+    await range.fill("1345");
+    await page.getByRole("button", { name: speed, exact: true }).click();
+    await page.getByRole("button", { name: "Play the years" }).click();
+    await page.waitForTimeout(2000);
+    await page.getByRole("button", { name: "Pause" }).click();
+    speeds[speed] = Number(await range.inputValue()) - 1345;
+  }
+  expect(speeds.Slow > 0 && speeds.Fast > 2 * speeds.Slow, `${name}: slow and fast play, moved ${JSON.stringify(speeds)}`);
+  await page.getByRole("button", { name: "Normal", exact: true }).click();
   await page.getByRole("button", { name: "All years" }).click();
 
   for (const [council, people] of [["February 1347", 24], ["Spring 1347", 14], ["1351", 37], ["1368", 26]]) {

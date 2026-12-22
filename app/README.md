@@ -39,7 +39,9 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 
 A claim needs evidence. A source that was not opened directly must name the work it is cited through. A disputed date keeps all its alternatives, and only one can be preferred.
 
-Every record on the map is `under_review`. A place without a known location stays in the data and off the map. When scholars pair two dates, as Rigo and Russell do for Lemnos and the entry into Thessalonica, the pairs are never mixed.
+Playback (`src/playback.ts`) runs at three speeds and holds each of Palamas's stays long enough to read.
+
+Every record on the map is `under_review`. A place without a known location stays in the data and off the map. The entry into Thessalonica is disputed: the journey uses autumn 1350, and Rigo's dates and Russell's date for Lemnos are kept beside it, each under its own name.
 
 ## Credits
 
