@@ -42,7 +42,7 @@ const pause = () => page.getByRole("button", { name: "Pause" }).click();
 
 await follow("playing from all years", 4, () => page.getByRole("button", { name: "Play the years" }).click());
 await pause();
-await follow("dragged far ahead", 4, () => range.fill("1351.6"));
+await follow("dragged far ahead", 4, () => range.fill("1352.5"));
 await follow("next event, six times quickly", 5, async () => { for (let i = 0; i < 6; i++) { await next.click(); await page.waitForTimeout(300); } });
 await follow("back again", 4, async () => { for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "Previous event" }).click(); });
 await follow("captivity at normal speed", 24, play(1354, "Normal"));

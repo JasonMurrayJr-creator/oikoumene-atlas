@@ -1,16 +1,16 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { config } from "./council-data";
-import { councils, isOn, kinds, links, PALAMAS, people, route, sees, stayAt, placeOf, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
+import { against, councils, institutions, isOn, kinds, links, PALAMAS, people, route, sees, stayAt, placeOf, topicById, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
 import { onScreen, type View } from "./BaseMap";
 import portrait from "./palamas.jpg";
 
-export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; letters: boolean; people: boolean }
+export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; letters: boolean; institutions: boolean }
 type XY = [number, number];
 
 const GREEK: Record<string, string> = {
   barlaam: "Βα", akindynos: "Ακ", kalekas: "Ιω", gregoras: "Γρ", "matthew-ephesus": "Μα", "joseph-ganos": "Ιωσ", dexios: "Δε", choumnaina: "Ευ", prochoros: "Πρ",
   "demetrios-kydones": "Δη", isidore: "Ισ", philotheos: "Φι", kallistos: "Κα", kantakouzenos: "Ιω", "andronikos-iii": "Αν", anna: "Αννα", "john-v": "Ιω", dusan: "Στ",
-  metochites: "Θε", theoleptos: "Θε", nikodemos: "Νι", dorotheos: "Δω", makarios: "Μα", dishypatos: "Δα", kalothetos: "Ιωσ", "gregory-sinai": "Γρ", "neilos-kabasilas": "Νε", taronites: "Τα",
+  metochites: "Θε", theoleptos: "Θε", nikodemos: "Νι", dorotheos: "Δω", makarios: "Μα", dishypatos: "Δα", kalothetos: "Ιωσ", "gregory-sinai": "Γρ", "neilos-kabasilas": "Νε", taronites: "Τα", "konstantinos-palamas": "Κων", kale: "Κα", "andronikos-ii": "Αν",
 };
 export const monogram = (id: string) => GREEK[id.replace("person:", "")] ?? "";
 
@@ -19,7 +19,7 @@ const SHORT: Record<string, string> = {
   "person:kalekas": "John Kalekas", "person:kantakouzenos": "Kantakouzenos", "person:gregory-palamas": "Gregory Palamas", "person:barlaam": "Barlaam", "person:akindynos": "Akindynos",
   "person:gregoras": "Gregoras", "person:dexios": "Dexios", "person:choumnaina": "Choumnaina", "person:isidore": "Isidore", "person:philotheos": "Philotheos", "person:metochites": "Metochites",
   "person:theoleptos": "Theoleptos", "person:nikodemos": "Nikodemos", "person:dorotheos": "Dorotheos", "person:makarios": "Makarios", "person:dishypatos": "David Dishypatos",
-  "person:kalothetos": "Joseph Kalothetos", "person:anna": "Empress Anna", "person:john-v": "John V", "person:prochoros": "Prochoros", "person:demetrios-kydones": "Demetrios Kydones",
+  "person:kalothetos": "Joseph Kalothetos", "person:anna": "Empress Anna", "person:john-v": "John V", "person:prochoros": "Prochoros", "person:konstantinos-palamas": "Konstantinos", "person:kale": "Kale", "person:demetrios-kydones": "Demetrios Kydones",
 };
 export const shortName = (id: string, name: string) => SHORT[id] ?? name;
 
@@ -125,10 +125,11 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
   });
   const heldBy = (c: Council) => shown.councils.has(c.id) && (t === null || c.time.from <= t);
   const council = selection?.type === "council" ? councils.find((c) => c.id === selection.id) : undefined;
-  const focus = selection?.type === "person" ? selection.id : undefined;
+  const topic = selection?.type === "institution" || selection?.type === "idea" ? topicById.get(selection.id) : undefined;
+  const focus = selection?.type === "person" ? selection.id : topic?.id;
 
   /* Who is on the map now. */
-  const cast = !shown.people ? [] : people.flatMap((p) => {
+  const cast = people.flatMap((p) => {
     const mine = p.links.filter((l) => shown.kinds.has(l.kind));
     const stay = p.id === PALAMAS ? p.home : stayAt(p, t);
     return stay && (p.id === PALAMAS || mine.length) ? [{ p, at: stay.place as Point }] : [];
@@ -160,6 +161,9 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
 
   const ties = links.filter((l) => shown.kinds.has(l.kind) && isOn(l.time, t) && seat.has(l.from) && seat.has(l.to));
   const near = new Set(ties.filter((l) => l.from === focus || l.to === focus).flatMap((l) => [l.from, l.to]));
+  /* An idea or an institution brings its own people forward. */
+  const sides = new Map((topic?.ties ?? []).filter((x) => isOn(x.time, t)).map((x) => [x.person, against(x) ? "con" : "pro"]));
+  for (const id of sides.keys()) near.add(id);
   /* A council has the map to itself; the people come back when it is closed. */
   const quiet = !!council;
 
@@ -212,6 +216,25 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     return [];
   });
 
+  /* Institutions stand beside their place, where there is room. The one that is open is always shown. */
+  const spots: XY[] = [];
+  const houses = (!shown.institutions || quiet ? institutions.filter((i) => i === topic) : [...institutions].sort((a, b) => Number(b === topic) - Number(a === topic))).flatMap((i) => {
+    const [x, y] = put(i.place as Point);
+    if (x < 0 || y < 0 || x > view.width || y > view.height) return [];
+    if (i !== topic && t !== null && i.since && t < i.since) return [];
+    const beside: XY[] = [[0, -17], [18, 0], [-18, 0], [0, 19], [17, -16], [-17, -16], ...(i === topic ? [[0, -62], [66, 0], [-66, 0]] as XY[] : [])];
+    const at = beside.map(([dx, dy]): XY => [x + dx, y + dy])
+      .find(([hx, hy]) => !spots.some(([ox, oy]) => Math.hypot(hx - ox, hy - oy) < 24) && free([hx - 9, hy - 13, hx + 9, hy + 8])) ?? (i === topic ? [x, y - 17] as XY : undefined);
+    if (!at) return [];
+    spots.push(at);
+    taken.push([at[0] - 9, at[1] - 13, at[0] + 9, at[1] + 8]);
+    const half = i.short.length * 3.5 + 4;
+    const label = [at[1] - 17, at[1] + 22].find((ly) => i === topic || (view.k > 512 * 2 ** 8 && free([at[0] - half, ly - 12, at[0] + half, ly + 4])));
+    if (label) taken.push([at[0] - half, label - 12, at[0] + half, label + 4]);
+    return [{ i, at, label }];
+  });
+  const open = houses.find((h) => h.i === topic);
+
   /* The journey so far, one curve per move. The curve he is on draws itself behind him. */
   const legs = !shown.journey ? [] : route.slice(1).flatMap((next, i) => {
     const from = route[i]!;
@@ -239,7 +262,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
             {dots.filter((d) => d.lit).map((d) => <path key={d.s.id} className={d.later ? "later" : undefined} pathLength={1} d={curve([d.x, d.y], put(council.place as Point), 0.12)} />)}
           </g>
         )}
-        <g className={quiet || (focus && focus !== PALAMAS) ? "journey quiet" : "journey"}>
+        <g className={quiet || topic || (focus && focus !== PALAMAS) ? "journey quiet" : "journey"}>
           {legs.map((l) => <path key={l.id} className={l.now ? "now" : l.uncertain ? "uncertain" : undefined} d={l.d} />)}
           {stops.map((p) => { const [x, y] = put(p as Point); return <circle key={p.id} cx={x} cy={y} r={2.6} />; })}
         </g>
@@ -263,10 +286,22 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
         </g>}
         {!quiet && <g className="ties">
           {ties.map((l) => {
-            const loud = !focus || l.from === focus || l.to === focus;
+            const loud = topic ? near.has(l.from) && near.has(l.to) : !focus || l.from === focus || l.to === focus;
             return <path key={l.id} data-link={l.id} className={`${l.kind}${loud ? "" : " faint"}`} d={curve(seat.get(l.from)!, seat.get(l.to)!, l.from < l.to ? 0.14 : -0.14)} />;
           })}
         </g>}
+        {open && !quiet && <g className="bonds">{[...sides.keys()].filter((id) => seat.has(id)).map((id) => <path key={id} d={curve(open.at, seat.get(id)!, 0.1)} />)}</g>}
+        <g className="houses">
+          {houses.map(({ i, at, label }) => (
+            <g key={i.id} data-institution={i.id} className={`house${i === topic ? " picked" : ""}`} onClick={() => onSelect({ type: "institution", id: i.id })}>
+              <circle cx={at[0]} cy={at[1] - 2} r={13} />
+              <path className="body" transform={`translate(${at[0]} ${at[1]})`} d="M-7 6V-.5H-4.5V-2.5A4.5 4.5 0 0 1 4.5-2.5V-.5H7V6Z" />
+              <path transform={`translate(${at[0]} ${at[1]})`} d="M0-7V-12M-2-10H2" />
+              {label && <text x={at[0]} y={label}>{i.short}</text>}
+              <title>{i.name}</title>
+            </g>
+          ))}
+        </g>
         <g className="post">
           {post.map(({ w, a, b, seated }, i) => {
             const path = curve(a, b, -0.2);
@@ -289,7 +324,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
         const [x, y] = seat.get(p.id)!;
         const faded = focus && focus !== p.id && !near.has(p.id);
         return (
-          <button key={p.id} type="button" className={`face ${standing(p.id)}${faded ? " faded" : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
+          <button key={p.id} type="button" className={`face ${standing(p.id)}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
             <span aria-hidden="true">{monogram(p.id)}</span>
             <b>{shortName(p.id, p.name)}</b>
           </button>
@@ -342,7 +377,8 @@ function useTravel(goal: number, view: View, along: (progress: number) => XY): {
   useLayoutEffect(() => {
     drawn.current = { progress, spot: [(at[0] - view.left) / view.k, (at[1] - view.top) / view.k], direct: !!trip?.direct };
   });
-  return { progress, at, moving: !trip?.direct && progress % 1 !== 0 };
+  const leg = Math.floor(progress);
+  return { progress, at, moving: !trip?.direct && progress !== leg && route[leg]!.place !== route[leg + 1]!.place };
 }
 
 /* Moves each offset smoothly to its new place. */

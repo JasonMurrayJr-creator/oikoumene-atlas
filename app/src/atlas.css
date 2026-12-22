@@ -50,6 +50,18 @@
 .ripple { fill: none; stroke: var(--gold); stroke-width: 2; transform-box: fill-box; transform-origin: center; }
 .ripple.against { stroke: var(--opponent); }
 
+.house { pointer-events: auto; cursor: pointer; }
+.house circle { fill: var(--halo); fill-opacity: 0.72; stroke: var(--road); stroke-opacity: 0.5; }
+.house path { fill: none; stroke: var(--road); stroke-width: 1.4; }
+.house .body { fill: var(--road); stroke: none; }
+.house:hover circle, .house.picked circle { stroke: var(--gold); stroke-opacity: 1; stroke-width: 2; }
+.house.picked .body { fill: var(--gold); }
+.house.picked path:not(.body) { stroke: var(--gold); }
+.plate .house text { text-anchor: middle; fill: var(--road); }
+.bonds path { fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 2 5; stroke-linecap: round; }
+.atlas .face.pro > span { box-shadow: 0 0 0 4px var(--ally), 0 0 18px var(--ally); }
+.atlas .face.con > span { box-shadow: 0 0 0 4px var(--opponent), 0 0 18px var(--opponent); }
+
 .face { position: absolute; left: -20px; top: -20px; width: 40px; height: 40px; min-height: 0; padding: 0; border-radius: 50%; border: 0; background: none !important; pointer-events: auto; transition: opacity 0.25s; }
 .face > span { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--ring); background: radial-gradient(circle at 38% 30%, #2f4a61, #0f2131 78%); color: #f7ecd0; font: 600 16px var(--serif); box-shadow: 0 0 0 1px #0008, 0 0 0 4px #0b1927b0, 0 5px 14px #000a, 0 0 18px -3px var(--ring); }
 :root[data-theme="light"] .face > span { background: radial-gradient(circle at 38% 30%, #fffaf0, #ead9b2 80%); color: #2e2413; box-shadow: 0 0 0 1px #fff8, 0 0 0 4px #fbf2dcb0, 0 4px 10px #4a330f77; }
@@ -96,6 +108,13 @@
 .layers label { display: flex; align-items: center; gap: 9px; cursor: pointer; }
 .stroke { flex: none; }
 .council-list li { display: grid; grid-template-columns: auto 1fr auto; gap: 9px; align-items: center; }
+.names-list { grid-template-columns: 1fr 1fr; }
+.names-list .plain { color: var(--ink); text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
+.names-list .plain[aria-current] { font-weight: 700; }
+.layers details > * + * { margin-top: 8px; }
+.layers summary { cursor: pointer; }
+.layers summary h2 { display: inline; }
+.layers summary span { color: var(--soft); margin-left: 6px; }
 .council-list li .plain { color: var(--ink); text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
 .council-list .against .plain { text-decoration-color: var(--opponent); }
 .council-list .plain[aria-current] { font-weight: 700; }
@@ -144,6 +163,24 @@
 .shelf .now { box-shadow: inset 3px 0 var(--gold); padding-left: 10px; }
 .shelf li b { font-weight: 600; }
 .entries { display: grid; gap: 10px; }
+.ways { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 52px 0 20px; }
+.ways button { min-height: 34px; padding: 3px 11px; font-size: 14px; }
+.ways .back { display: flex; align-items: center; gap: 7px; text-align: left; border-color: var(--gold); }
+.ways .back path { fill: none; stroke: currentColor; stroke-width: 2; }
+.ways input { flex: 1 0 100%; min-width: 0; font-size: 14px; }
+.ways + article { padding-top: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chips span { flex: 1 0 100%; color: var(--soft); font-size: 14px; }
+.chips button { min-height: 32px; padding: 3px 11px; font: 600 15px/1.25 var(--serif); text-align: left; }
+.statement + .statement { margin-top: 13px; }
+.statement .proof, .statement .reasoning { margin-top: 3px; }
+.topic .statement > p:first-child { font: 17px/1.45 var(--serif); }
+.topic .lead > p:first-child { font-size: 19px; }
+.topic h3 i { width: 11px; height: 11px; border-radius: 50%; background: var(--ally); }
+.topic h3 .con { background: var(--opponent); }
+.cite { display: inline; min-height: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; text-decoration: underline dotted; text-underline-offset: 3px; cursor: pointer; }
+.cite:hover { color: var(--ink); background: none; }
+.citations { margin-top: 4px; padding-left: 10px; border-left: 2px solid var(--gold); display: grid; gap: 4px; font-size: 14px; color: var(--soft); }
 
 .timeline { left: 300px; right: 72px; bottom: 16px; max-width: 1080px; padding: 11px 18px 7px 14px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 6px 14px; align-items: center; }
 .play { width: 44px; height: 44px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
@@ -181,6 +218,9 @@
 .moment { display: grid; }
 .moment b { font: 600 19px/1.2 var(--serif); font-variant-numeric: tabular-nums; }
 .moment span { color: var(--soft); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.moment .begin { display: flex; flex-wrap: wrap; gap: 0 9px; font-size: 14px; }
+.moment .begin .plain { font-size: 14px; white-space: nowrap; }
+.begin [aria-pressed="true"] { background: none; color: var(--ink); font-weight: 600; text-decoration: none; }
 .years { grid-column: 1 / -1; position: relative; height: 76px; }
 .years input { position: absolute; inset: 9px 0 auto; width: 100%; height: 22px; margin: 0; appearance: none; background: none; cursor: pointer; }
 .years input::-webkit-slider-runnable-track { height: 3px; border-radius: 2px; background: var(--soft); }
@@ -200,7 +240,7 @@
 .pages { position: absolute; inset: 46px 0 auto; height: 11px; border-bottom: 1px solid var(--line); pointer-events: none; }
 .pages i { position: absolute; bottom: 0; height: 10px; min-width: 3px; background: var(--parchment); opacity: 0.24; }
 .pages .now { opacity: 0.8; }
-.pages span { position: absolute; left: 74%; bottom: -1px; font-size: 13px; line-height: 1; color: var(--soft); white-space: nowrap; }
+.pages span { position: absolute; bottom: -1px; font-size: 13px; line-height: 1; color: var(--soft); white-space: nowrap; }
 .ticks { position: absolute; inset: 58px 0 auto; color: var(--soft); font-size: 13px; }
 .ticks span { position: absolute; transform: translateX(-50%); }
 .ticks span:first-child { transform: none; }
@@ -214,6 +254,11 @@
   .writing li button { min-height: 40px !important; white-space: normal; line-height: 1.2; }
   .speed { flex: 1; }
   .speed button { flex: 1 0 auto; }
+}
+
+@media (max-width: 1399px) {
+  .chapter { width: 292px; padding-inline: 16px; }
+  .chapter p { font-size: 16px; }
 }
 
 @media (max-width: 860px) {

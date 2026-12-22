@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import { Map as MapLibre, setWorkerUrl, type StyleSpecification } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
@@ -24,7 +24,7 @@ export const onScreen = (v: View, p: { lon: number; lat: number }): [number, num
 
 export type Box = [west: number, south: number, east: number, north: number];
 export interface Padding { left: number; right: number; top: number; bottom: number }
-export interface Target { bounds: Box; maxZoom?: number }
+export type Target = { bounds: Box; maxZoom?: number } | { spot: { lon: number; lat: number; zoom: number } };
 
 /* The two paintings cover whole tiles: [zoom, first column, first row, columns, rows]. */
 const RELIEF = [7, 66, 44, 16, 10] as const;
@@ -35,6 +35,10 @@ const lngLat = (x: number, y: number): [number, number] => [x * 360 - 180, (Math
 const corners = (tiles: Tiles) => {
   const { x0, y0, x1, y1 } = extent(tiles);
   return [lngLat(x0, y0), lngLat(x1, y0), lngLat(x1, y1), lngLat(x0, y1)] as [[number, number], [number, number], [number, number], [number, number]];
+};
+export const spotOf = (v: View) => {
+  const [lon, lat] = lngLat((v.width / 2 - v.left) / v.k, (v.height / 2 - v.top) / v.k);
+  return { lon, lat, zoom: Math.log2(v.k / 512) };
 };
 const LIMITS: Box = [5.8, 27.2, 46.4, 48.8];
 
@@ -71,7 +75,8 @@ function supportsWebGL() {
   }
 }
 
-interface Props { target: Target; padding: Padding; onBackground: () => void; children: (view: View) => ReactNode }
+/* `seen` always holds the latest view, so that a link can say where the map was. */
+interface Props { target: Target; padding: Padding; seen: RefObject<View | null>; onBackground: () => void; children: (view: View) => ReactNode }
 
 /* Paints the land and sea, and hands every movement to the drawing on top. */
 export function BaseMap(props: Props) {
@@ -79,11 +84,12 @@ export function BaseMap(props: Props) {
   return failed ? <PaintedMap {...props} /> : <LiveMap {...props} onFail={() => setFailed(true)} />;
 }
 
-function LiveMap({ target, padding, onBackground, children, onFail }: Props & { onFail: () => void }) {
+function LiveMap({ target, padding, seen, onBackground, children, onFail }: Props & { onFail: () => void }) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibre | null>(null);
   const [view, setView] = useState<View | null>(null);
   const [layer, setLayer] = useState<HTMLElement | null>(null);
+  seen.current = view;
   const latest = useRef({ target, padding, onBackground });
   latest.current = { target, padding, onBackground };
 
@@ -91,7 +97,7 @@ function LiveMap({ target, padding, onBackground, children, onFail }: Props & { 
     let m: MapLibre;
     try {
       m = new MapLibre({
-        container: box.current!, style: style(), bounds: target.bounds, fitBoundsOptions: { padding, maxZoom: target.maxZoom },
+        container: box.current!, style: style(), ...("spot" in target ? { center: [target.spot.lon, target.spot.lat] as [number, number], zoom: target.spot.zoom } : { bounds: target.bounds, fitBoundsOptions: { padding, maxZoom: target.maxZoom } }),
         minZoom: 3.6, maxZoom: 9.6, maxBounds: LIMITS, attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false,
       });
     } catch {
@@ -134,7 +140,9 @@ function LiveMap({ target, padding, onBackground, children, onFail }: Props & { 
       first.current = false;
       return;
     }
-    map.current?.fitBounds(target.bounds, { padding: latest.current.padding, maxZoom: target.maxZoom ?? 8, duration: still() ? 0 : 1100 });
+    const duration = still() ? 0 : 1100;
+    if ("spot" in target) map.current?.easeTo({ center: [target.spot.lon, target.spot.lat], zoom: target.spot.zoom, duration });
+    else map.current?.fitBounds(target.bounds, { padding: latest.current.padding, maxZoom: target.maxZoom ?? 8, duration });
   }, [target]);
 
   return (
@@ -156,10 +164,11 @@ function Zoom({ by }: { by: (step: number) => void }) {
 }
 
 /* For browsers without WebGL: the same painting as a plain picture, with the same drawing on top. */
-function PaintedMap({ target, padding, onBackground, children }: Props) {
+function PaintedMap({ target, padding, seen, onBackground, children }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const [view, setView] = useState<View | null>(null);
   const [light, setLight] = useState(isLight);
+  seen.current = view;
   const drag = useRef<{ x: number; y: number; moved: boolean } | null>(null);
 
   useEffect(() => {
@@ -170,6 +179,12 @@ function PaintedMap({ target, padding, onBackground, children }: Props) {
 
   useEffect(() => {
     const { clientWidth: width, clientHeight: height } = box.current!;
+    if ("spot" in target) {
+      const k = 512 * 2 ** target.spot.zoom;
+      const [x, y] = mercator(target.spot.lon, target.spot.lat);
+      setView({ k, width, height, left: width / 2 - x * k, top: height / 2 - y * k });
+      return;
+    }
     const [x0, y1] = mercator(target.bounds[0], target.bounds[1]);
     const [x1, y0] = mercator(target.bounds[2], target.bounds[3]);
     const wide = Math.max(80, width - padding.left - padding.right);

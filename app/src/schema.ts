@@ -88,7 +88,7 @@ export const Claim = z
   .strictObject({
     id: id("claim"),
     entity: z.string().optional(),
-    attribute: z.enum(["died_on", "stayed_at", "associated_with", "took_place", "written"]).optional(),
+    attribute: z.enum(["died_on", "stayed_at", "associated_with", "took_place", "written", "described"]).optional(),
     relationship: id("rel").optional(),
     place: id("place").optional(),
     time: TimeSpan.optional(),
@@ -105,8 +105,9 @@ export const Claim = z
   .refine((c) => (c.entity === undefined) !== (c.relationship === undefined), "a claim is about one entity or one relationship")
   .refine((c) => (c.entity === undefined) === (c.attribute === undefined), "a claim about an entity needs an attribute")
   .refine((c) => c.attribute !== "died_on" || c.date?.startEarliest != null || c.date?.startLatest != null, "this attribute needs a date")
-  .refine((c) => !c.attribute || c.attribute === "died_on" || c.attribute === "written" || (c.place && c.time), "a claim about being somewhere needs a place and a time")
+  .refine((c) => !c.attribute || c.attribute === "died_on" || c.attribute === "written" || c.attribute === "described" || (c.place && c.time), "a claim about being somewhere needs a place and a time")
   .refine((c) => c.attribute !== "written" || c.time, "a claim about writing needs a time")
+  .refine((c) => c.attribute !== "described" || c.evidence.length, "a statement needs a source")
   .refine((c) => (c.assessment === "disputed") === (c.dispute !== undefined), "disputed claims, and only those, belong to a dispute")
   .refine((c) => !c.preferred || (c.dispute && c.interpretation), "a preferred claim needs a dispute and written reasoning")
   .refine((c) => c.assessment !== "inferred" || c.interpretation, "an inferred claim needs written reasoning")
@@ -149,6 +150,22 @@ export const WorkCard = z
     about: z.string().min(1),
   })
   .refine((w) => w.kind !== "letter" || w.to, "a letter needs a recipient, even an unknown one");
+
+/* An institution or an idea. Everything its panel says is a claim with a source, grouped under headings.
+   A city, its see and a patriarchate are separate entities, so an institution only stands at a place. */
+export const TopicCard = z
+  .strictObject({
+    topic: z.string(),
+    kind: z.enum(["patriarchate", "see", "assembly", "monastery", "hermitage", "idea"]),
+    short: z.string().min(1),
+    place: id("place").nullable(),
+    /* The year it was founded, when that falls after 1295. The map shows it from then on. */
+    since: z.number().optional(),
+    sections: z.array(z.strictObject({ title: z.string().min(1), claims: z.array(id("claim")).min(1) })).min(1),
+    works: z.array(id("work")),
+    councils: z.array(id("event")),
+  })
+  .refine((t) => (t.kind === "idea") === (t.place === null), "an institution needs a place, and an idea has none");
 
 export const CouncilCard = z.strictObject({
   event: id("event"),
@@ -209,6 +226,7 @@ export type PersonLink = z.infer<typeof PersonLink>;
 export type Place = z.infer<typeof Place>;
 export type PersonCard = z.infer<typeof PersonCard>;
 export type WorkCard = z.infer<typeof WorkCard>;
+export type TopicCard = z.infer<typeof TopicCard>;
 export type CouncilCard = z.infer<typeof CouncilCard>;
 export type Signature = z.infer<typeof Signature>;
 
@@ -225,6 +243,7 @@ export interface Dataset {
   people: unknown[];
   councils: unknown[];
   works: unknown[];
+  topics: unknown[];
   signatures: unknown[];
   route: string[];
 }
@@ -262,6 +281,7 @@ export function check(data: Dataset): string[] {
   const people = read("person card", PersonCard, data.people, (p) => p.person);
   const councils = read("council card", CouncilCard, data.councils, (c) => c.event);
   const works = read("work card", WorkCard, data.works, (w) => w.work);
+  const topics = read("topic card", TopicCard, data.topics, (t) => t.topic);
   const signatures = read("signature", Signature, data.signatures, (s) => s.id);
 
   const category = new Map<string, string>(entities.map((e) => [e.id, e.category]));
@@ -302,6 +322,16 @@ export function check(data: Dataset): string[] {
     if (claims.filter((c) => c.entity === w.work && c.attribute === "written" && c.evidence.length).length !== 1) problems.push(`${w.work}: needs one sourced claim saying when it was written`);
     if (w.person && category.get(w.person) !== "person") problems.push(`${w.work}: ${w.person} is not a person`);
     for (const p of [w.place, w.sentFrom]) if (p && !has(places, p)) problems.push(`${w.work}: unknown place ${p}`);
+  }
+  for (const t of topics) {
+    const allowed = t.kind === "idea" ? ["concept"] : t.kind === "patriarchate" || t.kind === "see" ? ["ecclesiastical_unit"] : ["institution"];
+    if (!allowed.includes(category.get(t.topic) ?? "")) problems.push(`${t.topic}: a ${t.kind} cannot be a ${category.get(t.topic)}`);
+    if (t.place && !has(places, t.place)) problems.push(`${t.topic}: unknown place ${t.place}`);
+    for (const c of t.sections.flatMap((s) => s.claims))
+      if (!claims.some((x) => x.id === c && x.entity === t.topic && x.attribute === "described")) problems.push(`${t.topic}: no statement called ${c}`);
+    for (const w of t.works) if (category.get(w) !== "work") problems.push(`${t.topic}: ${w} is not a work`);
+    for (const c of t.councils) if (!councils.some((x) => x.event === c)) problems.push(`${t.topic}: unknown council ${c}`);
+    if (!relationships.some((r) => r.object === t.topic && category.get(r.subject) === "person")) problems.push(`${t.topic}: tied to no person`);
   }
   for (const s of signatures) {
     if (!councils.some((c) => c.event === s.event)) problems.push(`${s.id}: unknown council ${s.event}`);

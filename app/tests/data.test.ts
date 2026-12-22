@@ -1,5 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, test } from "vitest";
+import { read, start, write } from "../src/address";
+import { beginnings, councils as allCouncils, ideas, institutions, PALAMAS, sees, works, type Selection } from "../src/atlas-data";
 import { advance, events, nextEvent, previousEvent } from "../src/playback";
 import { check, CouncilRecord, type Dataset } from "../src/schema";
 
@@ -21,6 +23,8 @@ const data = (): Dataset => ({
     ...json("palamas/relationship-claims.json"),
     ...json("palamas/council-claims.json"),
     ...json("palamas/work-claims.json"),
+    ...json("palamas/topic-claims.json"),
+    ...json("palamas/tie-claims.json"),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
@@ -28,6 +32,7 @@ const data = (): Dataset => ({
   people: json("people.json"),
   councils: json("palamas/councils.json"),
   works: json("palamas/works.json"),
+  topics: [...json("palamas/institutions.json"), ...json("palamas/ideas.json")],
   signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),
   route: json("palamas/route.json"),
 });
@@ -59,23 +64,64 @@ describe("the data in the repository", () => {
     const numbers = letters.map((l) => (json("palamas/work-claims.json") as Row[]).find((c) => c.entity === l.work)!.evidence[0].locator.match(/no\. (\d+)/)[1]);
     expect(numbers.map(Number).sort((a, b) => a - b)).toEqual(Array.from({ length: 23 }, (_, i) => 21 + i));
   });
+  test("keeps the city, its see and the patriarchate apart, and says nothing about an institution or an idea without a page", () => {
+    const topics = [...json("palamas/institutions.json"), ...json("palamas/ideas.json")] as Row[];
+    expect(topics.filter((t) => t.kind !== "idea").length).toBe(14);
+    expect(topics.filter((t) => t.kind === "idea").length).toBe(4);
+    const kinds = Object.fromEntries((json("entities.json") as Row[]).map((e) => [e.id, e.subtype]));
+    expect([kinds["unit:see-of-thessalonica"], kinds["unit:patriarchate-of-constantinople"]]).toEqual(["metropolis", "patriarchate"]);
+    for (const c of json("palamas/topic-claims.json") as Row[]) for (const e of c.evidence) expect(e.locator && ["read", "cited_via"].includes(e.access), c.id).toBeTruthy();
+  });
   test("has the fields the pages need in every council record", () => {
     for (const r of records) expect(CouncilRecord.safeParse(r).error?.issues, r.id).toBeUndefined();
   });
 });
 
+describe("links", () => {
+  const people = json("people.json") as Row[];
+  test("every person, council, work, see, institution and idea has its own link, and each leads back to it", () => {
+    const all: Selection[] = [
+      ...people.map((p) => ({ type: "person" as const, id: p.person })),
+      ...allCouncils.map((c) => ({ type: "council" as const, id: c.id })),
+      ...works.map((w) => ({ type: "person" as const, id: PALAMAS, work: w.id })),
+      ...sees.map((s) => ({ type: "see" as const, id: s.id })),
+      ...institutions.map((i) => ({ type: "institution" as const, id: i.id })),
+      ...ideas.map((i) => ({ type: "idea" as const, id: i.id })),
+    ];
+    const links = all.map((selection) => write({ ...start(), selection }));
+    expect(new Set(links).size).toBe(all.length);
+    links.forEach((link, i) => {
+      expect(link).toMatch(/^[a-z0-9-]+$/i);
+      expect(read(link)?.selection).toEqual(all[i]);
+    });
+  });
+  test("a link keeps the moment, the beginning, the layers and the place on the map", () => {
+    const scene = { ...start(), selection: null, t: 1344.56, beginning: beginnings[1], spot: { lon: 24.265, lat: 40.215, zoom: 6.5 } };
+    scene.shown.kinds.delete("ally");
+    scene.shown.letters = false;
+    scene.shown.councils.delete("event:adrianople-1346");
+    expect(read(write(scene))).toEqual(scene);
+  });
+  test("a link to nothing is refused, and an unknown part is passed over", () => {
+    expect(read("person-nobody")).toBeUndefined();
+    expect(read("nonsense")).toBeUndefined();
+    expect(read("idea-theosis--dance")).toEqual({ ...start(), selection: { type: "idea", id: "concept:theosis" } });
+    expect(read("")).toEqual(start());
+  });
+});
+
 describe("playback", () => {
   const stays: Row[] = json("palamas/route.json").map((id: string) => json("palamas/stays.json").find((s: Row) => s.id === id));
-  test("holds every stay after 1330 for four seconds or more", () => {
-    for (const { id, time } of stays.filter((s) => s.time.from > 1330)) expect(advance(time.from, 3.99), id).toBeLessThanOrEqual(time.to);
+  test("holds every stay for four seconds or more", () => {
+    for (const { id, time } of stays) expect(advance(time.from, 3.99), id).toBeLessThanOrEqual(time.to);
   });
   test("never passes a month in under a second", () => {
-    for (let t = 1330; t < 1368; t += 0.05) expect(advance(t, 1) - t).toBeLessThanOrEqual(1 / 12 + 1e-9);
+    for (let t = 1295; t < 1368; t += 0.05) expect(advance(t, 1) - t).toBeLessThanOrEqual(1 / 12 + 1e-9);
   });
   test("steps through the councils and the stays, forwards and back", () => {
     for (const c of json("palamas/council-claims.json") as Row[]) expect(events.some((e) => e >= c.time.from && e - c.time.from < 0.015), c.id).toBe(true);
     const seen = [];
-    for (let t: number | undefined = 1330; (t = nextEvent(t)) !== undefined; ) seen.push(t);
+    for (let t: number | undefined = 1295; (t = nextEvent(t)) !== undefined; ) seen.push(t);
     expect(seen).toEqual(events);
     expect(previousEvent(events[3]!)).toBe(events[2]);
     expect(nextEvent(events.at(-1)!)).toBeUndefined();
@@ -128,6 +174,11 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["a work nobody dated", (d) => { d.claims = d.claims.filter((c) => (c as Row).id !== "claim:wrote-letter-anna"); }, /when it was written/],
   ["a letter to nobody", (d) => { (d.works as Row[]).find((w) => w.kind === "letter")!.to = null; }, /recipient/],
   ["a letter sent to an unknown place", (d) => { (d.works as Row[]).find((w) => w.place)!.place = "place:nowhere"; }, /unknown place/],
+  ["an institution with no place", (d) => { (d.topics as Row[]).find((t) => t.kind === "monastery")!.place = null; }, /needs a place/],
+  ["a see entered as a monastery", (d) => { (d.topics as Row[]).find((t) => t.kind === "see")!.kind = "monastery"; }, /cannot be a/],
+  ["a statement about an idea with no source", (d) => { claim(d, "claim:theosis-1").evidence = []; }, /needs a source/],
+  ["an idea that repeats a statement nobody entered", (d) => { (d.topics as Row[]).find((t) => t.kind === "idea")!.sections[0].claims = ["claim:nothing"]; }, /no statement/],
+  ["an institution tied to no person", (d) => { d.relationships = d.relationships.filter((r) => (r as Row).object !== "institution:vatopedi"); }, /tied to no person/],
   ["an unknown field", (d) => { claim(d).certainty = "high"; }, /certainty/],
 ];
 

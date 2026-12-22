@@ -2,7 +2,7 @@
 
 The unified map and two companion pages, built with React, TypeScript, Vite and MapLibre. They sit beside the live site and change none of its files.
 
-- `atlas.html`: one map with the Palamite councils of 1341 to 1368, the people around Gregory Palamas, his journeys and a timeline
+- `atlas.html`: one map with the Palamite councils of 1341 to 1368, the people around Gregory Palamas, his journeys, the institutions and ideas involved, and a timeline from his birth
 - `constantinople-1351.html`: the Palamite councils of 1341 and 1351
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
 
@@ -15,7 +15,7 @@ Needs Node 24.
     npm test          # check the data
     npm run build     # check types and write dist/
 
-To walk through the map in a real browser at several sizes, with and without WebGL, start the preview server as below and run `node tests/atlas-check.mjs`.
+To walk through the map in a real browser at several sizes, with and without WebGL, start the preview server as below and run `node tests/atlas-check.mjs`. `node tests/acceptance-check.mjs` walks the sixteen steps of the charter's acceptance test; `docs/acceptance-test.md` records the result.
 
 To compare the council page with the live one, run `npm run build`, then `npm run preview -- --port 4173`, then `node tests/compare-live.mjs` in a second terminal.
 
@@ -28,6 +28,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/*.json` | People, sources, relationships, claims and disputes |
 | `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. |
 | `data/palamas/works.json` | Everything Palamas wrote that can be dated, with recipients. `work-claims.json` holds the date of each, its page and where scholars differ |
+| `data/palamas/institutions.json`, `ideas.json` | What each panel says, as a list of claims under headings. The claims are in `topic-claims.json`, and the people tied to them in `tie-claims.json` |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |
 | `scripts/make_relief.py` | Paints the relief in `src/relief` and cuts the coastlines |
@@ -39,6 +40,14 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 ## Rules the data checks enforce
 
 A claim needs evidence. A source that was not opened directly must name the work it is cited through. A disputed date keeps all its alternatives, and only one can be preferred.
+
+An institution stands at a place but is never the same record as the place: Thessalonica the city, its see and the patriarchate are separate. An idea has no place. Everything a panel says about either is a claim with a page.
+
+## Links
+
+The address always names what is on the screen, for example `atlas.html#person-akindynos--at-1344-50--off-ally`. The first part is the subject (`person-`, `council-`, `work-`, `see-`, `institution-`, `idea-` or `map`). Later parts are the year, `controversy` for the shorter timeline, the layers that are off, and the position of the map. Only letters, digits and hyphens are used. Do not rename an id once it is published, or its links break. `src/address.ts` reads and writes them. If the page is shown inside another page, `<meta name="atlas-address" content="…">` gives the address that "Copy link" should use.
+
+## Playback
 
 "Next event" steps through the councils and each move Palamas made. Playback (`src/playback.ts`) runs at three speeds. Normal is one month a second, and it holds each of Palamas's stays long enough to read the card beside it. Palamas always travels: his route draws itself behind him, and a jump in time sends him gliding to the new place. `node tests/travel-check.mjs` follows him frame by frame and fails if he leaps. The road only joins known places; no source records the way between them.
 

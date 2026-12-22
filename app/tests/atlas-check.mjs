@@ -20,13 +20,13 @@ async function walk(browser, name, width, height, theme, map) {
   const close = async () => { if (await page.locator(".panel").count()) await page.getByRole("button", { name: "Close details" }).click(); };
   await page.locator(".face.self").waitFor();
   expect((await page.locator(`[data-testid=${map}]`).count()) === 1, `${name}: uses ${map}`);
-  expect((await page.locator(".face").count()) === 29, `${name}: 29 people with all years shown`);
-  expect((await page.locator(".ties path").count()) === 40, `${name}: 40 links`);
+  expect((await page.locator(".face").count()) === 32, `${name}: 32 people with all years shown`);
+  expect((await page.locator(".ties path").count()) === 46, `${name}: 46 links`);
 
   const range = page.getByRole("slider", { name: "Year" });
   const seen = {};
   for (const year of [1344.9, 1349.9, 1350.9, 1351.5, 1354.4, 1362]) {
-    await range.fill(String(Math.round((year - 1330) / 0.02) * 0.02 + 1330));
+    await range.fill(String(Math.round((year - 1295) / 0.02) * 0.02 + 1295));
     seen[year] = { caption: await page.locator(".chapter").innerText(), people: await page.locator(".face").count() };
     expect(await page.locator(".chapter").evaluate((e) => e.scrollHeight <= e.clientHeight + 1 && e.scrollWidth <= e.clientWidth + 1), `${name}: the text for ${year} fits its card`);
   }
@@ -35,7 +35,7 @@ async function walk(browser, name, width, height, theme, map) {
   expect(/Thessalonica/.test(seen[1350.9].caption), `${name}: in Thessalonica at the end of 1350`);
   expect(/Pegai/.test(seen[1354.4].caption), `${name}: at Pegai in 1354`);
   expect(/After his death/.test(seen[1362].caption), `${name}: after his death in 1362`);
-  expect(seen[1351.5].people < 29, `${name}: fewer people in one year`);
+  expect(seen[1351.5].people < 32, `${name}: fewer people in one year`);
   await range.fill("1345");
   await page.getByRole("button", { name: "Next event" }).click();
   expect(/Council of Adrianople/.test(await page.locator(".chapter").innerText()), `${name}: next event after 1345 is the council of Adrianople`);
@@ -65,6 +65,15 @@ async function walk(browser, name, width, height, theme, map) {
   await page.getByRole("button", { name: "Normal", exact: true }).click();
   await page.getByRole("button", { name: "All years" }).click();
 
+  expect((await range.getAttribute("min")) === "1295", `${name}: the timeline begins with his birth`);
+  await page.getByRole("button", { name: "Next event" }).click();
+  expect(/Born/.test(await page.locator(".chapter").innerText()), `${name}: the first event is his birth`);
+  await page.getByRole("button", { name: "The controversy" }).click();
+  expect((await range.getAttribute("min")) === "1330" && /1335/.test(await page.locator(".moment b").innerText()), `${name}: the controversy starts in 1335`);
+  for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "Previous event" }).click();
+  expect((await range.getAttribute("min")) === "1295", `${name}: stepping back past 1330 shows his whole life again`);
+  await page.getByRole("button", { name: "All years" }).click();
+
   for (const [council, people] of [["February 1347", 24], ["Spring 1347", 14], ["1351", 37], ["1368", 26]]) {
     await layers();
     await page.locator(".council-list").getByRole("button", { name: council, exact: true }).click();
@@ -78,6 +87,11 @@ async function walk(browser, name, width, height, theme, map) {
   await page.getByRole("switch", { name: "Opponents" }).uncheck();
   expect((await page.locator(".ties .opponent").count()) === 0, `${name}: opponents switched off`);
   await page.getByRole("switch", { name: "Opponents" }).check();
+  if (!small) expect((await page.locator(".house").count()) > 0, `${name}: institutions on the map`);
+  await page.locator(".layers details summary").click();
+  await page.getByRole("switch", { name: "Show on the map" }).uncheck();
+  expect((await page.locator(".house").count()) === 0, `${name}: institutions switched off`);
+  await page.getByRole("switch", { name: "Show on the map" }).check();
   await page.getByRole("button", { name: "Hide all" }).click();
   expect((await page.locator(".dot").count()) === 0, `${name}: councils switched off`);
   await page.getByRole("button", { name: "Show all" }).click();
