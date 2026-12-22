@@ -27,12 +27,14 @@ const data = (): Dataset => ({
     ...json("palamas/topic-claims.json"),
     ...json("palamas/tie-claims.json"),
     ...json("palamas/life-claims.json"),
+    ...json("palamas/council-act-claims.json"),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
   places: json("places.json"),
   people: json("people.json"),
   councils: json("palamas/councils.json"),
+  acts: json("palamas/council-acts.json"),
   works: json("palamas/works.json"),
   topics: [...json("palamas/institutions.json"), ...json("palamas/ideas.json")],
   life: json("palamas/life.json"),
@@ -74,6 +76,13 @@ describe("the data in the repository", () => {
     const kinds = Object.fromEntries((json("entities.json") as Row[]).map((e) => [e.id, e.subtype]));
     expect([kinds["unit:see-of-thessalonica"], kinds["unit:patriarchate-of-constantinople"]]).toEqual(["metropolis", "patriarchate"]);
     for (const c of json("palamas/topic-claims.json") as Row[]) for (const e of c.evidence) expect(e.locator && ["read", "cited_via"].includes(e.access), c.id).toBeTruthy();
+  });
+  test("says what each council did, uses every statement once, and gives a page for each", () => {
+    const acts = json("palamas/council-acts.json") as Row[];
+    const claims = json("palamas/council-act-claims.json") as Row[];
+    const used = acts.flatMap((a) => [...a.synopsis, ...[...a.decisions, ...a.definitions, ...a.canons.issued, ...a.canons.cited].map((x: Row) => x.claim)]);
+    expect(used).toEqual(claims.map((c) => c.id));
+    for (const c of claims) for (const e of c.evidence) expect(e.locator && e.access === "read", c.id).toBeTruthy();
   });
   test("tells the life of Palamas in order, uses every statement once, and gives a page for each", () => {
     const life = json("palamas/life.json") as Row[];
@@ -197,6 +206,10 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["a signature at an unknown council", (d) => { (d.signatures[0] as Row).event = "event:nowhere"; }, /unknown council/],
   ["a signature with no page", (d) => { (d.signatures[0] as Row).locator = ""; }, /locator/],
   ["a council nobody placed or dated", (d) => { d.claims = d.claims.filter((c) => (c as Row).id !== "claim:constantinople-1368-took-place"); }, /where and when/],
+  ["a council that does not say what it did", (d) => { d.acts.pop(); }, /nothing says what it did/],
+  ["a council with no canons and no note", (d) => { (d.acts[0] as Row).canonNote = null; }, /no canons needs a note/],
+  ["a council with no definitions and no note", (d) => { Object.assign(d.acts[0] as Row, { definitions: [], definitionNote: null }); }, /no definitions needs a note/],
+  ["a decision borrowed from another council", (d) => { (d.acts[0] as Row).decisions[0].claim = (d.acts[1] as Row).decisions[0].claim; }, /no statement/],
   ["a work nobody dated", (d) => { d.claims = d.claims.filter((c) => (c as Row).id !== "claim:wrote-letter-anna"); }, /when it was written/],
   ["a letter to nobody", (d) => { (d.works as Row[]).find((w) => w.kind === "letter")!.to = null; }, /recipient/],
   ["a letter sent to an unknown place", (d) => { (d.works as Row[]).find((w) => w.place)!.place = "place:nowhere"; }, /unknown place/],

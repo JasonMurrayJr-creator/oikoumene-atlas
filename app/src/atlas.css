@@ -180,6 +180,16 @@
 .statement + .statement { margin-top: 13px; }
 .statement .proof, .statement .reasoning { margin-top: 3px; }
 .topic .statement > p:first-child, .life .statement > p:not(.proof, .reasoning) { font: 17px/1.45 var(--serif); }
+.acts .statement > p:not(.proof, .reasoning) { font: 17px/1.45 var(--serif); }
+.acts h4 { font: 600 16px/1.35 var(--sans); margin: 0 0 2px; }
+.parts { margin-top: 18px; border-bottom: 1px solid var(--line); }
+.part { border-top: 1px solid var(--line); padding: 10px 0; }
+.part[open] { padding-bottom: 16px; }
+.part > summary { cursor: pointer; font-weight: 600; }
+.part > summary span { color: var(--soft); font-weight: 400; margin-left: 4px; }
+.part > summary + * { margin-top: 10px; }
+.part .reasoning + .statement { margin-top: 13px; }
+.part .older { margin: 16px 0 10px; color: var(--soft); }
 .topic .lead > p:first-child { font-size: 19px; }
 .topic h3 i { width: 11px; height: 11px; border-radius: 50%; background: var(--ally); }
 .topic h3 .con { background: var(--opponent); }

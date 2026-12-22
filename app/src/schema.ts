@@ -192,6 +192,23 @@ export const CouncilCard = z.strictObject({
   signatureNote: z.string().nullable(),
 });
 
+/* What a council did, for any council of any century. Every line is a claim with a source.
+   A council with no definitions or canons must say why, so that a gap is never mistaken for an oversight. */
+const Titled = z.strictObject({ name: z.string().min(1), claim: id("claim") });
+export const CouncilActs = z
+  .strictObject({
+    event: id("event"),
+    synopsis: z.array(id("claim")).min(1),
+    decisions: z.array(Titled).min(1),
+    definitions: z.array(Titled),
+    definitionNote: z.string().min(1).nullable(),
+    /* `issued` are the council's own canons. `cited` are older ones it relied on. */
+    canons: z.strictObject({ issued: z.array(Titled), cited: z.array(Titled) }),
+    canonNote: z.string().min(1).nullable(),
+  })
+  .refine((a) => a.definitions.length || a.definitionNote, "a council with no definitions needs a note saying why")
+  .refine((a) => a.canons.issued.length || a.canonNote, "a council that issued no canons needs a note saying so");
+
 export const Signature = z.strictObject({
   id: z.string().min(1),
   event: id("event"),
@@ -259,6 +276,7 @@ export type WorkCard = z.infer<typeof WorkCard>;
 export type TopicCard = z.infer<typeof TopicCard>;
 export type Chapter = z.infer<typeof Chapter>;
 export type CouncilCard = z.infer<typeof CouncilCard>;
+export type CouncilActs = z.infer<typeof CouncilActs>;
 export type Signature = z.infer<typeof Signature>;
 
 export interface Dataset {
@@ -273,6 +291,7 @@ export interface Dataset {
   places: unknown[];
   people: unknown[];
   councils: unknown[];
+  acts: unknown[];
   works: unknown[];
   topics: unknown[];
   life: unknown[];
@@ -312,6 +331,7 @@ export function check(data: Dataset): string[] {
   const places = read("place", Place, data.places, (p) => p.id);
   const people = read("person card", PersonCard, data.people, (p) => p.person);
   const councils = read("council card", CouncilCard, data.councils, (c) => c.event);
+  const acts = read("council acts", CouncilActs, data.acts, (a) => a.event);
   const works = read("work card", WorkCard, data.works, (w) => w.work);
   const topics = read("topic card", TopicCard, data.topics, (t) => t.topic);
   const life = read("chapter", Chapter, data.life, (c) => c.title);
@@ -349,6 +369,12 @@ export function check(data: Dataset): string[] {
   for (const c of councils) {
     if (category.get(c.event) !== "event") problems.push(`council card: ${c.event} is not an event`);
     if (!claims.some((x) => x.entity === c.event && x.attribute === "took_place")) problems.push(`${c.event}: no claim says where and when it met`);
+  }
+  for (const c of councils) if (!acts.some((a) => a.event === c.event)) problems.push(`${c.event}: nothing says what it did`);
+  for (const a of acts) {
+    if (!councils.some((c) => c.event === a.event)) problems.push(`council acts: unknown council ${a.event}`);
+    for (const c of [...a.synopsis, ...[...a.decisions, ...a.definitions, ...a.canons.issued, ...a.canons.cited].map((x) => x.claim)])
+      if (!claims.some((x) => x.id === c && x.entity === a.event && x.attribute === "described")) problems.push(`${a.event}: no statement called ${c}`);
   }
   for (const w of works) {
     if (category.get(w.work) !== "work") problems.push(`work card: ${w.work} is not a work`);

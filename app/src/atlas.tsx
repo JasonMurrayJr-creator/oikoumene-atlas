@@ -1,11 +1,11 @@
-import { StrictMode, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { StrictMode, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import "./fonts";
 import "./style.css";
 import "./atlas.css";
 import {
   against, alternatives, beginnings, councilById, councils, disputes, find, FIRST_YEAR, ideas, institutions, isOn, KIND, kinds, LAST_YEAR, life, nameOf, PALAMAS, personById, route, sees, sources, ties, topicById, works, worksAt,
-  type Beginning, type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Tie, type Topic, type Work,
+  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Tie, type Titled, type Topic, type Work,
 } from "./atlas-data";
 import { read, same, start, write, type Scene, type Spot } from "./address";
 import { BaseMap, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
@@ -633,6 +633,35 @@ function StayRow({ stay, now, onTime }: { stay: Stay; now: boolean; onTime?: (t:
 
 const SIGNS: [Signer["sign"], string][] = [["signed", "Signed"], ["later", "Added their names later"], ["voted", "Gave a vote"], ["present", "Present, did not sign"], ["opposed", "Opposed to Palamas"]];
 
+/* The same four parts for every council, so that later ones can be read and compared in the same way. */
+function WhatItDid({ acts }: { acts: Acts }) {
+  const list = (rows: Titled[]) => rows.map((r) => <div key={r.claim.id} className="statement"><h4>{r.name}</h4><Proof claim={r.claim} /></div>);
+  const part = (title: string, count: string, body: ReactNode) => (
+    <details className="part">
+      <summary>{title} <span>{count}</span></summary>
+      {body}
+    </details>
+  );
+  return (
+    <section className="acts">
+      <h3>What happened</h3>
+      {acts.synopsis.map((c) => <div key={c.id} className="statement"><Proof claim={c} /></div>)}
+      <div className="parts">
+        {part("Decisions", String(acts.decisions.length), list(acts.decisions))}
+        {part("Definitions", acts.definitions.length ? String(acts.definitions.length) : "none known", <>{acts.definitionNote && <p className="reasoning">{acts.definitionNote}</p>}{list(acts.definitions)}</>)}
+        {part("Canons", [acts.issued.length ? `${acts.issued.length} issued` : acts.cited.length ? "none issued" : "none known", acts.cited.length && `${acts.cited.length} older cited`].filter(Boolean).join(", "), (
+          <>
+            {acts.canonNote && <p className="reasoning">{acts.canonNote}</p>}
+            {list(acts.issued)}
+            {acts.issued.length > 0 && acts.cited.length > 0 && <h4 className="older">Older canons and rulings it relied on</h4>}
+            {list(acts.cited)}
+          </>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s: Selection) => void }) {
   const missing = c.signers.filter((s) => !s.at).length;
   return (
@@ -644,6 +673,7 @@ function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s
       </header>
       <p className="lead">{c.outcome}</p>
       <Chips label="What was argued" items={ideas.filter((i) => i.councils.includes(c)).map((i) => ({ id: i.id, name: i.short, go: () => onSelect({ type: "idea", id: i.id }) }))} />
+      <WhatItDid acts={c.acts} />
       <section>
         <h3>Presiding</h3>
         <p>{c.presided}</p>

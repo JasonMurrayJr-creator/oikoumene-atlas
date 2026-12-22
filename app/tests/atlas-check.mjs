@@ -79,6 +79,11 @@ async function walk(browser, name, width, height, theme, map) {
     await page.locator(".council-list").getByRole("button", { name: council, exact: true }).click();
     const names = (await page.locator(".names summary span").allInnerTexts()).reduce((n, x) => n + Number(x), 0);
     expect(names === people, `${name}: ${council} lists ${people} names, found ${names}`);
+    expect((await page.locator(".acts .statement").count()) > 3 && (await page.locator(".part").count()) === 3, `${name}: ${council} says what happened, and has decisions, definitions and canons`);
+    if (council === "1351") {
+      await page.locator(".part summary", { hasText: "Definitions" }).click();
+      expect(await page.getByText("Is the energy created?").isVisible(), `${name}: the six questions of 1351 open`);
+    }
     expect((await page.locator(".rays path").count()) > 0, `${name}: ${council} draws its lines`);
     if (council === "1368") expect((await page.locator(".dot.opposed:not(.dim)").count()) === 0, `${name}: nobody who signed in 1368 is marked as an opponent`);
     await close();

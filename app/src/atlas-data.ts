@@ -9,6 +9,8 @@ import linkClaims from "../data/palamas/relationship-claims.json";
 import stayClaims from "../data/palamas/stays.json";
 import councilRows from "../data/palamas/councils.json";
 import councilClaims from "../data/palamas/council-claims.json";
+import actRows from "../data/palamas/council-acts.json";
+import actClaims from "../data/palamas/council-act-claims.json";
 import workRows from "../data/palamas/works.json";
 import workClaims from "../data/palamas/work-claims.json";
 import institutionRows from "../data/palamas/institutions.json";
@@ -24,7 +26,7 @@ import spr1347 from "../data/attestations/palamite/constantinople-1347-spring.js
 import jul1347 from "../data/attestations/palamite/constantinople-1347-july.json";
 import apr1368 from "../data/attestations/palamite/constantinople-1368.json";
 import { isPlaced, records } from "./council-data";
-import type { Chapter as ChapterCard, Claim, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source, TopicCard, WorkCard } from "./schema";
+import type { Chapter as ChapterCard, Claim, CouncilActs, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source, TopicCard, WorkCard } from "./schema";
 
 export type Span = { from: number; to: number; label: string };
 export type Kind = NonNullable<RelationshipType["kind"]>;
@@ -92,7 +94,20 @@ export const isOn = (span: Span, t: number | null) => t === null || (span.from <
 export const stayAt = (p: Person, t: number | null) => (t === null ? p.home : p.stays.find((s) => isOn(s.time, t)));
 
 export interface Signer { id: string; name: string; see: string; at: Point | null; tier: string | null; note: string | null; rank: string; locator: string; sign: "signed" | "later" | "voted" | "present" | "opposed" }
-export interface Council extends CouncilCard { id: string; name: string; claim: Claim; time: Span; place: Place; signers: Signer[] }
+export interface Titled { name: string; claim: Claim }
+/* What happened at a council, what it decided and taught, and the canons it issued or relied on. */
+export interface Acts { synopsis: Claim[]; decisions: Titled[]; definitions: Titled[]; definitionNote: string | null; issued: Titled[]; cited: Titled[]; canonNote: string | null }
+export interface Council extends CouncilCard { id: string; name: string; claim: Claim; time: Span; place: Place; signers: Signer[]; acts: Acts }
+
+const stated = byId(actClaims as unknown as Claim[]);
+function actsOf(event: string): Acts {
+  const a = (actRows as CouncilActs[]).find((x) => x.event === event)!;
+  const titled = (rows: { name: string; claim: string }[]) => rows.map((r) => ({ name: r.name, claim: stated.get(r.claim)! }));
+  return {
+    synopsis: a.synopsis.map((c) => stated.get(c)!), decisions: titled(a.decisions), definitions: titled(a.definitions), definitionNote: a.definitionNote,
+    issued: titled(a.canons.issued), cited: titled(a.canons.cited), canonNote: a.canonNote,
+  };
+}
 
 const palamite = [...feb1347, ...late1347, ...spr1347, ...jul1347, ...apr1368] as Signature[];
 
@@ -115,7 +130,7 @@ export const councils: Council[] = (councilRows as CouncilCard[]).map((card) => 
         const p = placeOf(s.place);
         return { id: s.id, name: s.name, see: s.see, rank: s.rank, note: s.note, tier: p.tier, at: p.lat === null ? null : { lon: p.lon!, lat: p.lat }, locator: `${sources.get(s.source)!.short}, ${s.locator}`, sign: card.side === "against" ? "opposed" : s.later ? "later" : "signed" };
       });
-  return { ...card, id: card.event, name: nameOf(card.event), claim, time: claim.time!, place: placeOf(claim.place!), signers };
+  return { ...card, id: card.event, name: nameOf(card.event), claim, time: claim.time!, place: placeOf(claim.place!), signers, acts: actsOf(card.event) };
 });
 export const councilById = byId(councils);
 
