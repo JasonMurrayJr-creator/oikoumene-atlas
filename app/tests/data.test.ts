@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, test } from "vitest";
-import { advance } from "../src/playback";
+import { advance, events, nextEvent, previousEvent } from "../src/playback";
 import { check, CouncilRecord, type Dataset } from "../src/schema";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
@@ -64,6 +64,14 @@ describe("playback", () => {
   });
   test("never passes a month in under a second", () => {
     for (let t = 1330; t < 1368; t += 0.05) expect(advance(t, 1) - t).toBeLessThanOrEqual(1 / 12 + 1e-9);
+  });
+  test("steps through the councils and the stays, forwards and back", () => {
+    for (const c of json("palamas/council-claims.json") as Row[]) expect(events.some((e) => e >= c.time.from && e - c.time.from < 0.015), c.id).toBe(true);
+    const seen = [];
+    for (let t: number | undefined = 1330; (t = nextEvent(t)) !== undefined; ) seen.push(t);
+    expect(seen).toEqual(events);
+    expect(previousEvent(events[3]!)).toBe(events[2]);
+    expect(nextEvent(events.at(-1)!)).toBeUndefined();
   });
   test("reaches the end, and one long step equals many short ones", () => {
     let t = 1335;

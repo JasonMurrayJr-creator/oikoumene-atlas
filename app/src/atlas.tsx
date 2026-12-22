@@ -11,7 +11,7 @@ import { BaseMap, type Box, type Padding, type Target } from "./BaseMap";
 import { Constellation, monogram, standing, type Shown } from "./Constellation";
 import portrait from "./palamas.jpg";
 import type { Claim, Evidence } from "./schema";
-import { advance, SPEEDS } from "./playback";
+import { advance, nextEvent, previousEvent, SPEEDS } from "./playback";
 import { SiteBar } from "./SiteBar";
 
 const HOME: Target = { bounds: [22, 38.8, 32.4, 42.2], maxZoom: 7.6 };
@@ -106,6 +106,11 @@ function Atlas() {
           </aside>
         )}
         <Timeline t={t} playing={playing} speed={speed} onSpeed={setSpeed} onTime={goTo} onAll={() => { setPlaying(false); setT(null); }} onCouncil={(id) => select({ type: "council", id })}
+          onEvent={(moment) => {
+            setT(moment);
+            if (t === null) setTarget({ ...HOME });
+            if (small) setPanelOpen(false);
+          }}
           onPlay={() => {
             if (playing) return setPlaying(false);
             if (t === null || t >= LAST_YEAR - 0.05) setT(1335);
@@ -205,9 +210,9 @@ const yearText = (t: number) => {
   return `${month} ${Math.floor(t)}`;
 };
 
-interface TimelineProps { t: number | null; playing: boolean; speed: number; onSpeed: (rate: number) => void; onTime: (t: number) => void; onAll: () => void; onPlay: () => void; onCouncil: (id: string) => void }
+interface TimelineProps { t: number | null; playing: boolean; speed: number; onSpeed: (rate: number) => void; onTime: (t: number) => void; onEvent: (t: number) => void; onAll: () => void; onPlay: () => void; onCouncil: (id: string) => void }
 
-function Timeline({ t, playing, speed, onSpeed, onTime, onAll, onPlay, onCouncil }: TimelineProps) {
+function Timeline({ t, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, onCouncil }: TimelineProps) {
   const at = (year: number) => `${((year - FIRST_YEAR) / (LAST_YEAR - FIRST_YEAR)) * 100}%`;
   const now = t === null ? undefined : route.findLast((s) => s.time.from <= t);
   const ahead = route.find((s) => t !== null && s.time.from > t) ?? route.at(-1)!;
@@ -215,6 +220,10 @@ function Timeline({ t, playing, speed, onSpeed, onTime, onAll, onPlay, onCouncil
   const after = t !== null && t > route.at(-1)!.time.to;
   const still = !here && ahead.place === now?.place;
   const title = after ? "After his death" : here ? here.place.name : still ? ahead.place.name : `On the way to ${ahead.place.name}`;
+  const next = nextEvent(t ?? FIRST_YEAR);
+  const previous = t === null ? undefined : previousEvent(t);
+  /* A council stays on the card for three months after it opens, or until the next one. */
+  const meeting = t === null ? undefined : councils.findLast((c) => c.time.from <= t && t <= c.time.from + 0.25);
   const start = here ? here.time.from : now?.time.to ?? FIRST_YEAR;
   const end = here ? here.time.to : after ? LAST_YEAR : ahead.time.from;
   return (
@@ -228,6 +237,7 @@ function Timeline({ t, playing, speed, onSpeed, onTime, onAll, onPlay, onCouncil
             {after && <p>The argument went on without him. In April 1368 a synod in Constantinople proclaimed him a saint.</p>}
             {here && <p className="proof">{ASSESSMENT[here.claim.assessment] && <em>{ASSESSMENT[here.claim.assessment]}</em>}{sources.get(here.claim.evidence[0]!.source)!.short}, {here.claim.evidence[0]!.locator}</p>}
           </div>
+          {meeting && <button key={meeting.id} type="button" className={`meeting ${meeting.side}`} onClick={() => onCouncil(meeting.id)}><i aria-hidden="true" />{meeting.name}</button>}
           <i className="passed" aria-hidden="true" style={{ transform: `scaleX(${Math.min(1, Math.max(0, (t - start) / (end - start)))})` }} />
         </div>
       )}
@@ -239,8 +249,14 @@ function Timeline({ t, playing, speed, onSpeed, onTime, onAll, onPlay, onCouncil
           <b>{t === null ? `${FIRST_YEAR} to 1368` : yearText(t)}</b>
           {t === null && <span>All years shown together</span>}
         </div>
-        <div className="speed" role="group" aria-label="Playback speed">
-          {SPEEDS.map((s) => <button key={s.rate} type="button" aria-pressed={speed === s.rate} onClick={() => onSpeed(s.rate)}>{s.label}</button>)}
+        <div className="transport">
+          <div className="events">
+            <button type="button" aria-label="Previous event" title="Previous event" disabled={previous === undefined} onClick={() => onEvent(previous!)}><svg width="15" height="15" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3h2.4v12H3zM15 3v12L6.4 9z" /></svg></button>
+            <button type="button" disabled={next === undefined} onClick={() => onEvent(next!)}>Next event<svg width="15" height="15" viewBox="0 0 18 18" aria-hidden="true"><path d="M12.6 3H15v12h-2.4zM3 3v12l8.6-6z" /></svg></button>
+          </div>
+          <div className="speed" role="group" aria-label="Playback speed">
+            {SPEEDS.map((s) => <button key={s.rate} type="button" aria-pressed={speed === s.rate} onClick={() => onSpeed(s.rate)}>{s.label}</button>)}
+          </div>
         </div>
         <button type="button" className="all" aria-pressed={t === null} onClick={onAll}>All years</button>
         <div className="years">

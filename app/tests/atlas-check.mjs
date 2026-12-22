@@ -37,6 +37,10 @@ async function walk(browser, name, width, height, theme, map) {
   expect(/After his death/.test(seen[1362].caption), `${name}: after his death in 1362`);
   expect(seen[1351.5].people < 29, `${name}: fewer people in one year`);
   await range.fill("1345");
+  await page.getByRole("button", { name: "Next event" }).click();
+  expect(/Council of Adrianople/.test(await page.locator(".chapter").innerText()), `${name}: next event after 1345 is the council of Adrianople`);
+  await page.getByRole("button", { name: "Previous event" }).click();
+  expect(/November 1344/.test(await page.locator(".chapter").innerText()), `${name}: the event before it is the synod of 1344`);
   const speeds = {};
   for (const speed of ["Slow", "Fast"]) {
     await range.fill("1345");

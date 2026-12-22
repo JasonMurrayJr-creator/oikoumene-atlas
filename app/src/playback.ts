@@ -1,4 +1,4 @@
-import { FIRST_YEAR, LAST_YEAR, route } from "./atlas-data";
+import { councils, FIRST_YEAR, LAST_YEAR, route } from "./atlas-data";
 
 export const SPEEDS = [{ rate: 0.5, label: "Slow" }, { rate: 1, label: "Normal" }, { rate: 2, label: "Fast" }];
 
@@ -15,6 +15,14 @@ const stretches = route.flatMap((s, i) => {
   return [stretch(Math.max(s.time.from, FIRST_YEAR), s.time.to, reading(s.claim.evidence[0]!.says)), ...(next ? [stretch(s.time.to, next.time.from, ROAD_SECONDS)] : [])];
 }).filter((s) => s.to > s.from);
 stretches.push(stretch(stretches.at(-1)!.to, LAST_YEAR, 0));
+
+/* Every arrival of Palamas and every council. Two that fall together count once, at the later one, so that both can be seen. */
+export const events = [...route.map((s) => s.time.from), ...councils.map((c) => c.time.from)]
+  .filter((t) => t > FIRST_YEAR)
+  .sort((a, b) => a - b)
+  .filter((t, i, all) => i === all.length - 1 || all[i + 1]! - t > 0.015);
+export const nextEvent = (t: number) => events.find((e) => e > t + 0.005);
+export const previousEvent = (t: number) => events.findLast((e) => e < t - 0.005);
 
 /* The moment reached after some seconds of play. It never jumps over a stay, however short. */
 export function advance(t: number, seconds: number): number {
