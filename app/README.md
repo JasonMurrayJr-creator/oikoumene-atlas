@@ -39,7 +39,7 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 
 A claim needs evidence. A source that was not opened directly must name the work it is cited through. A disputed date keeps all its alternatives, and only one can be preferred.
 
-Playback (`src/playback.ts`) runs at three speeds and holds each of Palamas's stays long enough to read.
+Playback (`src/playback.ts`) runs at three speeds and holds each of Palamas's stays long enough to read the card beside it.
 
 Every record on the map is `under_review`. A place without a known location stays in the data and off the map. The entry into Thessalonica is disputed: the journey uses autumn 1350, and Rigo's dates and Russell's date for Lemnos are kept beside it, each under its own name.
 

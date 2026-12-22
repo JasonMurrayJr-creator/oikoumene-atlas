@@ -4,14 +4,15 @@ export const SPEEDS = [{ rate: 0.5, label: "Slow" }, { rate: 1, label: "Normal" 
 
 /* Quiet years pass at a steady pace. Short stays and the roads between them are held long enough to read. */
 const YEARS_PER_SECOND = 0.4;
-const STAY_SECONDS = 4;
+/* About four words a second, and never less than four seconds. */
+const reading = (text: string) => Math.max(4, 1.5 + text.split(" ").length / 4);
 const ROAD_SECONDS = 1.2;
 
 interface Stretch { from: number; to: number; seconds: number }
 const stretch = (from: number, to: number, least: number): Stretch => ({ from, to, seconds: Math.max((to - from) / YEARS_PER_SECOND, least) });
 const stretches = route.flatMap((s, i) => {
   const next = route[i + 1];
-  return [stretch(Math.max(s.time.from, FIRST_YEAR), s.time.to, STAY_SECONDS), ...(next ? [stretch(s.time.to, next.time.from, ROAD_SECONDS)] : [])];
+  return [stretch(Math.max(s.time.from, FIRST_YEAR), s.time.to, reading(s.claim.evidence[0]!.says)), ...(next ? [stretch(s.time.to, next.time.from, ROAD_SECONDS)] : [])];
 }).filter((s) => s.to > s.from);
 stretches.push(stretch(stretches.at(-1)!.to, LAST_YEAR, 0));
 

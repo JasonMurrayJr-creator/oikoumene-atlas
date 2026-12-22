@@ -27,13 +27,14 @@ async function walk(browser, name, width, height, theme, map) {
   const seen = {};
   for (const year of [1344.9, 1349.9, 1350.9, 1351.5, 1354.4, 1362]) {
     await range.fill(String(Math.round((year - 1330) / 0.02) * 0.02 + 1330));
-    seen[year] = { caption: await page.locator(".moment span").innerText(), people: await page.locator(".face").count() };
+    seen[year] = { caption: await page.locator(".chapter").innerText(), people: await page.locator(".face").count() };
+    expect(await page.locator(".chapter").evaluate((e) => e.scrollHeight <= e.clientHeight + 1 && e.scrollWidth <= e.clientWidth + 1), `${name}: the text for ${year} fits its card`);
   }
   expect(/Blachernai/.test(seen[1344.9].caption), `${name}: in prison in 1344`);
   expect(/Lemnos/.test(seen[1349.9].caption), `${name}: on Lemnos at the end of 1349`);
   expect(/Thessalonica/.test(seen[1350.9].caption), `${name}: in Thessalonica at the end of 1350`);
   expect(/Pegai/.test(seen[1354.4].caption), `${name}: at Pegai in 1354`);
-  expect(/After the death/.test(seen[1362].caption), `${name}: after his death in 1362`);
+  expect(/After his death/.test(seen[1362].caption), `${name}: after his death in 1362`);
   expect(seen[1351.5].people < 29, `${name}: fewer people in one year`);
   await range.fill("1345");
   const speeds = {};

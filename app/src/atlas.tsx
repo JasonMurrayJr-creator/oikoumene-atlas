@@ -24,10 +24,11 @@ function Atlas() {
   const [target, setTarget] = useState<Target>(HOME);
   const [shown, setShown] = useState<Shown>(() => ({ kinds: new Set(kinds.map((k) => k.id)), councils: new Set(councils.map((c) => c.id)), journey: true, people: true }));
   const small = useMedia("(max-width: 860px)");
+  const short = useMedia("(max-width: 860px) and (max-height: 720px)");
   const [layersOpen, setLayersOpen] = useState(false);
   const [panelOpen, setPanelOpen] = useState(() => !matchMedia("(max-width: 860px)").matches);
 
-  const padding = useMemo((): Padding => (small ? { left: 62, right: 50, top: 60, bottom: 150 } : { left: 300, right: panelOpen ? 410 : 60, top: 60, bottom: 150 }), [small, panelOpen]);
+  const padding = useMemo((): Padding => (small ? { left: 62, right: 50, top: t === null ? 60 : short ? 330 : 290, bottom: short ? 150 : 190 } : { left: 300, right: panelOpen ? 410 : 60, top: 60, bottom: 150 }), [small, short, panelOpen, t === null]);
 
   const select = useCallback((s: Selection) => {
     setSelection(s);
@@ -73,7 +74,11 @@ function Atlas() {
     return () => window.removeEventListener("keydown", key);
   }, [clear]);
 
-  const goTo = useCallback((moment: number) => { setPlaying(false); setT(moment); }, []);
+  const goTo = useCallback((moment: number) => {
+    setPlaying(false);
+    setT(moment);
+    if (small && t === null) setTarget({ ...HOME });
+  }, [small, t === null]);
   return (
     <div className="atlas">
       <SiteBar page="atlas" />
@@ -206,37 +211,52 @@ function Timeline({ t, playing, speed, onSpeed, onTime, onAll, onPlay, onCouncil
   const at = (year: number) => `${((year - FIRST_YEAR) / (LAST_YEAR - FIRST_YEAR)) * 100}%`;
   const now = t === null ? undefined : route.findLast((s) => s.time.from <= t);
   const ahead = route.find((s) => t !== null && s.time.from > t) ?? route.at(-1)!;
-  const caption = t === null ? "All years shown together"
-    : now && t <= now.time.to ? `${now.place.name}: ${now.claim.evidence[0]!.says}`
-    : t > route.at(-1)!.time.to ? "After the death of Palamas"
-    : ahead.place === now?.place ? `${ahead.place.name}: between two records`
-    : `On the way to ${ahead.place.name}`;
+  const here = now && t! <= now.time.to ? now : undefined;
+  const after = t !== null && t > route.at(-1)!.time.to;
+  const still = !here && ahead.place === now?.place;
+  const title = after ? "After his death" : here ? here.place.name : still ? ahead.place.name : `On the way to ${ahead.place.name}`;
+  const start = here ? here.time.from : now?.time.to ?? FIRST_YEAR;
+  const end = here ? here.time.to : after ? LAST_YEAR : ahead.time.from;
   return (
-    <section className="timeline" aria-label="Timeline">
-      <button type="button" className="play" aria-label={playing ? "Pause" : "Play the years"} onClick={onPlay}>
-        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">{playing ? <path d="M4 3h3.6v12H4zM10.4 3H14v12h-3.6z" /> : <path d="M4.5 2.4 15.4 9 4.5 15.6z" />}</svg>
-      </button>
-      <div className="moment" aria-live={playing ? "off" : "polite"}>
-        <b>{t === null ? `${FIRST_YEAR} to 1368` : yearText(t)}</b>
-        <span>{caption}</span>
-      </div>
-      <div className="speed" role="group" aria-label="Playback speed">
-        {SPEEDS.map((s) => <button key={s.rate} type="button" aria-pressed={speed === s.rate} onClick={() => onSpeed(s.rate)}>{s.label}</button>)}
-      </div>
-      <button type="button" className="all" aria-pressed={t === null} onClick={onAll}>All years</button>
-      <div className="years">
-        <div className="stays" aria-hidden="true">
-          {route.filter((s) => s.time.to > FIRST_YEAR).map((s) => (
-            <i key={s.claim.id} title={`${s.place.name}, ${s.time.label}`} className={now === s && t! <= s.time.to ? "now" : undefined} style={{ left: at(Math.max(FIRST_YEAR, s.time.from)), width: `calc(${at(s.time.to)} - ${at(Math.max(FIRST_YEAR, s.time.from))})` }} />
-          ))}
+    <>
+      {t !== null && (
+        <div className="chapter" aria-live={playing ? "off" : "polite"}>
+          <div key={`${title}${start}`} className="words">
+            <p className="when">{here ? here.time.label : after ? "1357 to 1368" : still ? "Between two records" : "On the road"}</p>
+            <h2>{title}</h2>
+            {here && <p>{here.claim.evidence[0]!.says}</p>}
+            {after && <p>The argument went on without him. In April 1368 a synod in Constantinople proclaimed him a saint.</p>}
+            {here && <p className="proof">{ASSESSMENT[here.claim.assessment] && <em>{ASSESSMENT[here.claim.assessment]}</em>}{sources.get(here.claim.evidence[0]!.source)!.short}, {here.claim.evidence[0]!.locator}</p>}
+          </div>
+          <i className="passed" aria-hidden="true" style={{ transform: `scaleX(${Math.min(1, Math.max(0, (t - start) / (end - start)))})` }} />
         </div>
-        <input type="range" aria-label="Year" min={FIRST_YEAR} max={LAST_YEAR - 0.01} step={0.02} value={t ?? LAST_YEAR - 0.01} aria-valuetext={t === null ? "All years" : yearText(t)} className={t === null ? "idle" : undefined} onChange={(e) => onTime(Number(e.target.value))} />
-        {councils.map((c) => (
-          <button key={c.id} type="button" className={`mark ${c.side}${rowOf.get(c.id) ? " low" : ""}${t !== null && t < c.time.from ? " ahead" : ""}`} style={{ left: at(c.time.from) }} aria-label={`${c.name}, ${c.time.label}`} title={c.name} onClick={() => onCouncil(c.id)} />
-        ))}
-        <div className="ticks" aria-hidden="true">{[1330, 1340, 1350, 1360].map((y) => <span key={y} style={{ left: at(y) }}>{y}</span>)}</div>
-      </div>
-    </section>
+      )}
+      <section className="timeline" aria-label="Timeline">
+        <button type="button" className="play" aria-label={playing ? "Pause" : "Play the years"} onClick={onPlay}>
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">{playing ? <path d="M4 3h3.6v12H4zM10.4 3H14v12h-3.6z" /> : <path d="M4.5 2.4 15.4 9 4.5 15.6z" />}</svg>
+        </button>
+        <div className="moment">
+          <b>{t === null ? `${FIRST_YEAR} to 1368` : yearText(t)}</b>
+          {t === null && <span>All years shown together</span>}
+        </div>
+        <div className="speed" role="group" aria-label="Playback speed">
+          {SPEEDS.map((s) => <button key={s.rate} type="button" aria-pressed={speed === s.rate} onClick={() => onSpeed(s.rate)}>{s.label}</button>)}
+        </div>
+        <button type="button" className="all" aria-pressed={t === null} onClick={onAll}>All years</button>
+        <div className="years">
+          <div className="stays" aria-hidden="true">
+            {route.filter((s) => s.time.to > FIRST_YEAR).map((s) => (
+              <i key={s.claim.id} title={`${s.place.name}, ${s.time.label}`} className={now === s && t! <= s.time.to ? "now" : undefined} style={{ left: at(Math.max(FIRST_YEAR, s.time.from)), width: `calc(${at(s.time.to)} - ${at(Math.max(FIRST_YEAR, s.time.from))})` }} />
+            ))}
+          </div>
+          <input type="range" aria-label="Year" min={FIRST_YEAR} max={LAST_YEAR - 0.01} step={0.02} value={t ?? LAST_YEAR - 0.01} aria-valuetext={t === null ? "All years" : yearText(t)} className={t === null ? "idle" : undefined} onChange={(e) => onTime(Number(e.target.value))} />
+          {councils.map((c) => (
+            <button key={c.id} type="button" className={`mark ${c.side}${rowOf.get(c.id) ? " low" : ""}${t !== null && t < c.time.from ? " ahead" : ""}`} style={{ left: at(c.time.from) }} aria-label={`${c.name}, ${c.time.label}`} title={c.name} onClick={() => onCouncil(c.id)} />
+          ))}
+          <div className="ticks" aria-hidden="true">{[1330, 1340, 1350, 1360].map((y) => <span key={y} style={{ left: at(y) }}>{y}</span>)}</div>
+        </div>
+      </section>
+    </>
   );
 }
 
