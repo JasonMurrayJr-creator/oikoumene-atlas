@@ -27,6 +27,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/councils` | How a council page is shown: filters, colours, views |
 | `data/*.json` | People, sources, relationships, claims and disputes |
 | `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. |
+| `data/palamas/works.json` | Everything Palamas wrote that can be dated, with recipients. `work-claims.json` holds the date of each, its page and where scholars differ |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |
 | `scripts/make_relief.py` | Paints the relief in `src/relief` and cuts the coastlines |
@@ -39,7 +40,9 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 
 A claim needs evidence. A source that was not opened directly must name the work it is cited through. A disputed date keeps all its alternatives, and only one can be preferred.
 
-"Next event" steps through the councils and each move Palamas made. Playback (`src/playback.ts`) runs at three speeds. Normal is one month a second, and it holds each of Palamas's stays long enough to read the card beside it.
+"Next event" steps through the councils and each move Palamas made. Playback (`src/playback.ts`) runs at three speeds. Normal is one month a second, and it holds each of Palamas's stays long enough to read the card beside it. Palamas always travels: his route draws itself behind him, and a jump in time sends him gliding to the new place. `node tests/travel-check.mjs` follows him frame by frame and fails if he leaps. The road only joins known places; no source records the way between them.
+
+The dates of the writings come from Sinkewicz's inventory of 2002, compared with Russell 2020, Meyendorff 1964, Sinkewicz 1988 and Veniamin. A range stays a range on the timeline. Letters run as lines to the reader's city or see while they may have been written.
 
 Every record on the map is `under_review`. A place without a known location stays in the data and off the map. The entry into Thessalonica is disputed: the journey uses autumn 1350, and Rigo's dates and Russell's date for Lemnos are kept beside it, each under its own name.
 

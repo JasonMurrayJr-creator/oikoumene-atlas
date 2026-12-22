@@ -4,8 +4,8 @@ import "./fonts";
 import "./style.css";
 import "./atlas.css";
 import {
-  alternatives, councilById, councils, disputes, find, FIRST_YEAR, isOn, kinds, LAST_YEAR, nameOf, PALAMAS, personById, route, sees, sources,
-  type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay,
+  alternatives, councilById, councils, disputes, find, FIRST_YEAR, isOn, kinds, LAST_YEAR, nameOf, PALAMAS, personById, route, sees, sources, works, worksAt,
+  type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Work,
 } from "./atlas-data";
 import { BaseMap, type Box, type Padding, type Target } from "./BaseMap";
 import { Constellation, monogram, standing, type Shown } from "./Constellation";
@@ -22,13 +22,14 @@ function Atlas() {
   const [speed, setSpeed] = useState(1);
   const [selection, setSelection] = useState<Selection | null>({ type: "person", id: PALAMAS });
   const [target, setTarget] = useState<Target>(HOME);
-  const [shown, setShown] = useState<Shown>(() => ({ kinds: new Set(kinds.map((k) => k.id)), councils: new Set(councils.map((c) => c.id)), journey: true, people: true }));
+  const [shown, setShown] = useState<Shown>(() => ({ kinds: new Set(kinds.map((k) => k.id)), councils: new Set(councils.map((c) => c.id)), journey: true, letters: true, people: true }));
   const small = useMedia("(max-width: 860px)");
   const short = useMedia("(max-width: 860px) and (max-height: 720px)");
+  const low = useMedia("(max-height: 780px)");
   const [layersOpen, setLayersOpen] = useState(false);
   const [panelOpen, setPanelOpen] = useState(() => !matchMedia("(max-width: 860px)").matches);
 
-  const padding = useMemo((): Padding => (small ? { left: 62, right: 50, top: t === null ? 60 : short ? 330 : 290, bottom: short ? 150 : 190 } : { left: 300, right: panelOpen ? 410 : 60, top: 60, bottom: 150 }), [small, short, panelOpen, t === null]);
+  const padding = useMemo((): Padding => (small ? { left: 62, right: 50, top: t === null ? 60 : short ? 330 : 290, bottom: short ? 150 : t === null ? 190 : 225 } : { left: 300, right: panelOpen ? 410 : 60, top: 60, bottom: t === null || low ? 155 : 195 }), [small, short, low, panelOpen, t === null]);
 
   const select = useCallback((s: Selection) => {
     setSelection(s);
@@ -99,13 +100,13 @@ function Atlas() {
         {panelOpen && (
           <aside className="panel" aria-label="Details">
             <button type="button" className="close" aria-label="Close details" onClick={clear}>×</button>
-            {selection?.type === "person" ? <PersonPanel key={selection.id} person={personById.get(selection.id)!} t={t} onSelect={select} onTime={goTo} />
+            {selection?.type === "person" ? <PersonPanel key={selection.id + (selection.work ?? "")} person={personById.get(selection.id)!} work={selection.work} t={t} onSelect={select} onTime={goTo} />
               : selection?.type === "council" ? <CouncilPanel key={selection.id} council={councilById.get(selection.id)!} />
               : selection?.type === "see" ? <SeePanel key={selection.id} see={sees.find((s) => s.id === selection.id)!} onSelect={select} />
               : <Intro />}
           </aside>
         )}
-        <Timeline t={t} playing={playing} speed={speed} onSpeed={setSpeed} onTime={goTo} onAll={() => { setPlaying(false); setT(null); }} onCouncil={(id) => select({ type: "council", id })}
+        <Timeline t={t} playing={playing} speed={speed} onSpeed={setSpeed} onTime={goTo} onAll={() => { setPlaying(false); setT(null); }} onCouncil={(id) => select({ type: "council", id })} onWork={(work) => select({ type: "person", id: PALAMAS, work })}
           onEvent={(moment) => {
             setT(moment);
             if (t === null) setTarget({ ...HOME });
@@ -145,11 +146,11 @@ function Search({ onPick }: { onPick: (s: Selection) => void }) {
   const hits = find(query);
   return (
     <form className="find" role="search" onSubmit={(e) => { e.preventDefault(); if (hits[0]) { onPick(hits[0]); setQuery(""); } }}>
-      <input type="search" aria-label="Find a person, council or place" placeholder="Find a person, council or place" value={query} onChange={(e) => setQuery(e.target.value)} />
+      <input type="search" aria-label="Find a person, council, work or place" placeholder="Person, council, work, place" value={query} onChange={(e) => setQuery(e.target.value)} />
       {query.trim() && (
         <ul>
           {hits.map((h) => (
-            <li key={h.type + h.id}><button type="button" onClick={() => { onPick(h); setQuery(""); }}>{h.name}<span>{h.detail}</span></button></li>
+            <li key={h.type + h.id + (h.work ?? "")}><button type="button" onClick={() => { onPick(h); setQuery(""); }}>{h.name}<span>{h.detail}</span></button></li>
           ))}
           {!hits.length && <li className="none">Nothing on this map matches.</li>}
         </ul>
@@ -177,6 +178,10 @@ function Layers({ open, shown, setShown, current, onCouncil, onHome }: LayersPro
           <label><input type="checkbox" role="switch" checked={shown.journey} onChange={() => setShown((s) => ({ ...s, journey: !s.journey }))} />
             <Stroke kind="journey" />Palamas's journey</label>
         </li>
+        <li>
+          <label><input type="checkbox" role="switch" checked={shown.letters} onChange={() => setShown((s) => ({ ...s, letters: !s.letters }))} />
+            <Stroke kind="letter" />His letters</label>
+        </li>
       </ul>
       <h2>Councils <button type="button" className="plain" onClick={() => setShown((s) => ({ ...s, councils: new Set(all ? [] : councils.map((c) => c.id)) }))}>{all ? "Hide all" : "Show all"}</button></h2>
       <ul className="council-list">
@@ -189,13 +194,14 @@ function Layers({ open, shown, setShown, current, onCouncil, onHome }: LayersPro
         ))}
       </ul>
       <p className="key"><i className="for" /> upheld Palamas <i className="against" /> went against him</p>
+      <p className="key">The dotted road joins the places he is known to have been. The way between them is not recorded.</p>
       <p className="key">Round dot: place certain. Square: probable. Open diamond: approximate.</p>
       <button type="button" className="plain" onClick={onHome}>Back to the Aegean view</button>
     </section>
   );
 }
 
-const Stroke = ({ kind }: { kind: Kind | "journey" }) => <svg className="stroke" width="30" height="10" aria-hidden="true"><path className={kind} d="M1 7Q15 0 29 5" /></svg>;
+const Stroke = ({ kind }: { kind: Kind | "journey" | "letter" }) => <svg className="stroke" width="30" height="10" aria-hidden="true"><path className={kind} d="M1 7Q15 0 29 5" /></svg>;
 
 /* Councils close together in time take turns on two rows, so each can be clicked. */
 const ends = [0, 0];
@@ -210,9 +216,9 @@ const yearText = (t: number) => {
   return `${month} ${Math.floor(t)}`;
 };
 
-interface TimelineProps { t: number | null; playing: boolean; speed: number; onSpeed: (rate: number) => void; onTime: (t: number) => void; onEvent: (t: number) => void; onAll: () => void; onPlay: () => void; onCouncil: (id: string) => void }
+interface TimelineProps { t: number | null; playing: boolean; speed: number; onSpeed: (rate: number) => void; onTime: (t: number) => void; onEvent: (t: number) => void; onAll: () => void; onPlay: () => void; onCouncil: (id: string) => void; onWork: (id: string) => void }
 
-function Timeline({ t, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, onCouncil }: TimelineProps) {
+function Timeline({ t, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, onCouncil, onWork }: TimelineProps) {
   const at = (year: number) => `${((year - FIRST_YEAR) / (LAST_YEAR - FIRST_YEAR)) * 100}%`;
   const now = t === null ? undefined : route.findLast((s) => s.time.from <= t);
   const ahead = route.find((s) => t !== null && s.time.from > t) ?? route.at(-1)!;
@@ -224,6 +230,7 @@ function Timeline({ t, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, 
   const previous = t === null ? undefined : previousEvent(t);
   /* A council stays on the card for three months after it opens, or until the next one. */
   const meeting = t === null ? undefined : councils.findLast((c) => c.time.from <= t && t <= c.time.from + 0.25);
+  const writing = t === null ? [] : worksAt(t);
   const start = here ? here.time.from : now?.time.to ?? FIRST_YEAR;
   const end = here ? here.time.to : after ? LAST_YEAR : ahead.time.from;
   return (
@@ -259,6 +266,14 @@ function Timeline({ t, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, 
           </div>
         </div>
         <button type="button" className="all" aria-pressed={t === null} onClick={onAll}>All years</button>
+        {t !== null && (
+          <div className="writing">
+            <Quill />
+            {writing.length === 0 && <p>No writing is dated to this moment.</p>}
+            {writing.length > 0 && <ul aria-label="What he was writing">{writing.map((w) => <li key={w.id}><button type="button" onClick={() => onWork(w.id)}>{w.name} <small>{w.time.label}</small></button></li>)}</ul>}
+            {writing.length > 1 && <button type="button" className="plain" onClick={() => onWork(writing[0]!.id)}>All {writing.length}</button>}
+          </div>
+        )}
         <div className="years">
           <div className="stays" aria-hidden="true">
             {route.filter((s) => s.time.to > FIRST_YEAR).map((s) => (
@@ -269,12 +284,18 @@ function Timeline({ t, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, 
           {councils.map((c) => (
             <button key={c.id} type="button" className={`mark ${c.side}${rowOf.get(c.id) ? " low" : ""}${t !== null && t < c.time.from ? " ahead" : ""}`} style={{ left: at(c.time.from) }} aria-label={`${c.name}, ${c.time.label}`} title={c.name} onClick={() => onCouncil(c.id)} />
           ))}
+          <div className="pages" aria-hidden="true">
+            {works.map((w) => <i key={w.id} className={writing.includes(w) ? "now" : undefined} style={{ left: at(w.time.from), width: `calc(${at(w.time.to)} - ${at(w.time.from)})` }} />)}
+            <span>His writings</span>
+          </div>
           <div className="ticks" aria-hidden="true">{[1330, 1340, 1350, 1360].map((y) => <span key={y} style={{ left: at(y) }}>{y}</span>)}</div>
         </div>
       </section>
     </>
   );
 }
+
+const Quill = () => <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M15 1C9 1 4.6 4.4 3.6 10L1.4 14.6l1 .4 1.9-3.7C10 11.4 14 7.6 15 1Z" /></svg>;
 
 const ASSESSMENT: Record<Claim["assessment"], string> = {
   attested: "", strongly_supported: "", inferred: "Inferred", disputed: "Disputed", uncertain: "Uncertain", unverified: "Not verified",
@@ -294,7 +315,7 @@ function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
   );
 }
 
-function PersonPanel({ person, t, onSelect, onTime }: { person: Person; t: number | null; onSelect: (s: Selection) => void; onTime: (t: number) => void }) {
+function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; work?: string; t: number | null; onSelect: (s: Selection) => void; onTime: (t: number) => void }) {
   const self = person.id === PALAMAS;
   return (
     <article>
@@ -307,6 +328,7 @@ function PersonPanel({ person, t, onSelect, onTime }: { person: Person; t: numbe
         </div>
       </header>
       {self && <p>The year of death is disputed. <a href="./palamas-death-date.html">See the evidence</a></p>}
+      {self && <Writings open={work} t={t} onTime={onTime} />}
       {kinds.map((k) => {
         const own = person.links.filter((l) => l.kind === k.id);
         return own.length > 0 && (
@@ -329,6 +351,41 @@ function PersonPanel({ person, t, onSelect, onTime }: { person: Person; t: numbe
         </section>
       )}
     </article>
+  );
+}
+
+const SHELVES: { title: string; holds: Work[] }[] = [
+  { title: "Letters", holds: works.filter((w) => w.kind === "letter") },
+  { title: "Treatises and other works", holds: works.filter((w) => w.kind !== "letter" && w.kind !== "homily") },
+  { title: "Homilies with a date", holds: works.filter((w) => w.kind === "homily") },
+];
+
+function Writings({ open, t, onTime }: { open?: string; t: number | null; onTime: (t: number) => void }) {
+  /* A work picked on the card or in the search is opened and brought into view. */
+  const show = useCallback((row: HTMLLIElement | null) => row?.scrollIntoView({ block: "center" }), []);
+  return (
+    <section>
+      <h3><Quill />His writings</h3>
+      {SHELVES.map(({ title, holds }) => (
+        <details key={title} className="names shelf" open={holds.some((w) => w.id === open)}>
+          <summary>{title} <span>{holds.length}</span></summary>
+          {title.startsWith("Homilies") && <p className="reasoning">Sixty-three homilies survive. Only these can be dated closely.</p>}
+          <ul>
+            {holds.map((w) => (
+              <li key={w.id} ref={w.id === open ? show : undefined} className={t !== null && isOn(w.time, t) ? "now" : undefined}>
+                <details open={w.id === open}>
+                  <summary><b>{w.name}</b><span className="when">{w.time.label}</span></summary>
+                  <p>{w.about}</p>
+                  {w.to && <p>To {w.to}.</p>}
+                  <Proof claim={w.claim} />
+                  <button type="button" className="plain" onClick={() => onTime(Math.max(FIRST_YEAR, w.time.from) + 0.005)}>Show this moment</button>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </section>
   );
 }
 

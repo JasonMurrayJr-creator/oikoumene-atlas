@@ -1,10 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { config } from "./council-data";
-import { councils, isOn, kinds, links, PALAMAS, people, route, sees, stayAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
+import { councils, isOn, kinds, links, PALAMAS, people, route, sees, stayAt, placeOf, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
 import { onScreen, type View } from "./BaseMap";
 import portrait from "./palamas.jpg";
 
-export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; people: boolean }
+export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; letters: boolean; people: boolean }
 type XY = [number, number];
 
 const GREEK: Record<string, string> = {
@@ -33,20 +33,15 @@ export const standing = (id: string): Kind | "self" => {
 /* The stay he is at, or the one he is heading for. The others make room for him there. */
 const berth = (t: number | null) => (t === null ? undefined : route.find((s) => t <= s.time.to)) ?? route.at(-1)!;
 
-/* Where Palamas is at a moment: at a stay, or on the way to the next one. */
-export function palamasAt(t: number | null): Point & { moving: boolean } {
-  const at = (i: number): Point => ({ lon: route[i]!.place.lon!, lat: route[i]!.place.lat! });
-  if (t === null || t >= route.at(-1)!.time.from) return { ...at(route.length - 1), moving: false };
-  const i = route.findLastIndex((s) => s.time.from <= t);
-  const here = route[i]!;
-  const next = route[i + 1]!;
-  if (t <= here.time.to) return { ...at(i), moving: false };
-  const f = (t - here.time.to) / (next.time.from - here.time.to);
-  const [a, b] = [at(i), at(i + 1)];
-  const c = bend([a.lon, a.lat], [b.lon, b.lat], 0.16);
-  const mix = (p: number, q: number, r: number) => (1 - f) ** 2 * p + 2 * f * (1 - f) * q + f ** 2 * r;
-  return { lon: mix(a.lon, c[0], b.lon), lat: mix(a.lat, c[1], b.lat), moving: true };
+/* How far along the route Palamas is at a moment: 4 is his fifth stay, 4.5 is halfway to the sixth.
+   He sets out slowly and arrives slowly. */
+export function progressAt(t: number | null): number {
+  if (t === null || t >= route.at(-1)!.time.from) return route.length - 1;
+  const i = Math.max(0, route.findLastIndex((s) => s.time.from <= t));
+  const f = (t - route[i]!.time.to) / (route[i + 1]!.time.from - route[i]!.time.to);
+  return i + (f <= 0 ? 0 : ease(Math.min(1, f)));
 }
+const ease = (f: number) => (f < 0.5 ? 2 * f * f : 1 - 2 * (1 - f) ** 2);
 
 /* The handle of a gentle curve between two points. */
 const bend = ([x0, y0]: XY, [x1, y1]: XY, amount: number): XY => [(x0 + x1) / 2 - (y1 - y0) * amount, (y0 + y1) / 2 + (x1 - x0) * amount];
@@ -54,6 +49,16 @@ const curve = (a: XY, b: XY, amount: number) => {
   const c = bend(a, b, amount);
   return `M${a[0].toFixed(1)} ${a[1].toFixed(1)}Q${c[0].toFixed(1)} ${c[1].toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`;
 };
+
+/* The first part of that curve, and the point it has reached. */
+const between = (a: XY, b: XY, f: number): XY => [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f];
+function part(a: XY, b: XY, amount: number, f: number): { d: string; end: XY } {
+  const c = bend(a, b, amount);
+  const c2 = between(a, c, f);
+  const end = between(c2, between(c, b, f), f);
+  return { end, d: `M${a.map((n) => n.toFixed(1)).join(" ")}Q${c2.map((n) => n.toFixed(1)).join(" ")} ${end.map((n) => n.toFixed(1)).join(" ")}` };
+}
+const ROAD_BEND = 0.16;
 
 /* Fans people out around the place they belong to, so none covers another. */
 function spread(nodes: { id: string; at: XY }[], keepClear: XY, compact: boolean): Record<string, XY> {
@@ -114,7 +119,10 @@ interface Props {
 export function Constellation({ view, t, shown, selection, onSelect }: Props) {
   const compact = view.width < 760;
   const put = (p: Point) => onScreen(view, p);
-  const palamas = palamasAt(t);
+  const palamas = useTravel(progressAt(t), view, (p) => {
+    const i = Math.min(Math.floor(p), route.length - 2);
+    return part(put(route[i]!.place as Point), put(route[i + 1]!.place as Point), ROAD_BEND, p - i).end;
+  });
   const heldBy = (c: Council) => shown.councils.has(c.id) && (t === null || c.time.from <= t);
   const council = selection?.type === "council" ? councils.find((c) => c.id === selection.id) : undefined;
   const focus = selection?.type === "person" ? selection.id : undefined;
@@ -148,12 +156,21 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     const [dx, dy] = offsets[p.id] ?? goal[p.id] ?? [0, 0];
     return [p.id, [x + dx, y + dy]];
   }));
-  if (cast.length > others.length) seat.set(PALAMAS, put(palamas));
+  if (cast.length > others.length) seat.set(PALAMAS, palamas.at);
 
   const ties = links.filter((l) => shown.kinds.has(l.kind) && isOn(l.time, t) && seat.has(l.from) && seat.has(l.to));
   const near = new Set(ties.filter((l) => l.from === focus || l.to === focus).flatMap((l) => [l.from, l.to]));
   /* A council has the map to itself; the people come back when it is closed. */
   const quiet = !!council;
+
+  /* The letters of this moment, from Palamas to whoever was to read them. Letters within one city have no line. */
+  const post = t === null || quiet || !shown.letters ? [] : worksAt(t).flatMap((w) => {
+    const seated = w.person ? seat.get(w.person) : undefined;
+    const b = seated ?? (w.place ? put(placeOf(w.place) as Point) : undefined);
+    if (w.kind !== "letter" || !b) return [];
+    const a = w.sentFrom ? put(placeOf(w.sentFrom) as Point) : palamas.at;
+    return Math.hypot(a[0] - b[0], a[1] - b[1]) < (compact ? 16 : 60) ? [] : [{ w, a, b, seated: !!seated }];
+  });
 
   /* Dots for the sees, larger where more councils were signed. */
   const dots = sees.flatMap((s) => {
@@ -171,6 +188,18 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
   /* Names of towns, where there is room for them. */
   const taken: [number, number, number, number][] = (quiet ? [] : [...seat].filter(([id]) => !focus || id === focus || id === PALAMAS || near.has(id))).map(([id, [x, y]]) => (id === PALAMAS ? [x - 52, y - 36, x + 52, y + 56] : [x - 44, y - 24, x + 44, y + 40]));
   const free = (b: [number, number, number, number]) => !taken.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  const readers = compact ? [] : post.flatMap(({ w, b, seated }) => {
+    const text = w.name.replace(/^Letter to /, "to ");
+    const half = text.length * 3.4 + 3;
+    if (seated) return [];
+    for (const y of [b[1] + 18, b[1] - 10]) {
+      const box: [number, number, number, number] = [b[0] - half, y - 12, b[0] + half, y + 4];
+      if (!free(box)) continue;
+      taken.push(box);
+      return [{ id: w.id, text, x: b[0], y }];
+    }
+    return [];
+  });
   const names = [...dots].sort((a, b) => Number(b.picked) - Number(a.picked) || Number(b.lit) - Number(a.lit) || b.r - a.r).flatMap((d) => {
     const w = d.s.name.length * 6.6 + 6;
     for (const side of [1, -1]) {
@@ -183,14 +212,14 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     return [];
   });
 
-  /* The journey so far, one curve per move. */
+  /* The journey so far, one curve per move. The curve he is on draws itself behind him. */
   const legs = !shown.journey ? [] : route.slice(1).flatMap((next, i) => {
     const from = route[i]!;
-    if (from.place === next.place || (t !== null && t < from.time.to)) return [];
-    const going = t !== null && t < next.time.from;
-    return [{ id: next.claim.id, a: put(from.place as Point), b: going ? seat.get(PALAMAS) ?? put(palamas) : put(next.place as Point), bend: going ? 0.05 : 0.16, uncertain: next.claim.assessment !== "attested" }];
+    const done = Math.min(1, palamas.progress - i);
+    if (from.place === next.place || done <= 0) return [];
+    return [{ id: next.claim.id, d: part(put(from.place as Point), put(next.place as Point), ROAD_BEND, done).d, uncertain: next.claim.assessment !== "attested", now: palamas.moving && done < 1 }];
   });
-  const stops = !shown.journey ? [] : [...new Map(route.filter((s) => t === null || s.time.from <= t).map((s) => [s.place.id, s.place])).values()];
+  const stops = !shown.journey ? [] : [...new Map(route.slice(0, Math.floor(palamas.progress + 0.001) + 1).map((s) => [s.place.id, s.place])).values()];
 
   return (
     <>
@@ -211,7 +240,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           </g>
         )}
         <g className={quiet || (focus && focus !== PALAMAS) ? "journey quiet" : "journey"}>
-          {legs.map((l) => <path key={l.id} className={l.uncertain ? "uncertain" : undefined} d={curve(l.a, l.b, l.bend)} />)}
+          {legs.map((l) => <path key={l.id} className={l.now ? "now" : l.uncertain ? "uncertain" : undefined} d={l.d} />)}
           {stops.map((p) => { const [x, y] = put(p as Point); return <circle key={p.id} cx={x} cy={y} r={2.6} />; })}
         </g>
         <g className="dots">
@@ -238,6 +267,19 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
             return <path key={l.id} data-link={l.id} className={`${l.kind}${loud ? "" : " faint"}`} d={curve(seat.get(l.from)!, seat.get(l.to)!, l.from < l.to ? 0.14 : -0.14)} />;
           })}
         </g>}
+        <g className="post">
+          {post.map(({ w, a, b, seated }, i) => {
+            const path = curve(a, b, -0.2);
+            return (
+              <g key={w.id} data-letter={w.id}>
+                <path d={path} />
+                {!seated && <circle cx={b[0]} cy={b[1]} r={3.4} />}
+                <g className="envelope" style={{ offsetPath: `path("${path}")`, animationDelay: `${-i * 0.7}s` }}><rect x={-8} y={-5.5} width={16} height={11} rx={1.5} /><path d="M-7.5 -4.5L0 1.5L7.5 -4.5" /></g>
+              </g>
+            );
+          })}
+        </g>
+        {readers.map((r) => <text key={r.id} className="reader" x={r.x} y={r.y}>{r.text}</text>)}
         {councils.filter((c) => heldBy(c) && (c === council || (t !== null && t - c.time.from < 0.9))).map((c) => {
           const [x, y] = put(c.place as Point);
           return <circle key={c.id} className={`ripple ${c.side}`} cx={x} cy={y} r={34} />;
@@ -261,6 +303,46 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
       )}
     </>
   );
+}
+
+/* Where Palamas is drawn. In playback he keeps to the moment. When the moment jumps, he still travels:
+   along his route if the place is a few stays away, straight across if it is farther. */
+const NEAR = 4;
+interface Trip { from: number; spot: XY; share: number; direct: boolean }
+function useTravel(goal: number, view: View, along: (progress: number) => XY): { at: XY; progress: number; moving: boolean } {
+  const [trip, setTrip] = useState<Trip | null>(null);
+  /* Where he was last drawn. The spot is kept apart from the view, so the map can move under him. */
+  const drawn = useRef<{ progress: number; spot: XY; direct: boolean } | null>(null);
+  const last = useRef(goal);
+  const frame = useRef(0);
+  useEffect(() => () => cancelAnimationFrame(frame.current), []);
+
+  useLayoutEffect(() => {
+    /* Half a stay between two frames is more than any playback speed covers. */
+    const jumped = Math.abs(goal - last.current) > 0.5;
+    last.current = goal;
+    if (!jumped || !drawn.current || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const { progress: from, spot, direct: astray } = drawn.current;
+    const legs = Math.abs(goal - from);
+    const direct = astray || legs > NEAR;
+    const length = direct ? 2400 : 1000 + legs * 700;
+    const began = performance.now();
+    const step = (time: number) => {
+      const share = Math.min(1, Math.max(0, (time - began) / length));
+      setTrip(share < 1 ? { from, spot, direct, share: ease(share) } : null);
+      if (share < 1) frame.current = requestAnimationFrame(step);
+    };
+    cancelAnimationFrame(frame.current);
+    step(began);
+  }, [goal]);
+
+  const progress = trip && !trip.direct ? trip.from + (goal - trip.from) * trip.share : goal;
+  const at = trip?.direct ? between([trip.spot[0] * view.k + view.left, trip.spot[1] * view.k + view.top], along(goal), trip.share) : along(progress);
+  /* Runs after the effect above, which needs the place he had before this moment. */
+  useLayoutEffect(() => {
+    drawn.current = { progress, spot: [(at[0] - view.left) / view.k, (at[1] - view.top) / view.k], direct: !!trip?.direct };
+  });
+  return { progress, at, moving: !trip?.direct && progress % 1 !== 0 };
 }
 
 /* Moves each offset smoothly to its new place. */

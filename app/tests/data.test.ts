@@ -20,12 +20,14 @@ const data = (): Dataset => ({
     ...json("palamas/stays.json"),
     ...json("palamas/relationship-claims.json"),
     ...json("palamas/council-claims.json"),
+    ...json("palamas/work-claims.json"),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
   places: json("places.json"),
   people: json("people.json"),
   councils: json("palamas/councils.json"),
+  works: json("palamas/works.json"),
   signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),
   route: json("palamas/route.json"),
 });
@@ -51,6 +53,11 @@ describe("the data in the repository", () => {
     expect(count("constantinople-1347-after-may")).toBe(12);
     expect(count("constantinople-1347-spring")).toBe(14);
     expect(count("constantinople-1368")).toBe(18 + 8);
+  });
+  test("holds all 23 letters in Sinkewicz's inventory, each with a recipient", () => {
+    const letters = (json("palamas/works.json") as Row[]).filter((w) => w.kind === "letter");
+    const numbers = letters.map((l) => (json("palamas/work-claims.json") as Row[]).find((c) => c.entity === l.work)!.evidence[0].locator.match(/no\. (\d+)/)[1]);
+    expect(numbers.map(Number).sort((a, b) => a - b)).toEqual(Array.from({ length: 23 }, (_, i) => 21 + i));
   });
   test("has the fields the pages need in every council record", () => {
     for (const r of records) expect(CouncilRecord.safeParse(r).error?.issues, r.id).toBeUndefined();
@@ -118,6 +125,9 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["a signature at an unknown council", (d) => { (d.signatures[0] as Row).event = "event:nowhere"; }, /unknown council/],
   ["a signature with no page", (d) => { (d.signatures[0] as Row).locator = ""; }, /locator/],
   ["a council nobody placed or dated", (d) => { d.claims = d.claims.filter((c) => (c as Row).id !== "claim:constantinople-1368-took-place"); }, /where and when/],
+  ["a work nobody dated", (d) => { d.claims = d.claims.filter((c) => (c as Row).id !== "claim:wrote-letter-anna"); }, /when it was written/],
+  ["a letter to nobody", (d) => { (d.works as Row[]).find((w) => w.kind === "letter")!.to = null; }, /recipient/],
+  ["a letter sent to an unknown place", (d) => { (d.works as Row[]).find((w) => w.place)!.place = "place:nowhere"; }, /unknown place/],
   ["an unknown field", (d) => { claim(d).certainty = "high"; }, /certainty/],
 ];
 

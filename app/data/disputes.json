@@ -1,5 +1,12 @@
 [
   {"id": "dispute:palamas-death-year", "title": "Year of the death of Gregory Palamas", "summary": "The day, 14 November, is not in dispute. Fourteenth-century sources point to 1357, 1358 or 1359."},
   {"id": "dispute:palamas-enters-thessalonica", "title": "When Palamas entered Thessalonica", "summary": "Russell dates the entry to September 1350, with Lemnos in the summer before it. Rigo has almost a year on Lemnos and the entry in October 1349. Meyendorff (1964, p. 92) gives the beginning of 1350."},
-  {"id": "dispute:july-1341-outcome", "title": "What the council of July 1341 decided", "summary": "Akindynos is said to have been condemned, but the meeting is also described as ending without a decision."}
+  {"id": "dispute:july-1341-outcome", "title": "What the council of July 1341 decided", "summary": "Akindynos is said to have been condemned, but the meeting is also described as ending without a decision."},
+  {"id": "dispute:date-of-life-of-peter", "title": "When Palamas wrote: Life of St Peter the Athonite", "summary": "The map follows the later study by Rigo, which both Sinkewicz and Russell accept, over Meyendorff's \"about 1334\"."},
+  {"id": "dispute:date-of-union-and-distinction", "title": "When Palamas wrote: On Union and Distinction", "summary": "The map follows Sinkewicz's inventory of 2002. Meyendorff left it open between 1341 and 1344."},
+  {"id": "dispute:date-of-theophanes", "title": "When Palamas wrote: Theophanes", "summary": "The map follows Sinkewicz's inventory of 2002. Meyendorff gave 1343."},
+  {"id": "dispute:date-of-letter-bessarion", "title": "When Palamas wrote: Letter to Bessarion", "summary": "The map follows Rigo's redating to 1345, which Russell accepts, over the older date of 1343 to 1344."},
+  {"id": "dispute:date-of-homily-31", "title": "When Palamas wrote: Homily 31, for the first of August", "summary": "The map follows Sinkewicz, who ties it to the plague. Veniamin takes the illness in it to be Palamas's last."},
+  {"id": "dispute:date-of-150-chapters", "title": "When Palamas wrote: One Hundred and Fifty Chapters", "summary": "The map follows Sinkewicz, who edited the text. Meyendorff put it in 1344 to 1347."},
+  {"id": "dispute:date-of-captivity-letters", "title": "When Palamas wrote his letters from captivity", "summary": "Both letters describe Nicaea in July. Sinkewicz dates them to 1354. Russell, following Philippidis-Braat, has the first written in late July or early August 1355 and the letter to his church sent from Constantinople in August 1355, though elsewhere he gives July 1354."}
 ]

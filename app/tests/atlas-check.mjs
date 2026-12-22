@@ -41,6 +41,17 @@ async function walk(browser, name, width, height, theme, map) {
   expect(/Council of Adrianople/.test(await page.locator(".chapter").innerText()), `${name}: next event after 1345 is the council of Adrianople`);
   await page.getByRole("button", { name: "Previous event" }).click();
   expect(/November 1344/.test(await page.locator(".chapter").innerText()), `${name}: the event before it is the synod of 1344`);
+  await range.fill("1343.3");
+  expect(/Letter to Symeon/.test(await page.locator(".writing").innerText()), `${name}: names a letter in 1343`);
+  const letters = await page.locator("[data-letter]").evaluateAll((all) => all.map((e) => e.dataset.letter));
+  for (const to of ["daniel", "athanasios", "dionysios"]) expect(letters.includes(`work:letter-${to}`), `${name}: a line for the letter to ${to}`);
+  await page.locator(".writing li button").first().click();
+  expect(await page.locator(".shelf li details[open]").count() === 1, `${name}: a name opens the work in the panel`);
+  expect(/Sinkewicz 2002, p\. \d/.test(await page.locator(".shelf li details[open] .proof").innerText()), `${name}: a work shows its page`);
+  await close();
+  await page.getByRole("searchbox").fill("triads");
+  expect((await page.locator(".find li button").count()) === 3, `${name}: search finds the three series of Triads`);
+  await page.getByRole("searchbox").fill("");
   const speeds = {};
   for (const speed of ["Slow", "Fast"]) {
     await range.fill("1345");

@@ -9,6 +9,8 @@ import linkClaims from "../data/palamas/relationship-claims.json";
 import stayClaims from "../data/palamas/stays.json";
 import councilRows from "../data/palamas/councils.json";
 import councilClaims from "../data/palamas/council-claims.json";
+import workRows from "../data/palamas/works.json";
+import workClaims from "../data/palamas/work-claims.json";
 import routeIds from "../data/palamas/route.json";
 import feb1347 from "../data/attestations/palamite/constantinople-1347-february.json";
 import late1347 from "../data/attestations/palamite/constantinople-1347-after-may.json";
@@ -16,7 +18,7 @@ import spr1347 from "../data/attestations/palamite/constantinople-1347-spring.js
 import jul1347 from "../data/attestations/palamite/constantinople-1347-july.json";
 import apr1368 from "../data/attestations/palamite/constantinople-1368.json";
 import { records } from "./council-data";
-import type { Claim, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source } from "./schema";
+import type { Claim, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source, WorkCard } from "./schema";
 
 export type Span = { from: number; to: number; label: string };
 export type Kind = NonNullable<RelationshipType["kind"]>;
@@ -117,13 +119,25 @@ for (const council of councils)
     see.entries.push({ council, signer });
   }
 
+/* What Palamas wrote, in order of date. */
+export interface Work extends WorkCard { id: string; name: string; claim: Claim; time: Span }
+export const works: Work[] = (workRows as WorkCard[]).map((card) => {
+  const claim = (workClaims as unknown as Claim[]).find((c) => c.entity === card.work)!;
+  return { ...card, id: card.work, name: nameOf(card.work), claim, time: claim.time! };
+});
+/* The works that may belong to a moment, the most closely dated first. One dated to a day stays for three months, so that it can be read. */
+export const worksAt = (t: number) =>
+  works.filter((w) => w.time.from <= t && t <= Math.max(w.time.to, w.time.from + 0.25))
+    .sort((a, b) => (a.time.to - a.time.from) - (b.time.to - b.time.from) || Number(b.kind === "letter") - Number(a.kind === "letter") || b.time.from - a.time.from);
+
 /* Search ignores accents and case. */
 const plain = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-export type Selection = { type: "person" | "council" | "see"; id: string };
+export type Selection = { type: "person" | "council" | "see"; id: string; /* A work to open in the panel of Palamas. */ work?: string };
 export interface Hit extends Selection { name: string; detail: string }
 const index: Hit[] = [
   ...people.map((p): Hit => ({ type: "person", id: p.id, name: p.name, detail: p.role })),
   ...councils.map((c): Hit => ({ type: "council", id: c.id, name: c.name, detail: c.time.label })),
+  ...works.map((w): Hit => ({ type: "person", id: PALAMAS, work: w.id, name: w.name, detail: w.time.label })),
   ...sees.map((s): Hit => ({ type: "see", id: s.id, name: s.name, detail: "See or city" })),
 ];
 export function find(query: string): Hit[] {

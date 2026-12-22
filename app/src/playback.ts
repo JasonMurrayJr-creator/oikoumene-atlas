@@ -1,4 +1,4 @@
-import { councils, FIRST_YEAR, LAST_YEAR, route } from "./atlas-data";
+import { councils, FIRST_YEAR, LAST_YEAR, route, type Point } from "./atlas-data";
 
 export const SPEEDS = [{ rate: 0.5, label: "Slow" }, { rate: 1, label: "Normal" }, { rate: 2, label: "Fast" }];
 
@@ -6,13 +6,14 @@ export const SPEEDS = [{ rate: 0.5, label: "Slow" }, { rate: 1, label: "Normal" 
 const YEARS_PER_SECOND = 1 / 12;
 /* About four words a second, and never less than four seconds. */
 const reading = (text: string) => Math.max(4, 1.5 + text.split(" ").length / 4);
-const ROAD_SECONDS = 1.2;
+/* Every road is slow enough to follow by eye, and a long one takes longer. */
+const road = (a: Point, b: Point) => Math.min(6, 2 + Math.hypot((b.lon - a.lon) * 0.76, b.lat - a.lat));
 
 interface Stretch { from: number; to: number; seconds: number }
 const stretch = (from: number, to: number, least: number): Stretch => ({ from, to, seconds: Math.max((to - from) / YEARS_PER_SECOND, least) });
 const stretches = route.flatMap((s, i) => {
   const next = route[i + 1];
-  return [stretch(Math.max(s.time.from, FIRST_YEAR), s.time.to, reading(s.claim.evidence[0]!.says)), ...(next ? [stretch(s.time.to, next.time.from, ROAD_SECONDS)] : [])];
+  return [stretch(Math.max(s.time.from, FIRST_YEAR), s.time.to, reading(s.claim.evidence[0]!.says)), ...(next ? [stretch(s.time.to, next.time.from, road(s.place as Point, next.place as Point))] : [])];
 }).filter((s) => s.to > s.from);
 stretches.push(stretch(stretches.at(-1)!.to, LAST_YEAR, 0));
 
