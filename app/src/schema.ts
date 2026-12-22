@@ -24,6 +24,10 @@ export const RelationshipType = z.strictObject({
   definition: z.string().min(1),
   subject: z.array(z.string()).min(1),
   object: z.array(z.string()).min(1),
+  /* How the map draws it, and its wording read from each end. */
+  kind: z.enum(["teacher", "ally", "opponent", "patron", "family"]).optional(),
+  label: z.string().min(1).optional(),
+  inverse: z.string().min(1).optional(),
 });
 
 export const Relationship = z.strictObject({ id: id("rel"), subject: z.string(), type: z.string(), object: z.string() });
@@ -48,6 +52,12 @@ export const ClaimDate = z
   .refine((d) => d.endEarliest == null || d.endLatest == null || d.endEarliest <= d.endLatest, "the end range is reversed")
   .refine((d) => d.startEarliest == null || d.endLatest == null || d.startEarliest <= d.endLatest, "the end comes before the start")
   .refine((d) => !d.monthDay || (d.calendar && d.startEarliest != null && d.startEarliest === d.startLatest), "a day needs a calendar and one exact year");
+
+/* A position on the timeline in decimal years. The label carries the real wording:
+   the numbers only place the bar, and never claim more precision than the label. */
+export const TimeSpan = z
+  .strictObject({ from: z.number(), to: z.number(), label: z.string().min(1) })
+  .refine((t) => t.from <= t.to, "the time span is reversed");
 
 /* How a source leads to a year, for the diagram. Positions are decimal years. */
 const Reckoning = z.strictObject({
@@ -78,8 +88,10 @@ export const Claim = z
   .strictObject({
     id: id("claim"),
     entity: z.string().optional(),
-    attribute: z.enum(["died_on"]).optional(),
+    attribute: z.enum(["died_on", "stayed_at", "associated_with", "took_place"]).optional(),
     relationship: id("rel").optional(),
+    place: id("place").optional(),
+    time: TimeSpan.optional(),
     date: ClaimDate.optional(),
     interpretation: z.string().min(1).nullable(),
     assessment: z.enum(["attested", "strongly_supported", "inferred", "disputed", "uncertain", "unverified"]),
@@ -93,6 +105,7 @@ export const Claim = z
   .refine((c) => (c.entity === undefined) !== (c.relationship === undefined), "a claim is about one entity or one relationship")
   .refine((c) => (c.entity === undefined) === (c.attribute === undefined), "a claim about an entity needs an attribute")
   .refine((c) => c.attribute !== "died_on" || c.date?.startEarliest != null || c.date?.startLatest != null, "this attribute needs a date")
+  .refine((c) => !c.attribute || c.attribute === "died_on" || (c.place && c.time), "a claim about being somewhere needs a place and a time")
   .refine((c) => (c.assessment === "disputed") === (c.dispute !== undefined), "disputed claims, and only those, belong to a dispute")
   .refine((c) => !c.preferred || (c.dispute && c.interpretation), "a preferred claim needs a dispute and written reasoning")
   .refine((c) => c.assessment !== "inferred" || c.interpretation, "an inferred claim needs written reasoning")
@@ -105,6 +118,45 @@ export const Claim = z
     else if (c.assessment === "attested" && !usable.some((e) => e.access === "read")) ctx.addIssue("an attested claim needs a source that was opened directly");
     else if (c.assessment === "strongly_supported" && new Set(usable.map((e) => e.source)).size < 2) ctx.addIssue("a strongly supported claim needs two sources");
   });
+
+/* A place with no coordinates stays in the data and off the map. */
+export const Place = z
+  .strictObject({
+    id: id("place"),
+    name: z.string().min(1),
+    modern: z.string().nullable(),
+    lat: z.number().min(-90).max(90).nullable(),
+    lon: z.number().min(-180).max(180).nullable(),
+    tier: z.enum(["A", "B", "C"]).nullable(),
+    pleiades: z.string().nullable(),
+    basis: z.string().min(1),
+  })
+  .refine((p) => (p.lat === null) === (p.lon === null) && (p.lat === null) === (p.tier === null), "coordinates and tier go together");
+
+export const PersonCard = z.strictObject({ person: id("person"), years: z.string().min(1), role: z.string().min(1) });
+
+export const CouncilCard = z.strictObject({
+  event: id("event"),
+  short: z.string().min(1),
+  side: z.enum(["for", "against"]),
+  presided: z.string().min(1),
+  outcome: z.string().min(1),
+  /* A file in attestations/palamite, or "PAL:" and a year for the records of the 1351 page. */
+  signatures: z.string().nullable(),
+  signatureNote: z.string().nullable(),
+});
+
+export const Signature = z.strictObject({
+  id: z.string().min(1),
+  event: id("event"),
+  name: z.string().min(1),
+  see: z.string().min(1),
+  place: id("place"),
+  rank: z.string().min(1),
+  note: z.string().nullable(),
+  source: id("source"),
+  locator: z.string().min(1),
+});
 
 /* The fields the pages rely on. The converter, not this schema, guards against unknown fields. */
 const text = z.string().nullable().optional();
@@ -137,6 +189,10 @@ export type Dispute = z.infer<typeof Dispute>;
 export type Evidence = z.infer<typeof Evidence>;
 export type Claim = z.infer<typeof Claim>;
 export type PersonLink = z.infer<typeof PersonLink>;
+export type Place = z.infer<typeof Place>;
+export type PersonCard = z.infer<typeof PersonCard>;
+export type CouncilCard = z.infer<typeof CouncilCard>;
+export type Signature = z.infer<typeof Signature>;
 
 export interface Dataset {
   entities: unknown[];
@@ -147,6 +203,11 @@ export interface Dataset {
   claims: unknown[];
   personLinks: unknown[];
   recordIds: Set<string>;
+  places: unknown[];
+  people: unknown[];
+  councils: unknown[];
+  signatures: unknown[];
+  route: string[];
 }
 
 /* Returns every problem found; an empty list means the data is sound. */
@@ -178,6 +239,11 @@ export function check(data: Dataset): string[] {
   const claims = read("claim", Claim, data.claims, (c) => c.id);
   const links = read("person link", PersonLink, data.personLinks, (l) => l.attestation);
 
+  const places = read("place", Place, data.places, (p) => p.id);
+  const people = read("person card", PersonCard, data.people, (p) => p.person);
+  const councils = read("council card", CouncilCard, data.councils, (c) => c.event);
+  const signatures = read("signature", Signature, data.signatures, (s) => s.id);
+
   const category = new Map<string, string>(entities.map((e) => [e.id, e.category]));
   const has = (rows: { id: string }[], wanted: string) => rows.some((r) => r.id === wanted);
 
@@ -192,6 +258,7 @@ export function check(data: Dataset): string[] {
   for (const c of claims) {
     if (c.entity && !category.has(c.entity)) problems.push(`${c.id}: unknown entity ${c.entity}`);
     if (c.relationship && !has(relationships, c.relationship)) problems.push(`${c.id}: unknown relationship ${c.relationship}`);
+    if (c.place && !has(places, c.place)) problems.push(`${c.id}: unknown place ${c.place}`);
     if (c.dispute && !has(disputes, c.dispute)) problems.push(`${c.id}: unknown dispute ${c.dispute}`);
     for (const e of c.evidence)
       for (const s of [e.source, e.via?.source])
@@ -205,5 +272,22 @@ export function check(data: Dataset): string[] {
     if (!data.recordIds.has(l.attestation)) problems.push(`person link: no council record ${l.attestation}`);
     if (category.get(l.person) !== "person") problems.push(`person link ${l.attestation}: ${l.person} is not a person`);
   }
+  for (const p of people) if (category.get(p.person) !== "person") problems.push(`person card: ${p.person} is not a person`);
+  for (const c of councils) {
+    if (category.get(c.event) !== "event") problems.push(`council card: ${c.event} is not an event`);
+    if (!claims.some((x) => x.entity === c.event && x.attribute === "took_place")) problems.push(`${c.event}: no claim says where and when it met`);
+  }
+  for (const s of signatures) {
+    if (!councils.some((c) => c.event === s.event)) problems.push(`${s.id}: unknown council ${s.event}`);
+    if (!has(places, s.place)) problems.push(`${s.id}: unknown place ${s.place}`);
+    if (!has(sources, s.source)) problems.push(`${s.id}: unknown source ${s.source}`);
+  }
+  data.route.forEach((stop, i) => {
+    const at = (k: string | undefined) => claims.find((c) => c.id === k)?.time;
+    const time = at(stop);
+    const before = at(data.route[i - 1]);
+    if (!time) problems.push(`route: no stay called ${stop}`);
+    else if (before && before.to > time.from) problems.push(`route: ${stop} starts before the stay ahead of it ends`);
+  });
   return problems;
 }

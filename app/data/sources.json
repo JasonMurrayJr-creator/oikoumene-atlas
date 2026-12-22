@@ -1,13 +1,14 @@
 [
-  { "id": "source:russell-2020", "kind": "scholarship", "short": "Russell 2020", "citation": "Norman Russell, Gregory Palamas: The Hesychast Controversy and the Debate with Islam, Translated Texts for Byzantinists 8 (Liverpool University Press, 2020)." },
-  { "id": "source:philotheos-life", "kind": "primary", "short": "Philotheos Kokkinos, Life of Palamas", "citation": "Philotheos Kokkinos, Life of Gregory Palamas (ed. Tsames 1985), read here in the translation of Russell 2020." },
-  { "id": "source:philotheos-akolouthia", "kind": "primary", "short": "Philotheos Kokkinos, Akolouthia", "citation": "Philotheos Kokkinos, Akolouthia for Gregory Palamas." },
-  { "id": "source:brief-chronicles", "kind": "primary", "short": "Byzantine brief chronicles", "citation": "Three anonymous brief chronicles (ed. P. Schreiner, Die byzantinischen Kleinchroniken)." },
-  { "id": "source:gregoras-history", "kind": "primary", "short": "Nikephoros Gregoras", "citation": "Nikephoros Gregoras, as reported by Russell 2020." },
-  { "id": "source:rigo-1993", "kind": "scholarship", "short": "Rigo 1993", "citation": "Antonio Rigo, La canonizzazione di Gregorio Palama (1993)." },
-  { "id": "source:beis-1903", "kind": "scholarship", "short": "Beïs 1903", "citation": "N. Beïs, in the journal Athena 16 (1903)." },
-  { "id": "source:dyovouniotis-1904", "kind": "scholarship", "short": "Dyovouniotis 1904", "citation": "K. I. Dyovouniotis, on the year of Palamas's death (1904)." },
-  { "id": "source:torrance-2020", "kind": "scholarship", "short": "Torrance 2020", "citation": "Alexis Torrance, Human Perfection in Byzantine Theology (Oxford University Press, 2020), chapter 5." },
-  { "id": "source:meyendorff-1964", "kind": "scholarship", "short": "Meyendorff 1964", "citation": "John Meyendorff, A Study of Gregory Palamas, trans. George Lawrence (Faith Press, 1964; French original 1959)." },
-  { "id": "source:veniamin-homilies", "kind": "scholarship", "short": "Veniamin, Homilies", "citation": "Christopher Veniamin, introduction to Saint Gregory Palamas: The Homilies." }
+  {"id": "source:russell-2020", "kind": "scholarship", "short": "Russell 2020", "citation": "Norman Russell, Gregory Palamas: The Hesychast Controversy and the Debate with Islam, Translated Texts for Byzantinists 8 (Liverpool University Press, 2020)."},
+  {"id": "source:philotheos-life", "kind": "primary", "short": "Philotheos Kokkinos, Life of Palamas", "citation": "Philotheos Kokkinos, Life of Gregory Palamas (ed. Tsames 1985), read here in the translation of Russell 2020."},
+  {"id": "source:philotheos-akolouthia", "kind": "primary", "short": "Philotheos Kokkinos, Akolouthia", "citation": "Philotheos Kokkinos, Akolouthia for Gregory Palamas."},
+  {"id": "source:brief-chronicles", "kind": "primary", "short": "Byzantine brief chronicles", "citation": "Three anonymous brief chronicles (ed. P. Schreiner, Die byzantinischen Kleinchroniken)."},
+  {"id": "source:gregoras-history", "kind": "primary", "short": "Nikephoros Gregoras", "citation": "Nikephoros Gregoras, as reported by Russell 2020."},
+  {"id": "source:rigo-1993", "kind": "scholarship", "short": "Rigo 1993", "citation": "Antonio Rigo, La canonizzazione di Gregorio Palama (1993)."},
+  {"id": "source:beis-1903", "kind": "scholarship", "short": "Beïs 1903", "citation": "N. Beïs, in the journal Athena 16 (1903)."},
+  {"id": "source:dyovouniotis-1904", "kind": "scholarship", "short": "Dyovouniotis 1904", "citation": "K. I. Dyovouniotis, on the year of Palamas's death (1904)."},
+  {"id": "source:torrance-2020", "kind": "scholarship", "short": "Torrance 2020", "citation": "Alexis Torrance, Human Perfection in Byzantine Theology (Oxford University Press, 2020), chapter 5."},
+  {"id": "source:meyendorff-1964", "kind": "scholarship", "short": "Meyendorff 1964", "citation": "John Meyendorff, A Study of Gregory Palamas, trans. George Lawrence (Faith Press, 1964; French original 1959)."},
+  {"id": "source:veniamin-homilies", "kind": "scholarship", "short": "Veniamin, Homilies", "citation": "Christopher Veniamin, introduction to Saint Gregory Palamas: The Homilies."},
+  {"id": "source:rigo-2026", "kind": "scholarship", "short": "Rigo 2026", "citation": "Antonio Rigo, Dal pulpito al codice: la genesi dell'omiliario di Gregorio Palamas (Venice: Edizioni Ca' Foscari, 2026)."}
 ]

@@ -1,3 +1,12 @@
 [
-  { "code": "held_office", "definition": "Held an ecclesiastical or civil office attached to the object.", "subject": ["person"], "object": ["ecclesiastical_unit", "institution"] }
+  {"code": "held_office", "definition": "Held an ecclesiastical or civil office attached to the object.", "subject": ["person"], "object": ["ecclesiastical_unit", "institution"]},
+  {"code": "taught", "definition": "Taught the object, in a school or as an elder.", "subject": ["person"], "object": ["person"], "kind": "teacher", "label": "taught", "inverse": "pupil of"},
+  {"code": "spiritual_father_of", "definition": "Was spiritual father to the object.", "subject": ["person"], "object": ["person"], "kind": "teacher", "label": "spiritual father of", "inverse": "spiritual child of"},
+  {"code": "allied_with", "definition": "Worked for the object's cause, or beside the object, in the controversy.", "subject": ["person"], "object": ["person"], "kind": "ally", "label": "ally of", "inverse": "ally of"},
+  {"code": "wrote_life_of", "definition": "Wrote a Life of the object.", "subject": ["person"], "object": ["person"], "kind": "ally", "label": "wrote the Life of", "inverse": "his Life written by"},
+  {"code": "consecrated", "definition": "Consecrated the object a bishop.", "subject": ["person"], "object": ["person"], "kind": "ally", "label": "consecrated", "inverse": "consecrated by"},
+  {"code": "opposed", "definition": "Opposed the object in writing, in council or by sentence.", "subject": ["person"], "object": ["person"], "kind": "opponent", "label": "opponent of", "inverse": "opposed by"},
+  {"code": "patron_of", "definition": "Gave the object political protection or office.", "subject": ["person"], "object": ["person"], "kind": "patron", "label": "patron of", "inverse": "under the patronage of"},
+  {"code": "dealt_with", "definition": "Had dealings with the object as ruler or official.", "subject": ["person"], "object": ["person"], "kind": "patron", "label": "dealt with", "inverse": "dealt with"},
+  {"code": "kin_of", "definition": "Was a brother, sister, parent or child of the object.", "subject": ["person"], "object": ["person"], "kind": "family", "label": "family of", "inverse": "family of"}
 ]

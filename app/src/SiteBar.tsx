@@ -17,7 +17,7 @@ export function setTheme(theme: Theme) {
   window.dispatchEvent(new Event("themechange"));
 }
 
-export function SiteBar({ page }: { page: "council" | "death-date" }) {
+export function SiteBar({ page }: { page: "atlas" | "council" | "death-date" }) {
   const [theme, set] = useState<Theme>(current);
   const next = theme === "dark" ? "light" : "dark";
   return (
@@ -26,6 +26,9 @@ export function SiteBar({ page }: { page: "council" | "death-date" }) {
         Oikoumene <span>A Historical Atlas of the Christian World</span>
       </a>
       <nav aria-label="Site">
+        <a href="./atlas.html" aria-current={page === "atlas" ? "page" : undefined}>
+          The map
+        </a>
         <a href="./constantinople-1351.html" aria-current={page === "council" ? "page" : undefined}>
           Councils of 1341 and 1351
         </a>

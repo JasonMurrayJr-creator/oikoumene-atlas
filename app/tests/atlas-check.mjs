@@ -1,0 +1,79 @@
+/* Walks through the map in a real browser at several sizes. Run a preview server first:
+   npm run build && npm run preview -- --port 4173
+   CHROME can name the browser to use. */
+import { chromium } from "playwright";
+
+const url = process.env.ATLAS_URL ?? "http://localhost:4173/atlas.html";
+const start = (args) => chromium.launch({ executablePath: process.env.CHROME, args });
+const webgl = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"];
+let failures = 0;
+const expect = (ok, what) => { if (!ok) { failures++; console.log("FAILED", what); } };
+
+async function walk(browser, name, width, height, theme, map) {
+  const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce", hasTouch: width < 860 });
+  page.on("pageerror", (e) => expect(false, `${name}: ${e.message}`));
+  page.on("console", (m) => { if (m.type() === "error") expect(false, `${name}: ${m.text()}`); });
+  await page.addInitScript((t) => localStorage.setItem("theme", t), theme);
+  await page.goto(url);
+  const small = width <= 860;
+  const layers = async () => { if (small) await page.getByRole("button", { name: "Layers" }).click(); };
+  const close = async () => { if (await page.locator(".panel").count()) await page.getByRole("button", { name: "Close details" }).click(); };
+  await page.locator(".face.self").waitFor();
+  expect((await page.locator(`[data-testid=${map}]`).count()) === 1, `${name}: uses ${map}`);
+  expect((await page.locator(".face").count()) === 29, `${name}: 29 people with all years shown`);
+  expect((await page.locator(".ties path").count()) === 40, `${name}: 40 links`);
+
+  const range = page.getByRole("slider", { name: "Year" });
+  const seen = {};
+  for (const year of [1344.9, 1351.5, 1354.4, 1362]) {
+    await range.fill(String(Math.round((year - 1330) / 0.02) * 0.02 + 1330));
+    seen[year] = { caption: await page.locator(".moment span").innerText(), people: await page.locator(".face").count() };
+  }
+  expect(/Blachernai/.test(seen[1344.9].caption), `${name}: in prison in 1344`);
+  expect(/Pegai/.test(seen[1354.4].caption), `${name}: at Pegai in 1354`);
+  expect(/After the death/.test(seen[1362].caption), `${name}: after his death in 1362`);
+  expect(seen[1351.5].people < 29, `${name}: fewer people in one year`);
+  await page.getByRole("button", { name: "All years" }).click();
+
+  for (const [council, people] of [["February 1347", 11], ["1351", 37], ["1368", 26]]) {
+    await layers();
+    await page.locator(".council-list").getByRole("button", { name: council, exact: true }).click();
+    const names = (await page.locator(".names summary span").allInnerTexts()).reduce((n, x) => n + Number(x), 0);
+    expect(names === people, `${name}: ${council} lists ${people} names, found ${names}`);
+    expect((await page.locator(".rays path").count()) > 0, `${name}: ${council} draws its lines`);
+    if (council === "1368") expect((await page.locator(".dot.opposed:not(.dim)").count()) === 0, `${name}: nobody who signed in 1368 is marked as an opponent`);
+    await close();
+  }
+  await layers();
+  await page.getByRole("switch", { name: "Opponents" }).uncheck();
+  expect((await page.locator(".ties .opponent").count()) === 0, `${name}: opponents switched off`);
+  await page.getByRole("switch", { name: "Opponents" }).check();
+  await page.getByRole("button", { name: "Hide all" }).click();
+  expect((await page.locator(".dot").count()) === 0, `${name}: councils switched off`);
+  await page.getByRole("button", { name: "Show all" }).click();
+  await layers();
+
+  await page.getByRole("searchbox").fill("nicaea");
+  expect((await page.locator(".find .none").count()) === 1, `${name}: says so when nothing matches`);
+  await page.getByRole("searchbox").fill("dusan");
+  await page.keyboard.press("Enter");
+  expect(/Dušan/.test(await page.locator(".panel h2").innerText()), `${name}: search without accents finds Dušan`);
+  await page.locator(".panel .links summary").first().click();
+  expect(/Russell 2020, pp?\. \d/.test(await page.locator(".panel .proof").first().innerText()), `${name}: a link shows its page`);
+  await page.keyboard.press("Escape");
+  expect((await page.locator(".panel").count()) === 0, `${name}: Escape closes the panel`);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${name}: no sideways scrolling`);
+  await page.close();
+  console.log("walked", name);
+}
+
+const [live, plain] = await Promise.all([start(webgl), start(["--disable-3d-apis"])]);
+await Promise.all([
+  walk(live, "desktop, dark", 1440, 900, "dark", "atlas-map"),
+  walk(live, "phone, vellum", 390, 844, "light", "atlas-map"),
+  walk(plain, "desktop, no WebGL", 1280, 800, "light", "painted-map"),
+  walk(plain, "phone, no WebGL", 320, 640, "dark", "painted-map"),
+]);
+await Promise.all([live.close(), plain.close()]);
+console.log(failures ? `${failures} checks failed` : "every check passed");
+process.exit(failures ? 1 : 0);

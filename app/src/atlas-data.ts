@@ -1,0 +1,130 @@
+import placeRows from "../data/places.json";
+import entityRows from "../data/entities.json";
+import peopleRows from "../data/people.json";
+import sourceRows from "../data/sources.json";
+import disputeRows from "../data/disputes.json";
+import typeRows from "../data/relationship-types.json";
+import relationshipRows from "../data/relationships.json";
+import linkClaims from "../data/palamas/relationship-claims.json";
+import stayClaims from "../data/palamas/stays.json";
+import councilRows from "../data/palamas/councils.json";
+import councilClaims from "../data/palamas/council-claims.json";
+import routeIds from "../data/palamas/route.json";
+import feb1347 from "../data/attestations/palamite/constantinople-1347-february.json";
+import jul1347 from "../data/attestations/palamite/constantinople-1347-july.json";
+import apr1368 from "../data/attestations/palamite/constantinople-1368.json";
+import { records } from "./council-data";
+import type { Claim, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source } from "./schema";
+
+export type Span = { from: number; to: number; label: string };
+export type Kind = NonNullable<RelationshipType["kind"]>;
+export type Point = { lon: number; lat: number };
+
+export const PALAMAS = "person:gregory-palamas";
+export const FIRST_YEAR = 1330;
+export const LAST_YEAR = 1369;
+
+export const kinds: { id: Kind; label: string }[] = [
+  { id: "teacher", label: "Teachers and elders" },
+  { id: "ally", label: "Allies" },
+  { id: "opponent", label: "Opponents" },
+  { id: "patron", label: "Rulers and patrons" },
+  { id: "family", label: "Family" },
+];
+
+const byId = <T extends { id: string }>(rows: T[]) => new Map(rows.map((r) => [r.id, r]));
+const places = byId(placeRows as Place[]);
+const entities = byId(entityRows as Entity[]);
+export const sources = byId(sourceRows as Source[]);
+export const disputes = byId(disputeRows as Dispute[]);
+const types = new Map((typeRows as RelationshipType[]).map((t) => [t.code, t]));
+
+export const nameOf = (id: string) => entities.get(id)?.name ?? id;
+export const placeOf = (id: string) => places.get(id)!;
+
+export interface Stay { claim: Claim; place: Place; time: Span }
+const stays: Stay[] = (stayClaims as unknown as Claim[]).map((claim) => ({ claim, place: placeOf(claim.place!), time: claim.time! }));
+
+/* The stays the map draws, in order. The other reading of a disputed stay is only in the panel. */
+export const route: Stay[] = routeIds.map((id) => stays.find((s) => s.claim.id === id)!);
+export const alternatives: Stay[] = stays.filter((s) => s.claim.entity === PALAMAS && !route.includes(s));
+
+export interface Link { id: string; from: string; to: string; kind: Kind; label: string; inverse: string; claim: Claim; time: Span }
+export const links: Link[] = (relationshipRows as Relationship[]).flatMap((r) => {
+  const type = types.get(r.type)!;
+  const claim = (linkClaims as unknown as Claim[]).find((c) => c.relationship === r.id);
+  return type.kind && claim ? [{ id: r.id, from: r.subject, to: r.object, kind: type.kind, label: type.label!, inverse: type.inverse!, claim, time: claim.time! }] : [];
+});
+
+export interface Person extends PersonCard { id: string; name: string; stays: Stay[]; home: Stay; links: Link[] }
+
+const overlap = (a: Span, b: Span) => Math.min(a.to, b.to) - Math.max(a.from, b.from);
+
+export const people: Person[] = (peopleRows as PersonCard[]).map((card) => {
+  const own = stays.filter((s) => s.claim.entity === card.person);
+  const mine = links.filter((l) => l.from === card.person || l.to === card.person);
+  const withPalamas = mine.filter((l) => l.from === PALAMAS || l.to === PALAMAS);
+  /* With all years shown, a person stands where they were for most of their link with Palamas. */
+  const shared = (s: Stay) => Math.max(...withPalamas.map((l) => overlap(l.time, s.time)), -99);
+  const home = card.person === PALAMAS ? route.at(-1)! : own.reduce((a, b) => (shared(b) > shared(a) ? b : a));
+  return { ...card, id: card.person, name: nameOf(card.person), stays: card.person === PALAMAS ? route : own, home, links: mine };
+});
+export const personById = byId(people);
+
+export const isOn = (span: Span, t: number | null) => t === null || (span.from <= t && t <= span.to);
+export const stayAt = (p: Person, t: number | null) => (t === null ? p.home : p.stays.find((s) => isOn(s.time, t)));
+
+export interface Signer { id: string; name: string; see: string; at: Point | null; tier: string | null; note: string | null; rank: string; locator: string; sign: "signed" | "voted" | "present" | "opposed" }
+export interface Council extends CouncilCard { id: string; name: string; claim: Claim; time: Span; place: Place; signers: Signer[] }
+
+const palamite = [...feb1347, ...jul1347, ...apr1368] as Signature[];
+
+/* The 45 records of the 1351 page serve two councils. */
+function fromLiveAtlas(year: string): Signer[] {
+  return records
+    .filter((r) => (r.stance.party === "signed1341") === (year === "1341"))
+    .map((r) => ({
+      id: r.id, name: /name/.test(r.person.name) ? "Name not given" : r.person.name.replace(/[[\]]/g, ""), see: r.see.name, rank: r.rank, note: r.notes, tier: r.location.tier,
+      at: { lon: r.location.lon, lat: r.location.lat }, locator: year === "1341" ? "PG 151, 691" : "PG 151, 761-763",
+      sign: r.stance.party === "opponent" ? "opposed" : r.stance.party === "vote" ? "voted" : r.stance.party === "present" ? "present" : "signed",
+    }));
+}
+
+export const councils: Council[] = (councilRows as CouncilCard[]).map((card) => {
+  const claim = (councilClaims as unknown as Claim[]).find((c) => c.entity === card.event)!;
+  const signers = card.signatures?.startsWith("PAL:")
+    ? fromLiveAtlas(card.signatures.includes("1341") ? "1341" : "1351")
+    : palamite.filter((s) => s.event === card.event).map((s): Signer => {
+        const p = placeOf(s.place);
+        return { id: s.id, name: s.name, see: s.see, rank: s.rank, note: s.note, tier: p.tier, at: p.lat === null ? null : { lon: p.lon!, lat: p.lat }, locator: `Russell 2020, ${s.locator}`, sign: card.side === "against" ? "opposed" : "signed" };
+      });
+  return { ...card, id: card.event, name: nameOf(card.event), claim, time: claim.time!, place: placeOf(claim.place!), signers };
+});
+export const councilById = byId(councils);
+
+/* A dot on the map: one town, with everyone who signed or voted from there. */
+export interface See extends Point { id: string; name: string; tier: string; entries: { council: Council; signer: Signer }[] }
+export const sees: See[] = [];
+for (const council of councils)
+  for (const signer of council.signers) {
+    if (!signer.at) continue;
+    const id = `${signer.at.lat.toFixed(1)},${signer.at.lon.toFixed(1)}`;
+    let see = sees.find((s) => s.id === id);
+    if (!see) sees.push((see = { ...signer.at, id, name: signer.see.replace(/\s*\(.*/, ""), tier: signer.tier!, entries: [] }));
+    if (see.name.startsWith("Great Church")) see.name = signer.see;
+    see.entries.push({ council, signer });
+  }
+
+/* Search ignores accents and case. */
+const plain = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+export type Selection = { type: "person" | "council" | "see"; id: string };
+export interface Hit extends Selection { name: string; detail: string }
+const index: Hit[] = [
+  ...people.map((p): Hit => ({ type: "person", id: p.id, name: p.name, detail: p.role })),
+  ...councils.map((c): Hit => ({ type: "council", id: c.id, name: c.name, detail: c.time.label })),
+  ...sees.map((s): Hit => ({ type: "see", id: s.id, name: s.name, detail: "See or city" })),
+];
+export function find(query: string): Hit[] {
+  const q = plain(query.trim());
+  return q ? index.filter((h) => plain(`${h.name} ${h.detail}`).includes(q)).slice(0, 8) : [];
+}

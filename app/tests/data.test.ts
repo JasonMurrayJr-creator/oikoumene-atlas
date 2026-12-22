@@ -6,15 +6,27 @@ const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`
 const councils = readdirSync(new URL("../data/attestations/councils", import.meta.url)).map((f) => json(`attestations/councils/${f}`));
 const records = councils.flatMap((c) => c.records);
 
+const palamite = readdirSync(new URL("../data/attestations/palamite", import.meta.url));
+
 const data = (): Dataset => ({
   entities: json("entities.json"),
   sources: json("sources.json"),
   relationshipTypes: json("relationship-types.json"),
   relationships: json("relationships.json"),
   disputes: json("disputes.json"),
-  claims: json("claims.json"),
+  claims: [
+    ...json("claims.json"),
+    ...json("palamas/stays.json"),
+    ...json("palamas/relationship-claims.json"),
+    ...json("palamas/council-claims.json"),
+  ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
+  places: json("places.json"),
+  people: json("people.json"),
+  councils: json("palamas/councils.json"),
+  signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),
+  route: json("palamas/route.json"),
 });
 
 describe("the data in the repository", () => {
@@ -23,6 +35,19 @@ describe("the data in the repository", () => {
     expect(councils).toHaveLength(36);
     expect(records).toHaveLength(4370);
     expect(new Set(records.map((r) => r.id)).size).toBe(4370);
+  });
+  test("gives every person on the map a card, a place and a sourced link", () => {
+    const d = data() as unknown as Record<string, Row[]>;
+    for (const { person } of d.people!) {
+      expect(d.claims!.some((c) => c.entity === person && c.place), person).toBe(true);
+      expect(d.relationships!.some((r) => r.subject === person || r.object === person), person).toBe(true);
+    }
+    for (const r of d.relationships!) expect(d.claims!.some((c) => c.relationship === r.id && c.evidence.length), r.id).toBe(true);
+  });
+  test("keeps the signature counts the sources give", () => {
+    const count = (f: string) => json(`attestations/palamite/${f}.json`).length;
+    expect(count("constantinople-1347-february")).toBe(11);
+    expect(count("constantinople-1368")).toBe(18 + 8);
   });
   test("has the fields the pages need in every council record", () => {
     for (const r of records) expect(CouncilRecord.safeParse(r).error?.issues, r.id).toBeUndefined();
@@ -53,6 +78,14 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["a death with no date", (d) => { delete claim(d).date; }, /needs a date/],
   ["a record linked to something that is not a person", (d) => { (d.personLinks[0] as Row).person = "person:nobody"; }, /not a person/],
   ["the same relationship twice", (d) => { d.relationships.push({ ...(d.relationships[0] as Row), id: "rel:again" }); }, /entered twice/],
+  ["a stay with no place", (d) => { delete claim(d, "claim:palamas-at-nicaea").place; }, /needs a place and a time/],
+  ["a stay at a place that does not exist", (d) => { claim(d, "claim:palamas-at-nicaea").place = "place:nowhere"; }, /unknown place/],
+  ["a stay that ends before it starts", (d) => { claim(d, "claim:palamas-at-nicaea").time.to = 1300; }, /reversed/],
+  ["a journey out of order", (d) => { d.route.reverse(); }, /starts before/],
+  ["a place with half its coordinates", (d) => { (d.places[0] as Row).lat = null; }, /go together/],
+  ["a signature at an unknown council", (d) => { (d.signatures[0] as Row).event = "event:nowhere"; }, /unknown council/],
+  ["a signature with no page", (d) => { (d.signatures[0] as Row).locator = ""; }, /locator/],
+  ["a council nobody placed or dated", (d) => { d.claims = d.claims.filter((c) => (c as Row).id !== "claim:constantinople-1368-took-place"); }, /where and when/],
   ["an unknown field", (d) => { claim(d).certainty = "high"; }, /certainty/],
 ];
 

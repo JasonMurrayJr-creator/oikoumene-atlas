@@ -1,0 +1,5 @@
+[
+  {"id": "constantinople-1347-july-01", "event": "event:constantinople-1347-july", "name": "Matthew", "see": "Ephesus", "place": "place:ephesus", "rank": "Metropolitan", "note": "Leader of the dissident bishops. Named in Russell's account; the signatures themselves are lost.", "source": "source:russell-2020", "locator": "p. 293; p. 322 n. 102"},
+  {"id": "constantinople-1347-july-02", "event": "event:constantinople-1347-july", "name": "Neophytos", "see": "Philippi", "place": "place:philippi", "rank": "Metropolitan", "note": "Named as an associate of Matthew; the signatures themselves are lost.", "source": "source:russell-2020", "locator": "p. 293; p. 322 n. 102"},
+  {"id": "constantinople-1347-july-03", "event": "event:constantinople-1347-july", "name": "Joseph", "see": "Ganos", "place": "place:ganos", "rank": "Metropolitan", "note": "Named as an associate of Matthew; the signatures themselves are lost.", "source": "source:russell-2020", "locator": "p. 293; p. 322 n. 102"}
+]
