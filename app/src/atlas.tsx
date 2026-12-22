@@ -322,7 +322,7 @@ function StayRow({ stay, now, onTime }: { stay: Stay; now: boolean; onTime?: (t:
   );
 }
 
-const SIGNS: [Signer["sign"], string][] = [["signed", "Signed"], ["voted", "Gave a vote"], ["present", "Present, did not sign"], ["opposed", "Opposed to Palamas"]];
+const SIGNS: [Signer["sign"], string][] = [["signed", "Signed"], ["later", "Added their names later"], ["voted", "Gave a vote"], ["present", "Present, did not sign"], ["opposed", "Opposed to Palamas"]];
 
 function CouncilPanel({ council: c }: { council: Council }) {
   const missing = c.signers.filter((s) => !s.at).length;
@@ -347,7 +347,7 @@ function CouncilPanel({ council: c }: { council: Council }) {
         {SIGNS.map(([sign, label]) => {
           const own = c.signers.filter((s) => s.sign === sign);
           return own.length > 0 && (
-            <details key={sign} open={c.signers.length < 20 || sign === "signed"} className="names">
+            <details key={sign} open={c.signers.length < 20 || sign === "signed" || sign === "later"} className="names">
               <summary>{label} <span>{own.length}</span></summary>
               <ul>{own.map((s) => <li key={s.id}><b>{s.see}</b> {s.name}{s.rank === "Official" && ", official"}</li>)}</ul>
             </details>

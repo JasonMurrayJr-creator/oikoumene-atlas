@@ -154,6 +154,8 @@ export const Signature = z.strictObject({
   place: id("place"),
   rank: z.string().min(1),
   note: z.string().nullable(),
+  /* The name was added to the document after the council itself. */
+  later: z.literal(true).optional(),
   source: id("source"),
   locator: z.string().min(1),
 });

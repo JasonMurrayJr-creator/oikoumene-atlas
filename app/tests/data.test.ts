@@ -47,6 +47,7 @@ describe("the data in the repository", () => {
   test("keeps the signature counts the sources give", () => {
     const count = (f: string) => json(`attestations/palamite/${f}.json`).length;
     expect(count("constantinople-1347-february")).toBe(11 + 1);
+    expect(count("constantinople-1347-after-may")).toBe(12);
     expect(count("constantinople-1347-spring")).toBe(14);
     expect(count("constantinople-1368")).toBe(18 + 8);
   });

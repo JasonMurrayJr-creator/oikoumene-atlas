@@ -163,8 +163,9 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     if (x < -40 || y < -40 || x > view.width + 40 || y > view.height + 40) return [];
     const here = new Set(entries.map((e) => e.council.id)).size;
     const opposed = entries.some((e) => (!council || e.council === council) && e.signer.sign === "opposed");
+    const later = !!council && entries.filter((e) => e.council === council).every((e) => e.signer.sign === "later");
     const lit = council ? entries.some((e) => e.council === council) : true;
-    return [{ s, x, y, r: 3 + Math.min(here, 4) * 0.9, opposed, lit, picked: selection?.type === "see" && selection.id === s.id }];
+    return [{ s, x, y, r: 3 + Math.min(here, 4) * 0.9, opposed, later, lit, picked: selection?.type === "see" && selection.id === s.id }];
   });
 
   /* Names of towns, where there is room for them. */
@@ -206,7 +207,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
         </g>
         {council && (
           <g className={`rays ${council.side}`}>
-            {dots.filter((d) => d.lit).map((d) => <path key={d.s.id} pathLength={1} d={curve([d.x, d.y], put(council.place as Point), 0.12)} />)}
+            {dots.filter((d) => d.lit).map((d) => <path key={d.s.id} className={d.later ? "later" : undefined} pathLength={1} d={curve([d.x, d.y], put(council.place as Point), 0.12)} />)}
           </g>
         )}
         <g className={quiet || (focus && focus !== PALAMAS) ? "journey quiet" : "journey"}>
