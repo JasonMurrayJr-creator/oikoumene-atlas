@@ -172,10 +172,11 @@ export const ties: Tie[] = (tieClaims as unknown as Claim[]).map((claim) => {
   const type = types.get(r.type)!;
   return { id: claim.id, person: r.subject, topic: r.object, code: r.type, label: type.label!, inverse: type.inverse!, claim, time: claim.time! };
 });
-export interface Topic { id: string; name: string; short: string; kind: TopicCard["kind"]; place: Place | null; since?: number; sections: { title: string; claims: Claim[] }[]; works: Work[]; councils: Council[]; ties: Tie[] }
+export interface Topic { id: string; name: string; short: string; kind: TopicCard["kind"]; place: Place | null; since?: number; guides: { name: string; on: string; source: Source }[]; sections: { title: string; claims: Claim[] }[]; works: Work[]; councils: Council[]; ties: Tie[] }
 const statements = byId(topicClaims as unknown as Claim[]);
 const topicOf = (card: TopicCard): Topic => ({
   id: card.topic, name: nameOf(card.topic), short: card.short, kind: card.kind, since: card.since, place: card.place === null ? null : placeOf(card.place),
+  guides: (card.guides ?? []).map(({ name, on, source }) => ({ name, on, source: sources.get(source)! })),
   sections: card.sections.map((s) => ({ title: s.title, claims: s.claims.map((c) => statements.get(c)!) })),
   works: works.filter((w) => card.works.includes(w.id)), councils: councils.filter((c) => card.councils.includes(c.id)), ties: ties.filter((x) => x.topic === card.topic),
 });

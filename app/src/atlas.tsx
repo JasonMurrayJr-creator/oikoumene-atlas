@@ -582,6 +582,12 @@ function TopicPanel({ topic, t, onSelect }: { topic: Topic; t: number | null; on
         <section key={s.title}>
           {i > 0 && <h3>{s.title}</h3>}
           {s.claims.map((c) => <div key={c.id} className={i ? "statement" : "statement lead"}><Proof claim={c} /></div>)}
+          {i === 0 && topic.guides.length > 0 && (
+            <aside className="guides" aria-label="The scholars this page follows">
+              <h3>This page follows</h3>
+              <ul>{topic.guides.map((g) => <li key={g.name}><b>{g.name}</b><span>{g.on}</span><cite>{g.source.citation}</cite></li>)}</ul>
+            </aside>
+          )}
         </section>
       ))}
       {groups.map((g) => g.own.length > 0 && (

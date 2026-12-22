@@ -77,6 +77,17 @@ describe("the data in the repository", () => {
     expect([kinds["unit:see-of-thessalonica"], kinds["unit:patriarchate-of-constantinople"]]).toEqual(["metropolis", "patriarchate"]);
     for (const c of json("palamas/topic-claims.json") as Row[]) for (const e of c.evidence) expect(e.locator && ["read", "cited_via"].includes(e.access), c.id).toBeTruthy();
   });
+  test("follows Pino and Torrance on every idea, ahead of Russell", () => {
+    const claims = new Map((json("palamas/topic-claims.json") as Row[]).map((c) => [c.id, c.evidence[0].source.replace(/-\d+$/, "")]));
+    for (const idea of json("palamas/ideas.json") as Row[]) {
+      expect(idea.guides.map((g: Row) => g.name).sort(), idea.topic).toEqual(["Dr Tikhon Pino", "Fr Alexis Torrance"]);
+      const used: string[] = idea.sections.flatMap((s: Row) => s.claims).map((c: string) => claims.get(c));
+      const count = (...from: string[]) => used.filter((s) => from.includes(s)).length;
+      expect(count("source:pino", "source:torrance"), idea.topic).toBeGreaterThan(count("source:russell"));
+    }
+    const today = (json("palamas/ideas.json") as Row[]).find((i) => i.topic === "concept:essence-and-energies")!.sections.at(-1);
+    expect([today.title, claims.get(today.claims[0])]).toEqual(["Where scholars differ today", "source:pino"]);
+  });
   test("says what each council did, uses every statement once, and gives a page for each", () => {
     const acts = json("palamas/council-acts.json") as Row[];
     const claims = json("palamas/council-act-claims.json") as Row[];
@@ -219,6 +230,8 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["a chapter that repeats a statement nobody entered", (d) => { (d.life as Row[])[1]!.claims = ["claim:nothing"]; }, /no statement/],
   ["a chapter that points to someone with no panel", (d) => { (d.life as Row[])[1]!.mentions = ["person:nobody"]; }, /no panel/],
   ["an idea that repeats a statement nobody entered", (d) => { (d.topics as Row[]).find((t) => t.kind === "idea")!.sections[0].claims = ["claim:nothing"]; }, /no statement/],
+  ["an idea that names no scholar to follow", (d) => { delete (d.topics as Row[]).find((t) => t.kind === "idea")!.guides; }, /names the scholars/],
+  ["an idea that follows a work it never draws on", (d) => { (d.topics as Row[]).find((t) => t.kind === "idea")!.guides[0].source = "source:rigo-1993"; }, /no statement draws on it/],
   ["an institution tied to no person", (d) => { d.relationships = d.relationships.filter((r) => (r as Row).object !== "institution:vatopedi"); }, /tied to no person/],
   ["an unknown field", (d) => { claim(d).certainty = "high"; }, /certainty/],
 ];

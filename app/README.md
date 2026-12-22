@@ -30,7 +30,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. |
 | `data/palamas/works.json` | Everything Palamas wrote that can be dated, with recipients. `work-claims.json` holds the date of each, its page and where scholars differ |
 | `data/palamas/council-acts.json` | What each council did: what happened, its decisions, its definitions, and the canons it issued or relied on. The text and its pages are in `council-act-claims.json`. Councils of any century can use the same form. One without definitions or canons must carry a note saying so |
-| `data/palamas/institutions.json`, `ideas.json` | What each panel says, as a list of claims under headings. The claims are in `topic-claims.json`, and the people tied to them in `tie-claims.json` |
+| `data/palamas/institutions.json`, `ideas.json` | What each panel says, as a list of claims under headings. The claims are in `topic-claims.json`, and the people tied to them in `tie-claims.json`. Each idea also has `guides`: the scholars it follows first (Pino and Torrance), with the work to read. Russell is the main source for history, not for ideas |
 | `data/palamas/life.json` | The life of Palamas in chapters, as a list of claims. The text and its pages are in `life-claims.json` |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |

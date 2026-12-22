@@ -161,11 +161,14 @@ export const TopicCard = z
     place: id("place").nullable(),
     /* The year it was founded, when that falls after 1295. The map shows it from then on. */
     since: z.number().optional(),
+    /* The scholars an idea panel follows first, each with the work to read and what it is best on. */
+    guides: z.array(z.strictObject({ name: z.string().min(1), source: id("source"), on: z.string().min(1) })).min(1).optional(),
     sections: z.array(z.strictObject({ title: z.string().min(1), claims: z.array(id("claim")).min(1) })).min(1),
     works: z.array(id("work")),
     councils: z.array(id("event")),
   })
-  .refine((t) => (t.kind === "idea") === (t.place === null), "an institution needs a place, and an idea has none");
+  .refine((t) => (t.kind === "idea") === (t.place === null), "an institution needs a place, and an idea has none")
+  .refine((t) => (t.kind === "idea") === (t.guides !== undefined), "an idea names the scholars it follows, and an institution does not");
 
 /* A chapter in the life of Palamas. Each paragraph is a claim with a source. */
 export const Chapter = z
@@ -388,6 +391,7 @@ export function check(data: Dataset): string[] {
     if (t.place && !has(places, t.place)) problems.push(`${t.topic}: unknown place ${t.place}`);
     for (const c of t.sections.flatMap((s) => s.claims))
       if (!claims.some((x) => x.id === c && x.entity === t.topic && x.attribute === "described")) problems.push(`${t.topic}: no statement called ${c}`);
+    for (const g of t.guides ?? []) if (!claims.some((x) => x.entity === t.topic && x.evidence.some((e) => e.source === g.source))) problems.push(`${t.topic}: follows ${g.source}, but no statement draws on it`);
     for (const w of t.works) if (category.get(w) !== "work") problems.push(`${t.topic}: ${w} is not a work`);
     for (const c of t.councils) if (!councils.some((x) => x.event === c)) problems.push(`${t.topic}: unknown council ${c}`);
     if (!relationships.some((r) => r.object === t.topic && category.get(r.subject) === "person")) problems.push(`${t.topic}: tied to no person`);
