@@ -100,6 +100,7 @@
   {"id": "work:decalogue", "category": "work", "subtype": "treatise", "name": "Decalogue of the New Testament"},
   {"id": "work:letter-captive", "category": "work", "subtype": "letter", "name": "Letter to a friend, from captivity"},
   {"id": "work:letter-his-church", "category": "work", "subtype": "letter", "name": "Letter to his Church"},
+  {"id": "work:prayer-drought", "category": "work", "subtype": "prayer", "name": "Prayer in a time of drought"},
   {"id": "work:against-gregoras", "category": "work", "subtype": "treatise", "name": "Four Treatises Against Gregoras"},
   {"id": "work:letter-basil", "category": "work", "subtype": "letter", "name": "Letter to an inquirer, on a text of Basil"},
   {"id": "work:homily-32", "category": "work", "subtype": "homily", "name": "Homily 32, on Christ walking on the water"},

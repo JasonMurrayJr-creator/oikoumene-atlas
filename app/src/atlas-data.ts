@@ -23,7 +23,7 @@ import late1347 from "../data/attestations/palamite/constantinople-1347-after-ma
 import spr1347 from "../data/attestations/palamite/constantinople-1347-spring.json";
 import jul1347 from "../data/attestations/palamite/constantinople-1347-july.json";
 import apr1368 from "../data/attestations/palamite/constantinople-1368.json";
-import { records } from "./council-data";
+import { isPlaced, records } from "./council-data";
 import type { Chapter as ChapterCard, Claim, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source, TopicCard, WorkCard } from "./schema";
 
 export type Span = { from: number; to: number; label: string };
@@ -102,7 +102,7 @@ function fromLiveAtlas(year: string): Signer[] {
     .filter((r) => (r.stance.party === "signed1341") === (year === "1341"))
     .map((r) => ({
       id: r.id, name: /name/.test(r.person.name) ? "Name not given" : r.person.name.replace(/[[\]]/g, ""), see: r.see.name, rank: r.rank, note: r.notes, tier: r.location.tier,
-      at: { lon: r.location.lon, lat: r.location.lat }, locator: year === "1341" ? "PG 151, 691" : "PG 151, 761-763",
+      at: isPlaced(r) ? { lon: r.location.lon, lat: r.location.lat } : null, locator: year === "1341" ? "PG 151, 691" : "PG 151, 761-763",
       sign: r.stance.party === "opponent" ? "opposed" : r.stance.party === "vote" ? "voted" : r.stance.party === "present" ? "present" : "signed",
     }));
 }

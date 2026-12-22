@@ -1,4 +1,4 @@
-import { basemap, config, isCrossed, isRinged, priority, shortLabel, type CouncilRecord } from "./council-data";
+import { basemap, config, isCrossed, isPlaced, isRinged, priority, shortLabel, type CouncilRecord } from "./council-data";
 import { palette, type MapProps } from "./CouncilMap";
 
 /* A plain SVG map for browsers without WebGL. The view buttons, filters and list still work. */
@@ -20,7 +20,8 @@ const SHAPES = { A: "M-5.4,0a5.4,5.4 0 1 0 10.8,0a5.4,5.4 0 1 0 -10.8,0Z", B: "M
 const shapeOf = (r: CouncilRecord) =>
   r.id === config.hostRecord ? STAR : SHAPES[r.location.tier] + (isCrossed(r) ? "M-3,-3L3,3M3,-3L-3,3" : "");
 
-export function StaticMap({ records, colorOf, selected, showLabels, showRings, view, onSelect }: MapProps) {
+export function StaticMap({ records: all, colorOf, selected, showLabels, showRings, view, onSelect }: MapProps) {
+  const records = all.filter(isPlaced);
   const p = palette();
   const [west, south, east, north] = view.bounds;
   const w = x(east) - x(west);

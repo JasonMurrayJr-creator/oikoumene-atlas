@@ -1,5 +1,7 @@
 import config from "../data/councils/constantinople-1351.json";
 import file from "../data/attestations/councils/constantinople_1341_1351.json";
+import corrections from "../data/attestations/corrections.json";
+import { applyCorrections } from "./corrections";
 import basemap from "../data/geography/basemap-constantinople-1351.json";
 import personLinks from "../data/person-links.json";
 
@@ -13,7 +15,7 @@ export interface CouncilRecord {
   see: { name: string; variants: string | null; province: string; region: string };
   primary_language: string;
   location: {
-    modern_locality: string | null; modern_country: string | null; lat: number; lon: number;
+    modern_locality: string | null; modern_country: string | null; lat: number | null; lon: number | null;
     pleiades_id: string | null; barrington_ref: string | null; tier: "A" | "B" | "C"; tier_label: string;
   };
   sources: { text: string };
@@ -21,12 +23,16 @@ export interface CouncilRecord {
   stance: { party: string | null; certainty: string | null; basis: string | null };
 }
 
+export type PlacedRecord = CouncilRecord & { location: { lat: number; lon: number } };
+
 export interface Group { id: string; label: string; color: string; test: string; value: string }
 export interface Coloring { id: string; label: string; field: string; note?: string; groups: Group[] }
 export type Bounds = [number, number, number, number];
 
 export { basemap, config };
-export const records = file.records as unknown as CouncilRecord[];
+/* The converted file stays as it was made. What has been found wrong in it since is put right here. */
+export const records = applyCorrections(file.records, corrections) as unknown as CouncilRecord[];
+export const isPlaced = (r: CouncilRecord): r is PlacedRecord => r.location.lat !== null && r.location.lon !== null;
 export const colorings = config.colorings as Coloring[];
 export const byId = new Map(records.map((r) => [r.id, r]));
 

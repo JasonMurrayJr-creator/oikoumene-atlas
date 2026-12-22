@@ -12,7 +12,7 @@
   {"person": "person:demetrios-kydones", "years": "active 1350s and 1360s", "role": "Chief minister of John VI, then of John V"},
   {"person": "person:isidore", "years": "died 1350", "role": "Patriarch of Constantinople, 1347 to 1350"},
   {"person": "person:philotheos", "years": "patriarch to 1376", "role": "Metropolitan of Herakleia; twice patriarch; biographer of Palamas"},
-  {"person": "person:kallistos", "years": "died 1363", "role": "Patriarch of Constantinople, 1350 to 1353 and 1354 to 1363"},
+  {"person": "person:kallistos", "years": "died 1363", "role": "Patriarch of Constantinople, 1350 to 1353 and again to 1363"},
   {"person": "person:kantakouzenos", "years": "emperor 1347 to 1354", "role": "Regent's rival, then emperor; later the monk Ioasaph"},
   {"person": "person:andronikos-iii", "years": "died June 1341", "role": "Emperor"},
   {"person": "person:anna", "years": "died 1365", "role": "Empress and regent"},
@@ -29,6 +29,6 @@
   {"person": "person:dishypatos", "years": "active 1340s", "role": "Monk of Paroria"},
   {"person": "person:kalothetos", "years": "died after 1355", "role": "Monk and writer"},
   {"person": "person:gregory-sinai", "years": "died about 1346", "role": "Hesychast teacher"},
-  {"person": "person:neilos-kabasilas", "years": "elected after 1357", "role": "Metropolitan-elect of Thessalonica"},
+  {"person": "person:neilos-kabasilas", "years": "died 1362", "role": "Metropolitan-elect of Thessalonica"},
   {"person": "person:taronites", "years": "active 1354", "role": "Greek physician to Orhan"}
 ]

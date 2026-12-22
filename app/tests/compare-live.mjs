@@ -1,7 +1,8 @@
-/* Compares the new page with the page that is live now, in a real browser.
+/* Compares the new page with the page that is live now, in a real browser. The two may differ
+   only where data/attestations/corrections.json says so.
    Run "npm run build" and "npx vite preview --port 4173" first, then "node tests/compare-live.mjs".
    Set CHROME to a browser path if Playwright has none of its own. */
-import { fileURLToPath } from "node:url";
+import { readFileSync } from "node:fs";
 import { chromium } from "playwright";
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME, args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
@@ -15,6 +16,20 @@ const same = (what, live, next) => {
 
 const old = await context.newPage();
 await old.goto(new URL("../../constantinople-1351.html", import.meta.url).href, { waitUntil: "domcontentloaded" });
+/* The live page keeps its own copy of the records, so the listed corrections are applied to it here first. */
+const corrections = JSON.parse(readFileSync(new URL("../data/attestations/corrections.json", import.meta.url), "utf8"));
+await old.evaluate((rows) => {
+  for (const { record, set } of rows) {
+    const s = SEES.find((x) => x.id === record);
+    const { see = {}, location: at = {}, person = {} } = set;
+    const next = {
+      see: see.name, variants: see.variants, prov: see.province, diocese: see.region, bishop_en: person.name, notes: set.notes, sources: set.sources?.text,
+      locality: at.modern_locality, country: at.modern_country, lat: at.lat, lon: at.lon, pid: at.pleiades_id, batlas: at.barrington_ref,
+    };
+    for (const [key, value] of Object.entries(next)) if (value !== undefined) s[key] = value ?? (key === "lat" || key === "lon" ? null : "");
+  }
+}, corrections);
+console.log(`Corrected since the live page: ${corrections.map((c) => c.record).join(", ")}`);
 const page = await context.newPage();
 page.on("pageerror", (e) => problems.push(`Script error on the new page: ${e.message}`));
 await page.goto("http://localhost:4173/constantinople-1351.html");
@@ -23,10 +38,10 @@ await page.waitForSelector(".dossier h2");
 /* 1. Every record: each value the live panel shows must appear in the new panel. */
 const sees = await old.evaluate(() => SEES.map((s) => ({
   ...s,
-  tierText: { A: "Tier A", B: "Tier B", C: "Tier C" }[s.tier],
+  tierText: s.lat === null ? "Not placed" : { A: "Tier A", B: "Tier B", C: "Tier C" }[s.tier],
   partyLabel: PARTY_LABELS[s.party] || "Not assigned",
   partyText: s.partyNote.replace(/^(Documented|Group-level|Probable): (.)/, (m, a, b) => b.toUpperCase()),
-  coordinates: `${s.lat.toFixed(4)}°N, ${s.lon.toFixed(4)}°${s.lon >= 0 ? "E" : "W"}`,
+  coordinates: s.lat === null ? "None given" : `${s.lat.toFixed(4)}°N, ${s.lon.toFixed(4)}°${s.lon >= 0 ? "E" : "W"}`,
 })));
 const flat = (s) => String(s).replace(/\s+/g, " ").trim();
 for (const s of sees) {

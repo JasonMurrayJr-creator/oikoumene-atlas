@@ -3,7 +3,8 @@ import { describe, expect, test } from "vitest";
 import { read, start, write } from "../src/address";
 import { beginnings, councils as allCouncils, ideas, institutions, PALAMAS, sees, works, type Selection } from "../src/atlas-data";
 import { advance, events, nextEvent, previousEvent } from "../src/playback";
-import { check, CouncilRecord, type Dataset } from "../src/schema";
+import { applyCorrections } from "../src/corrections";
+import { check, CorrectedRecord, Correction, CouncilRecord, type Dataset } from "../src/schema";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
 const councils = readdirSync(new URL("../data/attestations/councils", import.meta.url)).map((f) => json(`attestations/councils/${f}`));
@@ -84,6 +85,21 @@ describe("the data in the repository", () => {
   });
   test("has the fields the pages need in every council record", () => {
     for (const r of records) expect(CouncilRecord.safeParse(r).error?.issues, r.id).toBeUndefined();
+  });
+  test("corrects council records only with a reason, a source and a page", () => {
+    const rows = Correction.array().parse(json("attestations/corrections.json"));
+    const known = json("sources.json").map((s: Row) => s.id);
+    expect(new Set(rows.map((c) => c.record)).size).toBe(rows.length);
+    for (const c of rows) {
+      const before = records.find((r) => r.id === c.record);
+      expect(before, c.record).toBeDefined();
+      expect(known, c.record).toContain(c.source);
+      const [after] = applyCorrections([before], [c]);
+      expect(after, c.record).not.toEqual(before);
+      expect(CorrectedRecord.safeParse(after).error?.issues, c.record).toBeUndefined();
+    }
+    const [half] = applyCorrections([records[0]], [{ ...rows[0]!, record: records[0].id, set: { location: { lat: null } } }]);
+    expect(CorrectedRecord.safeParse(half).success).toBe(false);
   });
 });
 

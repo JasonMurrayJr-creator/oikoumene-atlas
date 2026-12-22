@@ -57,6 +57,7 @@
   {"id": "rel:gregory-palamas-monk-of-great-lavra", "subject": "person:gregory-palamas", "type": "monk_of", "object": "institution:great-lavra"},
   {"id": "rel:makarios-monk-of-great-lavra", "subject": "person:makarios", "type": "monk_of", "object": "institution:great-lavra"},
   {"id": "rel:philotheos-monk-of-great-lavra", "subject": "person:philotheos", "type": "monk_of", "object": "institution:great-lavra"},
+  {"id": "rel:philotheos-headed-great-lavra", "subject": "person:philotheos", "type": "headed", "object": "institution:great-lavra"},
   {"id": "rel:prochoros-monk-of-great-lavra", "subject": "person:prochoros", "type": "monk_of", "object": "institution:great-lavra"},
   {"id": "rel:nikodemos-monk-of-vatopedi", "subject": "person:nikodemos", "type": "monk_of", "object": "institution:vatopedi"},
   {"id": "rel:gregory-palamas-lived-in-vatopedi", "subject": "person:gregory-palamas", "type": "lived_in", "object": "institution:vatopedi"},

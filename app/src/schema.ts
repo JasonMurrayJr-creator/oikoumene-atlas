@@ -229,6 +229,22 @@ export const CouncilRecord = z.looseObject({
   primary_language: text,
 });
 
+/* A correction may take a see off the map, so both coordinates can be empty, but never one alone. */
+export const CorrectedRecord = CouncilRecord.extend({
+  location: CouncilRecord.shape.location.extend({
+    lon: CouncilRecord.shape.location.shape.lon.nullable(),
+    lat: CouncilRecord.shape.location.shape.lat.nullable(),
+  }).refine((at) => (at.lat === null) === (at.lon === null), "one coordinate is missing"),
+});
+
+export const Correction = z.strictObject({
+  record: z.string().min(1),
+  why: z.string().min(1),
+  source: z.string().min(1),
+  locator: z.string().min(1),
+  set: z.record(z.string(), z.unknown()),
+});
+
 export type Entity = z.infer<typeof Entity>;
 export type Source = z.infer<typeof Source>;
 export type Relationship = z.infer<typeof Relationship>;

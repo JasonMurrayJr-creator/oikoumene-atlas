@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { GeoJSONSource, Map as MapLibre, setWorkerUrl, type ExpressionSpecification, type StyleSpecification } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { basemap, config, isCrossed, isRinged, priority, shortLabel, type Bounds, type CouncilRecord } from "./council-data";
+import { basemap, config, isCrossed, isPlaced, isRinged, priority, shortLabel, type Bounds, type CouncilRecord } from "./council-data";
 import { StaticMap } from "./StaticMap";
 
 setWorkerUrl(workerUrl);
@@ -152,7 +152,7 @@ function LiveMap(props: MapProps & { onFail: () => void }) {
     const p = palette();
     source.setData(
       collection(
-        [...records].sort((a, b) => priority(a) - priority(b)).map((r) => {
+        records.filter(isPlaced).sort((a, b) => priority(a) - priority(b)).map((r) => {
           const color = colorOf(r);
           const shape = r.id === config.hostRecord ? "host" : r.location.tier + (isCrossed(r) ? "x" : "");
           const icon = `${shape} ${color}`;
@@ -191,6 +191,7 @@ function LiveMap(props: MapProps & { onFail: () => void }) {
       /* Everything within reach of a finger, nearest first. */
       const near = (x: number, y: number, reach: number) => {
         const hits = latest.current.records
+          .filter(isPlaced)
           .map((r) => {
             const q = m!.project([r.location.lon, r.location.lat]);
             return { id: r.id, d: Math.hypot(q.x - x, q.y - y) };

@@ -3,10 +3,10 @@ import { createRoot } from "react-dom/client";
 import "./fonts";
 import "./style.css";
 import { CouncilMap } from "./CouncilMap";
-import { byId, colorings, config, groupOf, isRinged, partyColoring, personOf, records, roleOf, search, shortLabel, type Bounds, type CouncilRecord } from "./council-data";
+import { byId, colorings, config, groupOf, isPlaced, isRinged, partyColoring, personOf, records, roleOf, search, shortLabel, type Bounds, type CouncilRecord, type PlacedRecord } from "./council-data";
 import { SiteBar } from "./SiteBar";
 
-const around = (r: CouncilRecord): Bounds => [r.location.lon - 3.2, r.location.lat - 2.2, r.location.lon + 3.2, r.location.lat + 2.2];
+const around = (r: PlacedRecord): Bounds => [r.location.lon - 3.2, r.location.lat - 2.2, r.location.lon + 3.2, r.location.lat + 2.2];
 const narrow = () => matchMedia("(max-width: 720px)").matches;
 const fromAddress = () => byId.get(location.hash.slice(1))?.id;
 
@@ -21,7 +21,8 @@ function Page() {
   const [asList, setAsList] = useState(false);
   const [view, setView] = useState<{ bounds: Bounds }>(() => {
     const linked = fromAddress();
-    return { bounds: linked ? around(byId.get(linked)!) : (config.views[0]!.bounds as Bounds) };
+    const record = linked && byId.get(linked);
+    return { bounds: record && isPlaced(record) ? around(record) : (config.views[0]!.bounds as Bounds) };
   });
   const dossier = useRef<HTMLElement>(null);
   const stage = useRef<HTMLElement>(null);
@@ -44,7 +45,7 @@ function Page() {
     setRegion("");
     setQuick("");
     select(r.id);
-    setView({ bounds: around(r) });
+    if (isPlaced(r)) setView({ bounds: around(r) });
     if (narrow()) stage.current?.scrollIntoView();
   }, [select]);
 
@@ -63,6 +64,7 @@ function Page() {
   }, [goTo]);
 
   const regions = colorings[0]!.groups;
+  const off = visible.filter((r) => !isPlaced(r)).length;
   return (
     <div className="council-page">
       <SiteBar page="council" />
@@ -123,7 +125,7 @@ function Page() {
               <p className="shapes"><span>● firm location</span><span>■ probable</span><span>◇ regional only</span><span>★ meeting place</span></p>
             </>
           )}
-          <p className="count" aria-live="polite">Showing {visible.length} of {records.length} records</p>
+          <p className="count" aria-live="polite">Showing {visible.length} of {records.length} records{off ? `, ${off} of them not on the map because the see is uncertain` : ""}</p>
           <button type="button" className="to-record" onClick={() => dossier.current?.scrollIntoView()}>Read about {byId.get(selected)!.see.name}</button>
         </section>
 
@@ -165,7 +167,7 @@ function RecordList({ rows, selected, onPick }: { rows: CouncilRecord[]; selecte
           {rows.map((r) => (
             <tr key={r.id} aria-selected={r.id === selected}>
               <td><button type="button" onClick={() => onPick(r.id)}>{r.see.name}</button></td>
-              <td>{r.person.name}</td><td>{r.council_role}</td><td>{r.see.region}</td><td>{r.location.tier}</td>
+              <td>{r.person.name}</td><td>{r.council_role}</td><td>{r.see.region}</td><td>{isPlaced(r) ? r.location.tier : "None"}</td>
             </tr>
           ))}
         </tbody>
@@ -174,7 +176,7 @@ function RecordList({ rows, selected, onPick }: { rows: CouncilRecord[]; selecte
   );
 }
 
-function Dossier({ record: r, nearby, onPick, onZoom }: { record: CouncilRecord; nearby: string[]; onPick: (id: string) => void; onZoom: (r: CouncilRecord) => void }) {
+function Dossier({ record: r, nearby, onPick, onZoom }: { record: CouncilRecord; nearby: string[]; onPick: (id: string) => void; onZoom: (r: PlacedRecord) => void }) {
   const { location: at, stance } = r;
   const party = groupOf(r, partyColoring);
   const basis = (stance.basis ?? "").replace(/^(Documented|Group-level|Probable): (.)/, (_, __, c: string) => c.toUpperCase());
@@ -189,7 +191,7 @@ function Dossier({ record: r, nearby, onPick, onZoom }: { record: CouncilRecord;
       <header>
         <h2>{r.see.name}</h2>
         <p>{[at.modern_locality, at.modern_country].filter(Boolean).join(", ")}</p>
-        <button type="button" onClick={() => onZoom(r)}>Zoom here</button>
+        {isPlaced(r) ? <button type="button" onClick={() => onZoom(r)}>Zoom here</button> : <p>Not on the map</p>}
       </header>
       <section className="bishop">
         <h3>{r.person.name}</h3>
@@ -209,8 +211,8 @@ function Dossier({ record: r, nearby, onPick, onZoom }: { record: CouncilRecord;
         <dt>Region</dt><dd>{r.see.region}</dd>
         <dt>Area</dt><dd>{r.see.province}</dd>
         <dt>Language</dt><dd>{r.primary_language}</dd>
-        <dt>Location</dt><dd>{at.tier_label.replace(" - ", ", ")}</dd>
-        <dt>Coordinates</dt><dd>{at.lat.toFixed(4)}°N, {Math.abs(at.lon).toFixed(4)}°{at.lon >= 0 ? "E" : "W"}</dd>
+        <dt>Location</dt><dd>{isPlaced(r) ? at.tier_label.replace(" - ", ", ") : "Not placed"}</dd>
+        <dt>Coordinates</dt><dd>{isPlaced(r) ? `${r.location.lat.toFixed(4)}°N, ${Math.abs(r.location.lon).toFixed(4)}°${r.location.lon >= 0 ? "E" : "W"}` : "None given"}</dd>
         <dt>Pleiades</dt><dd>{at.pleiades_id ? <a href={`https://pleiades.stoa.org/places/${at.pleiades_id}`}>{at.pleiades_id}</a> : "No entry used"}</dd>
         <dt>Barrington Atlas</dt><dd>{at.barrington_ref ?? "No entry used"}</dd>
         <dt>Variants</dt><dd>{r.see.variants ?? "No variant recorded"}</dd>

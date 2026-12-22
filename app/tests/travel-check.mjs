@@ -47,7 +47,7 @@ await follow("next event, six times quickly", 5, async () => { for (let i = 0; i
 await follow("back again", 4, async () => { for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "Previous event" }).click(); });
 await follow("captivity at normal speed", 24, play(1354, "Normal"));
 await pause();
-await follow("Athos to Constantinople at fast speed", 9, play(1340.76, "Fast"));
+await follow("Thessalonica to Constantinople at fast speed", 9, play(1340.9, "Fast"));
 await pause();
 await follow("embassy of 1347 at fast speed", 12, play(1347.6, "Fast"));
 await pause();

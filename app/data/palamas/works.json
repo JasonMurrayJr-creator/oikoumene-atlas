@@ -58,6 +58,7 @@
   {"work": "work:homily-44", "kind": "homily", "to": null, "person": null, "place": null, "about": "On the beloved disciple."},
   {"work": "work:letter-captive", "kind": "letter", "to": "an unknown friend", "person": null, "place": null, "about": "His talk with a Muslim teacher at Nicaea. The first editor thought the friend was David Dishypatos; Meyendorff did not."},
   {"work": "work:letter-his-church", "kind": "letter", "to": "the Church of Thessalonica", "person": null, "place": "place:thessalonica", "about": "To his people in Thessalonica, on his capture and his talks with Muslims."},
+  {"work": "work:prayer-drought", "kind": "prayer", "to": null, "person": null, "place": null, "about": "Asks for rain in a time of drought."},
   {"work": "work:against-gregoras", "kind": "treatise", "to": null, "person": null, "place": null, "about": "Answers Gregoras on their debate and on the light of the Transfiguration."},
   {"work": "work:letter-basil", "kind": "letter", "to": "someone who had asked, not named", "person": null, "place": null, "about": "He checked the manuscripts himself after Gregoras called a quotation false."},
   {"work": "work:homily-32", "kind": "homily", "to": null, "person": null, "place": null, "about": "Said to be his last sermon."}

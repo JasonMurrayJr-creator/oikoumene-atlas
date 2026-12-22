@@ -46,7 +46,7 @@ for (const [size, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]
   await page.getByRole("searchbox").fill("great lavra");
   await page.keyboard.press("Enter");
   test("Inspect relevant institutions", (await heading()) === "Great Lavra" && /963/.test(await panel.innerText()) && (await page.locator(".house.picked").count()) === 1);
-  await panel.locator(".links summary", { hasText: "Gregory Palamas" }).click();
+  await panel.locator(".links summary", { hasText: "Gregory Palamas" }).first().click();
   await panel.getByRole("button", { name: "Go to Gregory Palamas" }).click();
   const shown = await panel.locator(".links summary").count();
   test("View documented relationships", shown > 40, `${shown} listed`);

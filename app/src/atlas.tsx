@@ -530,7 +530,7 @@ function Writings({ open, t, onTime, onSelect }: { open?: string; t: number | nu
       {SHELVES.map(({ title, holds }) => (
         <details key={title} className="names shelf" open={holds.some((w) => w.id === open)}>
           <summary>{title} <span>{holds.length}</span></summary>
-          {title.startsWith("Homilies") && <p className="reasoning">Sixty-three homilies survive. Only these can be dated closely.</p>}
+          {title.startsWith("Homilies") && <p className="reasoning">Sixty-three homilies survive. Only these can be dated closely. For three more, Homilies 6, 19 and 40, only a latest date is known, so they are left out.</p>}
           <ul>
             {holds.map((w) => (
               <li key={w.id} ref={w.id === open ? show : undefined} className={t !== null && isOn(w.time, t) ? "now" : undefined}>
