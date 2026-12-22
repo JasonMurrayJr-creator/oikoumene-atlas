@@ -25,6 +25,7 @@ const data = (): Dataset => ({
     ...json("palamas/work-claims.json"),
     ...json("palamas/topic-claims.json"),
     ...json("palamas/tie-claims.json"),
+    ...json("palamas/life-claims.json"),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
@@ -33,6 +34,7 @@ const data = (): Dataset => ({
   councils: json("palamas/councils.json"),
   works: json("palamas/works.json"),
   topics: [...json("palamas/institutions.json"), ...json("palamas/ideas.json")],
+  life: json("palamas/life.json"),
   signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),
   route: json("palamas/route.json"),
 });
@@ -71,6 +73,14 @@ describe("the data in the repository", () => {
     const kinds = Object.fromEntries((json("entities.json") as Row[]).map((e) => [e.id, e.subtype]));
     expect([kinds["unit:see-of-thessalonica"], kinds["unit:patriarchate-of-constantinople"]]).toEqual(["metropolis", "patriarchate"]);
     for (const c of json("palamas/topic-claims.json") as Row[]) for (const e of c.evidence) expect(e.locator && ["read", "cited_via"].includes(e.access), c.id).toBeTruthy();
+  });
+  test("tells the life of Palamas in order, uses every statement once, and gives a page for each", () => {
+    const life = json("palamas/life.json") as Row[];
+    const claims = json("palamas/life-claims.json") as Row[];
+    expect(life.flatMap((c) => c.claims)).toEqual(claims.map((c) => c.id));
+    const dated = life.filter((c) => c.time);
+    expect(dated.map((c) => c.at)).toEqual(dated.map((c) => c.at).sort((a, b) => a - b));
+    for (const c of claims) for (const e of c.evidence) expect(e.locator || e.via?.locator, c.id).toBeTruthy();
   });
   test("has the fields the pages need in every council record", () => {
     for (const r of records) expect(CouncilRecord.safeParse(r).error?.issues, r.id).toBeUndefined();
@@ -177,6 +187,8 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["an institution with no place", (d) => { (d.topics as Row[]).find((t) => t.kind === "monastery")!.place = null; }, /needs a place/],
   ["a see entered as a monastery", (d) => { (d.topics as Row[]).find((t) => t.kind === "see")!.kind = "monastery"; }, /cannot be a/],
   ["a statement about an idea with no source", (d) => { claim(d, "claim:theosis-1").evidence = []; }, /needs a source/],
+  ["a chapter that repeats a statement nobody entered", (d) => { (d.life as Row[])[1]!.claims = ["claim:nothing"]; }, /no statement/],
+  ["a chapter that points to someone with no panel", (d) => { (d.life as Row[])[1]!.mentions = ["person:nobody"]; }, /no panel/],
   ["an idea that repeats a statement nobody entered", (d) => { (d.topics as Row[]).find((t) => t.kind === "idea")!.sections[0].claims = ["claim:nothing"]; }, /no statement/],
   ["an institution tied to no person", (d) => { d.relationships = d.relationships.filter((r) => (r as Row).object !== "institution:vatopedi"); }, /tied to no person/],
   ["an unknown field", (d) => { claim(d).certainty = "high"; }, /certainty/],

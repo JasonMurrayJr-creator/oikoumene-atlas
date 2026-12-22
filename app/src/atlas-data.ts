@@ -15,6 +15,8 @@ import institutionRows from "../data/palamas/institutions.json";
 import ideaRows from "../data/palamas/ideas.json";
 import topicClaims from "../data/palamas/topic-claims.json";
 import tieClaims from "../data/palamas/tie-claims.json";
+import lifeRows from "../data/palamas/life.json";
+import lifeClaims from "../data/palamas/life-claims.json";
 import routeIds from "../data/palamas/route.json";
 import feb1347 from "../data/attestations/palamite/constantinople-1347-february.json";
 import late1347 from "../data/attestations/palamite/constantinople-1347-after-may.json";
@@ -22,7 +24,7 @@ import spr1347 from "../data/attestations/palamite/constantinople-1347-spring.js
 import jul1347 from "../data/attestations/palamite/constantinople-1347-july.json";
 import apr1368 from "../data/attestations/palamite/constantinople-1368.json";
 import { records } from "./council-data";
-import type { Claim, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source, TopicCard, WorkCard } from "./schema";
+import type { Chapter as ChapterCard, Claim, CouncilCard, Dispute, Entity, PersonCard, Place, Relationship, RelationshipType, Signature, Source, TopicCard, WorkCard } from "./schema";
 
 export type Span = { from: number; to: number; label: string };
 export type Kind = NonNullable<RelationshipType["kind"]>;
@@ -165,6 +167,18 @@ const topicOf = (card: TopicCard): Topic => ({
 export const institutions = (institutionRows as TopicCard[]).map(topicOf);
 export const ideas = (ideaRows as TopicCard[]).map(topicOf);
 export const topicById = byId([...institutions, ...ideas]);
+
+/* The life of Palamas, told in chapters. The first is the short version. */
+export interface Chapter { title: string; time?: Span; at?: number; claims: Claim[]; mentions: { name: string; to: Selection }[] }
+const told = byId(lifeClaims as unknown as Claim[]);
+export const life: Chapter[] = (lifeRows as ChapterCard[]).map(({ title, time, at, claims, mentions }) => ({
+  title, time, at, claims: claims.map((c) => told.get(c)!),
+  mentions: mentions.map((id) => {
+    const type = personById.has(id) ? "person" : councilById.has(id) ? "council" : topicById.get(id)!.kind === "idea" ? "idea" : "institution";
+    return { name: councilById.get(id)?.short ?? topicById.get(id)?.short ?? nameOf(id), to: { type, id } };
+  }),
+}));
+
 /* Which side of an idea a tie stands on. */
 export const against = (tie: Tie) => tie.code === "disputed";
 

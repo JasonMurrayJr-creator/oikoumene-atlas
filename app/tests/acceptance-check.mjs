@@ -31,7 +31,10 @@ for (const [size, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]
   await first.click();
   test("Retrieve his canonical person record", (await heading()) === "St Gregory Palamas");
   test("Open his dossier", (await panel.locator("section").count()) > 6, `${await panel.locator("section").count()} sections`);
-  test("Inspect his biography", /Constantinople/.test(await panel.locator(".stays-list").first().innerText()) && /year of death is disputed/.test(await panel.innerText()));
+  const chapter = panel.locator(".life details", { hasText: "A year among the Turks" });
+  await chapter.locator("summary").click();
+  const told = /Ismail/.test(await chapter.innerText()) && /Russell 2020, pp\. 157-158/.test(await chapter.innerText()) && (await panel.locator(".life details").count()) === 12;
+  test("Inspect his biography", told && /Constantinople/.test(await panel.locator(".stays-list").first().innerText()) && /year of death is disputed/.test(await panel.innerText()));
   const stay = panel.locator(".stays-list").first().locator("li").first();
   await stay.locator("summary").click();
   await stay.getByRole("button", { name: "Show this time on the map" }).click();

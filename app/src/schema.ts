@@ -167,6 +167,20 @@ export const TopicCard = z
   })
   .refine((t) => (t.kind === "idea") === (t.place === null), "an institution needs a place, and an idea has none");
 
+/* A chapter in the life of Palamas. Each paragraph is a claim with a source. */
+export const Chapter = z
+  .strictObject({
+    title: z.string().min(1),
+    time: TimeSpan.optional(),
+    /* The moment "Show on the map" goes to. */
+    at: z.number().optional(),
+    claims: z.array(id("claim")).min(1),
+    /* People, councils, institutions and ideas the reader can go to from here. */
+    mentions: z.array(z.string()),
+  })
+  .refine((c) => (c.time === undefined) === (c.at === undefined), "a chapter with dates needs a moment to show")
+  .refine((c) => !c.time || (c.time.from <= c.at! && c.at! <= c.time.to), "the moment to show falls outside the chapter");
+
 export const CouncilCard = z.strictObject({
   event: id("event"),
   short: z.string().min(1),
@@ -227,6 +241,7 @@ export type Place = z.infer<typeof Place>;
 export type PersonCard = z.infer<typeof PersonCard>;
 export type WorkCard = z.infer<typeof WorkCard>;
 export type TopicCard = z.infer<typeof TopicCard>;
+export type Chapter = z.infer<typeof Chapter>;
 export type CouncilCard = z.infer<typeof CouncilCard>;
 export type Signature = z.infer<typeof Signature>;
 
@@ -244,6 +259,7 @@ export interface Dataset {
   councils: unknown[];
   works: unknown[];
   topics: unknown[];
+  life: unknown[];
   signatures: unknown[];
   route: string[];
 }
@@ -282,6 +298,7 @@ export function check(data: Dataset): string[] {
   const councils = read("council card", CouncilCard, data.councils, (c) => c.event);
   const works = read("work card", WorkCard, data.works, (w) => w.work);
   const topics = read("topic card", TopicCard, data.topics, (t) => t.topic);
+  const life = read("chapter", Chapter, data.life, (c) => c.title);
   const signatures = read("signature", Signature, data.signatures, (s) => s.id);
 
   const category = new Map<string, string>(entities.map((e) => [e.id, e.category]));
@@ -332,6 +349,11 @@ export function check(data: Dataset): string[] {
     for (const w of t.works) if (category.get(w) !== "work") problems.push(`${t.topic}: ${w} is not a work`);
     for (const c of t.councils) if (!councils.some((x) => x.event === c)) problems.push(`${t.topic}: unknown council ${c}`);
     if (!relationships.some((r) => r.object === t.topic && category.get(r.subject) === "person")) problems.push(`${t.topic}: tied to no person`);
+  }
+  for (const c of life) {
+    for (const s of c.claims) if (!claims.some((x) => x.id === s && x.entity === "person:gregory-palamas" && x.attribute === "described")) problems.push(`${c.title}: no statement called ${s}`);
+    for (const m of c.mentions)
+      if (!people.some((p) => p.person === m) && !councils.some((x) => x.event === m) && !topics.some((t) => t.topic === m)) problems.push(`${c.title}: ${m} has no panel to go to`);
   }
   for (const s of signatures) {
     if (!councils.some((c) => c.event === s.event)) problems.push(`${s.id}: unknown council ${s.event}`);

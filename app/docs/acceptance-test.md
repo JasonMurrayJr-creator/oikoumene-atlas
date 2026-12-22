@@ -9,7 +9,7 @@ A pass means the step works. It does not mean the history has been approved: eve
 | 1. Search for Gregory Palamas | Works | Accents and case do not matter |
 | 2. Retrieve his canonical person record | Works | One record, `person:gregory-palamas` |
 | 3. Open his dossier | Works | A panel on the map, not a separate page |
-| 4. Inspect his biography | Works, thin | It is a dated list of places with a sentence or two each, not a written life |
+| 4. Inspect his biography | Works | A short life in twelve chapters, with a page for every paragraph. It rests mostly on the Life by his friend Philotheos and on Russell 2020, and a last chapter says so |
 | 5. Navigate his chronology | Works | From his birth to 1368, or from 1335 |
 | 6. View relevant historical locations | Works | Some sites are approximate and say so. Most coordinates have not been checked against a gazetteer |
 | 7. Inspect relevant institutions | Works | Fourteen: those that touch his life |

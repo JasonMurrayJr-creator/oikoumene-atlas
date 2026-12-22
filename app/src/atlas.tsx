@@ -4,7 +4,7 @@ import "./fonts";
 import "./style.css";
 import "./atlas.css";
 import {
-  against, alternatives, beginnings, councilById, councils, disputes, find, FIRST_YEAR, ideas, institutions, isOn, KIND, kinds, LAST_YEAR, nameOf, PALAMAS, personById, route, sees, sources, ties, topicById, works, worksAt,
+  against, alternatives, beginnings, councilById, councils, disputes, find, FIRST_YEAR, ideas, institutions, isOn, KIND, kinds, LAST_YEAR, life, nameOf, PALAMAS, personById, route, sees, sources, ties, topicById, works, worksAt,
   type Beginning, type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Tie, type Topic, type Work,
 } from "./atlas-data";
 import { read, same, start, write, type Scene, type Spot } from "./address";
@@ -437,7 +437,7 @@ function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
       <p className="proof">
         {ASSESSMENT[claim.assessment] && <em>{ASSESSMENT[claim.assessment]}</em>}
         {claim.evidence.map((e, i) => (
-          <span key={i}><button type="button" className="cite" aria-expanded={cited} title="Show the full reference" onClick={() => setCited(!cited)}>{sources.get(e.source)!.short}{e.locator && `, ${e.locator}`}{e.via && `, as reported in ${sources.get(e.via.source)!.short}, ${e.via.locator}`}</button>. {ACCESS[e.access]} </span>
+          <span key={i}><button type="button" className="cite" aria-expanded={cited} title="Show the full reference" onClick={() => setCited(!cited)}>{sources.get(e.source)!.short}{e.locator && `, ${e.locator}`}{e.via && `, as reported in ${sources.get(e.via.source)!.short}, ${e.via.locator}`}.</button> {ACCESS[e.access]} </span>
         ))}
       </p>
       {cited && <ul className="citations">{[...new Set(claim.evidence.flatMap((e) => [e.source, ...(e.via ? [e.via.source] : [])]))].map((s) => <li key={s}>{sources.get(s)!.citation}</li>)}</ul>}
@@ -458,6 +458,7 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
         </div>
       </header>
       {self && <p>The year of death is disputed. <a href="./palamas-death-date.html">See the evidence</a></p>}
+      {self && <Life t={t} onTime={onTime} onSelect={onSelect} />}
       {self && <Writings open={work} t={t} onTime={onTime} onSelect={onSelect} />}
       {kinds.map((k) => {
         const own = person.links.filter((l) => l.kind === k.id);
@@ -490,6 +491,27 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
         </section>
       )}
     </article>
+  );
+}
+
+/* His life in chapters, each paragraph with the page it rests on. */
+function Life({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) => void; onSelect: (s: Selection) => void }) {
+  const [brief, ...chapters] = life;
+  return (
+    <section className="life">
+      <h3>His life</h3>
+      {brief!.claims.map((c) => <div key={c.id} className="statement"><Proof claim={c} /></div>)}
+      <div className="chapters">
+        {chapters.map((c) => (
+          <details key={c.title} className={`names${c.time && t !== null && isOn(c.time, t) ? " now" : ""}`}>
+            <summary><b>{c.title}</b>{c.time && <span className="when">{c.time.label}</span>}</summary>
+            {c.claims.map((x) => <div key={x.id} className="statement"><Proof claim={x} /></div>)}
+            <Chips items={c.mentions.map((m) => ({ id: m.to.id, name: m.name, go: () => onSelect(m.to) }))} label="See" />
+            {c.at && <button type="button" className="plain" onClick={() => onTime(c.at!)}>Show this time on the map</button>}
+          </details>
+        ))}
+      </div>
+    </section>
   );
 }
 
