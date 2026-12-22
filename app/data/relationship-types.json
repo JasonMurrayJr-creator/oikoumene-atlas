@@ -1,0 +1,3 @@
+[
+  { "code": "held_office", "definition": "Held an ecclesiastical or civil office attached to the object.", "subject": ["person"], "object": ["ecclesiastical_unit", "institution"] }
+]

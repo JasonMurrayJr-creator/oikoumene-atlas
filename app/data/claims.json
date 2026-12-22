@@ -1,0 +1,60 @@
+[
+  {
+    "id": "claim:palamas-died-1357",
+    "entity": "person:gregory-palamas", "attribute": "died_on",
+    "date": { "startEarliest": 1357, "startLatest": 1357, "monthDay": "11-14", "calendar": "julian" },
+    "assessment": "disputed", "dispute": "dispute:palamas-death-year", "preferred": true,
+    "interpretation": "Three chronicles name this year outright and do not depend on one another. Palamas's successor also appears in office, still awaiting his see, during a dispute of 1357 and 1358. The other two years have to be worked out from intervals.",
+    "status": "under_review",
+    "evidence": [
+      { "source": "source:brief-chronicles", "locator": "Schreiner, pp. 387, 565, 625", "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39 n. 13" }, "says": "Each gives the Byzantine year 6866, which ran from September 1357 to August 1358. Its only 14 November fell in 1357.",
+        "reckoning": { "label": "Three brief chronicles", "detail": "name the year 6866", "from": 1357.67, "to": 1358.67, "year": 1357, "style": "year" } },
+      { "source": "source:rigo-1993", "locator": "pp. 159-162 n. 9", "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "pp. 38-39" }, "says": "Makarios of Ankyra recalls Neilos Kabasilas as metropolitan-elect of Thessalonica in a dispute over the see of Alania. That dispute belongs to 1357, and its synod to 1358, so Palamas had already died.",
+        "reckoning": { "label": "His successor's election", "detail": "already made by the synod of 1358", "from": 1355.67, "to": 1358, "year": 1357, "style": "before" } },
+      { "source": "source:russell-2020", "locator": "pp. 38-40", "role": "supports", "access": "read", "says": "Reviews the evidence and reports that 1357 has won general acceptance." },
+      { "source": "source:torrance-2020", "locator": "pp. 154, 193", "role": "supports", "access": "read", "says": "Gives 1357 as the year of death." },
+      { "source": "source:beis-1903", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 38" }, "says": "First fixed the year as 6866, following the brief chronicles." }
+    ]
+  },
+  {
+    "id": "claim:palamas-died-1358",
+    "entity": "person:gregory-palamas", "attribute": "died_on",
+    "date": { "startEarliest": 1358, "startLatest": 1358, "monthDay": "11-14", "calendar": "julian" },
+    "assessment": "disputed", "dispute": "dispute:palamas-death-year", "preferred": false,
+    "interpretation": "Two sources imply this year through intervals. Neither names it.",
+    "status": "under_review",
+    "evidence": [
+      { "source": "source:gregoras-history", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39" }, "says": "Says that Palamas died fifteen years after the Messalian affair on Mount Athos, which implies 1358.",
+        "reckoning": { "label": "Nikephoros Gregoras", "detail": "fifteen years after the Messalian affair", "from": 1343.87, "to": 1358.87, "year": 1358, "style": "interval" } },
+      { "source": "source:philotheos-life", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39" }, "says": "Dates the onset of the final illness to early September 1355 and the death four years later. Russell places that in the Byzantine year 6867, whose 14 November fell in 1358.",
+        "reckoning": { "label": "Philotheos, on the illness", "detail": "four years by his count, from September 1355", "from": 1355.67, "to": 1358.87, "year": 1358, "style": "interval" } }
+    ]
+  },
+  {
+    "id": "claim:palamas-died-1359",
+    "entity": "person:gregory-palamas", "attribute": "died_on",
+    "date": { "startEarliest": 1359, "startLatest": 1359, "monthDay": "11-14", "calendar": "julian" },
+    "assessment": "disputed", "dispute": "dispute:palamas-death-year", "preferred": false,
+    "interpretation": "This year rests on one figure from Philotheos, who knew Palamas well. It was the usual date until the end of the twentieth century, and many books still print it.",
+    "status": "under_review",
+    "evidence": [
+      { "source": "source:philotheos-life", "locator": "§115, trans. Russell 2020, p. 183", "role": "supports", "access": "read", "says": "Gives Palamas twelve and a half years at the head of his church. Counted from his election in May or June 1347, that reaches late 1359.",
+        "reckoning": { "label": "Philotheos, on his years as bishop", "detail": "twelve and a half, from May or June 1347", "from": 1347.4, "to": 1359.87, "year": 1359, "style": "interval" } },
+      { "source": "source:philotheos-akolouthia", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39" }, "says": "Gives thirteen years as bishop instead of twelve and a half." },
+      { "source": "source:dyovouniotis-1904", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 38" }, "says": "Argued for 1359 from Philotheos's figure." },
+      { "source": "source:meyendorff-1964", "locator": "p. 111", "role": "supports", "access": "read", "says": "Gives 14 November 1359, with twelve and a half years as bishop." },
+      { "source": "source:veniamin-homilies", "locator": "pp. xxiii, xxv", "role": "supports", "access": "read", "says": "Uses 1359 without discussing the year." }
+    ]
+  },
+  {
+    "id": "claim:palamas-elected-thessalonica",
+    "relationship": "rel:palamas-see-of-thessalonica",
+    "date": { "startEarliest": 1347, "startLatest": 1347 },
+    "assessment": "attested",
+    "interpretation": null,
+    "status": "under_review",
+    "evidence": [
+      { "source": "source:russell-2020", "locator": "p. 38", "role": "supports", "access": "read", "says": "Palamas was elected metropolitan of Thessalonica in May or June 1347." }
+    ]
+  }
+]

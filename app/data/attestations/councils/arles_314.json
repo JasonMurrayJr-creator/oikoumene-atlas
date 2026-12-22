@@ -1,0 +1,2006 @@
+{
+ "source_file": "arles_314_sees.geojson",
+ "province_as_of_year": null,
+ "header": {
+  "type": "FeatureCollection",
+  "metadata": {
+   "title": "Churches at the Council of Arles (AD 314)",
+   "crs": "WGS 84 (EPSG:4326)",
+   "total_features": 39,
+   "total_representatives": 39,
+   "tier_breakdown": {
+    "Tier A - Firmly Localized": 35,
+    "Tier B - Probable Identification": 2,
+    "Tier C - Unidentified / Regional Placement": 2
+   },
+   "pleiades_verified": 39,
+   "party_counts": {
+    "bishop": 29,
+    "rome": 1,
+    "cleric": 9
+   },
+   "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), read church by church by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas.",
+   "party_method": "Every church individually by who came for it: a bishop, a presbyter or deacon, or the legates of Pope Silvester.",
+   "unmapped_entries": [
+    {
+     "name": "Sabinus",
+     "see_as_written": "de civitate Baetica (Hispania)",
+     "list_no": "27",
+     "note": "The list gives only a city of Baetica, without its name."
+    },
+    {
+     "name": "Anastasius",
+     "see_as_written": "Beneventina (Africa (sic))",
+     "list_no": "37",
+     "note": "Listed under Africa, but Beneventum is in Italy; the entry is likely corrupt."
+    },
+    {
+     "name": "Surgentius",
+     "see_as_written": "Pocofeltis (Africa)",
+     "list_no": "39",
+     "note": "The see as the text gives it cannot be identified."
+    },
+    {
+     "name": "Victor",
+     "see_as_written": "Legisvolumini (Numidia)",
+     "list_no": "40",
+     "note": "The see as the text gives it cannot be identified."
+    },
+    {
+     "name": "Vitalis",
+     "see_as_written": "Verensium (Africa)",
+     "list_no": "41",
+     "note": "The see as the text gives it cannot be identified."
+    }
+   ],
+   "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+  }
+ },
+ "original_layout": {
+  "fields": [
+   "id",
+   "list_number",
+   "name_english",
+   "name_original",
+   "delegate_count",
+   "rank",
+   "council_role",
+   "contested_or_dual_claim",
+   "see",
+   "see_variants",
+   "province_or_country",
+   "region",
+   "region_macro",
+   "primary_language",
+   "modern_locality",
+   "modern_country",
+   "latitude",
+   "longitude",
+   "pleiades_id",
+   "pleiades_uri",
+   "barrington_ref",
+   "confidence_tier",
+   "sources",
+   "notes",
+   "party",
+   "party_certainty",
+   "party_basis"
+  ],
+  "indent": 1,
+  "end": ""
+ },
+ "records": [
+  {
+   "id": "AR314-001",
+   "list": {
+    "number": "1"
+   },
+   "person": {
+    "name": "Chrestus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Syracuse",
+    "variants": "Syracusae",
+    "province": "Sicilia",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 37.07008,
+    "lon": 15.28334,
+    "pleiades_id": "462503",
+    "barrington_ref": "BAtlas 47 G4 Syracusae",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 1; Pleiades 462503; BAtlas 47 G4 Syracusae"
+   },
+   "notes": "Role in the list: bishop (with deacon Florus). The see as given: Syracusanorum.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:462503"
+  },
+  {
+   "id": "AR314-002",
+   "list": {
+    "number": "2"
+   },
+   "person": {
+    "name": "Proterius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Capua",
+    "variants": null,
+    "province": "Campania",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.08609,
+    "lon": 14.25021,
+    "pleiades_id": "432754",
+    "barrington_ref": "BAtlas 44 F3 Capua",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 2; Pleiades 432754; BAtlas 44 F3 Capua"
+   },
+   "notes": "Role in the list: bishop (with deacons Agrippa, Pinus). The see as given: Capuensium.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:432754"
+  },
+  {
+   "id": "AR314-003",
+   "list": {
+    "number": "3"
+   },
+   "person": {
+    "name": "Pardus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Arpi",
+    "variants": null,
+    "province": "Apulia et Calabria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.47565,
+    "lon": 15.55544,
+    "pleiades_id": "442476",
+    "barrington_ref": "BAtlas 45 C1 Argos Hippium/Arpi/Argyripa",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 3; Pleiades 442476; BAtlas 45 C1 Argos Hippium/Arpi/Argyripa"
+   },
+   "notes": "Role in the list: bishop (with deacon Crescens). The see as given: Arpiensium.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:442476"
+  },
+  {
+   "id": "AR314-004",
+   "list": {
+    "number": "4"
+   },
+   "person": {
+    "name": "Theodorus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Aquileia",
+    "variants": null,
+    "province": "Venetia et Histria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 45.76963,
+    "lon": 13.37095,
+    "pleiades_id": "187290",
+    "barrington_ref": "BAtlas 19 F4 Aquileia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 4; Pleiades 187290; BAtlas 19 F4 Aquileia"
+   },
+   "notes": "Role in the list: bishop (with deacon Agathon). The see as given: Aquileiensi. The list places Aquileia under Dalmatia.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:187290"
+  },
+  {
+   "id": "AR314-005",
+   "list": {
+    "number": "5"
+   },
+   "person": {
+    "name": "Claudianus and Vitus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Legate of Pope Silvester",
+   "council_role": "Legates of Pope Silvester",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rome",
+    "variants": "Roma",
+    "province": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.88987,
+    "lon": 12.49169,
+    "pleiades_id": "423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 5; Pleiades 423025; BAtlas 43 B2 Roma"
+   },
+   "notes": "Role in the list: presbyters (with deacons Eugenius, Cyriacus), sent by Silvester. The see as given: ex urbe Roma.",
+   "stance": {
+    "party": "rome",
+    "certainty": "Documented",
+    "basis": "Documented: presbyters and deacons sent by Pope Silvester, who did not attend."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:423025"
+  },
+  {
+   "id": "AR314-006",
+   "list": {
+    "number": "6"
+   },
+   "person": {
+    "name": "Merocles",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Milan",
+    "variants": "Mediolanum",
+    "province": "Liguria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 45.46375,
+    "lon": 9.18806,
+    "pleiades_id": "383706",
+    "barrington_ref": "BAtlas 39 E3 Mediolan(i)um",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 6; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um"
+   },
+   "notes": "Role in the list: bishop (with deacon Severus). The see as given: Mediolanensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:383706"
+  },
+  {
+   "id": "AR314-007",
+   "list": {
+    "number": "7"
+   },
+   "person": {
+    "name": "Oresius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Marseille",
+    "variants": "Massilia",
+    "province": "Viennensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 43.29685,
+    "lon": 5.3825,
+    "pleiades_id": "148127",
+    "barrington_ref": "BAtlas 15 E3 Massalia/Massilia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 7; Pleiades 148127; BAtlas 15 E3 Massalia/Massilia"
+   },
+   "notes": "Role in the list: bishop (with lector Nazarius). The see as given: Massiliensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:148127"
+  },
+  {
+   "id": "AR314-008",
+   "list": {
+    "number": "8"
+   },
+   "person": {
+    "name": "Marinus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Arles",
+    "variants": "Arelate",
+    "province": "Viennensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 43.67762,
+    "lon": 4.6308,
+    "pleiades_id": "148217",
+    "barrington_ref": "BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 8; Pleiades 148217; BAtlas 15 D2 Theline/Col. Arelate/Constantina"
+   },
+   "notes": "Role in the list: bishop (with presbyter Salamas and deacons). The see as given: Arelatensium. Bishop of the city where the council met. Where the council met.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:148217"
+  },
+  {
+   "id": "AR314-009",
+   "list": {
+    "number": "9"
+   },
+   "person": {
+    "name": "Verus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Vienne",
+    "variants": "Vienna",
+    "province": "Viennensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 45.52451,
+    "lon": 4.87598,
+    "pleiades_id": "167719",
+    "barrington_ref": "BAtlas 17 D2 Col. Vienna",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 9; Pleiades 167719; BAtlas 17 D2 Col. Vienna"
+   },
+   "notes": "Role in the list: bishop (with exorcist Bedas). The see as given: Viennensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:167719"
+  },
+  {
+   "id": "AR314-010",
+   "list": {
+    "number": "10"
+   },
+   "person": {
+    "name": "Daphnus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Vaison",
+    "variants": "Vasio",
+    "province": "Viennensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 44.24039,
+    "lon": 5.07335,
+    "pleiades_id": "148228",
+    "barrington_ref": "BAtlas 15 E1 Vasio",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 10; Pleiades 148228; BAtlas 15 E1 Vasio"
+   },
+   "notes": "Role in the list: bishop (with exorcist Victor). The see as given: Vasensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:148228"
+  },
+  {
+   "id": "AR314-011",
+   "list": {
+    "number": "11"
+   },
+   "person": {
+    "name": "Faustinus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Presbyter",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Orange",
+    "variants": "Arausio",
+    "province": "Viennensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 44.13679,
+    "lon": 4.80792,
+    "pleiades_id": "148054",
+    "barrington_ref": "BAtlas 15 D1 Col. Arausio",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 11; Pleiades 148054; BAtlas 15 D1 Col. Arausio"
+   },
+   "notes": "Role in the list: presbyter. The see as given: Arausicorum.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:148054"
+  },
+  {
+   "id": "AR314-012",
+   "list": {
+    "number": "12"
+   },
+   "person": {
+    "name": "Innocentius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Deacon",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Nice",
+    "variants": "Nicaea",
+    "province": "Alpes Maritimae",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 43.70344,
+    "lon": 7.26623,
+    "pleiades_id": "157894",
+    "barrington_ref": "BAtlas 16 D2 Nicaea",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 12; Pleiades 157894; BAtlas 16 D2 Nicaea"
+   },
+   "notes": "Role in the list: deacon (with exorcist Agapius). The see as given: ex portu Nicaensi. The list says the port of Nicaea.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:157894"
+  },
+  {
+   "id": "AR314-013",
+   "list": {
+    "number": "13"
+   },
+   "person": {
+    "name": "Romanus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Presbyter",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Apt",
+    "variants": "Apta Iulia",
+    "province": "Viennensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 43.87657,
+    "lon": 5.39368,
+    "pleiades_id": "147993",
+    "barrington_ref": "BAtlas 15 E2 Apta Iulia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 13; Pleiades 147993; BAtlas 15 E2 Apta Iulia"
+   },
+   "notes": "Role in the list: presbyter (with exorcist Victor). The see as given: Aptensium.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:147993"
+  },
+  {
+   "id": "AR314-014",
+   "list": {
+    "number": "14"
+   },
+   "person": {
+    "name": "Imbetausius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Reims",
+    "variants": "Durocortorum; Remi",
+    "province": "Belgica",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 49.25395,
+    "lon": 4.0332,
+    "pleiades_id": "108945",
+    "barrington_ref": "BAtlas 11 E3 Durocortorum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 14; Pleiades 108945; BAtlas 11 E3 Durocortorum"
+   },
+   "notes": "Role in the list: bishop (with deacon Primigenius). The see as given: Rhemorum.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:108945"
+  },
+  {
+   "id": "AR314-015",
+   "list": {
+    "number": "15"
+   },
+   "person": {
+    "name": "Avitianus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rouen",
+    "variants": "Rotomagus",
+    "province": "Lugdunensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 49.44084,
+    "lon": 1.09645,
+    "pleiades_id": "109287",
+    "barrington_ref": "BAtlas 11 B3 Rotomagus",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 15; Pleiades 109287; BAtlas 11 B3 Rotomagus"
+   },
+   "notes": "Role in the list: bishop (with deacon Nicetius). The see as given: Rotomagensium.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:109287"
+  },
+  {
+   "id": "AR314-016",
+   "list": {
+    "number": "16"
+   },
+   "person": {
+    "name": "Reticius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Autun",
+    "variants": "Augustodunum",
+    "province": "Lugdunensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 46.94724,
+    "lon": 4.29918,
+    "pleiades_id": "177460",
+    "barrington_ref": "BAtlas 18 B3 Augustodunum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 16; Pleiades 177460; BAtlas 18 B3 Augustodunum"
+   },
+   "notes": "Role in the list: bishop (with presbyter Amandus, deacon Philomatius). The see as given: Augustodunensium.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:177460"
+  },
+  {
+   "id": "AR314-017",
+   "list": {
+    "number": "17"
+   },
+   "person": {
+    "name": "Vocius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Lyon",
+    "variants": "Lugdunum",
+    "province": "Lugdunensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 45.75887,
+    "lon": 4.81948,
+    "pleiades_id": "167717",
+    "barrington_ref": "BAtlas 17 D2 Col. Lugdunum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 17; Pleiades 167717; BAtlas 17 D2 Col. Lugdunum"
+   },
+   "notes": "Role in the list: bishop (with exorcist Petulinus). The see as given: Lugdunensium.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:167717"
+  },
+  {
+   "id": "AR314-018",
+   "list": {
+    "number": "18"
+   },
+   "person": {
+    "name": "Maternus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Cologne",
+    "variants": "Colonia Agrippina",
+    "province": "Germania",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Germany",
+    "lat": 50.94066,
+    "lon": 6.95991,
+    "pleiades_id": "108751",
+    "barrington_ref": "BAtlas 11 G2 Ara Ubiorum/Col. Claudia Ara Agrippinensium",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 18; Pleiades 108751; BAtlas 11 G2 Ara Ubiorum/Col. Claudia Ara Agrippinensium"
+   },
+   "notes": "Role in the list: bishop (with deacon Macrinus). The see as given: Agrippinensium.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:108751"
+  },
+  {
+   "id": "AR314-019",
+   "list": {
+    "number": "19"
+   },
+   "person": {
+    "name": "Genialis",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Deacon",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": "Identification: The list says the city of the Gabali, whose chief town was Anderitum (Javols)."
+   },
+   "see": {
+    "name": "Javols",
+    "variants": "Anderitum; Gabali",
+    "province": "Aquitanica",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 44.69455,
+    "lon": 3.34348,
+    "pleiades_id": "167645",
+    "barrington_ref": "BAtlas 17 A4 Anderitum",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 19; Pleiades 167645; BAtlas 17 A4 Anderitum"
+   },
+   "notes": "Role in the list: deacon. The see as given: Gabalum. The list says the city of the Gabali, whose chief town was Anderitum (Javols).",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:167645"
+  },
+  {
+   "id": "AR314-020",
+   "list": {
+    "number": "20"
+   },
+   "person": {
+    "name": "Orientalis",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Bordeaux",
+    "variants": "Burdigala",
+    "province": "Aquitanica",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 44.8372,
+    "lon": -0.57653,
+    "pleiades_id": "138248",
+    "barrington_ref": "BAtlas 14 E4 Burdigala",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 20; Pleiades 138248; BAtlas 14 E4 Burdigala"
+   },
+   "notes": "Role in the list: bishop (with deacon Flavius). The see as given: Burdegalensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:138248"
+  },
+  {
+   "id": "AR314-021",
+   "list": {
+    "number": "21"
+   },
+   "person": {
+    "name": "Agroecius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Trier",
+    "variants": "Augusta Treverorum",
+    "province": "Belgica",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Germany",
+    "lat": 49.75223,
+    "lon": 6.64169,
+    "pleiades_id": "108894",
+    "barrington_ref": "BAtlas 11 G3 Col. Augusta Treverorum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 21; Pleiades 108894; BAtlas 11 G3 Col. Augusta Treverorum"
+   },
+   "notes": "Role in the list: bishop (with exorcist Felix). The see as given: Treverorum.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:108894"
+  },
+  {
+   "id": "AR314-022",
+   "list": {
+    "number": "22"
+   },
+   "person": {
+    "name": "Mamertinus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": "Identification: Mansi's text reads Elosatium (Elusa); the Colbert manuscript reads Tolosa (Toulouse)."
+   },
+   "see": {
+    "name": "Eauze",
+    "variants": "Elusa",
+    "province": "Aquitanica",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 43.8616,
+    "lon": 0.10253,
+    "pleiades_id": "246380",
+    "barrington_ref": "BAtlas 25 F2 Elusa",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 22; Pleiades 246380; BAtlas 25 F2 Elusa"
+   },
+   "notes": "Role in the list: bishop (with deacon Leontius). The see as given: Elosatium (Colbert ms: Tolosa). Mansi's text reads Elosatium (Elusa); the Colbert manuscript reads Tolosa (Toulouse).",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:246380"
+  },
+  {
+   "id": "AR314-023",
+   "list": {
+    "number": "23"
+   },
+   "person": {
+    "name": "Eborius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "York",
+    "variants": "Eboracum",
+    "province": "Britannia",
+    "region": "Britain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "United Kingdom",
+    "lat": 53.95767,
+    "lon": -1.0823,
+    "pleiades_id": "89175",
+    "barrington_ref": "BAtlas 9 F7 Eburacum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 23; Pleiades 89175; BAtlas 9 F7 Eburacum"
+   },
+   "notes": "Role in the list: bishop. The see as given: Eboracensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:89175"
+  },
+  {
+   "id": "AR314-024",
+   "list": {
+    "number": "24"
+   },
+   "person": {
+    "name": "Restitutus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "London",
+    "variants": "Londinium",
+    "province": "Britannia",
+    "region": "Britain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "United Kingdom",
+    "lat": 51.51333,
+    "lon": -0.08895,
+    "pleiades_id": "79574",
+    "barrington_ref": "BAtlas 8 G3 Londinium/Augusta",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 24; Pleiades 79574; BAtlas 8 G3 Londinium/Augusta"
+   },
+   "notes": "Role in the list: bishop. The see as given: Londinensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:79574"
+  },
+  {
+   "id": "AR314-025",
+   "list": {
+    "number": "25"
+   },
+   "person": {
+    "name": "Adelfius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": "Identification: The list reads de civitate Colonia Londinensium, which would repeat London. Many scholars read Colonia Lindensium (Lincoln); others prefer Camulodunum (Colchester). Placed at Lincoln with that doubt."
+   },
+   "see": {
+    "name": "Lincoln",
+    "variants": "Lindum",
+    "province": "Britannia",
+    "region": "Britain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "United Kingdom",
+    "lat": 53.23482,
+    "lon": -0.53844,
+    "pleiades_id": "79395",
+    "barrington_ref": "BAtlas 8 G1 Col. Lindum",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 25; Pleiades 79395; BAtlas 8 G1 Col. Lindum"
+   },
+   "notes": "Role in the list: bishop (with presbyter Sacerdos, deacon Arminius). The see as given: Colonia Londinensium. The list reads de civitate Colonia Londinensium, which would repeat London. Many scholars read Colonia Lindensium (Lincoln); others prefer Camulodunum (Colchester). Placed at Lincoln with that doubt.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:79395"
+  },
+  {
+   "id": "AR314-026",
+   "list": {
+    "number": "26"
+   },
+   "person": {
+    "name": "Liberius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Mérida",
+    "variants": "Emerita Augusta",
+    "province": "Lusitania",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 38.91766,
+    "lon": -6.34103,
+    "pleiades_id": "256155",
+    "barrington_ref": "BAtlas 26 D3 Emerita Augusta",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 26; Pleiades 256155; BAtlas 26 D3 Emerita Augusta"
+   },
+   "notes": "Role in the list: bishop (with deacon Florentius). The see as given: Emerita.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:256155"
+  },
+  {
+   "id": "AR314-027",
+   "list": {
+    "number": "28"
+   },
+   "person": {
+    "name": "Natalis",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Presbyter",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Osuna",
+    "variants": "Urso",
+    "province": "Baetica",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 37.24662,
+    "lon": -5.09927,
+    "pleiades_id": "256503",
+    "barrington_ref": "BAtlas 26 E4 Urso/Col. Genetiva Iulia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 28; Pleiades 256503; BAtlas 26 E4 Urso/Col. Genetiva Iulia"
+   },
+   "notes": "Role in the list: presbyter (with deacon Cytherius). The see as given: Ursolensium.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:256503"
+  },
+  {
+   "id": "AR314-028",
+   "list": {
+    "number": "29"
+   },
+   "person": {
+    "name": "Probatius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Presbyter",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Tarragona",
+    "variants": "Tarraco",
+    "province": "Tarraconensis",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 41.11689,
+    "lon": 1.25834,
+    "pleiades_id": "246349",
+    "barrington_ref": "BAtlas 25 G4 Col. Tarraco",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 29; Pleiades 246349; BAtlas 25 G4 Col. Tarraco"
+   },
+   "notes": "Role in the list: presbyter (with deacon Castorius). The see as given: Tarracone.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:246349"
+  },
+  {
+   "id": "AR314-029",
+   "list": {
+    "number": "30"
+   },
+   "person": {
+    "name": "Clementius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Presbyter",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Zaragoza",
+    "variants": "Caesaraugusta",
+    "province": "Tarraconensis",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 41.65419,
+    "lon": -0.87727,
+    "pleiades_id": "246344",
+    "barrington_ref": "BAtlas 25 E4 Col. Caesaraugusta",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 30; Pleiades 246344; BAtlas 25 E4 Col. Caesaraugusta"
+   },
+   "notes": "Role in the list: presbyter (with exorcist Rufinus). The see as given: Caesaraugusta.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:246344"
+  },
+  {
+   "id": "AR314-030",
+   "list": {
+    "number": "31"
+   },
+   "person": {
+    "name": "Termatius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Presbyter",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Baza",
+    "variants": "Basti",
+    "province": "Carthaginiensis",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 37.51202,
+    "lon": -2.73254,
+    "pleiades_id": "265823",
+    "barrington_ref": "BAtlas 27 C4 Basti",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 31; Pleiades 265823; BAtlas 27 C4 Basti"
+   },
+   "notes": "Role in the list: presbyter (with lector Victor). The see as given: Bastigensium.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:265823"
+  },
+  {
+   "id": "AR314-031",
+   "list": {
+    "number": "32"
+   },
+   "person": {
+    "name": "Fortunatus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Caesarea",
+    "variants": "Iol Caesarea; Cherchell",
+    "province": "Mauretania Caesariensis",
+    "region": "Mauretania",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Algeria",
+    "lat": 36.60706,
+    "lon": 2.19185,
+    "pleiades_id": "295279",
+    "barrington_ref": "BAtlas 30 D3 Iol Caesarea",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 32; Pleiades 295279; BAtlas 30 D3 Iol Caesarea"
+   },
+   "notes": "Role in the list: bishop (with deacon Deuterius). The see as given: Caesariensi.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:295279"
+  },
+  {
+   "id": "AR314-032",
+   "list": {
+    "number": "33"
+   },
+   "person": {
+    "name": "Quintasius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Carales",
+    "variants": "Cagliari",
+    "province": "Sardinia",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 39.21489,
+    "lon": 9.10952,
+    "pleiades_id": "471899",
+    "barrington_ref": "BAtlas 48 B3 Caralis",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 33; Pleiades 471899; BAtlas 48 B3 Caralis"
+   },
+   "notes": "Role in the list: bishop (with presbyter Ammonius). The see as given: Caralis.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:471899"
+  },
+  {
+   "id": "AR314-033",
+   "list": {
+    "number": "34"
+   },
+   "person": {
+    "name": "Caecilianus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Carthage",
+    "variants": "Carthago",
+    "province": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Tunisia",
+    "lat": 36.85306,
+    "lon": 10.32306,
+    "pleiades_id": "314921",
+    "barrington_ref": "BAtlas 32 F3 Carthago",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 34; Pleiades 314921; BAtlas 32 F3 Carthago"
+   },
+   "notes": "Role in the list: bishop (with deacon Sperantius). The see as given: Carthaginensi. Caecilianus, whose election the Donatists contested; the council upheld him.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:314921"
+  },
+  {
+   "id": "AR314-034",
+   "list": {
+    "number": "35"
+   },
+   "person": {
+    "name": "Lampadius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Uthina",
+    "variants": "Oudna",
+    "province": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Tunisia",
+    "lat": 36.60746,
+    "lon": 10.17229,
+    "pleiades_id": "315247",
+    "barrington_ref": "BAtlas 32 F3 Uthina",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 35; Pleiades 315247; BAtlas 32 F3 Uthina"
+   },
+   "notes": "Role in the list: bishop. The see as given: Utina.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:315247"
+  },
+  {
+   "id": "AR314-035",
+   "list": {
+    "number": "36"
+   },
+   "person": {
+    "name": "Victor",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Utica",
+    "variants": null,
+    "province": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Tunisia",
+    "lat": 37.05588,
+    "lon": 10.06001,
+    "pleiades_id": "315248",
+    "barrington_ref": "BAtlas 32 F2 Utica",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 36; Pleiades 315248; BAtlas 32 F2 Utica"
+   },
+   "notes": "Role in the list: bishop. The see as given: Utica.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:315248"
+  },
+  {
+   "id": "AR314-036",
+   "list": {
+    "number": "38"
+   },
+   "person": {
+    "name": "Faustus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": "Identification: The text says only Thuburbo; there were two cities of the name, Thuburbo Maius and Thuburbo Minus. Placed at Thuburbo Maius."
+   },
+   "see": {
+    "name": "Thuburbo",
+    "variants": "Thuburbo Maius",
+    "province": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Tunisia",
+    "lat": 36.40048,
+    "lon": 9.90432,
+    "pleiades_id": "315220",
+    "barrington_ref": "BAtlas 32 E4 Thuburbo Maius",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 38; Pleiades 315220; BAtlas 32 E4 Thuburbo Maius"
+   },
+   "notes": "Role in the list: bishop. The see as given: Tuburbitana. The text says only Thuburbo; there were two cities of the name, Thuburbo Maius and Thuburbo Minus. Placed at Thuburbo Maius.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:315220"
+  },
+  {
+   "id": "AR314-037",
+   "list": {
+    "number": "42"
+   },
+   "person": {
+    "name": "Gregorius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Portus",
+    "variants": "Porto",
+    "province": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.77705,
+    "lon": 12.25632,
+    "pleiades_id": "423012",
+    "barrington_ref": "BAtlas 43 B2 Portus",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 42; Pleiades 423012; BAtlas 43 B2 Portus"
+   },
+   "notes": "Role in the list: bishop. The see as given: in portu Romae.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:423012"
+  },
+  {
+   "id": "AR314-038",
+   "list": {
+    "number": "43"
+   },
+   "person": {
+    "name": "Epictetus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Bishop present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Centumcellae",
+    "variants": "Civitavecchia",
+    "province": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 42.09118,
+    "lon": 11.79681,
+    "pleiades_id": "413076",
+    "barrington_ref": "BAtlas 42 B4 Centum Cellae",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 43; Pleiades 413076; BAtlas 42 B4 Centum Cellae"
+   },
+   "notes": "Role in the list: bishop. The see as given: a Centumcellis.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: a bishop present in person, with the clergy who came with him."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:413076"
+  },
+  {
+   "id": "AR314-039",
+   "list": {
+    "number": "44"
+   },
+   "person": {
+    "name": "Leontius and Mercurius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Presbyter",
+   "council_role": "Cleric sent in place of his bishop",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ostia",
+    "variants": null,
+    "province": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.75358,
+    "lon": 12.28936,
+    "pleiades_id": "422995",
+    "barrington_ref": "BAtlas 43 B2 Ostia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 44; Pleiades 422995; BAtlas 43 B2 Ostia"
+   },
+   "notes": "Role in the list: presbyters. The see as given: ab Ostiis.",
+   "stance": {
+    "party": "cleric",
+    "certainty": "Documented",
+    "basis": "Documented: a presbyter or deacon who came for his church; no bishop of the see is named."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:422995"
+  }
+ ]
+}

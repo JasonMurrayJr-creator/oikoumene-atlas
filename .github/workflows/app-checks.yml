@@ -1,0 +1,31 @@
+name: App checks
+# Checks only. This workflow never deploys anything.
+on:
+  push:
+    branches: [phase-a]
+  pull_request:
+    paths: ["app/**", "data/**", ".github/workflows/app-checks.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Rebuild all council files and compare them byte for byte
+        run: |
+          mkdir -p /tmp/fresh/councils
+          python3 app/scripts/normalize.py data /tmp/fresh
+          diff -r /tmp/fresh/councils app/data/attestations/councils
+          diff /tmp/fresh/places.json app/data/attestations/places.json
+      - run: npm ci
+        working-directory: app
+      - run: npm test
+        working-directory: app
+      - run: npm run build
+        working-directory: app

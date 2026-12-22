@@ -1,0 +1,5 @@
+[
+  { "id": "person:gregory-palamas", "category": "person", "name": "Gregory Palamas" },
+  { "id": "unit:see-of-thessalonica", "category": "ecclesiastical_unit", "subtype": "metropolis", "name": "See of Thessalonica" },
+  { "id": "event:constantinople-1351", "category": "event", "subtype": "council", "name": "Council of Constantinople, 1351" }
+]

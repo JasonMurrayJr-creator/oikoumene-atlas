@@ -1,0 +1,5011 @@
+{
+ "source_file": "serdica_343_sees.geojson",
+ "province_as_of_year": null,
+ "header": {
+  "type": "FeatureCollection",
+  "metadata": {
+   "title": "Bishops at the Council of Serdica (AD 343), both sides",
+   "crs": "WGS 84 (EPSG:4326)",
+   "total_features": 97,
+   "total_representatives": 97,
+   "tier_breakdown": {
+    "Tier A - Firmly Localized": 65,
+    "Tier B - Probable Identification": 28,
+    "Tier C - Unidentified / Regional Placement": 4
+   },
+   "pleiades_verified": 97,
+   "party_counts": {
+    "presided": 1,
+    "west": 47,
+    "east": 49
+   },
+   "primary_textual_basis": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops); and Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis); read name by name by this atlas, with the corrections of corrupt names in Migne's notes, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas.",
+   "party_method": "Every bishop individually by the list he stands in: the western council at Serdica, with Ossius presiding, or the eastern council at Philippopolis; those condemned by the other side are flagged.",
+   "unmapped_entries": [
+    {
+     "name": "Euterius",
+     "see_as_written": "a Procia de Caindo (western list)",
+     "list_no": "W11",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Dioscorus",
+     "see_as_written": "de Thracia (western list)",
+     "list_no": "W17",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Tryphon",
+     "see_as_written": "ab Achaia de Marciarce (western list)",
+     "list_no": "W30",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Eutarius",
+     "see_as_written": "a Pannoniis (western list)",
+     "list_no": "W40",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Arius",
+     "see_as_written": "a Palaestina (western list)",
+     "list_no": "W41",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Asterius",
+     "see_as_written": "ab Arabia (western list)",
+     "list_no": "W42",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Cocras",
+     "see_as_written": "ab Achaia de Asapofebiis (western list)",
+     "list_no": "W43",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Calepodius",
+     "see_as_written": "a Campania (western list)",
+     "list_no": "W45",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Martyrius",
+     "see_as_written": "ab Achaia de Neapoli (western list)",
+     "list_no": "W47",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Eutychius",
+     "see_as_written": "ab Achaia (western list)",
+     "list_no": "W58",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Titus",
+     "see_as_written": "ab Asia de Montonis (western list)",
+     "list_no": "W59",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Gerontius",
+     "see_as_written": "Lamphaniae (eastern list)",
+     "list_no": "E3",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Paulus",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E5",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Eugeus",
+     "see_as_written": "a Lisicia (eastern list)",
+     "list_no": "E14",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Dionysius",
+     "see_as_written": "ab Alexandria provinciae (eastern list)",
+     "list_no": "E20",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Macedonius",
+     "see_as_written": "a Virito (eastern list)",
+     "list_no": "E21",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Sabinianus",
+     "see_as_written": "a Cathimera (eastern list)",
+     "list_no": "E28",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Dominius",
+     "see_as_written": "a Palladiano (eastern list)",
+     "list_no": "E30",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Thimasarcus",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E36",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Timotheus",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E40",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Eusebius",
+     "see_as_written": "a Pergamo (repeated) (eastern list)",
+     "list_no": "E43",
+     "note": "The see repeats one already in the list and seems to be a copying error."
+    },
+    {
+     "name": "Noconius",
+     "see_as_written": "a Troade (repeated) (eastern list)",
+     "list_no": "E45",
+     "note": "The see repeats one already in the list and seems to be a copying error."
+    },
+    {
+     "name": "Theogenes",
+     "see_as_written": "a Lizia (eastern list)",
+     "list_no": "E50",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Florentius",
+     "see_as_written": "ab Ancara (eastern list)",
+     "list_no": "E51",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Eudaemon",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E53",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Agapius",
+     "see_as_written": "a Theriaco (eastern list)",
+     "list_no": "E54",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Embracius",
+     "see_as_written": "a Mileto (ms: a Lecto) (eastern list)",
+     "list_no": "E57",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Lucius",
+     "see_as_written": "ab Babtino (eastern list)",
+     "list_no": "E58",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Pantagathus",
+     "see_as_written": "a Gallias (eastern list)",
+     "list_no": "E60",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    },
+    {
+     "name": "Diogenes",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E63",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Cresconius",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E64",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Nestorius",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E65",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Etamonius",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E66",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Eugenius",
+     "see_as_written": "no see given (eastern list)",
+     "list_no": "E67",
+     "note": "The signature gives no see."
+    },
+    {
+     "name": "Antonius",
+     "see_as_written": "a Gusia (Gusra) (eastern list)",
+     "list_no": "E68",
+     "note": "The see as the manuscript gives it cannot be identified with confidence."
+    }
+   ],
+   "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+  }
+ },
+ "original_layout": {
+  "fields": [
+   "id",
+   "list_number",
+   "name_english",
+   "name_original",
+   "delegate_count",
+   "rank",
+   "council_role",
+   "contested_or_dual_claim",
+   "see",
+   "see_variants",
+   "province_or_country",
+   "region",
+   "region_macro",
+   "primary_language",
+   "modern_locality",
+   "modern_country",
+   "latitude",
+   "longitude",
+   "pleiades_id",
+   "pleiades_uri",
+   "barrington_ref",
+   "confidence_tier",
+   "sources",
+   "notes",
+   "party",
+   "party_certainty",
+   "party_basis"
+  ],
+  "indent": 1,
+  "end": ""
+ },
+ "records": [
+  {
+   "id": "S343-001",
+   "list": {
+    "number": "W1"
+   },
+   "person": {
+    "name": "Ossius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Presided",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Córdoba",
+    "variants": "Corduba",
+    "province": "Baetica",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 37.88468,
+    "lon": -4.77917,
+    "pleiades_id": "256128",
+    "barrington_ref": "BAtlas 26 F4 Corduba/Col. Patricia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 1; Pleiades 256128; BAtlas 26 F4 Corduba/Col. Patricia"
+   },
+   "notes": "He presided over the council. The eastern bishops at Philippopolis condemned him. Ossius is listed only as from Spain; his see of Corduba is known from many sources.",
+   "stance": {
+    "party": "presided",
+    "certainty": "Documented",
+    "basis": "Documented: presided at the western council."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:256128"
+  },
+  {
+   "id": "S343-002",
+   "list": {
+    "number": "W2"
+   },
+   "person": {
+    "name": "Annianus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Castulo",
+    "variants": "Cazlona",
+    "province": "Carthaginiensis",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 38.03647,
+    "lon": -3.62398,
+    "pleiades_id": "265855",
+    "barrington_ref": "BAtlas 27 B3 Castulo",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 2; Pleiades 265855; BAtlas 27 B3 Castulo"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:265855"
+  },
+  {
+   "id": "S343-003",
+   "list": {
+    "number": "W3"
+   },
+   "person": {
+    "name": "Florentius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Mérida",
+    "variants": "Emerita Augusta",
+    "province": "Lusitania",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 38.91766,
+    "lon": -6.34103,
+    "pleiades_id": "256155",
+    "barrington_ref": "BAtlas 26 D3 Emerita Augusta",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 3; Pleiades 256155; BAtlas 26 D3 Emerita Augusta"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:256155"
+  },
+  {
+   "id": "S343-004",
+   "list": {
+    "number": "W4"
+   },
+   "person": {
+    "name": "Domitianus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Astorga",
+    "variants": "Asturica Augusta",
+    "province": "Gallaecia",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 42.45878,
+    "lon": -6.06353,
+    "pleiades_id": "236352",
+    "barrington_ref": "BAtlas 24 E2 Asturica (Augusta)",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 4; Pleiades 236352; BAtlas 24 E2 Asturica (Augusta)"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:236352"
+  },
+  {
+   "id": "S343-005",
+   "list": {
+    "number": "W5"
+   },
+   "person": {
+    "name": "Castus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Zaragoza",
+    "variants": "Caesaraugusta",
+    "province": "Tarraconensis",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 41.65419,
+    "lon": -0.87727,
+    "pleiades_id": "246344",
+    "barrington_ref": "BAtlas 25 E4 Col. Caesaraugusta",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 5; Pleiades 246344; BAtlas 25 E4 Col. Caesaraugusta"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:246344"
+  },
+  {
+   "id": "S343-006",
+   "list": {
+    "number": "W6"
+   },
+   "person": {
+    "name": "Praetextatus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Barcelona",
+    "variants": "Barcino",
+    "province": "Tarraconensis",
+    "region": "Spain",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Spain",
+    "lat": 41.38791,
+    "lon": 2.16991,
+    "pleiades_id": "246343",
+    "barrington_ref": "BAtlas 25 H4 Col. Barcino",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 6; Pleiades 246343; BAtlas 25 H4 Col. Barcino"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:246343"
+  },
+  {
+   "id": "S343-007",
+   "list": {
+    "number": "W7"
+   },
+   "person": {
+    "name": "Maximus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Luca",
+    "variants": "Lucca",
+    "province": "Tuscia et Umbria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 43.84184,
+    "lon": 10.50703,
+    "pleiades_id": "403234",
+    "barrington_ref": "BAtlas 41 C2 Luca",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 7; Pleiades 403234; BAtlas 41 C2 Luca"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:403234"
+  },
+  {
+   "id": "S343-008",
+   "list": {
+    "number": "W8"
+   },
+   "person": {
+    "name": "Bassus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: A Diocletianopolis in Macedonia. Pleiades identifies it with Pella; others place it at Argos Orestikon near Kastoria."
+   },
+   "see": {
+    "name": "Diocletianopolis",
+    "variants": "Pella",
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 40.75436,
+    "lon": 22.51822,
+    "pleiades_id": "491687",
+    "barrington_ref": "BAtlas 50 C3 Pella/Diokletianoupolis",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 8; Pleiades 491687; BAtlas 50 C3 Pella/Diokletianoupolis"
+   },
+   "notes": "A Diocletianopolis in Macedonia. Pleiades identifies it with Pella; others place it at Argos Orestikon near Kastoria.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:491687"
+  },
+  {
+   "id": "S343-009",
+   "list": {
+    "number": "W9"
+   },
+   "person": {
+    "name": "Porphyrius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Philippi",
+    "variants": null,
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 41.01265,
+    "lon": 24.28464,
+    "pleiades_id": "501482",
+    "barrington_ref": "BAtlas 51 C2 Krenides/Philippi/Col. Augusta Iulia Philippensis",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 9; Pleiades 501482; BAtlas 51 C2 Krenides/Philippi/Col. Augusta Iulia Philippensis"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:501482"
+  },
+  {
+   "id": "S343-010",
+   "list": {
+    "number": "W10"
+   },
+   "person": {
+    "name": "Marcellus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ancyra",
+    "variants": "Ankara",
+    "province": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.94379,
+    "lon": 32.85933,
+    "pleiades_id": "619103",
+    "barrington_ref": "BAtlas 63 B1 Ancyra",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 10; Pleiades 619103; BAtlas 63 B1 Ancyra"
+   },
+   "notes": "The eastern bishops at Philippopolis condemned him. Marcellus had been deposed in 336; the western council restored him.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:619103"
+  },
+  {
+   "id": "S343-011",
+   "list": {
+    "number": "W12"
+   },
+   "person": {
+    "name": "Asclepius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Gaza",
+    "variants": null,
+    "province": "Palaestina",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Palestine",
+    "lat": 31.52021,
+    "lon": 34.45172,
+    "pleiades_id": "687902",
+    "barrington_ref": "BAtlas 70 E2 Gaza",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 12; Pleiades 687902; BAtlas 70 E2 Gaza"
+   },
+   "notes": "The eastern bishops at Philippopolis condemned him. Asclepas had been deposed by the eastern bishops; the western council restored him.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:687902"
+  },
+  {
+   "id": "S343-012",
+   "list": {
+    "number": "W13"
+   },
+   "person": {
+    "name": "Moyses",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Thebes (Thessaly)",
+    "variants": "Thebai Phthiotides",
+    "province": "Thessalia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 39.27339,
+    "lon": 22.76177,
+    "pleiades_id": "541137",
+    "barrington_ref": "BAtlas 55 D2 Thebai Phthiotides",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 13; Pleiades 541137; BAtlas 55 D2 Thebai Phthiotides"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:541137"
+  },
+  {
+   "id": "S343-013",
+   "list": {
+    "number": "W14"
+   },
+   "person": {
+    "name": "Vincentius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Capua",
+    "variants": null,
+    "province": "Campania",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.08609,
+    "lon": 14.25021,
+    "pleiades_id": "432754",
+    "barrington_ref": "BAtlas 44 F3 Capua",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 14; Pleiades 432754; BAtlas 44 F3 Capua"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:432754"
+  },
+  {
+   "id": "S343-014",
+   "list": {
+    "number": "W15"
+   },
+   "person": {
+    "name": "Ianuarius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Beneventum",
+    "variants": "Benevento",
+    "province": "Campania",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.13044,
+    "lon": 14.78116,
+    "pleiades_id": "432721",
+    "barrington_ref": "BAtlas 44 G3 Beneventum/Maleventum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 15; Pleiades 432721; BAtlas 44 G3 Beneventum/Maleventum"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:432721"
+  },
+  {
+   "id": "S343-015",
+   "list": {
+    "number": "W16"
+   },
+   "person": {
+    "name": "Protogenes",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Serdica",
+    "variants": "Sofia",
+    "province": "Dacia Mediterranea",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Bulgaria",
+    "lat": 42.72283,
+    "lon": 23.34289,
+    "pleiades_id": "207439",
+    "barrington_ref": "BAtlas 21 F7 Serdica",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 16; Pleiades 207439; BAtlas 21 F7 Serdica"
+   },
+   "notes": "The eastern bishops at Philippopolis condemned him. Where the council met.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:207439"
+  },
+  {
+   "id": "S343-016",
+   "list": {
+    "number": "W18"
+   },
+   "person": {
+    "name": "Hymenaeus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The manuscript reads de Pearata; Hypata is the editors' correction."
+   },
+   "see": {
+    "name": "Hypata",
+    "variants": "Ypati",
+    "province": "Thessalia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 38.8714,
+    "lon": 22.25209,
+    "pleiades_id": "540827",
+    "barrington_ref": "BAtlas 55 C3 Hypata",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 18; Pleiades 540827; BAtlas 55 C3 Hypata"
+   },
+   "notes": "The manuscript reads de Pearata; Hypata is the editors' correction.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:540827"
+  },
+  {
+   "id": "S343-017",
+   "list": {
+    "number": "W19"
+   },
+   "person": {
+    "name": "Lucius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The manuscript reads de Caynopoli; this is Lucius of Hadrianopolis, known from Athanasius as a bishop of the western party."
+   },
+   "see": {
+    "name": "Hadrianopolis",
+    "variants": "Adrianople; Edirne",
+    "province": "Haemimontus",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 41.67646,
+    "lon": 26.56289,
+    "pleiades_id": "501428",
+    "barrington_ref": "BAtlas 51 H1 Hadrianoupolis",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 19; Pleiades 501428; BAtlas 51 H1 Hadrianoupolis"
+   },
+   "notes": "The eastern bishops at Philippopolis condemned him. The manuscript reads de Caynopoli; this is Lucius of Hadrianopolis, known from Athanasius as a bishop of the western party.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:501428"
+  },
+  {
+   "id": "S343-018",
+   "list": {
+    "number": "W20"
+   },
+   "person": {
+    "name": "Lucillus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Verona",
+    "variants": null,
+    "province": "Venetia et Histria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 45.44215,
+    "lon": 10.99572,
+    "pleiades_id": "383816",
+    "barrington_ref": "BAtlas 39 H3 Verona",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 20; Pleiades 383816; BAtlas 39 H3 Verona"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:383816"
+  },
+  {
+   "id": "S343-019",
+   "list": {
+    "number": "W21"
+   },
+   "person": {
+    "name": "Evagrius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The list reads de Heracliano, under Macedonia; Heraclea Lyncestis is the Macedonian city of the name."
+   },
+   "see": {
+    "name": "Heraclea Lyncestis",
+    "variants": "Herakleia; Bitola",
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "North Macedonia",
+    "lat": 41.011,
+    "lon": 21.342,
+    "pleiades_id": "481861",
+    "barrington_ref": "BAtlas 49 D2 Herakleia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 21; Pleiades 481861; BAtlas 49 D2 Herakleia"
+   },
+   "notes": "The list reads de Heracliano, under Macedonia; Heraclea Lyncestis is the Macedonian city of the name.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:481861"
+  },
+  {
+   "id": "S343-020",
+   "list": {
+    "number": "W22"
+   },
+   "person": {
+    "name": "Dionysius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The list reads de Lignedon, under Achaia; Lychnidus is the usual reading."
+   },
+   "see": {
+    "name": "Lychnidus",
+    "variants": "Ohrid",
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "North Macedonia",
+    "lat": 41.11462,
+    "lon": 20.79381,
+    "pleiades_id": "481900",
+    "barrington_ref": "BAtlas 49 C2 Lychnidos",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 22; Pleiades 481900; BAtlas 49 C2 Lychnidos"
+   },
+   "notes": "The list reads de Lignedon, under Achaia; Lychnidus is the usual reading.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:481900"
+  },
+  {
+   "id": "S343-021",
+   "list": {
+    "number": "W23"
+   },
+   "person": {
+    "name": "Iulius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Thebes",
+    "variants": "Thebai; Thiva",
+    "province": "Achaia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 38.31995,
+    "lon": 23.31765,
+    "pleiades_id": "541138",
+    "barrington_ref": "BAtlas 55 E4 Thebae",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 23; Pleiades 541138; BAtlas 55 E4 Thebae"
+   },
+   "notes": "The list calls it Thebes of the seven gates.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:541138"
+  },
+  {
+   "id": "S343-022",
+   "list": {
+    "number": "W24"
+   },
+   "person": {
+    "name": "Athenodorus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Plataea",
+    "variants": "Plataiai",
+    "province": "Achaia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 38.22108,
+    "lon": 23.27354,
+    "pleiades_id": "541063",
+    "barrington_ref": "BAtlas 55 E4 Plataea",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 24; Pleiades 541063; BAtlas 55 E4 Plataea"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:541063"
+  },
+  {
+   "id": "S343-023",
+   "list": {
+    "number": "W25"
+   },
+   "person": {
+    "name": "Diodorus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Tenedos",
+    "variants": "Bozcaada",
+    "province": "Insulae",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.83432,
+    "lon": 26.06964,
+    "pleiades_id": "550911",
+    "barrington_ref": "BAtlas 56 C2 Tenedos",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 25; Pleiades 550911; BAtlas 56 C2 Tenedos"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:550911"
+  },
+  {
+   "id": "S343-024",
+   "list": {
+    "number": "W26"
+   },
+   "person": {
+    "name": "Alexander",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Larisa",
+    "variants": "Larissa",
+    "province": "Thessalia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 39.63485,
+    "lon": 22.42097,
+    "pleiades_id": "540905",
+    "barrington_ref": "BAtlas 55 C1 Larissa",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 26; Pleiades 540905; BAtlas 55 C1 Larissa"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:540905"
+  },
+  {
+   "id": "S343-025",
+   "list": {
+    "number": "W27"
+   },
+   "person": {
+    "name": "Aetius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Thessalonica",
+    "variants": "Thessaloniki",
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 40.62834,
+    "lon": 22.95289,
+    "pleiades_id": "491741",
+    "barrington_ref": "BAtlas 50 C3 Thessalonica",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 27; Pleiades 491741; BAtlas 50 C3 Thessalonica"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:491741"
+  },
+  {
+   "id": "S343-026",
+   "list": {
+    "number": "W28"
+   },
+   "person": {
+    "name": "Vitalis",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: A station on the Danube; Pleiades places Ad Aquas near Prahovo with a query."
+   },
+   "see": {
+    "name": "Aquae",
+    "variants": "Ad Aquas; Prahovo",
+    "province": "Dacia Ripensis",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Serbia",
+    "lat": 44.22241,
+    "lon": 22.50186,
+    "pleiades_id": "206875",
+    "barrington_ref": "BAtlas 21 E5 Ad Aquas?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 28; Pleiades 206875; BAtlas 21 E5 Ad Aquas?"
+   },
+   "notes": "A station on the Danube; Pleiades places Ad Aquas near Prahovo with a query.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:206875"
+  },
+  {
+   "id": "S343-027",
+   "list": {
+    "number": "W29"
+   },
+   "person": {
+    "name": "Paregorius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Scupi",
+    "variants": "Skopje",
+    "province": "Dardania",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "North Macedonia",
+    "lat": 42.00844,
+    "lon": 21.41248,
+    "pleiades_id": "481987",
+    "barrington_ref": "BAtlas 49 D1 Scupi",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 29; Pleiades 481987; BAtlas 49 D1 Scupi"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:481987"
+  },
+  {
+   "id": "S343-028",
+   "list": {
+    "number": "W31"
+   },
+   "person": {
+    "name": "Athanasius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Alexandria",
+    "variants": null,
+    "province": "Aegyptus",
+    "region": "Egypt",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Egypt",
+    "lat": 31.20144,
+    "lon": 29.90977,
+    "pleiades_id": "727070",
+    "barrington_ref": "BAtlas 74 B2 Alexandria",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 31; Pleiades 727070; BAtlas 74 B2 Alexandria"
+   },
+   "notes": "The eastern bishops at Philippopolis condemned him. The western council upheld him as bishop of Alexandria.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:727070"
+  },
+  {
+   "id": "S343-029",
+   "list": {
+    "number": "W32"
+   },
+   "person": {
+    "name": "Gaudentius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Naissus",
+    "variants": "Niš",
+    "province": "Dacia Mediterranea",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Serbia",
+    "lat": 43.31629,
+    "lon": 21.89388,
+    "pleiades_id": "207303",
+    "barrington_ref": "BAtlas 21 D6 Naissus",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 32; Pleiades 207303; BAtlas 21 D6 Naissus"
+   },
+   "notes": "The eastern bishops at Philippopolis condemned him.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:207303"
+  },
+  {
+   "id": "S343-030",
+   "list": {
+    "number": "W33"
+   },
+   "person": {
+    "name": "Ionas",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Parthicopolis",
+    "variants": "Paroikopolis; Sandanski",
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Bulgaria",
+    "lat": 41.56112,
+    "lon": 23.27785,
+    "pleiades_id": "491683",
+    "barrington_ref": "BAtlas 50 D1 Paroikopolis/Parthikopolis",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 33; Pleiades 491683; BAtlas 50 D1 Paroikopolis/Parthikopolis"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:491683"
+  },
+  {
+   "id": "S343-031",
+   "list": {
+    "number": "W34"
+   },
+   "person": {
+    "name": "Alypius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Megara",
+    "variants": null,
+    "province": "Achaia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 37.98508,
+    "lon": 23.34016,
+    "pleiades_id": "570468",
+    "barrington_ref": "BAtlas 58 E2 Megara",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 34; Pleiades 570468; BAtlas 58 E2 Megara"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:570468"
+  },
+  {
+   "id": "S343-032",
+   "list": {
+    "number": "W35"
+   },
+   "person": {
+    "name": "Macedonius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ulpiana",
+    "variants": "Lipjan",
+    "province": "Dardania",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Kosovo",
+    "lat": 42.59665,
+    "lon": 21.17475,
+    "pleiades_id": "482027",
+    "barrington_ref": "BAtlas 49 D1 Ulpiana",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 35; Pleiades 482027; BAtlas 49 D1 Ulpiana"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:482027"
+  },
+  {
+   "id": "S343-033",
+   "list": {
+    "number": "W36"
+   },
+   "person": {
+    "name": "Calvus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Castra Martis",
+    "variants": "Kula",
+    "province": "Dacia Ripensis",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Bulgaria",
+    "lat": 43.89055,
+    "lon": 22.52376,
+    "pleiades_id": "207017",
+    "barrington_ref": "BAtlas 21 E6 Castra Martis",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 36; Pleiades 207017; BAtlas 21 E6 Castra Martis"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:207017"
+  },
+  {
+   "id": "S343-034",
+   "list": {
+    "number": "W37"
+   },
+   "person": {
+    "name": "Fortunatianus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Aquileia",
+    "variants": null,
+    "province": "Venetia et Histria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 45.76963,
+    "lon": 13.37095,
+    "pleiades_id": "187290",
+    "barrington_ref": "BAtlas 19 F4 Aquileia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 37; Pleiades 187290; BAtlas 19 F4 Aquileia"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:187290"
+  },
+  {
+   "id": "S343-035",
+   "list": {
+    "number": "W38"
+   },
+   "person": {
+    "name": "Plutarchus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Patrae",
+    "variants": "Patras",
+    "province": "Achaia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 38.24327,
+    "lon": 21.73852,
+    "pleiades_id": "570567",
+    "barrington_ref": "BAtlas 58 B1 Patra(e)",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 38; Pleiades 570567; BAtlas 58 B1 Patra(e)"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:570567"
+  },
+  {
+   "id": "S343-036",
+   "list": {
+    "number": "W39"
+   },
+   "person": {
+    "name": "Eliodorus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The list reads only a Nicopoli. Placed at Nicopolis in Epirus, near the Greek sees around it; there were other cities of the name."
+   },
+   "see": {
+    "name": "Nicopolis",
+    "variants": "Actia Nicopolis; Preveza",
+    "province": "Epirus Vetus",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 39.0157,
+    "lon": 20.736,
+    "pleiades_id": "531013",
+    "barrington_ref": "BAtlas 54 C3 Nicopolis",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 39; Pleiades 531013; BAtlas 54 C3 Nicopolis"
+   },
+   "notes": "The list reads only a Nicopoli. Placed at Nicopolis in Epirus, near the Greek sees around it; there were other cities of the name.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:531013"
+  },
+  {
+   "id": "S343-037",
+   "list": {
+    "number": "W44"
+   },
+   "person": {
+    "name": "Stercorius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Canusium",
+    "variants": "Canosa",
+    "province": "Apulia et Calabria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.22143,
+    "lon": 16.06558,
+    "pleiades_id": "442525",
+    "barrington_ref": "BAtlas 45 D2 Canusium",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 44; Pleiades 442525; BAtlas 45 D2 Canusium"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:442525"
+  },
+  {
+   "id": "S343-038",
+   "list": {
+    "number": "W46"
+   },
+   "person": {
+    "name": "Irenaeus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The list reads de Secoro, under Achaia; Scyros is the usual reading."
+   },
+   "see": {
+    "name": "Scyros",
+    "variants": "Skyros",
+    "province": "Achaia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 38.90298,
+    "lon": 24.56536,
+    "pleiades_id": "541108",
+    "barrington_ref": "BAtlas 55 H3 Skyros",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 46; Pleiades 541108; BAtlas 55 H3 Skyros"
+   },
+   "notes": "The list reads de Secoro, under Achaia; Scyros is the usual reading.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:541108"
+  },
+  {
+   "id": "S343-039",
+   "list": {
+    "number": "W48"
+   },
+   "person": {
+    "name": "Dionysius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Elis",
+    "variants": null,
+    "province": "Achaia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 37.89127,
+    "lon": 21.37436,
+    "pleiades_id": "570220",
+    "barrington_ref": "BAtlas 58 A2 Elis",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 48; Pleiades 570220; BAtlas 58 A2 Elis"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:570220"
+  },
+  {
+   "id": "S343-040",
+   "list": {
+    "number": "W49"
+   },
+   "person": {
+    "name": "Severus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ravenna",
+    "variants": null,
+    "province": "Flaminia et Picenum",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 44.41572,
+    "lon": 12.1966,
+    "pleiades_id": "393480",
+    "barrington_ref": "BAtlas 40 C4 Ravenna",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 49; Pleiades 393480; BAtlas 40 C4 Ravenna"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:393480"
+  },
+  {
+   "id": "S343-041",
+   "list": {
+    "number": "W50"
+   },
+   "person": {
+    "name": "Ursacius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Brixia",
+    "variants": "Brescia",
+    "province": "Venetia et Histria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 45.53977,
+    "lon": 10.22313,
+    "pleiades_id": "383603",
+    "barrington_ref": "BAtlas 39 G2 Brixia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 50; Pleiades 383603; BAtlas 39 G2 Brixia"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:383603"
+  },
+  {
+   "id": "S343-042",
+   "list": {
+    "number": "W51"
+   },
+   "person": {
+    "name": "Protasius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Milan",
+    "variants": "Mediolanum",
+    "province": "Liguria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 45.46375,
+    "lon": 9.18806,
+    "pleiades_id": "383706",
+    "barrington_ref": "BAtlas 39 E3 Mediolan(i)um",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 51; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:383706"
+  },
+  {
+   "id": "S343-043",
+   "list": {
+    "number": "W52"
+   },
+   "person": {
+    "name": "Marcus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The list reads ab Asia de Fissia; Siscia in Pannonia is the editors' correction."
+   },
+   "see": {
+    "name": "Siscia",
+    "variants": "Sisak",
+    "province": "Pannonia Savia",
+    "region": "Pannonia and the Danube",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Croatia",
+    "lat": 45.48317,
+    "lon": 16.37139,
+    "pleiades_id": "197504",
+    "barrington_ref": "BAtlas 20 D4 Segestica/Siscia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 52; Pleiades 197504; BAtlas 20 D4 Segestica/Siscia"
+   },
+   "notes": "The list reads ab Asia de Fissia; Siscia in Pannonia is the editors' correction.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:197504"
+  },
+  {
+   "id": "S343-044",
+   "list": {
+    "number": "W53"
+   },
+   "person": {
+    "name": "Verissimus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Lyon",
+    "variants": "Lugdunum",
+    "province": "Lugdunensis",
+    "region": "Gaul and Germany",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "France",
+    "lat": 45.75887,
+    "lon": 4.81948,
+    "pleiades_id": "167717",
+    "barrington_ref": "BAtlas 17 D2 Col. Lugdunum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 53; Pleiades 167717; BAtlas 17 D2 Col. Lugdunum"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:167717"
+  },
+  {
+   "id": "S343-045",
+   "list": {
+    "number": "W54"
+   },
+   "person": {
+    "name": "Valens",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The list reads de Scio; Oescus is the usual correction."
+   },
+   "see": {
+    "name": "Oescus",
+    "variants": "Gigen",
+    "province": "Dacia Ripensis",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Bulgaria",
+    "lat": 43.71042,
+    "lon": 24.46613,
+    "pleiades_id": "216907",
+    "barrington_ref": "BAtlas 22 B5 Oescus",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 54; Pleiades 216907; BAtlas 22 B5 Oescus"
+   },
+   "notes": "The list reads de Scio; Oescus is the usual correction.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:216907"
+  },
+  {
+   "id": "S343-046",
+   "list": {
+    "number": "W55"
+   },
+   "person": {
+    "name": "Palladius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Dion",
+    "variants": "Dium",
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 40.17639,
+    "lon": 22.49144,
+    "pleiades_id": "491572",
+    "barrington_ref": "BAtlas 50 B4 Dion",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 55; Pleiades 491572; BAtlas 50 B4 Dion"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:491572"
+  },
+  {
+   "id": "S343-047",
+   "list": {
+    "number": "W56"
+   },
+   "person": {
+    "name": "Gerontius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The list reads de Brevi, under Macedonia; Beroea is the usual reading."
+   },
+   "see": {
+    "name": "Beroea",
+    "variants": "Veria",
+    "province": "Macedonia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 40.52213,
+    "lon": 22.20149,
+    "pleiades_id": "491546",
+    "barrington_ref": "BAtlas 50 B3 Ber(r)oia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 56; Pleiades 491546; BAtlas 50 B3 Ber(r)oia"
+   },
+   "notes": "The list reads de Brevi, under Macedonia; Beroea is the usual reading.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:491546"
+  },
+  {
+   "id": "S343-048",
+   "list": {
+    "number": "W57"
+   },
+   "person": {
+    "name": "Alexander",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Western council",
+   "dispute": {
+    "note": "Identification: The manuscript reads de Morenis; Migne prints Cyparissia as the correction."
+   },
+   "see": {
+    "name": "Cyparissia",
+    "variants": "Kyparissia",
+    "province": "Achaia",
+    "region": "Macedonia and Greece",
+    "region_macro": "East"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 37.24853,
+    "lon": 21.68116,
+    "pleiades_id": "570397",
+    "barrington_ref": "BAtlas 58 B3 Kyparissia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 57; Pleiades 570397; BAtlas 58 B3 Kyparissia"
+   },
+   "notes": "The manuscript reads de Morenis; Migne prints Cyparissia as the correction.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named in the list of the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:570397"
+  },
+  {
+   "id": "S343-049",
+   "list": {
+    "number": "E1"
+   },
+   "person": {
+    "name": "Stephanus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Antioch",
+    "variants": "Antiochia; Theoupolis; Antakya",
+    "province": "Syria",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 36.21589,
+    "lon": 36.17684,
+    "pleiades_id": "658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 1; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis"
+   },
+   "notes": "His name stands first among the eastern bishops. The western council deposed him.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658381"
+  },
+  {
+   "id": "S343-050",
+   "list": {
+    "number": "E2"
+   },
+   "person": {
+    "name": "Olympius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Doliche",
+    "variants": "Dülük",
+    "province": "Euphratensis",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 37.12779,
+    "lon": 37.34523,
+    "pleiades_id": "658455",
+    "barrington_ref": "BAtlas 67 E2 Doliche",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 2; Pleiades 658455; BAtlas 67 E2 Doliche"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658455"
+  },
+  {
+   "id": "S343-051",
+   "list": {
+    "number": "E4"
+   },
+   "person": {
+    "name": "Menophantus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ephesus",
+    "variants": null,
+    "province": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 37.94016,
+    "lon": 27.3424,
+    "pleiades_id": "599612",
+    "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 4; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)"
+   },
+   "notes": "The western council deposed him.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:599612"
+  },
+  {
+   "id": "S343-052",
+   "list": {
+    "number": "E6"
+   },
+   "person": {
+    "name": "Eulalius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads ab Amantias; Eulalius of Amaseia is known from other sources."
+   },
+   "see": {
+    "name": "Amaseia",
+    "variants": "Amasya",
+    "province": "Diospontus",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.66681,
+    "lon": 35.82794,
+    "pleiades_id": "857018",
+    "barrington_ref": "BAtlas 87 A4 Amaseia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 6; Pleiades 857018; BAtlas 87 A4 Amaseia"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:857018"
+  },
+  {
+   "id": "S343-053",
+   "list": {
+    "number": "E7"
+   },
+   "person": {
+    "name": "Macedonius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads ab Amarquetias; this is Macedonius of Mopsuestia."
+   },
+   "see": {
+    "name": "Mopsuestia",
+    "variants": "Misis",
+    "province": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 36.95804,
+    "lon": 35.62237,
+    "pleiades_id": "658538",
+    "barrington_ref": "BAtlas 67 B3 Mopsou(h)estia/Seleukeia pros to Pyramo",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 7; Pleiades 658538; BAtlas 67 B3 Mopsou(h)estia/Seleukeia pros to Pyramo"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658538"
+  },
+  {
+   "id": "S343-054",
+   "list": {
+    "number": "E8"
+   },
+   "person": {
+    "name": "Theodulus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Chalcedon",
+    "variants": "Kadıköy",
+    "province": "Bithynia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.9981,
+    "lon": 29.02269,
+    "pleiades_id": "520988",
+    "barrington_ref": "BAtlas 53 B3 Chalcedon",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 8; Pleiades 520988; BAtlas 53 B3 Chalcedon"
+   },
+   "notes": "The name is uncertain in the manuscript.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:520988"
+  },
+  {
+   "id": "S343-055",
+   "list": {
+    "number": "E9"
+   },
+   "person": {
+    "name": "Acacius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Caesarea",
+    "variants": "Caesarea Maritima",
+    "province": "Palaestina",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Israel",
+    "lat": 32.50184,
+    "lon": 34.89245,
+    "pleiades_id": "678401",
+    "barrington_ref": "BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 9; Pleiades 678401; BAtlas 69 A4 Stratonos Pyrgos/Caesarea"
+   },
+   "notes": "The western council deposed him.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:678401"
+  },
+  {
+   "id": "S343-056",
+   "list": {
+    "number": "E10"
+   },
+   "person": {
+    "name": "Theodorus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Heraclea",
+    "variants": "Perinthus; Marmara Ereğlisi",
+    "province": "Europa",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.97101,
+    "lon": 27.95297,
+    "pleiades_id": "511357",
+    "barrington_ref": "BAtlas 52 B3 Perinthus/Heraclea",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 10; Pleiades 511357; BAtlas 52 B3 Perinthus/Heraclea"
+   },
+   "notes": "The western council deposed him.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:511357"
+  },
+  {
+   "id": "S343-057",
+   "list": {
+    "number": "E11"
+   },
+   "person": {
+    "name": "Quintianus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads a Taxe; Migne's note reads Gaza."
+   },
+   "see": {
+    "name": "Gaza",
+    "variants": null,
+    "province": "Palaestina",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Palestine",
+    "lat": 31.52021,
+    "lon": 34.45172,
+    "pleiades_id": "687902",
+    "barrington_ref": "BAtlas 70 E2 Gaza",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 11; Pleiades 687902; BAtlas 70 E2 Gaza"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:687902"
+  },
+  {
+   "id": "S343-058",
+   "list": {
+    "number": "E12"
+   },
+   "person": {
+    "name": "Marcus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads ab Aretiis; this is Mark of Arethusa."
+   },
+   "see": {
+    "name": "Arethusa",
+    "variants": "al-Rastan",
+    "province": "Syria",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Syria",
+    "lat": 34.96017,
+    "lon": 36.73511,
+    "pleiades_id": "668199",
+    "barrington_ref": "BAtlas 68 C4 Areth(o)usa",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 12; Pleiades 668199; BAtlas 68 C4 Areth(o)usa"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:668199"
+  },
+  {
+   "id": "S343-059",
+   "list": {
+    "number": "E13"
+   },
+   "person": {
+    "name": "Cyrotus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads a Roeo; Rhosus is the usual reading."
+   },
+   "see": {
+    "name": "Rhosus",
+    "variants": "Rhosos; Arsuz",
+    "province": "Syria",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 36.41956,
+    "lon": 35.88768,
+    "pleiades_id": "658585",
+    "barrington_ref": "BAtlas 67 B4 Rhosos",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 13; Pleiades 658585; BAtlas 67 B4 Rhosos"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658585"
+  },
+  {
+   "id": "S343-060",
+   "list": {
+    "number": "E15"
+   },
+   "person": {
+    "name": "Antonius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Zeugma",
+    "variants": null,
+    "province": "Euphratensis",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 37.05773,
+    "lon": 37.87022,
+    "pleiades_id": "658636",
+    "barrington_ref": "BAtlas 67 F2 Zeugma",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 15; Pleiades 658636; BAtlas 67 F2 Zeugma"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658636"
+  },
+  {
+   "id": "S343-061",
+   "list": {
+    "number": "E16"
+   },
+   "person": {
+    "name": "Antonius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Docimium",
+    "variants": "Dokimeion",
+    "province": "Phrygia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 38.86244,
+    "lon": 30.75218,
+    "pleiades_id": "609366",
+    "barrington_ref": "BAtlas 62 E4 Dokimeion",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 16; Pleiades 609366; BAtlas 62 E4 Dokimeion"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:609366"
+  },
+  {
+   "id": "S343-062",
+   "list": {
+    "number": "E17"
+   },
+   "person": {
+    "name": "Dianius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Caesarea",
+    "variants": "Mazaca; Kayseri",
+    "province": "Cappadocia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 38.7264,
+    "lon": 35.47436,
+    "pleiades_id": "629035",
+    "barrington_ref": "BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 17; Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:629035"
+  },
+  {
+   "id": "S343-063",
+   "list": {
+    "number": "E18"
+   },
+   "person": {
+    "name": "Vitalis",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Tyre",
+    "variants": "Tyrus; Sur",
+    "province": "Phoenice",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Lebanon",
+    "lat": 33.26934,
+    "lon": 35.20183,
+    "pleiades_id": "678437",
+    "barrington_ref": "BAtlas 69 B3 Tyrus/Col. Septimia Severa",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 18; Pleiades 678437; BAtlas 69 B3 Tyrus/Col. Septimia Severa"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:678437"
+  },
+  {
+   "id": "S343-064",
+   "list": {
+    "number": "E19"
+   },
+   "person": {
+    "name": "Eudoxius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Germanicia",
+    "variants": "Kahramanmaraş",
+    "province": "Euphratensis",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 37.58414,
+    "lon": 36.9264,
+    "pleiades_id": "658474",
+    "barrington_ref": "BAtlas 67 D1 Germanikeia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 19; Pleiades 658474; BAtlas 67 D1 Germanikeia"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658474"
+  },
+  {
+   "id": "S343-065",
+   "list": {
+    "number": "E22"
+   },
+   "person": {
+    "name": "Eusebius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Dorylaeum",
+    "variants": "Dorylaion; Eskişehir",
+    "province": "Phrygia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.77489,
+    "lon": 30.51684,
+    "pleiades_id": "609367",
+    "barrington_ref": "BAtlas 62 E2 Dorylaion",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 22; Pleiades 609367; BAtlas 62 E2 Dorylaion"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:609367"
+  },
+  {
+   "id": "S343-066",
+   "list": {
+    "number": "E23"
+   },
+   "person": {
+    "name": "Basilius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ancyra",
+    "variants": "Ankara",
+    "province": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.94379,
+    "lon": 32.85933,
+    "pleiades_id": "619103",
+    "barrington_ref": "BAtlas 63 B1 Ancyra",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 23; Pleiades 619103; BAtlas 63 B1 Ancyra"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:619103"
+  },
+  {
+   "id": "S343-067",
+   "list": {
+    "number": "E24"
+   },
+   "person": {
+    "name": "Prohaeresius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Sinope",
+    "variants": "Sinop",
+    "province": "Paphlagonia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 42.02578,
+    "lon": 35.14304,
+    "pleiades_id": "857321",
+    "barrington_ref": "BAtlas 87 A2 Sinope",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 24; Pleiades 857321; BAtlas 87 A2 Sinope"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:857321"
+  },
+  {
+   "id": "S343-068",
+   "list": {
+    "number": "E25"
+   },
+   "person": {
+    "name": "Eustathius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Epiphania",
+    "variants": "Hama",
+    "province": "Syria",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Syria",
+    "lat": 35.13297,
+    "lon": 36.7488,
+    "pleiades_id": "668182",
+    "barrington_ref": "BAtlas 68 C3 Amathe/Epiphaneia",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 25; Pleiades 668182; BAtlas 68 C3 Amathe/Epiphaneia"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:668182"
+  },
+  {
+   "id": "S343-069",
+   "list": {
+    "number": "E26"
+   },
+   "person": {
+    "name": "Pancratius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Parnassus",
+    "variants": null,
+    "province": "Cappadocia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 38.99182,
+    "lon": 33.57011,
+    "pleiades_id": "619235",
+    "barrington_ref": "BAtlas 63 D2 Parnassos",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 26; Pleiades 619235; BAtlas 63 D2 Parnassos"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:619235"
+  },
+  {
+   "id": "S343-070",
+   "list": {
+    "number": "E27"
+   },
+   "person": {
+    "name": "Eusebius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Pergamum",
+    "variants": "Bergama",
+    "province": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.1325,
+    "lon": 27.18417,
+    "pleiades_id": "550812",
+    "barrington_ref": "BAtlas 56 E3 Pergamum",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 27; Pleiades 550812; BAtlas 56 E3 Pergamum"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:550812"
+  },
+  {
+   "id": "S343-071",
+   "list": {
+    "number": "E29"
+   },
+   "person": {
+    "name": "Bitinicus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Zela",
+    "variants": "Zile",
+    "province": "Diospontus",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.30388,
+    "lon": 35.89019,
+    "pleiades_id": "857382",
+    "barrington_ref": "BAtlas 87 A4 Zela",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 29; Pleiades 857382; BAtlas 87 A4 Zela"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:857382"
+  },
+  {
+   "id": "S343-072",
+   "list": {
+    "number": "E31"
+   },
+   "person": {
+    "name": "Piso",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Troas",
+    "variants": "Alexandria Troas",
+    "province": "Hellespontus",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.7517,
+    "lon": 26.15756,
+    "pleiades_id": "550434",
+    "barrington_ref": "BAtlas 56 C2 Antigoneia/(Col. Augusta) Alexandria Troas",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 31; Pleiades 550434; BAtlas 56 C2 Antigoneia/(Col. Augusta) Alexandria Troas"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:550434"
+  },
+  {
+   "id": "S343-073",
+   "list": {
+    "number": "E32"
+   },
+   "person": {
+    "name": "Cartherius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Aspona",
+    "variants": null,
+    "province": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.30224,
+    "lon": 33.30776,
+    "pleiades_id": "619118",
+    "barrington_ref": "BAtlas 63 C2 Aspona",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 32; Pleiades 619118; BAtlas 63 C2 Aspona"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:619118"
+  },
+  {
+   "id": "S343-074",
+   "list": {
+    "number": "E33"
+   },
+   "person": {
+    "name": "Philetus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Iuliopolis",
+    "variants": "Gordioukome",
+    "province": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.10706,
+    "lon": 31.645,
+    "pleiades_id": "844935",
+    "barrington_ref": "BAtlas 86 B3 Gordioukome/Iuliopolis",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 33; Pleiades 844935; BAtlas 86 B3 Gordioukome/Iuliopolis"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:844935"
+  },
+  {
+   "id": "S343-075",
+   "list": {
+    "number": "E34"
+   },
+   "person": {
+    "name": "Quirius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The Mareotis was a district west of Alexandria, not a city; placed at Marea, its chief town."
+   },
+   "see": {
+    "name": "Mareotis",
+    "variants": "Marea",
+    "province": "Aegyptus",
+    "region": "Egypt",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Egypt",
+    "lat": 30.99482,
+    "lon": 29.65639,
+    "pleiades_id": "727153",
+    "barrington_ref": "BAtlas 74 B2 Mareia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 34; Pleiades 727153; BAtlas 74 B2 Mareia"
+   },
+   "notes": "Ischyras, whom Athanasius had been accused of wronging, made bishop of the Mareotis by his opponents. The Mareotis was a district west of Alexandria, not a city; placed at Marea, its chief town.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:727153"
+  },
+  {
+   "id": "S343-076",
+   "list": {
+    "number": "E35"
+   },
+   "person": {
+    "name": "Philetus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Cratia",
+    "variants": "Krateia; Flaviopolis; Gerede",
+    "province": "Paphlagonia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.8121,
+    "lon": 32.16492,
+    "pleiades_id": "844991",
+    "barrington_ref": "BAtlas 86 C3 Krateia/Flaviopolis/*Agrippeia?",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 35; Pleiades 844991; BAtlas 86 C3 Krateia/Flaviopolis/*Agrippeia?"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:844991"
+  },
+  {
+   "id": "S343-077",
+   "list": {
+    "number": "E37"
+   },
+   "person": {
+    "name": "Eusebius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list does not say which Magnesia. Placed at Magnesia on the Maeander; Magnesia by Sipylus is also possible."
+   },
+   "see": {
+    "name": "Magnesia",
+    "variants": "Magnesia on the Maeander",
+    "province": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 37.84986,
+    "lon": 27.52318,
+    "pleiades_id": "599778",
+    "barrington_ref": "BAtlas 61 F2 Magnesia ad Maeandrum/Leukophrys",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 37; Pleiades 599778; BAtlas 61 F2 Magnesia ad Maeandrum/Leukophrys"
+   },
+   "notes": "The list does not say which Magnesia. Placed at Magnesia on the Maeander; Magnesia by Sipylus is also possible.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:599778"
+  },
+  {
+   "id": "S343-078",
+   "list": {
+    "number": "E38"
+   },
+   "person": {
+    "name": "Quirius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list does not say which Philadelphia; the Lydian city is the likeliest among bishops from Asia, but Philadelphia in Arabia (Amman) is possible."
+   },
+   "see": {
+    "name": "Philadelphia",
+    "variants": "Alaşehir",
+    "province": "Lydia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 38.35037,
+    "lon": 28.51662,
+    "pleiades_id": "550822",
+    "barrington_ref": "BAtlas 56 H5 Philadelpheia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 38; Pleiades 550822; BAtlas 56 H5 Philadelpheia"
+   },
+   "notes": "The list does not say which Philadelphia; the Lydian city is the likeliest among bishops from Asia, but Philadelphia in Arabia (Amman) is possible.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:550822"
+  },
+  {
+   "id": "S343-079",
+   "list": {
+    "number": "E39"
+   },
+   "person": {
+    "name": "Piso",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The manuscript reads a Vanis. Coustant in Migne suggests Adana, from Socrates (II.25), or Varna; placed at Adana with that doubt."
+   },
+   "see": {
+    "name": "Adana",
+    "variants": null,
+    "province": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 36.99495,
+    "lon": 35.3325,
+    "pleiades_id": "648548",
+    "barrington_ref": "BAtlas 66 G3 Adana/Antiochia ad Sarum",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 39; Pleiades 648548; BAtlas 66 G3 Adana/Antiochia ad Sarum"
+   },
+   "notes": "The manuscript reads a Vanis. Coustant in Migne suggests Adana, from Socrates (II.25), or Varna; placed at Adana with that doubt.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:648548"
+  },
+  {
+   "id": "S343-080",
+   "list": {
+    "number": "E41"
+   },
+   "person": {
+    "name": "Eudaemon",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The manuscript reads a Thaneos; Migne's note identifies him with Eudaemon of Tanis in the Meletian list."
+   },
+   "see": {
+    "name": "Tanis",
+    "variants": "San el-Hagar",
+    "province": "Augustamnica",
+    "region": "Egypt",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Egypt",
+    "lat": 30.97545,
+    "lon": 31.88362,
+    "pleiades_id": "727236",
+    "barrington_ref": "BAtlas 74 F2 Tanis",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 41; Pleiades 727236; BAtlas 74 F2 Tanis"
+   },
+   "notes": "The manuscript reads a Thaneos; Migne's note identifies him with Eudaemon of Tanis in the Meletian list.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:727236"
+  },
+  {
+   "id": "S343-081",
+   "list": {
+    "number": "E42"
+   },
+   "person": {
+    "name": "Callinicus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The manuscript reads a Pelosio; Migne's note identifies him with the Meletian bishop of Pelusium."
+   },
+   "see": {
+    "name": "Pelusium",
+    "variants": "Tell el-Farama",
+    "province": "Augustamnica",
+    "region": "Egypt",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Egypt",
+    "lat": 31.04263,
+    "lon": 32.5471,
+    "pleiades_id": "727192",
+    "barrington_ref": "BAtlas 74 H2 Pelusium",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 42; Pleiades 727192; BAtlas 74 H2 Pelusium"
+   },
+   "notes": "The manuscript reads a Pelosio; Migne's note identifies him with the Meletian bishop of Pelusium.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:727192"
+  },
+  {
+   "id": "S343-082",
+   "list": {
+    "number": "E44"
+   },
+   "person": {
+    "name": "Leucadius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: Migne's note gives Ilium or Heliopolis as possible readings; placed at Ilium."
+   },
+   "see": {
+    "name": "Ilium",
+    "variants": "Troy",
+    "province": "Hellespontus",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.95744,
+    "lon": 26.23852,
+    "pleiades_id": "550595",
+    "barrington_ref": "BAtlas 56 C2 Ilium/Troia",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 44; Pleiades 550595; BAtlas 56 C2 Ilium/Troia"
+   },
+   "notes": "Migne's note gives Ilium or Heliopolis as possible readings; placed at Ilium.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:550595"
+  },
+  {
+   "id": "S343-083",
+   "list": {
+    "number": "E46"
+   },
+   "person": {
+    "name": "Adamantius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Cius",
+    "variants": "Prusias ad Mare; Gemlik",
+    "province": "Bithynia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.43247,
+    "lon": 29.15639,
+    "pleiades_id": "511385",
+    "barrington_ref": "BAtlas 52 E4 Prusias ad Mare/Kios",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 46; Pleiades 511385; BAtlas 52 E4 Prusias ad Mare/Kios"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:511385"
+  },
+  {
+   "id": "S343-084",
+   "list": {
+    "number": "E47"
+   },
+   "person": {
+    "name": "Edesius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Cos",
+    "variants": "Kos",
+    "province": "Insulae",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Greece",
+    "lat": 36.8936,
+    "lon": 27.28991,
+    "pleiades_id": "599728",
+    "barrington_ref": "BAtlas 61 E4 Kos",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 47; Pleiades 599728; BAtlas 61 E4 Kos"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:599728"
+  },
+  {
+   "id": "S343-085",
+   "list": {
+    "number": "E48"
+   },
+   "person": {
+    "name": "Theodulus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads a Neocaesario; which Neocaesarea is not said. Placed at Neocaesarea in Pontus, the best known see of the name."
+   },
+   "see": {
+    "name": "Neocaesarea",
+    "variants": "Niksar",
+    "province": "Pontus Polemoniacus",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.58921,
+    "lon": 37.02012,
+    "pleiades_id": "857177",
+    "barrington_ref": "BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 48; Pleiades 857177; BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane"
+   },
+   "notes": "The list reads a Neocaesario; which Neocaesarea is not said. Placed at Neocaesarea in Pontus, the best known see of the name.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:857177"
+  },
+  {
+   "id": "S343-086",
+   "list": {
+    "number": "E49"
+   },
+   "person": {
+    "name": "Isio",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The name reads Sion; Migne's note identifies him with Isio of Athribis."
+   },
+   "see": {
+    "name": "Athribis",
+    "variants": "Tell Atrib",
+    "province": "Augustamnica",
+    "region": "Egypt",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Egypt",
+    "lat": 30.4707,
+    "lon": 31.18425,
+    "pleiades_id": "727078",
+    "barrington_ref": "BAtlas 74 E4 Athribis",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 49; Pleiades 727078; BAtlas 74 E4 Athribis"
+   },
+   "notes": "The name reads Sion; Migne's note identifies him with Isio of Athribis.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:727078"
+  },
+  {
+   "id": "S343-087",
+   "list": {
+    "number": "E52"
+   },
+   "person": {
+    "name": "Isaac",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads a Lueto; Migne's note identifies him with Isaac of Letopolis."
+   },
+   "see": {
+    "name": "Letopolis",
+    "variants": "Ausim",
+    "province": "Aegyptus",
+    "region": "Egypt",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Egypt",
+    "lat": 30.12235,
+    "lon": 31.13398,
+    "pleiades_id": "727149",
+    "barrington_ref": "BAtlas 74 E4 Letopolis",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 52; Pleiades 727149; BAtlas 74 E4 Letopolis"
+   },
+   "notes": "The list reads a Lueto; Migne's note identifies him with Isaac of Letopolis.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:727149"
+  },
+  {
+   "id": "S343-088",
+   "list": {
+    "number": "E55"
+   },
+   "person": {
+    "name": "Bassus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads a Car; Carrhae is a guess for an abbreviated name."
+   },
+   "see": {
+    "name": "Carrhae",
+    "variants": "Harran",
+    "province": "Osrhoene",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 36.86359,
+    "lon": 39.03075,
+    "pleiades_id": "658427",
+    "barrington_ref": "BAtlas 67 H3 Carrhae",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 55; Pleiades 658427; BAtlas 67 H3 Carrhae"
+   },
+   "notes": "The list reads a Car; Carrhae is a guess for an abbreviated name.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658427"
+  },
+  {
+   "id": "S343-089",
+   "list": {
+    "number": "E56"
+   },
+   "person": {
+    "name": "Narcissus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads ab Anapoli; this is Narcissus of Neronias (Irenopolis)."
+   },
+   "see": {
+    "name": "Neronias",
+    "variants": "Irenopolis; Eirenopolis",
+    "province": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 37.25137,
+    "lon": 36.46697,
+    "pleiades_id": "658458",
+    "barrington_ref": "BAtlas 67 C2 Eirenopolis/Neronias",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 56; Pleiades 658458; BAtlas 67 C2 Eirenopolis/Neronias"
+   },
+   "notes": "The western council deposed him.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658458"
+  },
+  {
+   "id": "S343-090",
+   "list": {
+    "number": "E59"
+   },
+   "person": {
+    "name": "Nonnius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list does not say which Laodicea. Placed at Laodicea in Syria; Laodicea in Phrygia is just as possible."
+   },
+   "see": {
+    "name": "Laodicea",
+    "variants": "Latakia",
+    "province": "Syria",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Syria",
+    "lat": 35.51892,
+    "lon": 35.77663,
+    "pleiades_id": "668290",
+    "barrington_ref": "BAtlas 68 A2 Laodicea",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 59; Pleiades 668290; BAtlas 68 A2 Laodicea"
+   },
+   "notes": "The list does not say which Laodicea. Placed at Laodicea in Syria; Laodicea in Phrygia is just as possible.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:668290"
+  },
+  {
+   "id": "S343-091",
+   "list": {
+    "number": "E61"
+   },
+   "person": {
+    "name": "Flaccus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list does not say which Hierapolis; placed at Hierapolis in Euphratensis, where a bishop of the eastern party is likely. Hierapolis in Phrygia is possible."
+   },
+   "see": {
+    "name": "Hierapolis",
+    "variants": "Mabbug; Bambyce; Manbij",
+    "province": "Euphratensis",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Syria",
+    "lat": 36.52622,
+    "lon": 37.95553,
+    "pleiades_id": "658480",
+    "barrington_ref": "BAtlas 67 F3 Hierapolis/Bambyke",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 61; Pleiades 658480; BAtlas 67 F3 Hierapolis/Bambyke"
+   },
+   "notes": "The list does not say which Hierapolis; placed at Hierapolis in Euphratensis, where a bishop of the eastern party is likely. Hierapolis in Phrygia is possible.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:658480"
+  },
+  {
+   "id": "S343-092",
+   "list": {
+    "number": "E62"
+   },
+   "person": {
+    "name": "Sisinnius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Perge",
+    "variants": null,
+    "province": "Pamphylia",
+    "region": "Asia Minor",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 36.96447,
+    "lon": 30.85326,
+    "pleiades_id": "639048",
+    "barrington_ref": "BAtlas 65 E4 Perge",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 62; Pleiades 639048; BAtlas 65 E4 Perge"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "see_variants": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:639048"
+  },
+  {
+   "id": "S343-093",
+   "list": {
+    "number": "E69"
+   },
+   "person": {
+    "name": "Demophilus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Beroea",
+    "variants": "Beroe; Augusta Traiana; Stara Zagora",
+    "province": "Thracia",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Bulgaria",
+    "lat": 42.4254,
+    "lon": 25.62486,
+    "pleiades_id": "216731",
+    "barrington_ref": "BAtlas 22 C6 Beroe/Augusta Traiana",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 69; Pleiades 216731; BAtlas 22 C6 Beroe/Augusta Traiana"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:216731"
+  },
+  {
+   "id": "S343-094",
+   "list": {
+    "number": "E70"
+   },
+   "person": {
+    "name": "Eutychius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Philippopolis",
+    "variants": "Plovdiv",
+    "province": "Thracia",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Bulgaria",
+    "lat": 42.14559,
+    "lon": 24.74947,
+    "pleiades_id": "216927",
+    "barrington_ref": "BAtlas 22 B6 Philippopolis/Trimontium",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 70; Pleiades 216927; BAtlas 22 B6 Philippopolis/Trimontium"
+   },
+   "notes": "Where the eastern bishops met apart and issued their encyclical.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:216927"
+  },
+  {
+   "id": "S343-095",
+   "list": {
+    "number": "E71"
+   },
+   "person": {
+    "name": "Severus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": "Identification: The list reads a Cabula; Chalcis in Syria is the usual correction."
+   },
+   "see": {
+    "name": "Chalcis",
+    "variants": "Chalcis ad Belum; Qinnasrin",
+    "province": "Syria",
+    "region": "Syria and the East",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Syria",
+    "lat": 36.00796,
+    "lon": 37.00972,
+    "pleiades_id": "668226",
+    "barrington_ref": "BAtlas 68 C2 Chalcis ad Belum",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 71; Pleiades 668226; BAtlas 68 C2 Chalcis ad Belum"
+   },
+   "notes": "The list reads a Cabula; Chalcis in Syria is the usual correction.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:668226"
+  },
+  {
+   "id": "S343-096",
+   "list": {
+    "number": "E72"
+   },
+   "person": {
+    "name": "Timotheus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Anchialus",
+    "variants": "Pomorie",
+    "province": "Haemimontus",
+    "region": "Thrace and Moesia",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Bulgaria",
+    "lat": 42.55594,
+    "lon": 27.64137,
+    "pleiades_id": "216702",
+    "barrington_ref": "BAtlas 22 E6 Anchialus",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 72; Pleiades 216702; BAtlas 22 E6 Anchialus"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:216702"
+  },
+  {
+   "id": "S343-097",
+   "list": {
+    "number": "E73"
+   },
+   "person": {
+    "name": "Valens",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Eastern council (Philippopolis)",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Mursa",
+    "variants": "Osijek",
+    "province": "Pannonia Inferior",
+    "region": "Pannonia and the Danube",
+    "region_macro": "West"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Croatia",
+    "lat": 45.56002,
+    "lon": 18.67575,
+    "pleiades_id": "197389",
+    "barrington_ref": "BAtlas 20 F4 Mursa",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 73; Pleiades 197389; BAtlas 20 F4 Mursa"
+   },
+   "notes": "The western council deposed him.",
+   "stance": {
+    "party": "east",
+    "certainty": "Documented",
+    "basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:197389"
+  }
+ ]
+}

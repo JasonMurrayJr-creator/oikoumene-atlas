@@ -1,0 +1,3 @@
+# Keep these files byte for byte the same on every computer. The data check depends on it.
+data/*.geojson -text
+app/data/** -text

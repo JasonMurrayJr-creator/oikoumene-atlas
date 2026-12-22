@@ -1,0 +1,93 @@
+{
+  "id": "constantinople-1351",
+  "records": "constantinople_1341_1351",
+  "idPrefix": "PAL",
+  "title": "Palamite Councils of Constantinople",
+  "years": "1341 and 1351",
+  "basis": "Signatures of the Tome of 1351 and of the copy of the Tome of 1341, PG 151, 691 and 761-763, read by this atlas from the PG text. Not yet checked against the critical edition.",
+  "receivedBy": ["Eastern Orthodox"],
+  "listLabel": "Signature no.",
+  "initialRecord": "PAL-001",
+  "hostRecord": "PAL-001",
+  "shortLabels": { "PAL-001": "Constantinople (1351)", "PAL-003": "Thessalonica (Palamas)" },
+  "views": [
+    { "id": "full", "label": "Whole synod", "bounds": [18.5, 36.3, 41, 45.7] },
+    { "id": "thrace", "label": "Constantinople & Thrace", "bounds": [25, 39.8, 30, 42.8] },
+    { "id": "greece", "label": "Greece & the islands", "bounds": [19, 36.4, 28, 41.8] },
+    { "id": "pontus", "label": "Black Sea", "bounds": [26.5, 40.6, 40.5, 45.6] }
+  ],
+  "mapNames": [
+    { "text": "Mediterranean Sea", "at": [18.5, 35.2], "sea": true },
+    { "text": "Black Sea", "at": [34, 43.3], "sea": true },
+    { "text": "Aegean Sea", "at": [25.1, 38.9], "sea": true },
+    { "text": "Byzantine Empire", "at": [28, 41.8] },
+    { "text": "Serbian Empire", "at": [21.4, 42.6] },
+    { "text": "Bulgaria", "at": [25.3, 43.4] },
+    { "text": "Ottoman and other Turkish emirates", "at": [31, 39.2] },
+    { "text": "Trebizond", "at": [39.2, 40.6] },
+    { "text": "Golden Horde", "at": [35.5, 46.2] }
+  ],
+  "ring": { "label": "Tome of 1341 rings", "badge": "Signed the Tome of 1341", "roles": ["signed1341"] },
+  "colorings": [
+    {
+      "id": "region", "label": "Region", "field": "see.region",
+      "groups": [
+        { "id": "thrace", "label": "Constantinople & Thrace", "color": "#7459a3", "test": "equals", "value": "Constantinople & Thrace" },
+        { "id": "asia", "label": "Asia Minor", "color": "#c86419", "test": "equals", "value": "Asia Minor" },
+        { "id": "greece", "label": "Macedonia & Greece", "color": "#566ba8", "test": "equals", "value": "Macedonia & Greece" },
+        { "id": "pontus", "label": "Black Sea", "color": "#8c2d7a", "test": "equals", "value": "Black Sea" },
+        { "id": "danube", "label": "Danube & Adriatic", "color": "#6b7f2a", "test": "equals", "value": "Danube & Adriatic" },
+        { "id": "aegean", "label": "Aegean Islands", "color": "#3f7f93", "test": "equals", "value": "Aegean Islands" }
+      ]
+    },
+    {
+      "id": "role", "label": "Role at the council", "field": "council_role",
+      "groups": [
+        { "id": "presided", "label": "Presided (1351)", "color": "#9333ea", "test": "startsWith", "value": "Presided" },
+        { "id": "place", "label": "Signed, holding another see's place (1351)", "color": "#0d9488", "test": "includes", "value": "held the place" },
+        { "id": "vote", "label": "Took part by his vote (1351)", "color": "#0891b2", "test": "startsWith", "value": "Gave his vote" },
+        { "id": "later", "label": "Signed afterwards (1351)", "color": "#4f46e5", "test": "equals", "value": "Signed later" },
+        { "id": "present", "label": "Bishop present; bishops did not sign (1351)", "color": "#64748b", "test": "startsWith", "value": "Present" },
+        { "id": "deposed", "label": "Deposed opponent of Palamas", "color": "#dc2626", "test": "startsWith", "value": "Deposed" },
+        { "id": "signed1341", "label": "Signed the Tome of 1341", "color": "#ca8a04", "test": "startsWith", "value": "Signed the Tome of 1341" },
+        { "id": "signatory", "label": "Signed the Tome of 1351", "color": "#2b6cb0", "test": "startsWith", "value": "Signatory" }
+      ]
+    },
+    {
+      "id": "tier", "label": "Confidence tier", "field": "location.tier",
+      "groups": [
+        { "id": "A", "label": "Tier A, firmly localized", "color": "#15803d", "test": "equals", "value": "A" },
+        { "id": "B", "label": "Tier B, probable identification", "color": "#d97706", "test": "equals", "value": "B" },
+        { "id": "C", "label": "Tier C, unidentified or regional", "color": "#dc2626", "test": "equals", "value": "C" }
+      ]
+    },
+    {
+      "id": "contested", "label": "Contested and dual claims", "field": "dispute.note",
+      "groups": [
+        { "id": "deposed", "label": "Deposed opponents", "color": "#dc2626", "test": "startsWith", "value": "Deposed" },
+        { "id": "reading", "label": "Reading of the PG text uncertain", "color": "#ea580c", "test": "startsWith", "value": "Reading" },
+        { "id": "none", "label": "Uncontested in the sources", "color": "#64748b", "test": "empty", "value": "" }
+      ]
+    },
+    {
+      "id": "party", "label": "Theological parties", "field": "stance.party",
+      "note": "The Tome of 1341 condemned Barlaam the Calabrian; the Tome of 1351 confirmed the teaching of Gregory Palamas on the essence and energies of God and condemned Barlaam, Akindynos and their followers. The Orthodox Church receives both. The synod of 1347 is not shown yet. Group-level means the bishop is placed by his signature alone.",
+      "groups": [
+        { "id": "presided", "label": "Patriarch Kallistos, who presided in 1351", "color": "#7c3aed", "test": "equals", "value": "presided" },
+        { "id": "palamas", "label": "Gregory Palamas", "color": "#b45309", "test": "equals", "value": "palamas" },
+        { "id": "signed", "label": "Signed the Tome of 1351", "color": "#2563eb", "test": "equals", "value": "signed" },
+        { "id": "vote", "label": "Took part by his vote", "color": "#0891b2", "test": "equals", "value": "vote" },
+        { "id": "present", "label": "Bishops present in 1351", "color": "#64748b", "test": "equals", "value": "present" },
+        { "id": "signed1341", "label": "Signed the Tome of 1341", "color": "#ca8a04", "test": "equals", "value": "signed1341" },
+        { "id": "opponent", "label": "Deposed opponents of Palamas", "color": "#dc2626", "test": "equals", "value": "opponent" }
+      ]
+    }
+  ],
+  "quickFilters": [
+    { "id": "t1351", "label": "Tome of 1351", "roles": ["presided", "place", "vote", "later", "present", "signatory"] },
+    { "id": "t1341", "label": "Tome of 1341", "roles": ["signed1341"] },
+    { "id": "place", "label": "Holding another see's place", "roles": ["place"] },
+    { "id": "opp", "label": "Deposed opponents", "roles": ["deposed"] }
+  ],
+  "crossedRoles": ["deposed"]
+}

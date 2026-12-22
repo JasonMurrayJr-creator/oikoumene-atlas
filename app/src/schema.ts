@@ -1,0 +1,209 @@
+import { z } from "zod";
+
+/* The five record families of MASTER_ROAD_CHARTER.md, section 18, with the rules
+   that were tested in the Phase 1C.1 data model, version 0.3. */
+
+const id = (prefix: string) => z.string().regex(new RegExp(`^${prefix}:[A-Za-z0-9._-]+$`));
+
+export const Entity = z.strictObject({
+  id: z.string().regex(/^[a-z_]+:[A-Za-z0-9._-]+$/),
+  category: z.enum(["person", "place", "institution", "ecclesiastical_unit", "event", "work", "manuscript", "community", "tradition", "concept"]),
+  subtype: z.string().optional(),
+  name: z.string().min(1),
+});
+
+export const Source = z.strictObject({
+  id: id("source"),
+  kind: z.enum(["primary", "critical_edition", "translation", "scholarship", "reference"]),
+  short: z.string().min(1),
+  citation: z.string().min(1),
+});
+
+export const RelationshipType = z.strictObject({
+  code: z.string(),
+  definition: z.string().min(1),
+  subject: z.array(z.string()).min(1),
+  object: z.array(z.string()).min(1),
+});
+
+export const Relationship = z.strictObject({ id: id("rel"), subject: z.string(), type: z.string(), object: z.string() });
+
+export const Dispute = z.strictObject({ id: id("dispute"), title: z.string().min(1), summary: z.string().min(1) });
+
+export const PersonLink = z.strictObject({ attestation: z.string(), person: id("person"), basis: z.string().min(1) });
+
+const Year = z.number().int().nullable().optional();
+
+export const ClaimDate = z
+  .strictObject({
+    startEarliest: Year,
+    startLatest: Year,
+    endEarliest: Year,
+    endLatest: Year,
+    approximate: z.boolean().optional(),
+    monthDay: z.string().regex(/^\d{2}(-\d{2})?$/).optional(),
+    calendar: z.enum(["julian", "gregorian"]).optional(),
+  })
+  .refine((d) => d.startEarliest == null || d.startLatest == null || d.startEarliest <= d.startLatest, "the start range is reversed")
+  .refine((d) => d.endEarliest == null || d.endLatest == null || d.endEarliest <= d.endLatest, "the end range is reversed")
+  .refine((d) => d.startEarliest == null || d.endLatest == null || d.startEarliest <= d.endLatest, "the end comes before the start")
+  .refine((d) => !d.monthDay || (d.calendar && d.startEarliest != null && d.startEarliest === d.startLatest), "a day needs a calendar and one exact year");
+
+/* How a source leads to a year, for the diagram. Positions are decimal years. */
+const Reckoning = z.strictObject({
+  label: z.string(),
+  detail: z.string(),
+  from: z.number(),
+  to: z.number(),
+  year: z.number().int(),
+  style: z.enum(["year", "before", "interval"]),
+});
+
+export const Evidence = z
+  .strictObject({
+    source: id("source"),
+    locator: z.string().min(1).nullable(),
+    role: z.enum(["supports", "challenges", "contextualizes"]),
+    access: z.enum(["read", "cited_via", "catalogue_only", "legacy_unchecked"]),
+    via: z.strictObject({ source: id("source"), locator: z.string().min(1) }).optional(),
+    says: z.string().min(1),
+    reckoning: Reckoning.optional(),
+  })
+  .refine((e) => (e.access === "cited_via") === (e.via !== undefined), "a second-hand citation must name the book it came through")
+  .refine((e) => e.access !== "read" || e.locator !== null, "a source marked as read needs a page or section");
+
+const approved = (s: string) => s === "approved" || s === "published";
+
+export const Claim = z
+  .strictObject({
+    id: id("claim"),
+    entity: z.string().optional(),
+    attribute: z.enum(["died_on"]).optional(),
+    relationship: id("rel").optional(),
+    date: ClaimDate.optional(),
+    interpretation: z.string().min(1).nullable(),
+    assessment: z.enum(["attested", "strongly_supported", "inferred", "disputed", "uncertain", "unverified"]),
+    dispute: id("dispute").optional(),
+    preferred: z.boolean().optional(),
+    status: z.enum(["candidate", "under_review", "approved", "published", "withdrawn"]),
+    approvedBy: z.string().min(1).optional(),
+    approvedOn: z.iso.date().optional(),
+    evidence: z.array(Evidence),
+  })
+  .refine((c) => (c.entity === undefined) !== (c.relationship === undefined), "a claim is about one entity or one relationship")
+  .refine((c) => (c.entity === undefined) === (c.attribute === undefined), "a claim about an entity needs an attribute")
+  .refine((c) => c.attribute !== "died_on" || c.date?.startEarliest != null || c.date?.startLatest != null, "this attribute needs a date")
+  .refine((c) => (c.assessment === "disputed") === (c.dispute !== undefined), "disputed claims, and only those, belong to a dispute")
+  .refine((c) => !c.preferred || (c.dispute && c.interpretation), "a preferred claim needs a dispute and written reasoning")
+  .refine((c) => c.assessment !== "inferred" || c.interpretation, "an inferred claim needs written reasoning")
+  .refine((c) => !approved(c.status) || c.assessment !== "unverified", "an unverified claim cannot be approved")
+  .refine((c) => !approved(c.status) || (c.approvedBy && c.approvedOn), "an approved claim needs a name and a date")
+  .superRefine((c, ctx) => {
+    if (!approved(c.status)) return;
+    const usable = c.evidence.filter((e) => e.role === "supports" && (e.access === "read" || e.access === "cited_via"));
+    if (!usable.length) ctx.addIssue("an approved claim needs a supporting source that was read");
+    else if (c.assessment === "attested" && !usable.some((e) => e.access === "read")) ctx.addIssue("an attested claim needs a source that was opened directly");
+    else if (c.assessment === "strongly_supported" && new Set(usable.map((e) => e.source)).size < 2) ctx.addIssue("a strongly supported claim needs two sources");
+  });
+
+/* The fields the pages rely on. The converter, not this schema, guards against unknown fields. */
+const text = z.string().nullable().optional();
+export const CouncilRecord = z.looseObject({
+  id: z.string().min(1),
+  person: z.looseObject({ name: z.string().nullable(), name_original: text }),
+  see: z.looseObject({ name: z.string().min(1), variants: z.union([text, z.array(z.string())]), province: text, region: text }),
+  location: z.looseObject({
+    lon: z.number().min(-180).max(180),
+    lat: z.number().min(-90).max(90),
+    tier: z.enum(["A", "B", "C"]),
+    tier_label: z.string(),
+    pleiades_id: text,
+    barrington_ref: text,
+    modern_locality: text,
+    modern_country: text,
+  }),
+  place: z.string().min(1),
+  rank: text,
+  council_role: text,
+  notes: text,
+  primary_language: text,
+});
+
+export type Entity = z.infer<typeof Entity>;
+export type Source = z.infer<typeof Source>;
+export type Relationship = z.infer<typeof Relationship>;
+export type RelationshipType = z.infer<typeof RelationshipType>;
+export type Dispute = z.infer<typeof Dispute>;
+export type Evidence = z.infer<typeof Evidence>;
+export type Claim = z.infer<typeof Claim>;
+export type PersonLink = z.infer<typeof PersonLink>;
+
+export interface Dataset {
+  entities: unknown[];
+  sources: unknown[];
+  relationshipTypes: unknown[];
+  relationships: unknown[];
+  disputes: unknown[];
+  claims: unknown[];
+  personLinks: unknown[];
+  recordIds: Set<string>;
+}
+
+/* Returns every problem found; an empty list means the data is sound. */
+export function check(data: Dataset): string[] {
+  const problems: string[] = [];
+  function read<T>(family: string, schema: z.ZodType<T>, rows: unknown[], key: (row: T) => string): T[] {
+    const good: T[] = [];
+    const seen = new Set<string>();
+    rows.forEach((row, i) => {
+      const result = schema.safeParse(row);
+      const name = (row as { id?: string })?.id ?? `${family} ${i + 1}`;
+      if (!result.success) {
+        for (const issue of result.error.issues) problems.push(`${name}: ${[...issue.path, issue.message].join(" ")}`);
+        return;
+      }
+      const k = key(result.data);
+      if (seen.has(k)) problems.push(`${name}: entered twice`);
+      seen.add(k);
+      good.push(result.data);
+    });
+    return good;
+  }
+
+  const entities = read("entity", Entity, data.entities, (e) => e.id);
+  const sources = read("source", Source, data.sources, (s) => s.id);
+  const types = read("relationship type", RelationshipType, data.relationshipTypes, (t) => t.code);
+  const relationships = read("relationship", Relationship, data.relationships, (r) => `${r.subject} ${r.type} ${r.object}`);
+  const disputes = read("dispute", Dispute, data.disputes, (d) => d.id);
+  const claims = read("claim", Claim, data.claims, (c) => c.id);
+  const links = read("person link", PersonLink, data.personLinks, (l) => l.attestation);
+
+  const category = new Map<string, string>(entities.map((e) => [e.id, e.category]));
+  const has = (rows: { id: string }[], wanted: string) => rows.some((r) => r.id === wanted);
+
+  for (const r of relationships) {
+    const type = types.find((t) => t.code === r.type);
+    const s = category.get(r.subject);
+    const o = category.get(r.object);
+    if (!type) problems.push(`${r.id}: unknown relationship type ${r.type}`);
+    else if (!s || !o) problems.push(`${r.id}: points to an entity that does not exist`);
+    else if (!type.subject.includes(s) || !type.object.includes(o)) problems.push(`${r.id}: ${r.type} does not allow ${s} to ${o}`);
+  }
+  for (const c of claims) {
+    if (c.entity && !category.has(c.entity)) problems.push(`${c.id}: unknown entity ${c.entity}`);
+    if (c.relationship && !has(relationships, c.relationship)) problems.push(`${c.id}: unknown relationship ${c.relationship}`);
+    if (c.dispute && !has(disputes, c.dispute)) problems.push(`${c.id}: unknown dispute ${c.dispute}`);
+    for (const e of c.evidence)
+      for (const s of [e.source, e.via?.source])
+        if (s && !has(sources, s)) problems.push(`${c.id}: unknown source ${s}`);
+  }
+  for (const d of disputes) {
+    const inside = claims.filter((c) => c.dispute === d.id);
+    if (inside.filter((c) => c.preferred).length > 1) problems.push(`${d.id}: more than one preferred claim`);
+  }
+  for (const l of links) {
+    if (!data.recordIds.has(l.attestation)) problems.push(`person link: no council record ${l.attestation}`);
+    if (category.get(l.person) !== "person") problems.push(`person link ${l.attestation}: ${l.person} is not a person`);
+  }
+  return problems;
+}

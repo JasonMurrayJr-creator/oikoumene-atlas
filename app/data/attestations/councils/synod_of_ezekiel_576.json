@@ -1,0 +1,1562 @@
+{
+ "source_file": "synod_of_ezekiel_576_sees.geojson",
+ "province_as_of_year": null,
+ "header": {
+  "type": "FeatureCollection",
+  "metadata": {
+   "title": "Bishops at the Synod of Ezekiel (AD 576)",
+   "crs": "WGS 84 (EPSG:4326)",
+   "total_features": 30,
+   "total_representatives": 30,
+   "tier_breakdown": {
+    "Tier A - Firmly Localized": 12,
+    "Tier B - Probable Identification": 11,
+    "Tier C - Unidentified / Regional Placement": 7
+   },
+   "pleiades_verified": 20,
+   "party_counts": {
+    "presided": 1,
+    "present": 29
+   },
+   "primary_textual_basis": "Bishops named at the opening of the synod, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, read name by name by this atlas. Places from the Pleiades Gazetteer where it has them; otherwise the points of this atlas's map of the synod of Dadisho (424) or a placement by this atlas, each explained in the notes. Sees whose site is not known are tier C and marked.",
+   "party_method": "Every bishop individually from his entry in the acts: presided, signed or present, signed through a cleric, adhered in writing, or adhered later.",
+   "unmapped_entries": [
+    {
+     "name": "Samuel",
+     "see_as_written": "Barkis(?)",
+     "list_no": "19",
+     "note": "See name uncertain (Barkis?)."
+    }
+   ],
+   "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+  }
+ },
+ "original_layout": {
+  "fields": [
+   "id",
+   "list_number",
+   "name_english",
+   "name_original",
+   "delegate_count",
+   "rank",
+   "council_role",
+   "contested_or_dual_claim",
+   "see",
+   "see_variants",
+   "province_or_country",
+   "region",
+   "region_macro",
+   "primary_language",
+   "modern_locality",
+   "modern_country",
+   "latitude",
+   "longitude",
+   "pleiades_id",
+   "pleiades_uri",
+   "barrington_ref",
+   "confidence_tier",
+   "sources",
+   "notes",
+   "party",
+   "party_certainty",
+   "party_basis"
+  ],
+  "indent": 1,
+  "end": ""
+ },
+ "records": [
+  {
+   "id": "S576-001",
+   "list": {
+    "number": "1"
+   },
+   "person": {
+    "name": "Ezekiel",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Catholicos",
+   "council_role": "Presided",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Seleucia-Ctesiphon",
+    "variants": "Kokhe; Veh-Ardashir; Mahoze; al-Madaʾin",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 33.0952,
+    "lon": 44.521,
+    "pleiades_id": "894178",
+    "barrington_ref": "BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 1; Pleiades 894178; BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’"
+   },
+   "notes": "Catholicos and patriarch. The see of the catholicos; the cathedral stood at Kokhe (Veh-Ardashir), on the west bank of the Tigris.",
+   "stance": {
+    "party": "presided",
+    "certainty": "Documented",
+    "basis": "Documented: the catholicos, who presided."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:894178"
+  },
+  {
+   "id": "S576-002",
+   "list": {
+    "number": "2"
+   },
+   "person": {
+    "name": "Dalai",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Beth Lapat",
+    "variants": "Gundeshapur; Veh-Andiyok-Shapur",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.2805,
+    "lon": 48.5177,
+    "pleiades_id": "912873",
+    "barrington_ref": "BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 2; Pleiades 912873; BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron"
+   },
+   "notes": "Metropolitan of Beth Huzaye. Seat of the metropolitan of Beth Huzaye.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:912873"
+  },
+  {
+   "id": "S576-003",
+   "list": {
+    "number": "3"
+   },
+   "person": {
+    "name": "Simeon",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Prat d-Maishan",
+    "variants": "Forat; Bahman-Ardashir",
+    "province": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 30.7827,
+    "lon": 47.7011,
+    "pleiades_id": "912899",
+    "barrington_ref": "BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 3; Pleiades 912899; BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?"
+   },
+   "notes": "Metropolitan of Prat d-Maishan. Seat of the metropolitan of Maishan. Its site, near later Basra, is not certain; Pleiades places it at Maghlub with a query.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:912899"
+  },
+  {
+   "id": "S576-004",
+   "list": {
+    "number": "4"
+   },
+   "person": {
+    "name": "Henana",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Arbela",
+    "variants": "Arbil; Erbil",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 36.1913,
+    "lon": 44.0094,
+    "pleiades_id": "874341",
+    "barrington_ref": "BAtlas 89 G4 Arbela/Arba-ilu",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 4; Pleiades 874341; BAtlas 89 G4 Arbela/Arba-ilu"
+   },
+   "notes": "Metropolitan of Arbela and Adiabene. Seat of the metropolitan of Adiabene.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:874341"
+  },
+  {
+   "id": "S576-005",
+   "list": {
+    "number": "5"
+   },
+   "person": {
+    "name": "Marai",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Kashkar",
+    "variants": "Kaskar",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 32.4605,
+    "lon": 46.0823,
+    "pleiades_id": "912880",
+    "barrington_ref": "BAtlas 93 C1 Kas(h)kar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 5; Pleiades 912880; BAtlas 93 C1 Kas(h)kar"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:912880"
+  },
+  {
+   "id": "S576-006",
+   "list": {
+    "number": "6"
+   },
+   "person": {
+    "name": "Moses",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Karka d-Ledan",
+    "variants": "Eran-Khwarrah-Shapur; Eyvan-e Karkheh",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.35,
+    "lon": 48.15,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 6"
+   },
+   "notes": "Placed by this atlas at the ruins of Eyvan-e Karkheh, north-west of Susa, with which it is usually identified.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-006"
+  },
+  {
+   "id": "S576-007",
+   "list": {
+    "number": "7"
+   },
+   "person": {
+    "name": "Bar Sabta",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": "Identification: A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk."
+   },
+   "see": {
+    "name": "Seharqart",
+    "variants": "Shahrgard; Shahrqart",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.75,
+    "lon": 44.55,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 7"
+   },
+   "notes": "A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-007"
+  },
+  {
+   "id": "S576-008",
+   "list": {
+    "number": "8"
+   },
+   "person": {
+    "name": "David",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Hormizd-Ardashir",
+    "variants": "Suq al-Ahwaz; Ahvaz",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 31.3167,
+    "lon": 48.6844,
+    "pleiades_id": "912865",
+    "barrington_ref": "BAtlas 93 E2 Hurmizd Ardashir/[Suq al-Ahwaz]",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 8; Pleiades 912865; BAtlas 93 E2 Hurmizd Ardashir/[Suq al-Ahwaz]"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:912865"
+  },
+  {
+   "id": "S576-009",
+   "list": {
+    "number": "9"
+   },
+   "person": {
+    "name": "Saba",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Lashom",
+    "variants": "Lasom",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.0596,
+    "lon": 44.3517,
+    "pleiades_id": "894034",
+    "barrington_ref": "BAtlas 91 F2 Lashom",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 9; Pleiades 894034; BAtlas 91 F2 Lashom"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:894034"
+  },
+  {
+   "id": "S576-010",
+   "list": {
+    "number": "10"
+   },
+   "person": {
+    "name": "Babai",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Zabe",
+    "variants": "al-Zawabi; the Zab canals",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 32.5508,
+    "lon": 45.4141,
+    "pleiades_id": "894053",
+    "barrington_ref": "BAtlas 91 G5 [Nu'maniya]",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 10; Pleiades 894053; BAtlas 91 G5 [Nu'maniya]"
+   },
+   "notes": "A district on the Zab canals; placed at al-Nuʿmaniya.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:894053"
+  },
+  {
+   "id": "S576-011",
+   "list": {
+    "number": "11"
+   },
+   "person": {
+    "name": "Daniel",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Shushter",
+    "variants": "Shushtar; Tustar",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.05,
+    "lon": 48.85,
+    "pleiades_id": "912941",
+    "barrington_ref": "BAtlas 93 E1 Sostrate/Shushtar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 11; Pleiades 912941; BAtlas 93 E1 Sostrate/Shushtar"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:912941"
+  },
+  {
+   "id": "S576-012",
+   "list": {
+    "number": "12"
+   },
+   "person": {
+    "name": "Qamishoʿ",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": "Identification: A mountain district whose seat is not known; placed as on this atlas's map of 424."
+   },
+   "see": {
+    "name": "Beth Dasen",
+    "variants": "Dasen",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 37.0925,
+    "lon": 43.4872,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 12"
+   },
+   "notes": "Bishop of Beth Dasen. A mountain district whose seat is not known; placed as on this atlas's map of 424.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-012"
+  },
+  {
+   "id": "S576-013",
+   "list": {
+    "number": "13"
+   },
+   "person": {
+    "name": "Samuel",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": "Identification: The site is not known; placed as on this atlas's map of 424."
+   },
+   "see": {
+    "name": "Mahoze d-Arewan",
+    "variants": "Arewan; Ariwan",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.26,
+    "lon": 43.65,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 13"
+   },
+   "notes": "Bishop of Mahoze d-Arewan. The site is not known; placed as on this atlas's map of 424.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-013"
+  },
+  {
+   "id": "S576-014",
+   "list": {
+    "number": "14"
+   },
+   "person": {
+    "name": "Marai",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Peroz-Shabur",
+    "variants": "Anbar; Pumbedita",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 33.3786,
+    "lon": 43.7158,
+    "pleiades_id": "894043",
+    "barrington_ref": "BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 14; Pleiades 894043; BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:894043"
+  },
+  {
+   "id": "S576-015",
+   "list": {
+    "number": "15"
+   },
+   "person": {
+    "name": "Adurhormizd",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Susa",
+    "variants": "Shush",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.1899,
+    "lon": 48.2535,
+    "pleiades_id": "912936",
+    "barrington_ref": "BAtlas 93 E1 Shusha(n)/Susa/Seleucia ad Eulaeum/Shush-i er-Kar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 15; Pleiades 912936; BAtlas 93 E1 Shusha(n)/Susa/Seleucia ad Eulaeum/Shush-i er-Kar"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:912936"
+  },
+  {
+   "id": "S576-016",
+   "list": {
+    "number": "16"
+   },
+   "person": {
+    "name": "Bar Sabta",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Maʿalta",
+    "variants": "Maltai",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 36.83,
+    "lon": 42.95,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 16"
+   },
+   "notes": "Placed by this atlas at Maltai, south of Dohuk, with which it is usually identified.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-016"
+  },
+  {
+   "id": "S576-017",
+   "list": {
+    "number": "17"
+   },
+   "person": {
+    "name": "Henana",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": "Identification: The site is not known; placed as on this atlas's map of 424."
+   },
+   "see": {
+    "name": "Harbath Gelal",
+    "variants": "Ḥarbath Glal",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.65,
+    "lon": 44.75,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 17"
+   },
+   "notes": "The site is not known; placed as on this atlas's map of 424.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-017"
+  },
+  {
+   "id": "S576-018",
+   "list": {
+    "number": "18"
+   },
+   "person": {
+    "name": "Ahron",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ispahan",
+    "variants": "Isfahan; Gay",
+    "province": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.6511,
+    "lon": 51.6788,
+    "pleiades_id": "902990",
+    "barrington_ref": "BAtlas 92 G4 Aspadana/(I)Spahan/Gay/Gabai?",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 18; Pleiades 902990; BAtlas 92 G4 Aspadana/(I)Spahan/Gay/Gabai?"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:902990"
+  },
+  {
+   "id": "S576-019",
+   "list": {
+    "number": "20"
+   },
+   "person": {
+    "name": "Sabrishoʿ",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Tahal",
+    "variants": "Taḥal",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 34.95,
+    "lon": 44.85,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 20"
+   },
+   "notes": "A district in southern Beth Garmai; placed as on this atlas's map of 424.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-019"
+  },
+  {
+   "id": "S576-020",
+   "list": {
+    "number": "21"
+   },
+   "person": {
+    "name": "Papa",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": "Identification: Bishop of Mihragan-qadag."
+   },
+   "see": {
+    "name": "Mihragan-qadag",
+    "variants": "Mihragan Kadag",
+    "province": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.7164,
+    "lon": 47.3593,
+    "pleiades_id": "903083",
+    "barrington_ref": "BAtlas 92 C4 Mihragan Kadag",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 21; Pleiades 903083; BAtlas 92 C4 Mihragan Kadag"
+   },
+   "notes": "Bishop of Mihragan-qadag. A district; placed at the Pleiades point for it.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:903083"
+  },
+  {
+   "id": "S576-021",
+   "list": {
+    "number": "22"
+   },
+   "person": {
+    "name": "Melkizedeq",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": "Identification: The see of Adurbaigan; placed at the Pleiades point for Ganzak, whose site is itself uncertain (Takht-e Soleyman has also been proposed)."
+   },
+   "see": {
+    "name": "Ganzak",
+    "variants": "Adurbaigan; Gazaca",
+    "province": "Adurbaigan",
+    "region": "Northern Iran and Adurbaigan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 37.0123,
+    "lon": 46.2019,
+    "pleiades_id": "884148",
+    "barrington_ref": "BAtlas 90 B3 Ganzak?/Gazaca?/Gazae?",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 22; Pleiades 884148; BAtlas 90 B3 Ganzak?/Gazaca?/Gazae?"
+   },
+   "notes": "Bishop of Adurbaigan. The see of Adurbaigan; placed at the Pleiades point for Ganzak, whose site is itself uncertain (Takht-e Soleyman has also been proposed).",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:884148"
+  },
+  {
+   "id": "S576-022",
+   "list": {
+    "number": "23"
+   },
+   "person": {
+    "name": "Subha",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Balashpar",
+    "variants": "Hulwan; Beth Lashpar; Valashfarr",
+    "province": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 34.4651,
+    "lon": 45.8559,
+    "pleiades_id": "903043",
+    "barrington_ref": "BAtlas 92 A2 [Hulwan]/Valashfarr/Beth Lashpar/Chala/Albania",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 23; Pleiades 903043; BAtlas 92 A2 [Hulwan]/Valashfarr/Beth Lashpar/Chala/Albania"
+   },
+   "notes": "The same place as Hulwan.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:903043"
+  },
+  {
+   "id": "S576-023",
+   "list": {
+    "number": "24"
+   },
+   "person": {
+    "name": "Zekora",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": "Identification: The see of the Christians settled in Gurgan; its seat is not known, and it is placed as on this atlas's map of 424."
+   },
+   "see": {
+    "name": "Gurgan",
+    "variants": "Gorgan; Hyrcania",
+    "province": "Gurgan",
+    "region": "Northern Iran and Adurbaigan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 36.8427,
+    "lon": 54.4439,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 24"
+   },
+   "notes": "The see of the Christians settled in Gurgan; its seat is not known, and it is placed as on this atlas's map of 424.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-023"
+  },
+  {
+   "id": "S576-024",
+   "list": {
+    "number": "25"
+   },
+   "person": {
+    "name": "Kurmah",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Segestan",
+    "variants": "Sistan; Zarang",
+    "province": "Segestan",
+    "region": "Khorasan and Segestan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Afghanistan",
+    "lat": 30.9989,
+    "lon": 61.849,
+    "pleiades_id": "29678",
+    "barrington_ref": "BAtlas 3 H3 Nad-i Ali/Zarang?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 25; Pleiades 29678; BAtlas 3 H3 Nad-i Ali/Zarang?"
+   },
+   "notes": "Placed at Nad-i Ali, which Pleiades takes as possibly Zarang.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:29678"
+  },
+  {
+   "id": "S576-025",
+   "list": {
+    "number": "26"
+   },
+   "person": {
+    "name": "Yohannan",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Shenna",
+    "variants": "al-Sinn",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.2252,
+    "lon": 43.4194,
+    "pleiades_id": "894088",
+    "barrington_ref": "BAtlas 91 E2 Shjara/[al-Sinn?]",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 26; Pleiades 894088; BAtlas 91 E2 Shjara/[al-Sinn?]"
+   },
+   "notes": "Shenna at the mouth of the Lesser Zab, the later al-Sinn; Pleiades gives the identification with a query.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:894088"
+  },
+  {
+   "id": "S576-026",
+   "list": {
+    "number": "27"
+   },
+   "person": {
+    "name": "Subha",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Masabadan",
+    "variants": "Massabatene",
+    "province": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 33.5807,
+    "lon": 47.0232,
+    "pleiades_id": "903079",
+    "barrington_ref": "BAtlas 92 B3 Masabadan/Massabatene",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 27; Pleiades 903079; BAtlas 92 B3 Masabadan/Massabatene"
+   },
+   "notes": "A district; placed at the Pleiades point for it.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:903079"
+  },
+  {
+   "id": "S576-027",
+   "list": {
+    "number": "28"
+   },
+   "person": {
+    "name": "Mihrshabur",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ram-Hormizd",
+    "variants": "Ramhormoz",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 31.28,
+    "lon": 49.6,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 28"
+   },
+   "notes": "Placed by this atlas at the modern town of Ramhormoz, which keeps the name.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-027"
+  },
+  {
+   "id": "S576-028",
+   "list": {
+    "number": "29"
+   },
+   "person": {
+    "name": "Yazdpanah",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Nineveh",
+    "variants": "Ninos; Mosul",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 36.3608,
+    "lon": 43.1599,
+    "pleiades_id": "874621",
+    "barrington_ref": "BAtlas 89 F4 Nineveh/Ninos",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 29; Pleiades 874621; BAtlas 89 F4 Nineveh/Ninos"
+   },
+   "notes": "No further note on this see in the sources used for this map.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:874621"
+  },
+  {
+   "id": "S576-029",
+   "list": {
+    "number": "30"
+   },
+   "person": {
+    "name": "Samuel",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Mazon",
+    "variants": "Mazun; Oman",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Oman",
+    "lat": 24.378,
+    "lon": 56.732,
+    "pleiades_id": "29766",
+    "barrington_ref": "BAtlas 3 G5 [Sohar]",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 30; Pleiades 29766; BAtlas 3 G5 [Sohar]"
+   },
+   "notes": "The see of Oman; placed at Sohar.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:29766"
+  },
+  {
+   "id": "S576-030",
+   "list": {
+    "number": "31"
+   },
+   "person": {
+    "name": "Bar Sahde",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Present",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "ʿAin Siphne",
+    "variants": "Ain Sifni; Shekhan",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 36.69,
+    "lon": 43.35,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 368, no. 31"
+   },
+   "notes": "Placed by this atlas at Ain Sifni (Shekhan), which keeps the name.",
+   "stance": {
+    "party": "present",
+    "certainty": "Documented",
+    "basis": "Documented: named among the bishops at the synod."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S576-030"
+  }
+ ]
+}
