@@ -27,7 +27,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/councils` | How a council page is shown: filters, colours, views |
 | `data/*.json` | People, sources, relationships, claims and disputes |
 | `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. |
-| `data/attestations/palamite` | Names from the Tomoi of 1347 and 1368 |
+| `data/attestations/palamite` | Names from the Tomoi of 1347 (three lists) and 1368 |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |
 | `scripts/make_relief.py` | Paints the relief in `src/relief` and cuts the coastlines |
 | `scripts/normalize.py` | Converts `../data`, then rebuilds every original file and compares it byte for byte |

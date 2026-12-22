@@ -186,6 +186,14 @@ function Layers({ open, shown, setShown, current, onCouncil, onHome }: LayersPro
 
 const Stroke = ({ kind }: { kind: Kind | "journey" }) => <svg className="stroke" width="30" height="10" aria-hidden="true"><path className={kind} d="M1 7Q15 0 29 5" /></svg>;
 
+/* Councils close together in time take turns on two rows, so each can be clicked. */
+const ends = [0, 0];
+const rowOf = new Map(councils.map((c) => {
+  const row = c.time.from - ends[0]! >= 0.6 || ends[0]! <= ends[1]! ? 0 : 1;
+  ends[row] = c.time.from;
+  return [c.id, row];
+}));
+
 const yearText = (t: number) => {
   const month = new Date(2000, Math.floor((t % 1) * 12), 1).toLocaleString("en", { month: "long" });
   return `${month} ${Math.floor(t)}`;
@@ -218,7 +226,7 @@ function Timeline({ t, playing, onTime, onAll, onPlay, onCouncil }: TimelineProp
         </div>
         <input type="range" aria-label="Year" min={FIRST_YEAR} max={LAST_YEAR - 0.01} step={0.02} value={t ?? LAST_YEAR - 0.01} aria-valuetext={t === null ? "All years" : yearText(t)} className={t === null ? "idle" : undefined} onChange={(e) => onTime(Number(e.target.value))} />
         {councils.map((c) => (
-          <button key={c.id} type="button" className={`mark ${c.side}${t !== null && t < c.time.from ? " ahead" : ""}`} style={{ left: at(c.time.from) }} aria-label={`${c.name}, ${c.time.label}`} title={c.name} onClick={() => onCouncil(c.id)} />
+          <button key={c.id} type="button" className={`mark ${c.side}${rowOf.get(c.id) ? " low" : ""}${t !== null && t < c.time.from ? " ahead" : ""}`} style={{ left: at(c.time.from) }} aria-label={`${c.name}, ${c.time.label}`} title={c.name} onClick={() => onCouncil(c.id)} />
         ))}
         <div className="ticks" aria-hidden="true">{[1330, 1340, 1350, 1360].map((y) => <span key={y} style={{ left: at(y) }}>{y}</span>)}</div>
       </div>
@@ -379,7 +387,7 @@ function Intro() {
   return (
     <article>
       <header><h2>One map</h2></header>
-      <p className="lead">Eight councils between 1341 and 1368 argued over the teaching of Gregory Palamas. This map holds the councils, the people around him and the road he travelled.</p>
+      <p className="lead">Nine councils between 1341 and 1368 argued over the teaching of Gregory Palamas. This map holds the councils, the people around him and the road he travelled.</p>
       <p>Click a face, a dot or a council. Press play to watch the years pass.</p>
       <p>Every record names its source and page. All of them are still under review.</p>
       <p>Faces are letters where no portrait has been chosen. They fan out around the place they belong to, and a thin line leads back to it.</p>

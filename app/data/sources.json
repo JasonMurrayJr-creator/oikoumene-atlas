@@ -10,5 +10,6 @@
   {"id": "source:torrance-2020", "kind": "scholarship", "short": "Torrance 2020", "citation": "Alexis Torrance, Human Perfection in Byzantine Theology (Oxford University Press, 2020), chapter 5."},
   {"id": "source:meyendorff-1964", "kind": "scholarship", "short": "Meyendorff 1964", "citation": "John Meyendorff, A Study of Gregory Palamas, trans. George Lawrence (Faith Press, 1964; French original 1959)."},
   {"id": "source:veniamin-homilies", "kind": "scholarship", "short": "Veniamin, Homilies", "citation": "Christopher Veniamin, introduction to Saint Gregory Palamas: The Homilies."},
-  {"id": "source:rigo-2026", "kind": "scholarship", "short": "Rigo 2026", "citation": "Antonio Rigo, Dal pulpito al codice: la genesi dell'omiliario di Gregorio Palamas (Venice: Edizioni Ca' Foscari, 2026)."}
+  {"id": "source:rigo-2026", "kind": "scholarship", "short": "Rigo 2026", "citation": "Antonio Rigo, Dal pulpito al codice: la genesi dell'omiliario di Gregorio Palamas (Venice: Edizioni Ca' Foscari, 2026)."},
+  {"id": "source:rigo-2013", "kind": "scholarship", "short": "Rigo 2013", "citation": "Antonio Rigo, \"Il prostagma di Giovanni VI Cantacuzeno del marzo 1347,\" Zbornik radova Vizantološkog instituta 50 (2013), pp. 741-762."}
 ]

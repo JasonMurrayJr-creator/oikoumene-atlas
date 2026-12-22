@@ -35,6 +35,7 @@
   {"id": "event:constantinople-1344", "category": "event", "subtype": "council", "name": "Synod of November 1344"},
   {"id": "event:adrianople-1346", "category": "event", "subtype": "council", "name": "Council of Adrianople, 1346"},
   {"id": "event:constantinople-1347-february", "category": "event", "subtype": "council", "name": "Council of February 1347"},
+  {"id": "event:constantinople-1347-spring", "category": "event", "subtype": "council", "name": "Council of spring 1347"},
   {"id": "event:constantinople-1347-july", "category": "event", "subtype": "council", "name": "Council of July 1347 against Palamas"},
   {"id": "event:constantinople-1368", "category": "event", "subtype": "council", "name": "Synod of April 1368"}
 ]

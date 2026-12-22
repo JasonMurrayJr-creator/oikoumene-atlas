@@ -11,6 +11,7 @@ import councilRows from "../data/palamas/councils.json";
 import councilClaims from "../data/palamas/council-claims.json";
 import routeIds from "../data/palamas/route.json";
 import feb1347 from "../data/attestations/palamite/constantinople-1347-february.json";
+import spr1347 from "../data/attestations/palamite/constantinople-1347-spring.json";
 import jul1347 from "../data/attestations/palamite/constantinople-1347-july.json";
 import apr1368 from "../data/attestations/palamite/constantinople-1368.json";
 import { records } from "./council-data";
@@ -77,7 +78,7 @@ export const stayAt = (p: Person, t: number | null) => (t === null ? p.home : p.
 export interface Signer { id: string; name: string; see: string; at: Point | null; tier: string | null; note: string | null; rank: string; locator: string; sign: "signed" | "voted" | "present" | "opposed" }
 export interface Council extends CouncilCard { id: string; name: string; claim: Claim; time: Span; place: Place; signers: Signer[] }
 
-const palamite = [...feb1347, ...jul1347, ...apr1368] as Signature[];
+const palamite = [...feb1347, ...spr1347, ...jul1347, ...apr1368] as Signature[];
 
 /* The 45 records of the 1351 page serve two councils. */
 function fromLiveAtlas(year: string): Signer[] {
@@ -96,7 +97,7 @@ export const councils: Council[] = (councilRows as CouncilCard[]).map((card) => 
     ? fromLiveAtlas(card.signatures.includes("1341") ? "1341" : "1351")
     : palamite.filter((s) => s.event === card.event).map((s): Signer => {
         const p = placeOf(s.place);
-        return { id: s.id, name: s.name, see: s.see, rank: s.rank, note: s.note, tier: p.tier, at: p.lat === null ? null : { lon: p.lon!, lat: p.lat }, locator: `Russell 2020, ${s.locator}`, sign: card.side === "against" ? "opposed" : "signed" };
+        return { id: s.id, name: s.name, see: s.see, rank: s.rank, note: s.note, tier: p.tier, at: p.lat === null ? null : { lon: p.lon!, lat: p.lat }, locator: `${sources.get(s.source)!.short}, ${s.locator}`, sign: card.side === "against" ? "opposed" : "signed" };
       });
   return { ...card, id: card.event, name: nameOf(card.event), claim, time: claim.time!, place: placeOf(claim.place!), signers };
 });

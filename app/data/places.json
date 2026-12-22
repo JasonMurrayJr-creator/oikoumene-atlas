@@ -50,5 +50,11 @@
   {"id": "place:jerusalem", "name": "Jerusalem", "modern": "Jerusalem", "lat": 31.77812, "lon": 35.23069, "tier": "A", "pleiades": "811589743", "basis": "Coordinates of atlas record C1590-003."},
   {"id": "place:peritheorion", "name": "Peritheorion", "modern": "near Lake Vistonida", "lat": 40.997, "lon": 25.136, "tier": "B", "pleiades": null, "basis": "Coordinates of atlas record C1590-052."},
   {"id": "place:gotthia", "name": "Gotthia", "modern": "Mangup, Crimea (region)", "lat": 44.62, "lon": 33.85, "tier": "C", "pleiades": null, "basis": "The point stands for Crimean Gothia, near Mangup."},
+  {"id": "place:monembasia", "name": "Monembasia", "modern": "Monemvasia", "lat": 36.68841, "lon": 23.05233, "tier": "A", "pleiades": "109466300", "basis": "Coordinates of atlas record N787-042."},
+  {"id": "place:christoupolis", "name": "Christoupolis", "modern": "Kavala", "lat": 40.933, "lon": 24.4, "tier": "A", "pleiades": null, "basis": "Position of the modern town from Wikipedia (\"Kavala\"); not yet checked against a gazetteer."},
+  {"id": "place:lopadion", "name": "Lopadion", "modern": "Uluabat", "lat": 40.2029, "lon": 28.4373, "tier": "A", "pleiades": null, "basis": "Position of the modern village from Wikipedia (\"Uluabat\"); not yet checked against a gazetteer."},
+  {"id": "place:lititza", "name": "Lititza", "modern": "near Ivaylovgrad", "lat": 41.556, "lon": 26.125, "tier": "B", "pleiades": null, "basis": "Coordinates of atlas record PAL-028."},
+  {"id": "place:makre", "name": "Makre", "modern": "Makri, near Alexandroupoli", "lat": 40.85, "lon": 25.745, "tier": "B", "pleiades": null, "basis": "Coordinates of atlas record C879-204."},
+  {"id": "place:xanthe", "name": "Xanthe", "modern": "Xanthi", "lat": 41.133, "lon": 24.883, "tier": "A", "pleiades": null, "basis": "Position of the modern town from Wikipedia (\"Xanthi\"); not yet checked against a gazetteer."},
   {"id": "place:boreia-potamia", "name": "Boreia Potamia", "modern": null, "lat": null, "lon": null, "tier": null, "pleiades": null, "basis": "A suffragan of Ephesus (Russell 2020, p. 432). No location found, so it is not on the map."}
 ]

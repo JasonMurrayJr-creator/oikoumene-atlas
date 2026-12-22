@@ -35,7 +35,7 @@ async function walk(browser, name, width, height, theme, map) {
   expect(seen[1351.5].people < 29, `${name}: fewer people in one year`);
   await page.getByRole("button", { name: "All years" }).click();
 
-  for (const [council, people] of [["February 1347", 11], ["1351", 37], ["1368", 26]]) {
+  for (const [council, people] of [["February 1347", 12], ["Spring 1347", 14], ["1351", 37], ["1368", 26]]) {
     await layers();
     await page.locator(".council-list").getByRole("button", { name: council, exact: true }).click();
     const names = (await page.locator(".names summary span").allInnerTexts()).reduce((n, x) => n + Number(x), 0);
