@@ -62,6 +62,9 @@ describe("playback", () => {
   test("holds every stay after 1330 for four seconds or more", () => {
     for (const { id, time } of stays.filter((s) => s.time.from > 1330)) expect(advance(time.from, 3.99), id).toBeLessThanOrEqual(time.to);
   });
+  test("never passes a month in under a second", () => {
+    for (let t = 1330; t < 1368; t += 0.05) expect(advance(t, 1) - t).toBeLessThanOrEqual(1 / 12 + 1e-9);
+  });
   test("reaches the end, and one long step equals many short ones", () => {
     let t = 1335;
     for (let i = 0; i < 6000; i++) t = advance(t, 1 / 60);

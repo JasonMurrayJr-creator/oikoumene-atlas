@@ -2,8 +2,8 @@ import { FIRST_YEAR, LAST_YEAR, route } from "./atlas-data";
 
 export const SPEEDS = [{ rate: 0.5, label: "Slow" }, { rate: 1, label: "Normal" }, { rate: 2, label: "Fast" }];
 
-/* Quiet years pass at a steady pace. Short stays and the roads between them are held long enough to read. */
-const YEARS_PER_SECOND = 0.4;
+/* One month a second at normal speed. Only stays too short to read at that pace, such as a week in captivity, take longer. */
+const YEARS_PER_SECOND = 1 / 12;
 /* About four words a second, and never less than four seconds. */
 const reading = (text: string) => Math.max(4, 1.5 + text.split(" ").length / 4);
 const ROAD_SECONDS = 1.2;
