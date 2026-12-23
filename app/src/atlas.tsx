@@ -5,7 +5,7 @@ import "./style.css";
 import "./atlas.css";
 import {
   against, disputes, isOn, KIND, kinds, nameOf, search, sources,
-  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Study, type Tie, type Titled, type Topic, type Work,
+  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type Point, type See, type Selection, type Signer, type Stay, type Study, type Tie, type Titled, type Topic, type Work,
 } from "./atlas-data";
 import { everything, read, same, start, write, type Scene, type Spot } from "./address";
 import { BaseMap, onScreen, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
@@ -21,6 +21,8 @@ import { SiteBar } from "./SiteBar";
 
 const homeOf = (study: Study): Target => ({ bounds: study.home, maxZoom: study.homeZoom });
 
+const outside = ([west, south, east, north]: Study["home"], { lon, lat }: Point, margin = 1.3) => lon < west - margin || lon > east + margin || lat < south - margin || lat > north + margin;
+
 /* Where the map goes when something is opened by name or by link. */
 function targetOf(study: Study, s: Selection | null): Target | undefined {
   const { councilById, sees, topicById } = study;
@@ -30,6 +32,9 @@ function targetOf(study: Study, s: Selection | null): Target | undefined {
   }
   const place = s?.type === "see" ? sees.find((x) => x.id === s.id)! : s?.type === "institution" ? (topicById.get(s.id)!.place as { lon: number; lat: number }) : undefined;
   if (place) return { bounds: around([place]), maxZoom: s!.type === "see" ? 7.4 : 8.6 };
+  /* Someone far outside the usual view, as in Cyprus or Aksum, is shown together with the saint. */
+  const far = s?.type === "person" ? study.personById.get(s.id)!.home.place : undefined;
+  if (far && outside(study.home, far as Point)) return { bounds: around([far as Point, study.personById.get(study.self)!.home.place as Point]), maxZoom: study.homeZoom };
   return s?.type === "idea" ? homeOf(study) : undefined;
 }
 const titleOf = ({ study, selection: s }: Scene) => (!s ? "the map" : s.type === "see" ? study.sees.find((x) => x.id === s.id)!.name : nameOf(s.work ?? s.id));
@@ -144,7 +149,7 @@ function Atlas() {
   }, [study, enter]);
   const clear = useCallback(() => {
     setSelection((s) => {
-      if (s?.type === "council") setTarget(homeOf(study));
+      if (s?.type === "council" || (s?.type === "person" && targetOf(study, s))) setTarget(homeOf(study));
       return null;
     });
     setPanelOpen(false);

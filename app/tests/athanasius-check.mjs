@@ -23,7 +23,7 @@ async function walk(browser, name, width, height, theme) {
   const range = page.getByRole("slider", { name: "Year" });
 
   await open("map");
-  expect((await page.locator(".face").count()) === 32, `${name}: opens on the 32 people of Palamas`);
+  expect((await page.locator(".face").count()) === 43, `${name}: opens on the 43 people of Palamas`);
   await page.getByRole("button", { name: "St. Athanasius of Alexandria" }).click();
   await page.waitForTimeout(400);
   expect((await page.locator(".face").count()) === 37, `${name}: the strip of centuries leads to the 37 people of Athanasius`);
@@ -96,7 +96,7 @@ async function walk(browser, name, width, height, theme) {
   await page.getByRole("searchbox").fill("Akindynos");
   await page.locator(".find li button").first().click();
   await page.waitForTimeout(300);
-  expect((await page.locator(".face").count()) === 32 && /Akindynos/.test(await page.locator(".panel h2").innerText()), `${name}: search leads across to the fourteenth century`);
+  expect((await page.locator(".face").count()) === 43 && /Akindynos/.test(await page.locator(".panel h2").innerText()), `${name}: search leads across to the fourteenth century`);
   await page.locator(".panel .back").click();
   await page.waitForTimeout(500);
   expect(/--athanasius--at-0356/.test(page.url()), `${name}: Back returns to Athanasius in the same year`);

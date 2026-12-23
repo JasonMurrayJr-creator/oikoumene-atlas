@@ -3,7 +3,7 @@
   {"person": "person:barlaam", "years": "died 1348", "role": "Philosopher and monk; later bishop of Gerace", "portrait": "No likeness of Barlaam is known to us, so the face is invented. The dress is that of a monk of his time."},
   {"person": "person:akindynos", "years": "died 1348", "role": "Monk and theologian", "portrait": "No likeness of Akindynos is known to us, so the face is invented. The dress is that of a monk of his time."},
   {"person": "person:kalekas", "years": "died 1347", "role": "Patriarch of Constantinople, 1334 to 1347", "portrait": "No likeness of Kalekas is known to us, so the face is invented."},
-  {"person": "person:gregoras", "years": "1290/1 to between 1358 and 1361", "role": "Philosopher and historian", "portrait": "No likeness of Gregoras is known to us, so the face is invented. The astrolabe stands for the treatise he wrote on how to build one."},
+  {"person": "person:gregoras", "years": "1290/1 or 1295 to between 1358 and 1361", "role": "Philosopher and historian", "portrait": "No likeness of Gregoras is known to us, so the face is invented. The astrolabe stands for the treatise he wrote on how to build one."},
   {"person": "person:matthew-ephesus", "years": "deposed 1351", "role": "Metropolitan of Ephesus, 1329 to 1351", "portrait": "No likeness of Matthew is known to us, so the face is invented."},
   {"person": "person:joseph-ganos", "years": "deposed 1347 and again 1351", "role": "Metropolitan of Ganos", "portrait": "No likeness of Joseph is known to us, so the face is invented. The broken seal stands for the office he lost, and the scroll for the decision that deposed him."},
   {"person": "person:dexios", "years": "active 1351", "role": "Monk and writer", "portrait": "No likeness of Dexios is known to us, so the face is invented. The letter stands for the appeal he wrote in prison."},
@@ -30,5 +30,16 @@
   {"person": "person:kalothetos", "years": "died after 1355", "role": "Monk and writer", "portrait": "No likeness of Kalothetos is known to us, so the face is invented. The book is open at the Transfiguration, because he wrote about the light of Tabor."},
   {"person": "person:gregory-sinai", "years": "died about 1346", "role": "Hesychast teacher", "portrait": "The likeness follows a later icon, not a portrait of his lifetime. The burning bush on the scroll stands for Sinai, where he became a monk."},
   {"person": "person:neilos-kabasilas", "years": "died 1362", "role": "Metropolitan-elect of Thessalonica", "portrait": "No likeness of Neilos is known to us, so the face is invented. The dove on the book stands for his writing on the Holy Spirit. The bishop's stole is folded because he was elected but never took up his see."},
-  {"person": "person:taronites", "years": "active 1354", "role": "Greek physician to Orhan", "portrait": "No likeness of Taronites is known to us, so the face and dress are invented. The flask is a sign of his work as a physician."}
+  {"person": "person:taronites", "years": "active 1354", "role": "Greek physician to Orhan", "portrait": "No likeness of Taronites is known to us, so the face and dress are invented. The flask is a sign of his work as a physician."},
+  {"person": "person:apokaukos", "years": "murdered in summer 1345", "role": "Commander of the fleet, and the chief enemy of Kantakouzenos"},
+  {"person": "person:nicholas-kabasilas", "years": "1322 to about 1392", "role": "Theologian; author of The Life in Christ"},
+  {"person": "person:theodosios-palamas", "years": "monk from 1319, died within some years", "role": "Brother of Gregory Palamas"},
+  {"person": "person:epicharis", "years": "died at Berroia before 1331", "role": "Elder sister of Gregory Palamas; nun"},
+  {"person": "person:theodote", "years": "died August 1340", "role": "Younger sister of Gregory Palamas; nun"},
+  {"person": "person:hyakinthos", "years": "died suddenly in 1346", "role": "Metropolitan of Thessalonica before Palamas"},
+  {"person": "person:lazaros", "years": "active 1346 to 1368", "role": "Patriarch of Jerusalem"},
+  {"person": "person:arsenios-tyre", "years": "active 1351 to about 1362", "role": "Metropolitan of Tyre; spoke for the patriarch of Antioch"},
+  {"person": "person:lapithes", "years": "active 1340s", "role": "Philosopher in Cyprus"},
+  {"person": "person:ismail", "years": "met Palamas in 1354", "role": "Grandson of the emir Orhan"},
+  {"person": "person:gregory-drimys", "years": "active about 1325", "role": "Hermit of Glossia on Mount Athos"}
 ]

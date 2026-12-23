@@ -30,7 +30,7 @@ function fromLiveAtlas(year: string): Signer[] {
     .filter((r) => (r.stance.party === "signed1341") === (year === "1341"))
     .map((r) => ({
       id: r.id, name: /name/.test(r.person.name) ? "Name not given" : r.person.name.replace(/[[\]]/g, ""), see: r.see.name, rank: r.rank, note: r.notes, tier: r.location.tier,
-      at: isPlaced(r) ? { lon: r.location.lon, lat: r.location.lat } : null, locator: year === "1341" ? "PG 151, 691" : "PG 151, 761-763",
+      at: isPlaced(r) ? { lon: r.location.lon, lat: r.location.lat } : null, locator: year === "1341" ? "PG 151, 691; Meyendorff 1964, p. 60" : "PG 151, 761-763",
       sign: r.stance.party === "opponent" ? "opposed" : r.stance.party === "vote" ? "voted" : r.stance.party === "present" ? "present" : "signed",
     }));
 }
@@ -50,6 +50,7 @@ export const palamas = createStudy({
   barlaam: "Βα", akindynos: "Ακ", kalekas: "Ιω", gregoras: "Γρ", "matthew-ephesus": "Μα", "joseph-ganos": "Ιωσ", dexios: "Δε", choumnaina: "Ευ", prochoros: "Πρ",
   "demetrios-kydones": "Δη", isidore: "Ισ", philotheos: "Φι", kallistos: "Κα", kantakouzenos: "Ιω", "andronikos-iii": "Αν", anna: "Αννα", "john-v": "Ιω", dusan: "Στ",
   metochites: "Θε", theoleptos: "Θε", nikodemos: "Νι", dorotheos: "Δω", makarios: "Μα", dishypatos: "Δα", kalothetos: "Ιωσ", "gregory-sinai": "Γρ", "neilos-kabasilas": "Νε", taronites: "Τα", "konstantinos-palamas": "Κων", kale: "Κα", "andronikos-ii": "Αν",
+  apokaukos: "Αλ", "nicholas-kabasilas": "Νι", "theodosios-palamas": "Θεο", epicharis: "Επ", theodote: "Θεδ", hyakinthos: "Υα", lazaros: "Λα", "arsenios-tyre": "Αρ", lapithes: "Λα", ismail: "Ισμ", "gregory-drimys": "Γρ",
 },
   /* A short name for under the medallion. */
   short: {
@@ -57,6 +58,7 @@ export const palamas = createStudy({
   gregoras: "Gregoras", dexios: "Dexios", choumnaina: "Choumnaina", isidore: "Isidore", philotheos: "Philotheos", metochites: "Metochites",
   theoleptos: "Theoleptos", nikodemos: "Nikodemos", dorotheos: "Dorotheos", makarios: "Makarios", dishypatos: "David Dishypatos",
   kalothetos: "Joseph Kalothetos", anna: "Empress Anna", "john-v": "John V", prochoros: "Prochoros", "konstantinos-palamas": "Konstantinos", kale: "Kale", "demetrios-kydones": "Demetrios Kydones",
+  apokaukos: "Apokaukos", "theodosios-palamas": "Theodosios", hyakinthos: "Hyakinthos", lazaros: "Lazaros", lapithes: "Lapithes",
 },
   years: {
     first: 1295, last: 1369, ticks: [1300, 1310, 1320, 1330, 1340, 1350, 1360],

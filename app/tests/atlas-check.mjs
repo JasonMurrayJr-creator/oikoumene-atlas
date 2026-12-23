@@ -20,8 +20,8 @@ async function walk(browser, name, width, height, theme, map) {
   const close = async () => { if (await page.locator(".panel").count()) await page.getByRole("button", { name: "Close details" }).click(); };
   await page.locator(".face.self").waitFor();
   expect((await page.locator(`[data-testid=${map}]`).count()) === 1, `${name}: uses ${map}`);
-  expect((await page.locator(".face").count()) === 32, `${name}: 32 people with all years shown`);
-  expect((await page.locator(".ties path").count()) === 47, `${name}: 47 links`);
+  expect((await page.locator(".face").count()) === 43, `${name}: 43 people with all years shown`);
+  expect((await page.locator(".ties path").count()) === 77, `${name}: 77 links`);
 
   const range = page.getByRole("slider", { name: "Year" });
   const seen = {};
@@ -35,7 +35,7 @@ async function walk(browser, name, width, height, theme, map) {
   expect(/Thessalonica/.test(seen[1350.9].caption), `${name}: in Thessalonica at the end of 1350`);
   expect(/Pegai/.test(seen[1354.4].caption), `${name}: at Pegai in 1354`);
   expect(/After his death/.test(seen[1362].caption), `${name}: after his death in 1362`);
-  expect(seen[1351.5].people < 32, `${name}: fewer people in one year`);
+  expect(seen[1351.5].people < 43, `${name}: fewer people in one year`);
   await range.fill("1345");
   await page.getByRole("button", { name: "Next event" }).click();
   expect(/Council of Adrianople/.test(await page.locator(".chapter").innerText()), `${name}: next event after 1345 is the council of Adrianople`);
@@ -92,7 +92,12 @@ async function walk(browser, name, width, height, theme, map) {
   await page.getByRole("switch", { name: "Opponents" }).uncheck();
   expect((await page.locator(".ties .opponent").count()) === 0, `${name}: opponents switched off`);
   await page.getByRole("switch", { name: "Opponents" }).check();
-  if (!small) expect((await page.locator(".house").count()) > 0, `${name}: institutions on the map`);
+  /* With all years shown, the faces can take every free spot beside an institution. */
+  if (!small) {
+    await range.fill("1347.5");
+    expect((await page.locator(".house").count()) > 0, `${name}: institutions on the map`);
+    await page.getByRole("button", { name: "All years" }).click();
+  }
   await page.locator(".layers details summary").click();
   await page.getByRole("switch", { name: "Show on the map" }).uncheck();
   expect((await page.locator(".house").count()) === 0, `${name}: institutions switched off`);
