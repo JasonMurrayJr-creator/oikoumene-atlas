@@ -67,7 +67,7 @@ A council and the cities of its bishops come onto the map shortly before it meet
 
 The dates of the writings come from Sinkewicz's inventory of 2002, compared with Russell 2020, Meyendorff 1964, Sinkewicz 1988 and Veniamin. A date that rests on one scholar's judgement is marked `inferred`. Homilies 6, 19 and 40 are left out because only a latest date is known for them. A range stays a range on the timeline. Letters run as lines to the reader's city or see while they may have been written.
 
-Every Palamas record on the map is `under_review`. A place without a known location stays in the data and off the map. The entry into Thessalonica is disputed: the journey uses autumn 1350, and Rigo's dates and Russell's date for Lemnos are kept beside it, each under its own name.
+Every Palamas record on the map is `under_review`. A place without a known location stays in the data and off the map. The arrival on Athos is disputed: the journey uses Russell's March 1320, with 1314 and 1316 kept beside it. The entry into Thessalonica is disputed: the journey uses autumn 1350, and Rigo's dates and Russell's date for Lemnos are kept beside it, each under its own name.
 
 ## Credits
 

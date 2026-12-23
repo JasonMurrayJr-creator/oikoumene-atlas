@@ -13,6 +13,7 @@
         "reckoning": { "label": "His successor's election", "detail": "already made by the synod of 1358", "from": 1355.67, "to": 1358, "year": 1357, "style": "before" } },
       { "source": "source:russell-2020", "locator": "pp. 38-40", "role": "supports", "access": "read", "says": "Reviews the evidence and reports that 1357 has won general acceptance." },
       { "source": "source:torrance-2020", "locator": "pp. 154, 193", "role": "supports", "access": "read", "says": "Gives 1357 as the year of death." },
+      { "source": "source:torrance-2024", "locator": "pp. 268, 270, 278", "role": "supports", "access": "read", "says": "Gives 1357 again." },
       { "source": "source:beis-1903", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 38" }, "says": "First fixed the year as 6866, following the brief chronicles." }
     ]
   },
@@ -43,7 +44,9 @@
       { "source": "source:philotheos-akolouthia", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39" }, "says": "Gives thirteen years as bishop instead of twelve and a half." },
       { "source": "source:dyovouniotis-1904", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 38" }, "says": "Argued for 1359 from Philotheos's figure." },
       { "source": "source:meyendorff-1964", "locator": "p. 111", "role": "supports", "access": "read", "says": "Gives 14 November 1359, with twelve and a half years as bishop." },
-      { "source": "source:veniamin-homilies", "locator": "pp. xxiii, xxv", "role": "supports", "access": "read", "says": "Uses 1359 without discussing the year." }
+      { "source": "source:veniamin-homilies", "locator": "pp. xxiii, xxv", "role": "supports", "access": "read", "says": "Uses 1359 without discussing the year." },
+      { "source": "source:torrance-2009", "locator": "p. 47", "role": "supports", "access": "read", "says": "Uses 1359 without discussing the year." },
+      { "source": "source:torrance-2018", "locator": "p. 121", "role": "supports", "access": "read", "says": "Uses 1359 without discussing the year." }
     ]
   },
   {
