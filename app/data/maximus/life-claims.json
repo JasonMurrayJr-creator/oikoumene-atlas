@@ -1,0 +1,397 @@
+[
+  {
+    "id": "claim:life-of-maximus-1",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 414-430",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus was a monk who fled the invasions of the seventh century, settled in Africa, and became the chief defender of the teaching that Christ has a human will as well as a divine one. Two emperors and four patriarchs were against him. He was tried twice, lost his tongue and his right hand, and died in exile on 13 August 662."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-2",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-origin",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-life",
+        "locator": "chs. 1-6, cols. 69-76",
+        "role": "supports",
+        "access": "read",
+        "says": "The Greek Life has him grow up in a noble house in Constantinople and serve Heraclius as first secretary. He then leaves the court to be a monk at Chrysopolis."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-3",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "The map draws this second story. See “Open questions” below.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-origin",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 416-417",
+        "role": "supports",
+        "access": "read",
+        "says": "The Syriac Life has him born in the Golan and trained as a monk in Palestine. Its writer, George of Resh'aina, was his contemporary and his enemy."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-4",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 417",
+        "role": "supports",
+        "access": "read",
+        "says": "By 632 he was at Carthage among other monks who had fled from the East. His teacher Sophronius had been there too."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-5",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas puts most of his spiritual writing in these years, from the Mystagogy to the long answers to Thalassius."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-6",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 118-122",
+        "role": "supports",
+        "access": "read",
+        "says": "In June 633 Cyrus of Alexandria won over many opponents of Chalcedon by saying that Christ had one operation, at once divine and human. Sophronius begged him to stop."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-7",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 421-422",
+        "role": "supports",
+        "access": "read",
+        "says": "Patriarch Sergius then forbade talk of one or two operations. Maximus praised the ruling at first, and asked for the words to be explained."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-8",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 424-425",
+        "role": "supports",
+        "access": "read",
+        "says": "The Ekthesis of about 636 repeated the ban and spoke of one will in Christ. Maximus seems to have kept silent until about 640."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-9",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "cols. 287-353",
+        "role": "supports",
+        "access": "read",
+        "says": "In July 645 he debated with Pyrrhus, who had been patriarch and hoped to be again. Pyrrhus gave way and went to Rome to be received by the pope."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-10",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 425",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus argued from the prayer in Gethsemane. When Christ says “not my will but yours”, a human will freely agrees with the will of God."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-11",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 137-138",
+        "role": "supports",
+        "access": "read",
+        "says": "Pyrrhus went back on his word at Ravenna, once the governor of Africa was dead and could no longer help him."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-12",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 141-146",
+        "role": "supports",
+        "access": "read",
+        "says": "In Rome he worked with Pope Theodore on a council against the teaching of one will. It met under Pope Martin in October 649, although the emperor had forbidden the whole question."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-13",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 428",
+        "role": "supports",
+        "access": "read",
+        "says": "The emperor had them both arrested in 653."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-14",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "cols. 112-117",
+        "role": "supports",
+        "access": "read",
+        "says": "He was charged with handing Egypt and Africa to the Arabs, and with saying that the emperor is not a priest. He denied the first and defended the second."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-15",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "col. 128",
+        "role": "supports",
+        "access": "read",
+        "says": "Asked why he loved the Romans and hated the Greeks, he said that he loved the Romans because they shared his faith, and the Greeks because they shared his language."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-16",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 136-160",
+        "role": "supports",
+        "access": "read",
+        "says": "In August 656 Bishop Theodosius came to him at Bizya. They argued for hours and parted as friends, with a promise from the bishop that the capital did not honour."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-17",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 161-168",
+        "role": "supports",
+        "access": "read",
+        "says": "Two patricians then offered him a public welcome from the emperor if he would accept the Typos. He wept and refused, and they beat him and spat on him."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-18",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-ep-anastasius",
+        "locator": "cols. 132-133",
+        "role": "supports",
+        "access": "read",
+        "says": "In April 658 he was told that all five patriarchates were now in communion, and asked to which church he belonged."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-19",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 169-172",
+        "role": "supports",
+        "access": "read",
+        "says": "In 662 a council in Constantinople condemned him. His tongue and his right hand were cut off, and he was sent to Lazica in the Caucasus."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-20",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 174-175",
+        "role": "supports",
+        "access": "read",
+        "says": "He was carried to the fort of Schemaris, foretold the day of his death, and died on Saturday 13 August 662. People said that three lamps burned at his tomb every night."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-21",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "The companion's letter is the better witness.",
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-life",
+        "locator": "cols. 69-110",
+        "role": "supports",
+        "access": "read",
+        "says": "The Greek Life says that he lived there for three years. The letter of his companion, who was in Lazica with him, allows two months."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-22",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 414",
+        "role": "supports",
+        "access": "read",
+        "says": "The council of 680 and 681 taught what he had taught and did not mention him. His name was honoured only slowly, most of all after the quarrel over icons."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-23",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 155-156",
+        "role": "supports",
+        "access": "read",
+        "says": "The same council condemned four patriarchs of Constantinople and Pope Honorius."
+      }
+    ]
+  }
+]

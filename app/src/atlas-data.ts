@@ -6,12 +6,18 @@ import disputeRows from "../data/disputes.json";
 import typeRows from "../data/relationship-types.json";
 import relationshipRows from "../data/relationships.json";
 import athanasiusPlaces from "../data/athanasius/places.json";
+import maximusPlaces from "../data/maximus/places.json";
 import athanasiusEntities from "../data/athanasius/entities.json";
+import maximusEntities from "../data/maximus/entities.json";
 import athanasiusPeople from "../data/athanasius/people.json";
+import maximusPeople from "../data/maximus/people.json";
 import athanasiusSources from "../data/athanasius/sources.json";
+import maximusSources from "../data/maximus/sources.json";
 import athanasiusDisputes from "../data/athanasius/disputes.json";
+import maximusDisputes from "../data/maximus/disputes.json";
 import athanasiusTypes from "../data/athanasius/relationship-types.json";
 import athanasiusRelationships from "../data/athanasius/relationships.json";
+import maximusRelationships from "../data/maximus/relationships.json";
 import { playback } from "./playback";
 import { standings } from "./standing";
 import { isOn, type Span } from "./time";
@@ -38,13 +44,13 @@ export const kinds: { id: Kind; label: string }[] = [
 const byId = <T extends { id: string }>(rows: T[]) => new Map(rows.map((r) => [r.id, r]));
 /* A place known only as a region stands at the middle of it. The map draws the region, never the point. */
 export type Place = PlaceRow;
-const places = byId(([...placeRows, ...athanasiusPlaces] as PlaceRow[]).map((p): Place => (p.region ? { ...p, lat: p.region.lat, lon: p.region.lon } : p)));
-const entities = byId([...entityRows, ...athanasiusEntities] as Entity[]);
-export const sources = byId([...sourceRows, ...athanasiusSources] as Source[]);
-export const disputes = byId([...disputeRows, ...athanasiusDisputes] as Dispute[]);
+const places = byId(([...placeRows, ...athanasiusPlaces, ...maximusPlaces] as PlaceRow[]).map((p): Place => (p.region ? { ...p, lat: p.region.lat, lon: p.region.lon } : p)));
+const entities = byId([...entityRows, ...athanasiusEntities, ...maximusEntities] as Entity[]);
+export const sources = byId([...sourceRows, ...athanasiusSources, ...maximusSources] as Source[]);
+export const disputes = byId([...disputeRows, ...athanasiusDisputes, ...maximusDisputes] as Dispute[]);
 const types = new Map(([...typeRows, ...athanasiusTypes] as RelationshipType[]).map((t) => [t.code, t]));
-const relationships = [...relationshipRows, ...athanasiusRelationships] as Relationship[];
-const cards = [...peopleRows, ...athanasiusPeople] as PersonCard[];
+const relationships = [...relationshipRows, ...athanasiusRelationships, ...maximusRelationships] as Relationship[];
+const cards = [...peopleRows, ...athanasiusPeople, ...maximusPeople] as PersonCard[];
 
 export const nameOf = (id: string) => entities.get(id)?.name ?? id;
 export const placeOf = (id: string) => places.get(id)!;

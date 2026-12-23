@@ -1,0 +1,966 @@
+[
+  {
+    "id": "claim:sophronius-jerusalem-spiritual-father-of-maximus",
+    "relationship": "rel:sophronius-jerusalem-spiritual-father-of-maximus",
+    "time": {
+      "from": 628,
+      "to": 639,
+      "label": "from before 632 to about 639"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-epistles",
+        "locator": "Letter 13, col. 533",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus calls him his lord, father and teacher."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 417",
+        "role": "supports",
+        "access": "read",
+        "says": "He had become his disciple before 632."
+      }
+    ],
+    "stance": {
+      "now": "His father and teacher"
+    }
+  },
+  {
+    "id": "claim:anastasius-monk-disciple-of-maximus",
+    "relationship": "rel:anastasius-monk-disciple-of-maximus",
+    "time": {
+      "from": 618,
+      "to": 662.559,
+      "label": "about 618 to 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "col. 128",
+        "role": "supports",
+        "access": "read",
+        "says": "In 655 Maximus said that he had been with him for thirty-seven years."
+      }
+    ],
+    "stance": {
+      "now": "His disciple and companion"
+    }
+  },
+  {
+    "id": "claim:anastasius-apocrisiarius-allied-with-maximus",
+    "relationship": "rel:anastasius-apocrisiarius-allied-with-maximus",
+    "time": {
+      "from": 654.1,
+      "to": 666.775,
+      "label": "from his arrest to 666"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 19",
+        "role": "supports",
+        "access": "read",
+        "says": "He threw in his lot with Maximus when the prisoners reached the capital."
+      },
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 173-178",
+        "role": "supports",
+        "access": "read",
+        "says": "He wrote the account of Maximus's last weeks."
+      }
+    ],
+    "stance": {
+      "now": "Shares his exile and records his death"
+    }
+  },
+  {
+    "id": "claim:thalassius-allied-with-maximus",
+    "relationship": "rel:thalassius-allied-with-maximus",
+    "time": {
+      "from": 630,
+      "to": 646,
+      "label": "630s and 640s"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 136",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus wrote to him about the two wills."
+      },
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "The answers to his questions are one of the two greatest works of Maximus."
+      }
+    ],
+    "stance": {
+      "now": "Asks him about hard places in Scripture"
+    }
+  },
+  {
+    "id": "claim:marinus-cyprus-allied-with-maximus",
+    "relationship": "rel:marinus-cyprus-allied-with-maximus",
+    "time": {
+      "from": 640,
+      "to": 646,
+      "label": "about 640 to 646"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opuscula 7 and 20, cols. 69, 228",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus sent him his longest arguments for two wills and operations."
+      }
+    ],
+    "stance": {
+      "now": "Receives his treatises on the two wills"
+    }
+  },
+  {
+    "id": "claim:john-cyzicus-allied-with-maximus",
+    "relationship": "rel:john-cyzicus-allied-with-maximus",
+    "time": {
+      "from": 624,
+      "to": 632,
+      "label": "in the 620s"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Ambigua to John, preface",
+        "role": "supports",
+        "access": "read",
+        "says": "The Ambigua answer his questions about Gregory the Theologian."
+      }
+    ],
+    "stance": {
+      "now": "Asks him to explain Gregory the Theologian"
+    }
+  },
+  {
+    "id": "claim:john-cubicularius-allied-with-maximus",
+    "relationship": "rel:john-cubicularius-allied-with-maximus",
+    "time": {
+      "from": 624,
+      "to": 642,
+      "label": "in the 620s to 641"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 419",
+        "role": "supports",
+        "access": "read",
+        "says": "He wrote to him about the right of men to rule."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 136 n. 9",
+        "role": "supports",
+        "access": "read",
+        "says": "He wrote to him again at the end of 641."
+      }
+    ],
+    "stance": {
+      "now": "A friend at court"
+    }
+  },
+  {
+    "id": "claim:peter-illustris-allied-with-maximus",
+    "relationship": "rel:peter-illustris-allied-with-maximus",
+    "time": {
+      "from": 630,
+      "to": 646,
+      "label": "about 633 to 645"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-epistles",
+        "locator": "Letters 13 and 14, cols. 509-544",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus wrote to him on doctrine and on the invasion."
+      },
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opusculum 12, cols. 141-146",
+        "role": "supports",
+        "access": "read",
+        "says": "He wrote to him again about the case of Pyrrhus."
+      }
+    ],
+    "stance": {
+      "now": "Asks his advice on faith and war"
+    }
+  },
+  {
+    "id": "claim:george-prefect-patron-of-maximus",
+    "relationship": "rel:george-prefect-patron-of-maximus",
+    "time": {
+      "from": 639,
+      "to": 642,
+      "label": "about 641"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-epistles",
+        "locator": "Letters 12 and 18, cols. 460ff.",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus defended him when he was recalled to Constantinople."
+      }
+    ],
+    "stance": {
+      "now": "Protects the refugees in Africa"
+    }
+  },
+  {
+    "id": "claim:gregory-exarch-patron-of-maximus",
+    "relationship": "rel:gregory-exarch-patron-of-maximus",
+    "time": {
+      "from": 643,
+      "to": 647.5,
+      "label": "about 645 to 647"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "cols. 287-288",
+        "role": "supports",
+        "access": "read",
+        "says": "He presided at the debate."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 134",
+        "role": "supports",
+        "access": "read",
+        "says": "He gave shelter to refugees who held to two operations in Christ."
+      }
+    ],
+    "stance": {
+      "now": "Governor of Africa, on the side of two wills"
+    }
+  },
+  {
+    "id": "claim:pope-theodore-allied-with-maximus",
+    "relationship": "rel:pope-theodore-allied-with-maximus",
+    "time": {
+      "from": 643,
+      "to": 649.364,
+      "label": "about 643 to 649"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 141",
+        "role": "supports",
+        "access": "read",
+        "says": "The two worked together on the coming council."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 427",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus defended his letter against critics in the East about 643."
+      }
+    ],
+    "stance": {
+      "now": "Prepares the Lateran council with him"
+    }
+  },
+  {
+    "id": "claim:pope-martin-allied-with-maximus",
+    "relationship": "rel:pope-martin-allied-with-maximus",
+    "time": {
+      "from": 649.5,
+      "to": 655.706,
+      "label": "649 to 655"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "pp. 336-337",
+        "role": "supports",
+        "access": "read",
+        "says": "He held the council that condemned the teaching of one will."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 428",
+        "role": "supports",
+        "access": "read",
+        "says": "Both were arrested in Rome in 653."
+      }
+    ],
+    "stance": {
+      "now": "Holds the council, and is arrested with him"
+    }
+  },
+  {
+    "id": "claim:stephen-dora-allied-with-maximus",
+    "relationship": "rel:stephen-dora-allied-with-maximus",
+    "time": {
+      "from": 648.5,
+      "to": 650,
+      "label": "about 649"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 144-145",
+        "role": "supports",
+        "access": "read",
+        "says": "He spoke at the Lateran council, whose argument Maximus had shaped."
+      }
+    ],
+    "stance": {
+      "now": "Speaks for Palestine at the Lateran"
+    }
+  },
+  {
+    "id": "claim:theodore-spoudaios-allied-with-maximus",
+    "relationship": "rel:theodore-spoudaios-allied-with-maximus",
+    "time": {
+      "from": 667.8,
+      "to": 668.7,
+      "label": "after his death, 668"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hypomnesticon",
+        "locator": "cols. 193-202",
+        "role": "supports",
+        "access": "read",
+        "says": "He gathered what was remembered of the exiles."
+      }
+    ],
+    "stance": {
+      "now": "Keeps the memory of the exiles"
+    }
+  },
+  {
+    "id": "claim:sergius-constantinople-dealt-with-maximus",
+    "relationship": "rel:sergius-constantinople-dealt-with-maximus",
+    "time": {
+      "from": 633.7,
+      "to": 635.9,
+      "label": "about 634"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 134",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus praised him in a letter as a new Moses, for a ruling that stopped talk of one operation."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 421-422",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth notes the same praise, with some unease about the union in Egypt."
+      }
+    ],
+    "stance": {
+      "now": "Praised by him for the ruling of 633"
+    }
+  },
+  {
+    "id": "claim:sergius-constantinople-opposed-maximus",
+    "relationship": "rel:sergius-constantinople-opposed-maximus",
+    "time": {
+      "from": 636,
+      "to": 638.936,
+      "label": "636 to 638"
+    },
+    "interpretation": "No source read here shows the two in direct conflict. The document was aimed at the position Maximus held.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 424-425",
+        "role": "supports",
+        "access": "read",
+        "says": "The Ekthesis put an end to the argument Maximus and Sophronius had begun, and spoke of one will."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 129",
+        "role": "supports",
+        "access": "read",
+        "says": "Sergius had it confirmed by a council in his last months."
+      }
+    ],
+    "stance": {
+      "now": "Draws up the Ekthesis"
+    }
+  },
+  {
+    "id": "claim:pyrrhus-allied-with-maximus",
+    "relationship": "rel:pyrrhus-allied-with-maximus",
+    "time": {
+      "from": 633.7,
+      "to": 638.9,
+      "label": "about 634"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-epistles",
+        "locator": "Letter 19, cols. 589-597",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus wrote to him with warm praise and careful questions."
+      }
+    ],
+    "stance": {
+      "now": "Writes to him as a friend",
+      "after": "Becomes patriarch and upholds the Ekthesis"
+    }
+  },
+  {
+    "id": "claim:pyrrhus-opposed-maximus",
+    "relationship": "rel:pyrrhus-opposed-maximus",
+    "time": {
+      "from": 638.966,
+      "to": 645.5,
+      "label": "638 to July 645"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "cols. 288-353",
+        "role": "supports",
+        "access": "read",
+        "says": "He defended one will and one operation in the debate, and gave way at the end."
+      }
+    ],
+    "stance": {
+      "now": "Defends one will against him"
+    }
+  },
+  {
+    "id": "claim:pyrrhus-reconciled-with-maximus",
+    "relationship": "rel:pyrrhus-reconciled-with-maximus",
+    "time": {
+      "from": 645.55,
+      "to": 646.95,
+      "label": "645 to about 646"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "col. 353",
+        "role": "supports",
+        "access": "read",
+        "says": "He granted that Maximus was right and asked to see the pope."
+      },
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "p. 332",
+        "role": "supports",
+        "access": "read",
+        "says": "In Rome he condemned his former teaching."
+      }
+    ],
+    "stance": {
+      "now": "Persuaded, and received in Rome"
+    }
+  },
+  {
+    "id": "claim:pyrrhus-opposed-maximus-again",
+    "relationship": "rel:pyrrhus-opposed-maximus",
+    "time": {
+      "from": 647.2,
+      "to": 654.413,
+      "label": "647 to 654"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-theophanes-latin",
+        "locator": "p. 207",
+        "role": "supports",
+        "access": "read",
+        "says": "He returned to his old teaching at Ravenna."
+      }
+    ],
+    "stance": {
+      "now": "Takes it back and regains his throne"
+    }
+  },
+  {
+    "id": "claim:cyrus-alexandria-opposed-maximus",
+    "relationship": "rel:cyrus-alexandria-opposed-maximus",
+    "time": {
+      "from": 633.4,
+      "to": 641.9,
+      "label": "633 to about 641"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opusculum 12, col. 143",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus tells how he went ahead with the union against the pleas of Sophronius."
+      }
+    ],
+    "stance": {
+      "now": "Proclaims one operation in Egypt"
+    }
+  },
+  {
+    "id": "claim:paul-constantinople-ii-opposed-maximus",
+    "relationship": "rel:paul-constantinople-ii-opposed-maximus",
+    "time": {
+      "from": 645,
+      "to": 653.986,
+      "label": "645 to 653"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 140, 143",
+        "role": "supports",
+        "access": "read",
+        "says": "He held to one will, and is said to have persuaded the emperor to issue the Typos."
+      }
+    ],
+    "stance": {
+      "now": "Upholds one will as patriarch"
+    }
+  },
+  {
+    "id": "claim:peter-constantinople-opposed-maximus",
+    "relationship": "rel:peter-constantinople-opposed-maximus",
+    "time": {
+      "from": 655.3,
+      "to": 662.4,
+      "label": "655 to 662"
+    },
+    "interpretation": "The letter says only the patriarch. Peter held the office in 658.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-ep-anastasius",
+        "locator": "cols. 132-133",
+        "role": "supports",
+        "access": "read",
+        "says": "He sent word in 658 that all the churches were united, and that Maximus must join them."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 148",
+        "role": "supports",
+        "access": "read",
+        "says": "His council condemned him in 662."
+      }
+    ],
+    "stance": {
+      "now": "Demands communion, then condemns him"
+    }
+  },
+  {
+    "id": "claim:heraclius-opposed-maximus",
+    "relationship": "rel:heraclius-opposed-maximus",
+    "time": {
+      "from": 636,
+      "to": 641.112,
+      "label": "636 to 641"
+    },
+    "interpretation": "Booth takes the edict to be the Ekthesis.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 424",
+        "role": "supports",
+        "access": "read",
+        "says": "According to the Syriac Life, a letter of Maximus was sent to him, and he condemned it by edict."
+      }
+    ],
+    "stance": {
+      "now": "Condemns his teaching by edict"
+    }
+  },
+  {
+    "id": "claim:constans-ii-opposed-maximus",
+    "relationship": "rel:constans-ii-opposed-maximus",
+    "time": {
+      "from": 648,
+      "to": 662.4,
+      "label": "648 to 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "cols. 109-129",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus was tried before his officials and sent into exile."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 142-143",
+        "role": "supports",
+        "access": "read",
+        "says": "His Typos of 648 forbade all talk of one or two wills."
+      }
+    ],
+    "stance": {
+      "now": "Issues the Typos, tries and exiles him"
+    }
+  },
+  {
+    "id": "claim:theodosius-caesarea-dealt-with-maximus",
+    "relationship": "rel:theodosius-caesarea-dealt-with-maximus",
+    "time": {
+      "from": 656.643,
+      "to": 656.701,
+      "label": "August and September 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 136-160",
+        "role": "supports",
+        "access": "read",
+        "says": "He came to argue, and in the end promised to confess two wills in writing."
+      }
+    ],
+    "stance": {
+      "now": "Sent to win him over, and half persuaded"
+    }
+  },
+  {
+    "id": "claim:troilus-opposed-maximus",
+    "relationship": "rel:troilus-opposed-maximus",
+    "time": {
+      "from": 655.2,
+      "to": 656.701,
+      "label": "655 to 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "cols. 113-129",
+        "role": "supports",
+        "access": "read",
+        "says": "He was one of the judges at the trial."
+      },
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 161-168",
+        "role": "supports",
+        "access": "read",
+        "says": "He brought the emperor's terms, and the meeting ended in blows and insults."
+      }
+    ],
+    "stance": {
+      "now": "One of his judges"
+    }
+  },
+  {
+    "id": "claim:sophronius-jerusalem-opposed-cyrus-alexandria",
+    "relationship": "rel:sophronius-jerusalem-opposed-cyrus-alexandria",
+    "time": {
+      "from": 633.3,
+      "to": 639,
+      "label": "633 to 639"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 122",
+        "role": "supports",
+        "access": "read",
+        "says": "He tried to stop the union of 633."
+      }
+    ]
+  },
+  {
+    "id": "claim:sophronius-jerusalem-opposed-sergius-constantinople",
+    "relationship": "rel:sophronius-jerusalem-opposed-sergius-constantinople",
+    "time": {
+      "from": 634,
+      "to": 638.936,
+      "label": "634 to 638"
+    },
+    "interpretation": "Hovorun describes the race for the pope's ear, not an open quarrel.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 125-126",
+        "role": "supports",
+        "access": "read",
+        "says": "Sergius expected his protest and wrote to Rome before he could."
+      }
+    ]
+  },
+  {
+    "id": "claim:stephen-dora-disciple-of-sophronius-jerusalem",
+    "relationship": "rel:stephen-dora-disciple-of-sophronius-jerusalem",
+    "time": {
+      "from": 634,
+      "to": 639,
+      "label": "634 to 639"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 427",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth calls him a former disciple of Sophronius."
+      }
+    ]
+  },
+  {
+    "id": "claim:cyrus-alexandria-allied-with-sergius-constantinople",
+    "relationship": "rel:cyrus-alexandria-allied-with-sergius-constantinople",
+    "time": {
+      "from": 631,
+      "to": 638.936,
+      "label": "631 to 638"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 118, 130 n. 1",
+        "role": "supports",
+        "access": "read",
+        "says": "He reported the union to Sergius, and later welcomed the Ekthesis."
+      }
+    ]
+  },
+  {
+    "id": "claim:heraclius-patron-of-sergius-constantinople",
+    "relationship": "rel:heraclius-patron-of-sergius-constantinople",
+    "time": {
+      "from": 631,
+      "to": 638.936,
+      "label": "until 638"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 131",
+        "role": "supports",
+        "access": "read",
+        "says": "Sergius was his companion for almost thirty years."
+      }
+    ]
+  },
+  {
+    "id": "claim:pope-theodore-opposed-pyrrhus",
+    "relationship": "rel:pope-theodore-opposed-pyrrhus",
+    "time": {
+      "from": 647.3,
+      "to": 649.36,
+      "label": "about 647 to 649"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-theophanes-latin",
+        "locator": "p. 207",
+        "role": "supports",
+        "access": "read",
+        "says": "He signed the deposition of Pyrrhus with wine from the chalice."
+      }
+    ]
+  },
+  {
+    "id": "claim:constans-ii-opposed-pope-martin",
+    "relationship": "rel:constans-ii-opposed-pope-martin",
+    "time": {
+      "from": 649.8,
+      "to": 655.706,
+      "label": "649 to 655"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "pp. 337-340",
+        "role": "supports",
+        "access": "read",
+        "says": "He ordered the pope's arrest twice, and exiled him."
+      }
+    ]
+  },
+  {
+    "id": "claim:paul-constantinople-ii-opposed-pope-martin",
+    "relationship": "rel:paul-constantinople-ii-opposed-pope-martin",
+    "time": {
+      "from": 649.8,
+      "to": 653.986,
+      "label": "649 to 653"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "p. 337",
+        "role": "supports",
+        "access": "read",
+        "says": "He advised the emperor on how to make Rome accept the Typos."
+      },
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 23",
+        "role": "supports",
+        "access": "read",
+        "says": "On his deathbed he asked that the pope be spared execution."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-apocrisiarius-allied-with-anastasius-monk",
+    "relationship": "rel:anastasius-apocrisiarius-allied-with-anastasius-monk",
+    "time": {
+      "from": 654.1,
+      "to": 662.559,
+      "label": "654 to 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 173-175",
+        "role": "supports",
+        "access": "read",
+        "says": "They were tried, exiled and taken to Lazica together."
+      }
+    ]
+  },
+  {
+    "id": "claim:troilus-opposed-pope-martin",
+    "relationship": "rel:troilus-opposed-pope-martin",
+    "time": {
+      "from": 654.7,
+      "to": 655.2,
+      "label": "654 to 655"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 22",
+        "role": "supports",
+        "access": "read",
+        "says": "He cut the pope short when he tried to speak about the faith."
+      }
+    ]
+  }
+]

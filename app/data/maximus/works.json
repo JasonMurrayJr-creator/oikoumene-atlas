@@ -1,0 +1,168 @@
+[
+  {
+    "work": "work:max-ascetic-life",
+    "kind": "treatise",
+    "to": null,
+    "person": null,
+    "place": null,
+    "about": "A conversation between an old monk and a young one on why the Word became man, and how to love an enemy."
+  },
+  {
+    "work": "work:max-chapters-on-love",
+    "kind": "treatise",
+    "to": null,
+    "person": null,
+    "place": null,
+    "about": "Four sets of a hundred short sayings on love and the passions."
+  },
+  {
+    "work": "work:max-questions-doubts",
+    "kind": "treatise",
+    "to": null,
+    "person": null,
+    "place": null,
+    "about": "Short answers on hard places in Scripture and the Fathers."
+  },
+  {
+    "work": "work:max-letter-constantine",
+    "kind": "letter",
+    "to": "Constantine, treasurer at court",
+    "person": null,
+    "place": null,
+    "about": "Thanks for news of peace with Persia, and a warning not to love the world because of it."
+  },
+  {
+    "work": "work:max-ambigua-john",
+    "kind": "treatise",
+    "to": "John, bishop of Cyzicus",
+    "person": "person:john-cyzicus",
+    "place": "place:kyzikos",
+    "about": "Explains hard passages in Gregory the Theologian, and answers the followers of Origen."
+  },
+  {
+    "work": "work:max-thalassius",
+    "kind": "treatise",
+    "to": "Thalassius, abbot",
+    "person": "person:thalassius",
+    "place": null,
+    "about": "Sixty-five answers on Scripture, long and hard to read."
+  },
+  {
+    "work": "work:max-lords-prayer",
+    "kind": "treatise",
+    "to": null,
+    "person": null,
+    "place": null,
+    "about": "A short commentary that reads the prayer as a summary of the whole faith."
+  },
+  {
+    "work": "work:max-mystagogy",
+    "kind": "treatise",
+    "to": null,
+    "person": null,
+    "place": null,
+    "about": "An account of what the church building and the liturgy mean."
+  },
+  {
+    "work": "work:max-letter-8",
+    "kind": "letter",
+    "to": "Sophronius",
+    "person": "person:sophronius-jerusalem",
+    "place": null,
+    "about": "Reports with alarm that Jews and Samaritans in Africa had been baptised by force.",
+    "sentFrom": "place:carthage"
+  },
+  {
+    "work": "work:max-letter-13",
+    "kind": "letter",
+    "to": "Peter the Illustrious",
+    "person": "person:peter-illustris",
+    "place": null,
+    "about": "Against the teaching of Severus. Sends Peter to Sophronius for anything more."
+  },
+  {
+    "work": "work:max-letter-19",
+    "kind": "letter",
+    "to": "Pyrrhus, abbot at Chrysopolis",
+    "person": "person:pyrrhus",
+    "place": "place:chrysopolis",
+    "about": "Praises the patriarch's ruling, and asks what is meant by operation.",
+    "sentFrom": "place:carthage"
+  },
+  {
+    "work": "work:max-letter-14",
+    "kind": "letter",
+    "to": "Peter the Illustrious",
+    "person": "person:peter-illustris",
+    "place": "place:alexandria",
+    "about": "On right faith, with a dark passage on a people from the desert overrunning the civilised world."
+  },
+  {
+    "work": "work:max-opusculum-7",
+    "kind": "treatise",
+    "to": "Marinus, deacon on Cyprus",
+    "person": "person:marinus-cyprus",
+    "place": "place:cyprus-island",
+    "about": "A full argument for two operations and two wills.",
+    "sentFrom": "place:carthage"
+  },
+  {
+    "work": "work:max-opusculum-20",
+    "kind": "treatise",
+    "to": "Marinus, presbyter on Cyprus",
+    "person": "person:marinus-cyprus",
+    "place": "place:cyprus-island",
+    "about": "Defends the late Pope Honorius, who had written of one will.",
+    "sentFrom": "place:carthage"
+  },
+  {
+    "work": "work:max-letter-12",
+    "kind": "letter",
+    "to": "John, chamberlain at court",
+    "person": "person:john-cubicularius",
+    "place": "place:constantinople",
+    "about": "On the troubles in Africa, and in defence of the governor George.",
+    "sentFrom": "place:carthage"
+  },
+  {
+    "work": "work:max-opusculum-12",
+    "kind": "letter",
+    "to": "Peter the Illustrious",
+    "person": null,
+    "place": null,
+    "about": "On the case of Pyrrhus, who must satisfy the see of Rome."
+  },
+  {
+    "work": "work:max-disputation",
+    "kind": "treatise",
+    "to": null,
+    "person": "person:pyrrhus",
+    "place": null,
+    "about": "The record of the debate of July 645 on whether Christ has one will or two."
+  },
+  {
+    "work": "work:max-opusculum-9",
+    "kind": "letter",
+    "to": "The monks and people of Sicily",
+    "person": null,
+    "place": "place:sicily",
+    "about": "Answers the charge that he taught three wills in Christ."
+  },
+  {
+    "work": "work:max-opusculum-11",
+    "kind": "letter",
+    "to": "Not known",
+    "person": null,
+    "place": null,
+    "about": "A fragment in praise of the church of Rome, which counts six councils.",
+    "sentFrom": "place:rome"
+  },
+  {
+    "work": "work:max-letter-anastasius",
+    "kind": "letter",
+    "to": "Anastasius, his disciple in exile",
+    "person": "person:anastasius-monk",
+    "place": "place:perberis",
+    "about": "Tells how he was asked which church he belonged to, now that all five were united."
+  }
+]

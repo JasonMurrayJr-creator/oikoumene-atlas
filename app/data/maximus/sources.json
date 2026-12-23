@@ -1,0 +1,146 @@
+[
+  {
+    "id": "source:max-life",
+    "kind": "primary",
+    "short": "Life of Maximus",
+    "citation": "Vita ac certamen of St. Maximus (Greek Life), in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), Greek with Latin translation; read in the Latin. Critical edition: Allen and Neil, CCSG 39 (1999), not read. Modern studies place its account of his youth in the eighth or ninth century or later."
+  },
+  {
+    "id": "source:max-trial",
+    "kind": "primary",
+    "short": "Record of the Trial",
+    "citation": "Relatio motionis (Record of the Trial of 655), in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), Greek with Latin translation; read in the Latin. Critical edition: Allen and Neil, CCSG 39 (1999), not read."
+  },
+  {
+    "id": "source:max-ep-anastasius",
+    "kind": "primary",
+    "short": "Letter to Anastasius",
+    "citation": "Maximus, Letter to the monk Anastasius (658), in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), Greek with Latin translation; read in the Latin. Critical edition: Allen and Neil, CCSG 39 (1999), not read."
+  },
+  {
+    "id": "source:max-bizya",
+    "kind": "primary",
+    "short": "Dispute at Bizya",
+    "citation": "Dispute at Bizya with Bishop Theodosius (656), and the sentence of 662 printed after it, in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), Greek with Latin translation; read in the Latin. Critical edition: Allen and Neil, CCSG 39 (1999), not read."
+  },
+  {
+    "id": "source:max-apocrisiarius",
+    "kind": "primary",
+    "short": "Letter of Anastasius Apocrisiarius",
+    "citation": "Anastasius Apocrisiarius, Letter to Theodosius of Gangra, written from Lazica, in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), cols. 173-178; read in the Latin of Anastasius the Librarian."
+  },
+  {
+    "id": "source:max-hypomnesticon",
+    "kind": "primary",
+    "short": "Commemoration (Hypomnesticon)",
+    "citation": "Theodore Spoudaios, Hypomnesticon (Commemoration), in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), cols. 193-202; read in the Latin of Anastasius the Librarian."
+  },
+  {
+    "id": "source:max-opuscula",
+    "kind": "primary",
+    "short": "Maximus, Opuscula",
+    "citation": "Maximus the Confessor, Opuscula theologica et polemica, in J.-P. Migne, Patrologia Graeca 91 (Paris, 1860), Greek with Latin translation; read in the Latin."
+  },
+  {
+    "id": "source:max-pyrrhus",
+    "kind": "primary",
+    "short": "Disputation with Pyrrhus",
+    "citation": "Disputation with Pyrrhus, in J.-P. Migne, Patrologia Graeca 91 (Paris, 1860), Greek with Latin translation; read in the Latin. Critical edition: Doucet (Montreal, 1972), not read."
+  },
+  {
+    "id": "source:max-epistles",
+    "kind": "primary",
+    "short": "Maximus, Letters",
+    "citation": "Maximus the Confessor, Epistulae, in J.-P. Migne, Patrologia Graeca 91 (Paris, 1860), Greek with Latin translation; read in the Latin."
+  },
+  {
+    "id": "source:max-liber-pontificalis",
+    "kind": "primary",
+    "short": "Liber Pontificalis",
+    "citation": "Liber Pontificalis, ed. L. Duchesne, vol. 1 (Paris, 1886), with Duchesne's notes."
+  },
+  {
+    "id": "source:max-theophanes-latin",
+    "kind": "primary",
+    "short": "Anastasius, Chronographia tripartita",
+    "citation": "Anastasius the Librarian, Chronographia tripartita, in Theophanis Chronographia, ed. C. de Boor, vol. 2 (Leipzig, 1885). A Latin version of Theophanes made in the ninth century."
+  },
+  {
+    "id": "source:max-tomos-1351",
+    "kind": "primary",
+    "short": "Tomos of 1351 (Migne)",
+    "citation": "Synodal Tomos of 1351, in J.-P. Migne, Patrologia Graeca 151 (Paris, 1865), cols. 717-763; read in the Greek."
+  },
+  {
+    "id": "source:max-booth-2017",
+    "kind": "scholarship",
+    "short": "Booth 2017",
+    "citation": "Phil Booth, 'Maximos the Confessor', in A. Kaldellis and N. Siniossoglou (eds.), The Cambridge Intellectual History of Byzantium (Cambridge, 2017), 414-430."
+  },
+  {
+    "id": "source:max-hovorun-2003",
+    "kind": "scholarship",
+    "short": "Hovorun 2003",
+    "citation": "Serhiy (Cyril) Hovorun, Theological Controversy in the Seventh Century concerning Activities and Wills in Christ (PhD thesis, Durham University, 2003)."
+  },
+  {
+    "id": "source:max-louth-martin",
+    "kind": "scholarship",
+    "short": "Louth, Martin and Maximos",
+    "citation": "Andrew Louth, 'Pope Martin I and Maximos the Confessor in their Struggle for Orthodoxy against the Empire', 19-27 (open-access PDF, University of Graz)."
+  },
+  {
+    "id": "source:max-constas-2020",
+    "kind": "scholarship",
+    "short": "Constas 2020",
+    "citation": "Maximos Constas, 'St Maximus the Confessor: A Bridge Between the Churches', Revista Teologică (2020), 65ff."
+  },
+  {
+    "id": "source:max-lopez-2014",
+    "kind": "scholarship",
+    "short": "Lopez 2014",
+    "citation": "Eric Leigh Lopez, Maximus the Confessor and the Trinity: The Early Works (PhD thesis, Durham University, 2014)."
+  },
+  {
+    "id": "source:max-benevich-2011",
+    "kind": "scholarship",
+    "short": "Benevich 2011",
+    "citation": "Grigory Benevich, 'Christological Polemics of Maximus the Confessor and the Emergence of Islam onto the World Stage', Theological Studies 72 (2011), 335-344."
+  },
+  {
+    "id": "source:max-vinogradov-2014",
+    "kind": "scholarship",
+    "short": "Vinogradov 2014",
+    "citation": "Andrei Vinogradov, Some Notes on the Topography of Eastern Pontos Euxeinos in Late Antiquity and Early Byzantium, Working Paper WP BRP 82/HUM/2014 (Higher School of Economics, 2014)."
+  },
+  {
+    "id": "source:max-toronen-2002",
+    "kind": "scholarship",
+    "short": "Törönen 2002",
+    "citation": "Mika Törönen, Union and Distinction in the Thought of St Maximus the Confessor (PhD thesis, Durham University, 2002)."
+  },
+  {
+    "id": "source:max-syriac-life",
+    "kind": "primary",
+    "short": "Syriac Life",
+    "citation": "George of Resh'aina, Syriac Life of Maximus, ed. S. Brock, 'An Early Syriac Life of Maximus the Confessor', Analecta Bollandiana 91 (1973), 299-346. Not read; cited through others."
+  },
+  {
+    "id": "source:max-sherwood-1952",
+    "kind": "scholarship",
+    "short": "Sherwood 1952",
+    "citation": "Polycarp Sherwood, An Annotated Date-List of the Works of Maximus the Confessor (Rome, 1952). Not read; cited through others."
+  },
+  {
+    "id": "source:max-larchet",
+    "kind": "scholarship",
+    "short": "Larchet",
+    "citation": "Jean-Claude Larchet, studies on the letters of Maximus. Not read; cited through Benevich."
+  },
+  {
+    "id": "source:max-riedinger",
+    "kind": "scholarship",
+    "short": "Riedinger 1982",
+    "citation": "Rudolf Riedinger, 'Die Lateransynode von 649 und Maximos der Bekenner', in Heinzer and Schönborn (eds.), Maximus Confessor (Fribourg, 1982). Not read; cited through others."
+  }
+]

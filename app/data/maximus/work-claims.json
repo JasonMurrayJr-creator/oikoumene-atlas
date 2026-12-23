@@ -1,0 +1,543 @@
+[
+  {
+    "id": "claim:max-ascetic-life-written",
+    "entity": "work:max-ascetic-life",
+    "attribute": "written",
+    "time": {
+      "from": 620,
+      "to": 640,
+      "label": "by 626, or in Africa before 640"
+    },
+    "interpretation": "No date is preferred. Sherwood's list was not read.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-early-works",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-sherwood-1952",
+        "locator": null,
+        "role": "supports",
+        "access": "cited_via",
+        "via": {
+          "source": "source:max-lopez-2014",
+          "locator": "p. 21"
+        },
+        "says": "Sherwood dates it by 626."
+      },
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas lists it among the works of the African years."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-chapters-on-love-written",
+    "entity": "work:max-chapters-on-love",
+    "attribute": "written",
+    "time": {
+      "from": 620,
+      "to": 640,
+      "label": "by 626, or in Africa before 640"
+    },
+    "interpretation": "No date is preferred. Sherwood's list was not read.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-early-works",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-sherwood-1952",
+        "locator": null,
+        "role": "supports",
+        "access": "cited_via",
+        "via": {
+          "source": "source:max-lopez-2014",
+          "locator": "p. 21"
+        },
+        "says": "Sherwood dates it by 626."
+      },
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas lists it among the works of the African years."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-questions-doubts-written",
+    "entity": "work:max-questions-doubts",
+    "attribute": "written",
+    "time": {
+      "from": 624,
+      "to": 627,
+      "label": "about 626"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-sherwood-1952",
+        "locator": null,
+        "role": "supports",
+        "access": "cited_via",
+        "via": {
+          "source": "source:max-lopez-2014",
+          "locator": "p. 21"
+        },
+        "says": "Sherwood dates it to 626, with less certainty than his other early dates."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-letter-constantine-written",
+    "entity": "work:max-letter-constantine",
+    "attribute": "written",
+    "time": {
+      "from": 628.3,
+      "to": 629.8,
+      "label": "628 or 629"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 419",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth dates it to 628 or 629 from the news of peace."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-ambigua-john-written",
+    "entity": "work:max-ambigua-john",
+    "attribute": "written",
+    "time": {
+      "from": 628,
+      "to": 630,
+      "label": "about 628 to 630"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-lopez-2014",
+        "locator": "p. 229",
+        "role": "supports",
+        "access": "read",
+        "says": "Lopez gives 628 to 630."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-thalassius-written",
+    "entity": "work:max-thalassius",
+    "attribute": "written",
+    "time": {
+      "from": 630,
+      "to": 640,
+      "label": "in Africa, before 640"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas counts it among the two greatest works of the African years."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 414",
+        "role": "contextualizes",
+        "access": "read",
+        "says": "The patriarch Photius admired its thought and complained of its style."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-lords-prayer-written",
+    "entity": "work:max-lords-prayer",
+    "attribute": "written",
+    "time": {
+      "from": 629,
+      "to": 640,
+      "label": "in Africa, before 640"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas lists it among the works of the African years."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-mystagogy-written",
+    "entity": "work:max-mystagogy",
+    "attribute": "written",
+    "time": {
+      "from": 630,
+      "to": 634,
+      "label": "about 632"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 420",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth puts it in the same years as the letter of 632 to Sophronius."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-letter-8-written",
+    "entity": "work:max-letter-8",
+    "attribute": "written",
+    "time": {
+      "from": 632.42,
+      "to": 632.95,
+      "label": "632"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 417, 419-420",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth dates it to 632, and says it was sent from Carthage."
+      },
+      {
+        "source": "source:max-epistles",
+        "locator": "Letter 8, cols. 440-445",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus writes as a disciple longing to be with his teacher again."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-letter-13-written",
+    "entity": "work:max-letter-13",
+    "attribute": "written",
+    "time": {
+      "from": 633,
+      "to": 634,
+      "label": "about 633"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-benevich-2011",
+        "locator": "p. 336",
+        "role": "supports",
+        "access": "read",
+        "says": "Benevich dates it about 633."
+      },
+      {
+        "source": "source:max-epistles",
+        "locator": "Letter 13, cols. 509-533",
+        "role": "supports",
+        "access": "read",
+        "says": "It recommends Sophronius as his father and teacher."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-letter-19-written",
+    "entity": "work:max-letter-19",
+    "attribute": "written",
+    "time": {
+      "from": 633.8,
+      "to": 634.2,
+      "label": "late 633 or early 634"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 134",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun gives the date, and says that Maximus regretted the letter twelve years later."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-letter-14-written",
+    "entity": "work:max-letter-14",
+    "attribute": "written",
+    "time": {
+      "from": 633,
+      "to": 639,
+      "label": "about 633, or 634 to 639"
+    },
+    "interpretation": "No date is preferred.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-letter-14",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 424 n. 58",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth, following his date-list with Jankowiak, gives about 633."
+      },
+      {
+        "source": "source:max-larchet",
+        "locator": null,
+        "role": "supports",
+        "access": "cited_via",
+        "via": {
+          "source": "source:max-benevich-2011",
+          "locator": "p. 336"
+        },
+        "says": "Larchet puts it between 634 and 639."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-opusculum-7-written",
+    "entity": "work:max-opusculum-7",
+    "attribute": "written",
+    "time": {
+      "from": 640,
+      "to": 641.9,
+      "label": "about 640 or 641"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 422 n. 50",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth dates it about 640 or 641."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-opusculum-20-written",
+    "entity": "work:max-opusculum-20",
+    "attribute": "written",
+    "time": {
+      "from": 640.5,
+      "to": 641.9,
+      "label": "about 641"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 427",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth dates it about 641, and calls the defence a desperate one."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-letter-12-written",
+    "entity": "work:max-letter-12",
+    "attribute": "written",
+    "time": {
+      "from": 641.84,
+      "to": 641.98,
+      "label": "November or December 641"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 136 n. 9",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun gives the months."
+      },
+      {
+        "source": "source:max-epistles",
+        "locator": "Letter 12, cols. 460-509",
+        "role": "supports",
+        "access": "read",
+        "says": "The letter names November of the fifteenth indiction, which is 641."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-opusculum-12-written",
+    "entity": "work:max-opusculum-12",
+    "attribute": "written",
+    "time": {
+      "from": 643,
+      "to": 645.9,
+      "label": "between 643 and 645"
+    },
+    "interpretation": "Where Peter was at this time was not found.",
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 427",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth gives about 645."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 137",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun reports Sherwood's date of 643 or 644."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-disputation-written",
+    "entity": "work:max-disputation",
+    "attribute": "written",
+    "time": {
+      "from": 645.5,
+      "to": 667,
+      "label": "debate in July 645; text perhaps 655 to 667"
+    },
+    "interpretation": "The debate is dated. Only the writing of the text is in question.",
+    "assessment": "disputed",
+    "dispute": "dispute:pyrrhus-disputation",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "cols. 287-288",
+        "role": "supports",
+        "access": "read",
+        "says": "The heading gives July of the third indiction, which is 645."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 427 n. 80, p. 428 n. 93",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth calls Maximus perhaps the author, and allows that the text belongs with the papers of the trial, as Noret argued."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-opusculum-9-written",
+    "entity": "work:max-opusculum-9",
+    "attribute": "written",
+    "time": {
+      "from": 646.1,
+      "to": 649.7,
+      "label": "646 or later, before the Lateran"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 139",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun gives Sherwood's date, from 646 to before the council of 649."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-opusculum-11-written",
+    "entity": "work:max-opusculum-11",
+    "attribute": "written",
+    "time": {
+      "from": 649.85,
+      "to": 653.4,
+      "label": "after October 649"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opusculum 11, cols. 137-140",
+        "role": "supports",
+        "access": "read",
+        "says": "It is headed as part of a letter written at Rome."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 146",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun puts it soon after the council. The sixth council it counts seems to be the Lateran."
+      }
+    ]
+  },
+  {
+    "id": "claim:max-letter-anastasius-written",
+    "entity": "work:max-letter-anastasius",
+    "attribute": "written",
+    "time": {
+      "from": 658.296,
+      "to": 658.326,
+      "label": "19 April 658"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 26",
+        "role": "supports",
+        "access": "read",
+        "says": "Louth dates it to the day after Mid-Pentecost, which fell on 18 April in 658."
+      },
+      {
+        "source": "source:max-ep-anastasius",
+        "locator": "cols. 132-133",
+        "role": "supports",
+        "access": "read",
+        "says": "He answered that the church is the right confession of the faith."
+      }
+    ]
+  }
+]

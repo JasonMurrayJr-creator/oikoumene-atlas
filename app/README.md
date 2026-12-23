@@ -2,7 +2,7 @@
 
 The unified map and two companion pages, built with React, TypeScript, Vite and MapLibre. They sit beside the live site and change none of its files.
 
-- `atlas.html`: one map across time. It holds two saints so far: St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
+- `atlas.html`: one map across time. It holds three saints so far: St. Maximus the Confessor, with six councils from 636 to 681 and his three exiles; St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
 - `constantinople-1351.html`: the Palamite councils of 1341 and 1351
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
 
@@ -34,6 +34,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/palamas/institutions.json`, `ideas.json` | What each panel says, as a list of claims under headings. The claims are in `topic-claims.json`, and the people tied to them in `tie-claims.json`. Each idea also has `guides`: the scholars it follows first (Pino and Torrance), with the work to read. Russell is the main source for history, not for ideas |
 | `data/palamas/life.json` | The life of Palamas in chapters, as a list of claims. The text and its pages are in `life-claims.json` |
 | `data/athanasius` | The same files for St. Athanasius, kept apart from those of Palamas, with his own people, places, sources and disputes. `exiles.json` holds the exiles and the claims they rest on. Every record is a `candidate`: drafted from the sources and not yet reviewed |
+| `data/maximus` | The same for St. Maximus the Confessor. Every record is a `candidate`, and he has no idea pages yet. `node tests/maximus-check.mjs` walks through his map. |
 | `src/studies` | One file for each saint: which data belongs to them, their words, their years and their view of the map. `src/studies.ts` lists them in order of time. To add a saint, add a data folder, a file here and a line there |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |

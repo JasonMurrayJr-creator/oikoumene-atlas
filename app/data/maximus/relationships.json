@@ -1,0 +1,218 @@
+[
+  {
+    "id": "rel:sophronius-jerusalem-spiritual-father-of-maximus",
+    "subject": "person:sophronius-jerusalem",
+    "type": "spiritual_father_of",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:anastasius-monk-disciple-of-maximus",
+    "subject": "person:anastasius-monk",
+    "type": "disciple_of",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:anastasius-apocrisiarius-allied-with-maximus",
+    "subject": "person:anastasius-apocrisiarius",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:thalassius-allied-with-maximus",
+    "subject": "person:thalassius",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:marinus-cyprus-allied-with-maximus",
+    "subject": "person:marinus-cyprus",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:john-cyzicus-allied-with-maximus",
+    "subject": "person:john-cyzicus",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:john-cubicularius-allied-with-maximus",
+    "subject": "person:john-cubicularius",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:peter-illustris-allied-with-maximus",
+    "subject": "person:peter-illustris",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:george-prefect-patron-of-maximus",
+    "subject": "person:george-prefect",
+    "type": "patron_of",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:gregory-exarch-patron-of-maximus",
+    "subject": "person:gregory-exarch",
+    "type": "patron_of",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:pope-theodore-allied-with-maximus",
+    "subject": "person:pope-theodore",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:pope-martin-allied-with-maximus",
+    "subject": "person:pope-martin",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:stephen-dora-allied-with-maximus",
+    "subject": "person:stephen-dora",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:theodore-spoudaios-allied-with-maximus",
+    "subject": "person:theodore-spoudaios",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:sergius-constantinople-dealt-with-maximus",
+    "subject": "person:sergius-constantinople",
+    "type": "dealt_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:sergius-constantinople-opposed-maximus",
+    "subject": "person:sergius-constantinople",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:pyrrhus-allied-with-maximus",
+    "subject": "person:pyrrhus",
+    "type": "allied_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:pyrrhus-opposed-maximus",
+    "subject": "person:pyrrhus",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:pyrrhus-reconciled-with-maximus",
+    "subject": "person:pyrrhus",
+    "type": "reconciled_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:cyrus-alexandria-opposed-maximus",
+    "subject": "person:cyrus-alexandria",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:paul-constantinople-ii-opposed-maximus",
+    "subject": "person:paul-constantinople-ii",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:peter-constantinople-opposed-maximus",
+    "subject": "person:peter-constantinople",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:heraclius-opposed-maximus",
+    "subject": "person:heraclius",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:constans-ii-opposed-maximus",
+    "subject": "person:constans-ii",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:theodosius-caesarea-dealt-with-maximus",
+    "subject": "person:theodosius-caesarea",
+    "type": "dealt_with",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:troilus-opposed-maximus",
+    "subject": "person:troilus",
+    "type": "opposed",
+    "object": "person:maximus"
+  },
+  {
+    "id": "rel:sophronius-jerusalem-opposed-cyrus-alexandria",
+    "subject": "person:sophronius-jerusalem",
+    "type": "opposed",
+    "object": "person:cyrus-alexandria"
+  },
+  {
+    "id": "rel:sophronius-jerusalem-opposed-sergius-constantinople",
+    "subject": "person:sophronius-jerusalem",
+    "type": "opposed",
+    "object": "person:sergius-constantinople"
+  },
+  {
+    "id": "rel:stephen-dora-disciple-of-sophronius-jerusalem",
+    "subject": "person:stephen-dora",
+    "type": "disciple_of",
+    "object": "person:sophronius-jerusalem"
+  },
+  {
+    "id": "rel:cyrus-alexandria-allied-with-sergius-constantinople",
+    "subject": "person:cyrus-alexandria",
+    "type": "allied_with",
+    "object": "person:sergius-constantinople"
+  },
+  {
+    "id": "rel:heraclius-patron-of-sergius-constantinople",
+    "subject": "person:heraclius",
+    "type": "patron_of",
+    "object": "person:sergius-constantinople"
+  },
+  {
+    "id": "rel:pope-theodore-opposed-pyrrhus",
+    "subject": "person:pope-theodore",
+    "type": "opposed",
+    "object": "person:pyrrhus"
+  },
+  {
+    "id": "rel:constans-ii-opposed-pope-martin",
+    "subject": "person:constans-ii",
+    "type": "opposed",
+    "object": "person:pope-martin"
+  },
+  {
+    "id": "rel:paul-constantinople-ii-opposed-pope-martin",
+    "subject": "person:paul-constantinople-ii",
+    "type": "opposed",
+    "object": "person:pope-martin"
+  },
+  {
+    "id": "rel:anastasius-apocrisiarius-allied-with-anastasius-monk",
+    "subject": "person:anastasius-apocrisiarius",
+    "type": "allied_with",
+    "object": "person:anastasius-monk"
+  },
+  {
+    "id": "rel:troilus-opposed-pope-martin",
+    "subject": "person:troilus",
+    "type": "opposed",
+    "object": "person:pope-martin"
+  }
+]

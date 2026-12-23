@@ -1,0 +1,170 @@
+[
+  {
+    "title": "In brief",
+    "claims": [
+      "claim:life-of-maximus-1"
+    ],
+    "mentions": []
+  },
+  {
+    "title": "Two stories of his youth",
+    "time": {
+      "from": 580,
+      "to": 625.9,
+      "label": "about 580 to 626"
+    },
+    "at": 600.0,
+    "claims": [
+      "claim:life-of-maximus-2",
+      "claim:life-of-maximus-3"
+    ],
+    "mentions": [
+      "person:heraclius"
+    ]
+  },
+  {
+    "title": "A refugee in Africa",
+    "time": {
+      "from": 629,
+      "to": 633.9,
+      "label": "by 632, to about 634"
+    },
+    "at": 632.6,
+    "claims": [
+      "claim:life-of-maximus-4",
+      "claim:life-of-maximus-5"
+    ],
+    "mentions": [
+      "person:sophronius-jerusalem",
+      "person:thalassius"
+    ]
+  },
+  {
+    "title": "One operation or two",
+    "time": {
+      "from": 633.4,
+      "to": 640,
+      "label": "633 to 640"
+    },
+    "at": 636.4,
+    "claims": [
+      "claim:life-of-maximus-6",
+      "claim:life-of-maximus-7",
+      "claim:life-of-maximus-8"
+    ],
+    "mentions": [
+      "person:cyrus-alexandria",
+      "person:sergius-constantinople",
+      "event:cyprus-636"
+    ]
+  },
+  {
+    "title": "The debate at Carthage",
+    "time": {
+      "from": 640,
+      "to": 646.45,
+      "label": "640 to 646"
+    },
+    "at": 645.6,
+    "claims": [
+      "claim:life-of-maximus-9",
+      "claim:life-of-maximus-10",
+      "claim:life-of-maximus-11"
+    ],
+    "mentions": [
+      "person:pyrrhus",
+      "person:gregory-exarch",
+      "event:africa-646"
+    ]
+  },
+  {
+    "title": "The Lateran council",
+    "time": {
+      "from": 646.6,
+      "to": 653.46,
+      "label": "646 to 653"
+    },
+    "at": 649.8,
+    "claims": [
+      "claim:life-of-maximus-12",
+      "claim:life-of-maximus-13"
+    ],
+    "mentions": [
+      "person:pope-theodore",
+      "person:pope-martin",
+      "event:lateran-649"
+    ]
+  },
+  {
+    "title": "The first trial",
+    "time": {
+      "from": 654.1,
+      "to": 655.45,
+      "label": "654 to 655"
+    },
+    "at": 655.3,
+    "claims": [
+      "claim:life-of-maximus-14",
+      "claim:life-of-maximus-15"
+    ],
+    "mentions": [
+      "person:constans-ii",
+      "person:troilus",
+      "person:anastasius-monk"
+    ]
+  },
+  {
+    "title": "The offer at Rhegium",
+    "time": {
+      "from": 655.55,
+      "to": 662.2,
+      "label": "655 to 662"
+    },
+    "at": 656.7,
+    "claims": [
+      "claim:life-of-maximus-16",
+      "claim:life-of-maximus-17",
+      "claim:life-of-maximus-18"
+    ],
+    "mentions": [
+      "person:theodosius-caesarea",
+      "person:troilus",
+      "person:peter-constantinople"
+    ]
+  },
+  {
+    "title": "Mutilation and death",
+    "time": {
+      "from": 662.28,
+      "to": 662.613,
+      "label": "spring to August 662"
+    },
+    "at": 662.5,
+    "claims": [
+      "claim:life-of-maximus-19",
+      "claim:life-of-maximus-20",
+      "claim:life-of-maximus-21"
+    ],
+    "mentions": [
+      "person:anastasius-apocrisiarius",
+      "event:constantinople-662"
+    ]
+  },
+  {
+    "title": "After his death",
+    "time": {
+      "from": 662.62,
+      "to": 681.8,
+      "label": "662 to 681"
+    },
+    "at": 681.2,
+    "claims": [
+      "claim:life-of-maximus-22",
+      "claim:life-of-maximus-23"
+    ],
+    "mentions": [
+      "person:theodore-spoudaios",
+      "event:constantinople-680"
+    ]
+  }
+]

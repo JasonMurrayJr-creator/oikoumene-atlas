@@ -1,0 +1,1811 @@
+[
+  {
+    "id": "claim:maximus-at-golan",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:golan",
+    "time": {
+      "from": 580,
+      "to": 589.9,
+      "label": "childhood, from about 580"
+    },
+    "interpretation": "The year 580 comes from the Record of the Trial, where he says in 655 that he is seventy-five. The map draws this reading because its source is the earlier one, not because the question is closed.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-origin",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 416",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth reports that the Syriac Life, written by a contemporary who opposed him, places his birth in the Golan."
+      },
+      {
+        "source": "source:max-lopez-2014",
+        "locator": "p. 80",
+        "role": "supports",
+        "access": "read",
+        "says": "The same Life calls him the child of a Samaritan and a Persian slave girl. Lopez warns of its hostile tone."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-palaia-laura",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:palaia-laura",
+    "time": {
+      "from": 590,
+      "to": 613.9,
+      "label": "as a young monk; years not known"
+    },
+    "interpretation": "No source gives years. The map lets the stay run to 614, when the Persians took Jerusalem, but he may have left much sooner.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-origin",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 416-417",
+        "role": "supports",
+        "access": "read",
+        "says": "The Syriac Life trains him at the Old Lavra in the Judean desert. Booth thinks it probable that he came from the monks of Palestine."
+      },
+      {
+        "source": "source:max-lopez-2014",
+        "locator": "p. 80",
+        "role": "supports",
+        "access": "read",
+        "says": "It names his teacher there as Pantoleon, a follower of Origen."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-east-614",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:east-unknown",
+    "time": {
+      "from": 614.4,
+      "to": 625.9,
+      "label": "about 614 to 626"
+    },
+    "interpretation": "He may have fled with Sophronius by way of Antioch and Alexandria. On the other account of his youth he was at Chrysopolis in these years.",
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 417",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth says that the Syriac Life is silent on his movements between 600 and 630, and that anything said about his road to the West is speculation."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-crete",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:crete",
+    "time": {
+      "from": 626.4,
+      "to": 627.6,
+      "label": "about 626 or 627"
+    },
+    "interpretation": "He gives no date for the debate. The year is Sherwood's estimate, taken from Lopez.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opusculum 3, cols. 49-52",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus says himself that he once argued with bishops of the party of Severus on the island of Crete."
+      },
+      {
+        "source": "source:max-lopez-2014",
+        "locator": "p. 29",
+        "role": "supports",
+        "access": "read",
+        "says": "Sherwood put a stay on Crete in 626 or 627, early on his way to Africa."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-carthage-632",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 629,
+      "to": 633.9,
+      "label": "by 632, until about 634"
+    },
+    "interpretation": "Only the year 632 is fixed. The beginning on the map is a guess.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 417",
+        "role": "supports",
+        "access": "read",
+        "says": "In 632 he was at Carthage, a refugee from the invasions by his own account, and already a disciple of Sophronius."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 134",
+        "role": "supports",
+        "access": "read",
+        "says": "Late in 633 or early in 634 Pyrrhus wrote to ask what he thought of the patriarch's ruling on operations in Christ."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-jerusalem-634",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:jerusalem",
+    "time": {
+      "from": 634.7,
+      "to": 638.9,
+      "label": "late 634 to about 639"
+    },
+    "interpretation": "This rests on the Syriac Life as Booth reads it. The Life was not opened for this map.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-634-639",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 424, 426",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth brings him back to Sophronius, now patriarch of Jerusalem, and lets him return to Africa when Sophronius died, about 639."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-carthage-640",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 639.6,
+      "to": 646.0,
+      "label": "about 640 to 646"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "cols. 287-288",
+        "role": "supports",
+        "access": "read",
+        "says": "In July 645 he debated with Pyrrhus, the former patriarch, before the governor Gregory and the bishops of Africa."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 425-427",
+        "role": "supports",
+        "access": "read",
+        "says": "From about 640 he wrote against the teaching of one will, and gathered support in Africa and Rome."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-sicily",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:sicily",
+    "time": {
+      "from": 646.15,
+      "to": 646.45,
+      "label": "about 646"
+    },
+    "interpretation": "The visit could also fall during his years in Rome.",
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opusculum 9, cols. 112ff.",
+        "role": "supports",
+        "access": "read",
+        "says": "He defended his faith in a letter to the fathers, monks and people of Sicily."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 139",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun says that he wrote it on the island, in 646 or later."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-rome",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:rome",
+    "time": {
+      "from": 646.6,
+      "to": 653.46,
+      "label": "646 to 653"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "col. 353",
+        "role": "supports",
+        "access": "read",
+        "says": "He went on to Rome after the debate with Pyrrhus."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 141",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun dates his arrival to 646, and says that he worked closely with Pope Theodore on the coming council."
+      },
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 70",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas thinks that he lived at the Greek monastery of Cella Nova on the Aventine."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-constantinople-trial",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 654.1,
+      "to": 655.45,
+      "label": "a prisoner, until 655"
+    },
+    "interpretation": "The record gives no year for the landing. The map lets him arrive early in 654.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "cols. 109-112",
+        "role": "supports",
+        "access": "read",
+        "says": "Soldiers took him off the ship at sunset, naked and barefoot, and kept him apart from his disciples."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 428",
+        "role": "supports",
+        "access": "read",
+        "says": "He was arrested in Rome with Pope Martin in 653, and tried in 655."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-bizya",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:bizye",
+    "time": {
+      "from": 655.55,
+      "to": 656.682,
+      "label": "655 to September 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "col. 129",
+        "role": "supports",
+        "access": "read",
+        "says": "He was exiled to Bizya in Thrace, and his disciple Anastasius was sent to Perberis."
+      },
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 136ff.",
+        "role": "supports",
+        "access": "read",
+        "says": "On 24 August 656 Bishop Theodosius came with two officials to win him over."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-rhegion",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:rhegion",
+    "time": {
+      "from": 656.684,
+      "to": 656.701,
+      "label": "8 to 14 September 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 160-168",
+        "role": "supports",
+        "access": "read",
+        "says": "He was brought to the monastery of St. Theodore at Rhegium. If he accepted the Typos, the emperor would welcome him at the palace gate."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-selymbria",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:selymbria",
+    "time": {
+      "from": 656.704,
+      "to": 656.712,
+      "label": "two days in September 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 168-169",
+        "role": "supports",
+        "access": "read",
+        "says": "On the way to Perberis he was held at Selymbria for two days, where the soldiers in the camp were moved by what he said of the Mother of God."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-perberis",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:perberis",
+    "time": {
+      "from": 656.734,
+      "to": 662.2,
+      "label": "September 656 to 662"
+    },
+    "interpretation": "Louth says that he wrote from Bizya in April 658. The end of the Dispute puts him at Perberis by then.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 168-169",
+        "role": "supports",
+        "access": "read",
+        "says": "The soldiers led him on to Perberis and shut him up there."
+      },
+      {
+        "source": "source:max-hypomnesticon",
+        "locator": "col. 199",
+        "role": "supports",
+        "access": "read",
+        "says": "Theodore Spoudaios counts three exiles, at Bizya, at Perberis and in Lazica."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-constantinople-662",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 662.28,
+      "to": 662.38,
+      "label": "spring 662"
+    },
+    "interpretation": "The month is not given. He landed in Lazica on 8 June, so the sentence fell some weeks before.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 169-172",
+        "role": "supports",
+        "access": "read",
+        "says": "A council condemned him. He was flogged, his tongue and right hand were cut off, and he was led through the twelve quarters of the city."
+      },
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 20",
+        "role": "contextualizes",
+        "access": "read",
+        "says": "Louth thinks that Maximus was spared the flogging because of his age."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-lazica",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:lazica",
+    "time": {
+      "from": 662.433,
+      "to": 662.452,
+      "label": "from 8 June 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 173-174",
+        "role": "supports",
+        "access": "read",
+        "says": "The three prisoners reached Lazica on 8 June and were parted at once."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-schemaris",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:schemaris",
+    "time": {
+      "from": 662.465,
+      "to": 662.613,
+      "label": "June to 13 August 662"
+    },
+    "interpretation": "His death there on 13 August is attested. Only the site is disputed. This is the one study of the ground read for this map.",
+    "assessment": "disputed",
+    "dispute": "dispute:schemaris-site",
+    "preferred": true,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 174-175",
+        "role": "supports",
+        "access": "read",
+        "says": "Too weak to ride, he was carried on a litter of woven branches to the fort of Schemaris, near the Alans. He died there on Saturday 13 August."
+      },
+      {
+        "source": "source:max-vinogradov-2014",
+        "locator": "pp. 14-19",
+        "role": "supports",
+        "access": "read",
+        "says": "Vinogradov places the fort at Omarishara, high in the Kodori valley."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-constantinople-youth",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 580,
+      "to": 612.9,
+      "label": "until about 613, on the Greek Life"
+    },
+    "interpretation": null,
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-origin",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-life",
+        "locator": "chs. 1-6, cols. 69-76",
+        "role": "supports",
+        "access": "read",
+        "says": "The Greek Life has him born to a noble family of Constantinople and made first secretary to Heraclius."
+      },
+      {
+        "source": "source:max-louth-martin",
+        "locator": "pp. 19, 23 with n. 10",
+        "role": "supports",
+        "access": "read",
+        "says": "Louth is convinced of it, and points to how well he knew the ways of the court at his trial."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 416",
+        "role": "challenges",
+        "access": "read",
+        "says": "Booth finds clear anachronisms in this Life and thinks its account of his youth is modelled on other saints."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-chrysopolis",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:chrysopolis",
+    "time": {
+      "from": 613,
+      "to": 625.9,
+      "label": "from about 613, on the Greek Life"
+    },
+    "interpretation": "The years are approximate. The Life gives none.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-origin",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-life",
+        "locator": "chs. 1-6, cols. 69-76",
+        "role": "supports",
+        "access": "read",
+        "says": "The Greek Life has him leave the court for the monastery at Chrysopolis, across the water from the capital, and become its head."
+      },
+      {
+        "source": "source:max-lopez-2014",
+        "locator": "p. 80",
+        "role": "challenges",
+        "access": "read",
+        "says": "Lopez says that this part of the Life borrows from the youth of the monks of Stoudios and cannot be relied on."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-alexandria",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:alexandria",
+    "time": {
+      "from": 614,
+      "to": 620,
+      "label": "perhaps in the 610s"
+    },
+    "interpretation": null,
+    "assessment": "uncertain",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 418",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth suggests a stay among the scholars of Alexandria, because his later friends and his training in logic point there."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-carthage-throughout",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 634,
+      "to": 639.5,
+      "label": "about 634 to 640"
+    },
+    "interpretation": null,
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-634-639",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas counts more than fifteen years at Carthage, with no return to the East."
+      },
+      {
+        "source": "source:max-benevich-2011",
+        "locator": "p. 336",
+        "role": "supports",
+        "access": "read",
+        "says": "Benevich has him writing to Peter from Carthage in these years."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-at-tsageri",
+    "entity": "person:maximus",
+    "attribute": "stayed_at",
+    "place": "place:tsageri",
+    "time": {
+      "from": 662.465,
+      "to": 662.613,
+      "label": "June to 13 August 662"
+    },
+    "interpretation": "A local church and pilgrimage keep this tradition.",
+    "assessment": "disputed",
+    "dispute": "dispute:schemaris-site",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-vinogradov-2014",
+        "locator": "p. 15",
+        "role": "supports",
+        "access": "read",
+        "says": "Georgian tradition, written down in the eighteenth century, places Schemaris in Lechkhumi. Vinogradov rejects it because the Alans never lived near there."
+      }
+    ]
+  },
+  {
+    "id": "claim:sophronius-jerusalem-in-africa",
+    "entity": "person:sophronius-jerusalem",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 628,
+      "to": 632.0,
+      "label": "about 628 to 632"
+    },
+    "interpretation": "No source read here gives the years.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opusculum 12, col. 142",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus says that Sophronius lived in Africa with other monks driven from their homes."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 417-418",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth has him go to Africa after some years in Alexandria."
+      }
+    ]
+  },
+  {
+    "id": "claim:sophronius-jerusalem-in-alexandria",
+    "entity": "person:sophronius-jerusalem",
+    "attribute": "stayed_at",
+    "place": "place:alexandria",
+    "time": {
+      "from": 632.4,
+      "to": 633.7,
+      "label": "by 633"
+    },
+    "interpretation": "Only his presence in 633 is recorded. When he came is a guess.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opusculum 12, col. 143",
+        "role": "supports",
+        "access": "read",
+        "says": "He threw himself at the feet of Cyrus and begged him not to proclaim the union."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 122",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun tells of the same protest against the formula of 633."
+      }
+    ]
+  },
+  {
+    "id": "claim:sophronius-jerusalem-in-jerusalem",
+    "entity": "person:sophronius-jerusalem",
+    "attribute": "stayed_at",
+    "place": "place:jerusalem",
+    "time": {
+      "from": 634,
+      "to": 639,
+      "label": "634 to about 639"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 125",
+        "role": "supports",
+        "access": "read",
+        "says": "He was chosen patriarch at the end of 633 or early in 634."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "pp. 423-424, 426",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth gives his years as 634 to about 639."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-monk-on-cyprus",
+    "entity": "person:anastasius-monk",
+    "attribute": "stayed_at",
+    "place": "place:cyprus-island",
+    "time": {
+      "from": 636.1,
+      "to": 636.6,
+      "label": "636, at the council"
+    },
+    "interpretation": "The year is Booth's. Hovorun and Brock prefer about 634.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 109",
+        "role": "supports",
+        "access": "read",
+        "says": "The Syriac Life lists him among those present at the council on Cyprus."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-monk-in-africa",
+    "entity": "person:anastasius-monk",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 639.6,
+      "to": 646.0,
+      "label": "about 640 to 646"
+    },
+    "interpretation": "Taken from that statement. No source read here names him at Carthage.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "col. 128",
+        "role": "supports",
+        "access": "read",
+        "says": "In 655 Maximus said that Anastasius had been with him for thirty-seven years."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-monk-in-rome",
+    "entity": "person:anastasius-monk",
+    "attribute": "stayed_at",
+    "place": "place:rome",
+    "time": {
+      "from": 646.6,
+      "to": 653.46,
+      "label": "646 to 653"
+    },
+    "interpretation": "The ten years agree with an arrest in 653.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "cols. 113-117, 128",
+        "role": "supports",
+        "access": "read",
+        "says": "He was asked at the trial about things said in Rome, and had been with Maximus for thirty-seven years."
+      },
+      {
+        "source": "source:max-hypomnesticon",
+        "locator": "col. 199",
+        "role": "supports",
+        "access": "read",
+        "says": "Theodore Spoudaios counts his ten years of suffering from the eleventh indiction, which ended in August 653."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-monk-on-trial",
+    "entity": "person:anastasius-monk",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 654.1,
+      "to": 655.45,
+      "label": "a prisoner, until 655"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "cols. 109, 128-129",
+        "role": "supports",
+        "access": "read",
+        "says": "He was questioned with his teacher and then sent to Perberis."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-monk-in-perberis",
+    "entity": "person:anastasius-monk",
+    "attribute": "stayed_at",
+    "place": "place:perberis",
+    "time": {
+      "from": 655.55,
+      "to": 662.2,
+      "label": "655 to 662"
+    },
+    "interpretation": "Whether the two were kept together after September 656 is not clear from the sources read here.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "col. 129",
+        "role": "supports",
+        "access": "read",
+        "says": "He was sent to Perberis while Maximus went to Bizya."
+      },
+      {
+        "source": "source:max-ep-anastasius",
+        "locator": "cols. 132-133",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus wrote to him in exile in April 658."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-monk-in-constantinople-662",
+    "entity": "person:anastasius-monk",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 662.28,
+      "to": 662.38,
+      "label": "spring 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 169-172",
+        "role": "supports",
+        "access": "read",
+        "says": "He was condemned with his teacher."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-monk-in-suania",
+    "entity": "person:anastasius-monk",
+    "attribute": "stayed_at",
+    "place": "place:suania",
+    "time": {
+      "from": 662.465,
+      "to": 662.559,
+      "label": "June to July 662"
+    },
+    "interpretation": "He died either in the fort in Suania or on the way to it.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 174-175",
+        "role": "supports",
+        "access": "read",
+        "says": "He was shut up in Scotori, in the land of the Apsilians, and then moved toward Suania, where he died in July."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-apocrisiarius-at-court",
+    "entity": "person:anastasius-apocrisiarius",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 648,
+      "to": 655.45,
+      "label": "until 655"
+    },
+    "interpretation": "The year he came to Constantinople is not given. The map's start is a guess.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 19",
+        "role": "supports",
+        "access": "read",
+        "says": "Louth calls him a papal envoy at the court, who joined Maximus when he was brought to the capital."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-apocrisiarius-in-mesembria",
+    "entity": "person:anastasius-apocrisiarius",
+    "attribute": "stayed_at",
+    "place": "place:mesembria",
+    "time": {
+      "from": 655.55,
+      "to": 662.2,
+      "label": "655 to 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "col. 149",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus says that one of his companions was sent to Perberis and the other to Mesembria."
+      },
+      {
+        "source": "source:max-life",
+        "locator": "ch. 26",
+        "role": "supports",
+        "access": "read",
+        "says": "The Greek Life also sends the envoy to Mesembria."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-apocrisiarius-in-constantinople-662",
+    "entity": "person:anastasius-apocrisiarius",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 662.28,
+      "to": 662.38,
+      "label": "spring 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 20",
+        "role": "supports",
+        "access": "read",
+        "says": "He too lost his tongue and right hand."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-apocrisiarius-in-lazica",
+    "entity": "person:anastasius-apocrisiarius",
+    "attribute": "stayed_at",
+    "place": "place:thusume",
+    "time": {
+      "from": 662.465,
+      "to": 666.775,
+      "label": "662 to 11 October 666"
+    },
+    "interpretation": "The map draws only the last fort. He was held in at least four others before it.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 174-178",
+        "role": "supports",
+        "access": "read",
+        "says": "He was driven from fort to fort across Apsilia and Misimiana, and wrote down how Maximus died."
+      },
+      {
+        "source": "source:max-hypomnesticon",
+        "locator": "cols. 194-202",
+        "role": "supports",
+        "access": "read",
+        "says": "He died at Thusume on Sunday 11 October 666."
+      }
+    ]
+  },
+  {
+    "id": "claim:thalassius-in-africa",
+    "entity": "person:thalassius",
+    "attribute": "stayed_at",
+    "place": "place:roman-africa",
+    "time": {
+      "from": 630,
+      "to": 646,
+      "label": "630s and 640s"
+    },
+    "interpretation": "The sources read here do not name his monastery.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 136",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus wrote to the abbot Thalassius about 640."
+      },
+      {
+        "source": "source:max-constas-2020",
+        "locator": "p. 69",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas puts the great book of answers to him among the works written in Africa."
+      }
+    ]
+  },
+  {
+    "id": "claim:marinus-cyprus-on-cyprus",
+    "entity": "person:marinus-cyprus",
+    "attribute": "stayed_at",
+    "place": "place:cyprus-island",
+    "time": {
+      "from": 638,
+      "to": 649,
+      "label": "about 640 to 646"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Opuscula 7 and 20, cols. 69, 228",
+        "role": "supports",
+        "access": "read",
+        "says": "One treatise was sent to Cyprus to Marinus the deacon, and another to Marinus the presbyter."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 109",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun calls him a deacon of Cyprus."
+      }
+    ]
+  },
+  {
+    "id": "claim:john-cyzicus-in-cyzicus",
+    "entity": "person:john-cyzicus",
+    "attribute": "stayed_at",
+    "place": "place:kyzikos",
+    "time": {
+      "from": 624,
+      "to": 632,
+      "label": "in the 620s"
+    },
+    "interpretation": "His years as bishop were not found. The map covers the years around the book.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-opuscula",
+        "locator": "Ambigua to John, preface",
+        "role": "supports",
+        "access": "read",
+        "says": "The book opens with a dedication to John, archbishop of Cyzicus."
+      },
+      {
+        "source": "source:max-lopez-2014",
+        "locator": "p. 229",
+        "role": "supports",
+        "access": "read",
+        "says": "Lopez dates the book to 628 to 630."
+      }
+    ]
+  },
+  {
+    "id": "claim:john-cubicularius-at-court",
+    "entity": "person:john-cubicularius",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 624,
+      "to": 642,
+      "label": "in the 620s to 641"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 419",
+        "role": "supports",
+        "access": "read",
+        "says": "He held the post of chamberlain, and asked Maximus why God lets some men rule over others."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 136 n. 9",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus wrote to him again in November or December 641."
+      }
+    ]
+  },
+  {
+    "id": "claim:peter-illustris-in-africa",
+    "entity": "person:peter-illustris",
+    "attribute": "stayed_at",
+    "place": "place:roman-africa",
+    "time": {
+      "from": 630,
+      "to": 633.4,
+      "label": "until about 633"
+    },
+    "interpretation": "The trial puts this twenty-two years earlier, which gives 633.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "col. 112",
+        "role": "supports",
+        "access": "read",
+        "says": "At the trial it was said that he was a general in Numidia when he asked for Maximus's advice about marching to Egypt."
+      }
+    ]
+  },
+  {
+    "id": "claim:peter-illustris-in-alexandria",
+    "entity": "person:peter-illustris",
+    "attribute": "stayed_at",
+    "place": "place:alexandria",
+    "time": {
+      "from": 633.8,
+      "to": 640,
+      "label": "about 634 to 639"
+    },
+    "interpretation": "Benevich calls him exarch of Africa. The Record of the Trial calls him a general.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-benevich-2011",
+        "locator": "p. 336",
+        "role": "supports",
+        "access": "read",
+        "says": "Larchet, whom Benevich follows, has him in Alexandria between 634 and 639."
+      }
+    ]
+  },
+  {
+    "id": "claim:george-prefect-in-carthage",
+    "entity": "person:george-prefect",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 639,
+      "to": 642,
+      "label": "about 641"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-epistles",
+        "locator": "Letters 12 and 18, cols. 460ff.",
+        "role": "supports",
+        "access": "read",
+        "says": "Letter 12, of November 641, defends George to the court, and Letter 18 was written on his behalf."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 416 n. 14",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth notes that the Syriac Life also knows of his tie with George."
+      }
+    ]
+  },
+  {
+    "id": "claim:gregory-exarch-in-carthage",
+    "entity": "person:gregory-exarch",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 643,
+      "to": 647.5,
+      "label": "about 645 to 647"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "cols. 287-288",
+        "role": "supports",
+        "access": "read",
+        "says": "The debate of July 645 was held in front of him."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 137-138",
+        "role": "supports",
+        "access": "read",
+        "says": "He was dead by 647."
+      }
+    ]
+  },
+  {
+    "id": "claim:pope-theodore-in-rome",
+    "entity": "person:pope-theodore",
+    "attribute": "stayed_at",
+    "place": "place:rome",
+    "time": {
+      "from": 642.9,
+      "to": 649.364,
+      "label": "November 642 to 14 May 649"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 141",
+        "role": "supports",
+        "access": "read",
+        "says": "He was a Greek refugee from Palestine, elected in November 642."
+      },
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "pp. 331-333",
+        "role": "supports",
+        "access": "read",
+        "says": "The Book of the Popes tells how he received Pyrrhus and later condemned him."
+      }
+    ]
+  },
+  {
+    "id": "claim:pope-martin-in-rome",
+    "entity": "person:pope-martin",
+    "attribute": "stayed_at",
+    "place": "place:rome",
+    "time": {
+      "from": 649.5,
+      "to": 653.46,
+      "label": "July 649 to June 653"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "pp. 336-340",
+        "role": "supports",
+        "access": "read",
+        "says": "He held the council in the Lateran, and was later taken from the church of the Saviour by the exarch Theodore Calliopas."
+      }
+    ]
+  },
+  {
+    "id": "claim:pope-martin-on-trial",
+    "entity": "person:pope-martin",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 654.7,
+      "to": 655.23,
+      "label": "until 26 March 655"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "p. 340 n. 15",
+        "role": "supports",
+        "access": "read",
+        "says": "Duchesne works out that his ship left for Cherson on Holy Thursday, 26 March 655."
+      },
+      {
+        "source": "source:max-louth-martin",
+        "locator": "pp. 22-23",
+        "role": "supports",
+        "access": "read",
+        "says": "He was tried for treason, chained and dragged through the city."
+      }
+    ]
+  },
+  {
+    "id": "claim:pope-martin-in-cherson",
+    "entity": "person:pope-martin",
+    "attribute": "stayed_at",
+    "place": "place:cherson",
+    "time": {
+      "from": 655.367,
+      "to": 655.706,
+      "label": "15 May to 16 September 655"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "p. 340 nn. 15-16",
+        "role": "supports",
+        "access": "read",
+        "says": "He arrived on 15 May and died on 16 September, and was buried outside the walls in the church of the Mother of God called Blachernae."
+      }
+    ]
+  },
+  {
+    "id": "claim:stephen-dora-in-palestine",
+    "entity": "person:stephen-dora",
+    "attribute": "stayed_at",
+    "place": "place:jerusalem",
+    "time": {
+      "from": 634,
+      "to": 645,
+      "label": "from 634"
+    },
+    "interpretation": "Dora is on the coast of Palestine. The map places him beside Sophronius.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 144-145",
+        "role": "supports",
+        "access": "read",
+        "says": "Sophronius of Jerusalem chose him as his envoy to Rome."
+      }
+    ]
+  },
+  {
+    "id": "claim:stephen-dora-in-rome",
+    "entity": "person:stephen-dora",
+    "attribute": "stayed_at",
+    "place": "place:rome",
+    "time": {
+      "from": 648.5,
+      "to": 650,
+      "label": "about 649"
+    },
+    "interpretation": "He travelled to Rome more than once. The map draws only the last stay.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 144",
+        "role": "supports",
+        "access": "read",
+        "says": "He spoke for the East at the Lateran council."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 427",
+        "role": "supports",
+        "access": "read",
+        "says": "Pope Theodore had made him his deputy in the East, with power to depose bishops."
+      }
+    ]
+  },
+  {
+    "id": "claim:theodore-spoudaios-in-lazica",
+    "entity": "person:theodore-spoudaios",
+    "attribute": "stayed_at",
+    "place": "place:lazica",
+    "time": {
+      "from": 667.8,
+      "to": 668.7,
+      "label": "667 to 668"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hypomnesticon",
+        "locator": "cols. 197-202",
+        "role": "supports",
+        "access": "read",
+        "says": "He came to Lazica, could not climb to Schemaris because of the snow, and was told of the lamps seen at the tomb."
+      },
+      {
+        "source": "source:max-vinogradov-2014",
+        "locator": "p. 13",
+        "role": "supports",
+        "access": "read",
+        "says": "Vinogradov dates his book to about 668."
+      }
+    ]
+  },
+  {
+    "id": "claim:sergius-constantinople-in-constantinople",
+    "entity": "person:sergius-constantinople",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 610.3,
+      "to": 638.936,
+      "label": "until 9 December 638"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 131",
+        "role": "supports",
+        "access": "read",
+        "says": "He served Heraclius as patriarch for almost thirty years and died on 9 December 638."
+      }
+    ]
+  },
+  {
+    "id": "claim:pyrrhus-in-chrysopolis",
+    "entity": "person:pyrrhus",
+    "attribute": "stayed_at",
+    "place": "place:chrysopolis",
+    "time": {
+      "from": 630,
+      "to": 638.961,
+      "label": "until December 638"
+    },
+    "interpretation": "The start is a guess.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 134",
+        "role": "supports",
+        "access": "read",
+        "says": "He was an abbot at Chrysopolis when he wrote to Maximus."
+      }
+    ]
+  },
+  {
+    "id": "claim:pyrrhus-as-patriarch",
+    "entity": "person:pyrrhus",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 638.966,
+      "to": 641.74,
+      "label": "20 December 638 to 641"
+    },
+    "interpretation": "Hovorun gives both 29 June and 29 September 641 for the end.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 129, 137",
+        "role": "supports",
+        "access": "read",
+        "says": "He became patriarch on 20 December 638 and lost the throne in 641."
+      }
+    ]
+  },
+  {
+    "id": "claim:pyrrhus-in-africa",
+    "entity": "person:pyrrhus",
+    "attribute": "stayed_at",
+    "place": "place:carthage",
+    "time": {
+      "from": 642.5,
+      "to": 645.8,
+      "label": "until 645"
+    },
+    "interpretation": "The year he arrived is not given.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-pyrrhus",
+        "locator": "cols. 287-288, 353",
+        "role": "supports",
+        "access": "read",
+        "says": "He lost the debate of July 645 and asked to go to Rome."
+      }
+    ]
+  },
+  {
+    "id": "claim:pyrrhus-in-rome",
+    "entity": "person:pyrrhus",
+    "attribute": "stayed_at",
+    "place": "place:rome",
+    "time": {
+      "from": 646.2,
+      "to": 646.95,
+      "label": "about 646"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "p. 332",
+        "role": "supports",
+        "access": "read",
+        "says": "He handed Pope Theodore a statement condemning his former teaching, and was honoured as patriarch."
+      }
+    ]
+  },
+  {
+    "id": "claim:pyrrhus-in-ravenna",
+    "entity": "person:pyrrhus",
+    "attribute": "stayed_at",
+    "place": "place:ravenna",
+    "time": {
+      "from": 647.2,
+      "to": 648,
+      "label": "about 647"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-theophanes-latin",
+        "locator": "p. 207",
+        "role": "supports",
+        "access": "read",
+        "says": "At Ravenna he went back to his old teaching. Pope Theodore signed his deposition with wine from the chalice."
+      },
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 137-138",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun connects the change with the fall of the governor Gregory in 647."
+      }
+    ]
+  },
+  {
+    "id": "claim:pyrrhus-again-patriarch",
+    "entity": "person:pyrrhus",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 654.022,
+      "to": 654.413,
+      "label": "9 January to 1 June 654"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 129",
+        "role": "supports",
+        "access": "read",
+        "says": "He was patriarch again for less than five months, until his death."
+      }
+    ]
+  },
+  {
+    "id": "claim:cyrus-alexandria-in-alexandria",
+    "entity": "person:cyrus-alexandria",
+    "attribute": "stayed_at",
+    "place": "place:alexandria",
+    "time": {
+      "from": 631,
+      "to": 641.9,
+      "label": "631 to about 641"
+    },
+    "interpretation": "The end is approximate.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 117-120",
+        "role": "supports",
+        "access": "read",
+        "says": "He was moved from Phasis to Alexandria, and proclaimed the union on 3 June 633."
+      }
+    ]
+  },
+  {
+    "id": "claim:paul-constantinople-ii-in-constantinople",
+    "entity": "person:paul-constantinople-ii",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 641.747,
+      "to": 653.986,
+      "label": "1 October 641 to 27 December 653"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 133",
+        "role": "supports",
+        "access": "read",
+        "says": "He held the throne from 1 October 641 to 27 December 653."
+      }
+    ]
+  },
+  {
+    "id": "claim:peter-constantinople-in-constantinople",
+    "entity": "person:peter-constantinople",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 654.433,
+      "to": 666.778,
+      "label": "8 June 654 to October 666"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 147",
+        "role": "supports",
+        "access": "read",
+        "says": "He became patriarch on 8 June 654 and died about 12 October 666."
+      }
+    ]
+  },
+  {
+    "id": "claim:heraclius-in-constantinople",
+    "entity": "person:heraclius",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 631,
+      "to": 641.112,
+      "label": "until 11 February 641"
+    },
+    "interpretation": "He was often away on campaign. The map gives only his capital, and only from 631.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 140",
+        "role": "supports",
+        "access": "read",
+        "says": "He died on 11 February 641."
+      }
+    ]
+  },
+  {
+    "id": "claim:constans-ii-in-constantinople",
+    "entity": "person:constans-ii",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 641.8,
+      "to": 662.4,
+      "label": "641 to 662"
+    },
+    "interpretation": "The map follows him only as far as the last trial.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "pp. 140, 148",
+        "role": "supports",
+        "access": "read",
+        "says": "He became emperor in 641 and was killed in 668."
+      },
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 160-161",
+        "role": "supports",
+        "access": "read",
+        "says": "In 656 his officials promised Maximus a welcome at the palace gate."
+      }
+    ]
+  },
+  {
+    "id": "claim:theodosius-caesarea-in-constantinople",
+    "entity": "person:theodosius-caesarea",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 655,
+      "to": 656.6,
+      "label": "655 to 656"
+    },
+    "interpretation": "His see was Caesarea in Bithynia. The map places him with the court that sent him.",
+    "assessment": "inferred",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "col. 136",
+        "role": "supports",
+        "access": "read",
+        "says": "He was sent to Bizya by the emperor and the patriarch."
+      }
+    ]
+  },
+  {
+    "id": "claim:theodosius-caesarea-in-bizya",
+    "entity": "person:theodosius-caesarea",
+    "attribute": "stayed_at",
+    "place": "place:bizye",
+    "time": {
+      "from": 656.643,
+      "to": 656.665,
+      "label": "24 August 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 136-160",
+        "role": "supports",
+        "access": "read",
+        "says": "He argued with Maximus at Bizya, wept, and promised to speak for him in the capital."
+      }
+    ]
+  },
+  {
+    "id": "claim:troilus-in-constantinople",
+    "entity": "person:troilus",
+    "attribute": "stayed_at",
+    "place": "place:constantinople",
+    "time": {
+      "from": 654.5,
+      "to": 656.682,
+      "label": "654 to 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-louth-martin",
+        "locator": "pp. 22-24",
+        "role": "supports",
+        "access": "read",
+        "says": "He questioned both Pope Martin and Maximus."
+      }
+    ]
+  },
+  {
+    "id": "claim:troilus-in-rhegion",
+    "entity": "person:troilus",
+    "attribute": "stayed_at",
+    "place": "place:rhegion",
+    "time": {
+      "from": 656.687,
+      "to": 656.701,
+      "label": "September 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 161-168",
+        "role": "supports",
+        "access": "read",
+        "says": "He came to Rhegium with the patrician Epiphanius, carrying the emperor's offer."
+      }
+    ]
+  }
+]

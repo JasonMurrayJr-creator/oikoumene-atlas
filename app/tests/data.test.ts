@@ -5,7 +5,7 @@ import { search, type Selection, type Study } from "../src/atlas-data";
 import { applyCorrections } from "../src/corrections";
 import { presence, strength } from "../src/meetings";
 import { linksFrom, saintLinks } from "../src/saint-links";
-import { athanasius, palamas, studies } from "../src/studies";
+import { athanasius, maximus, palamas, studies } from "../src/studies";
 import { check, CorrectedRecord, Correction, CouncilRecord, type Dataset } from "../src/schema";
 
 const { standing, stepsOf, turned, years: { beginnings }, play: { advance, events, nextEvent, previousEvent } } = palamas;
@@ -17,11 +17,11 @@ const records = councils.flatMap((c) => c.records);
 const palamite = readdirSync(new URL("../data/attestations/palamite", import.meta.url));
 
 const data = (): Dataset => ({
-  entities: [...json("entities.json"), ...json("athanasius/entities.json")],
-  sources: [...json("sources.json"), ...json("athanasius/sources.json")],
+  entities: [...json("entities.json"), ...json("athanasius/entities.json"), ...json("maximus/entities.json")],
+  sources: [...json("sources.json"), ...json("athanasius/sources.json"), ...json("maximus/sources.json")],
   relationshipTypes: [...json("relationship-types.json"), ...json("athanasius/relationship-types.json")],
-  relationships: [...json("relationships.json"), ...json("athanasius/relationships.json")],
-  disputes: [...json("disputes.json"), ...json("athanasius/disputes.json")],
+  relationships: [...json("relationships.json"), ...json("athanasius/relationships.json"), ...json("maximus/relationships.json")],
+  disputes: [...json("disputes.json"), ...json("athanasius/disputes.json"), ...json("maximus/disputes.json")],
   claims: [
     ...json("claims.json"),
     ...json("palamas/stays.json"),
@@ -33,20 +33,22 @@ const data = (): Dataset => ({
     ...json("palamas/life-claims.json"),
     ...json("palamas/council-act-claims.json"),
     ...["stays", "relationship-claims", "council-claims", "council-act-claims", "work-claims", "life-claims", "person-claims", "topic-claims", "tie-claims"].flatMap((f) => json(`athanasius/${f}.json`)),
+    ...["stays", "relationship-claims", "council-claims", "council-act-claims", "work-claims", "life-claims", "person-claims"].flatMap((f) => json(`maximus/${f}.json`)),
     ...json("saint-link-claims.json"),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
-  places: [...json("places.json"), ...json("athanasius/places.json")],
-  people: [...json("people.json"), ...json("athanasius/people.json")],
-  acts: [...json("palamas/council-acts.json"), ...json("athanasius/council-acts.json")],
-  works: [...json("palamas/works.json"), ...json("athanasius/works.json")],
+  places: [...json("places.json"), ...json("athanasius/places.json"), ...json("maximus/places.json")],
+  people: [...json("people.json"), ...json("athanasius/people.json"), ...json("maximus/people.json")],
+  acts: [...json("palamas/council-acts.json"), ...json("athanasius/council-acts.json"), ...json("maximus/council-acts.json")],
+  works: [...json("palamas/works.json"), ...json("athanasius/works.json"), ...json("maximus/works.json")],
   topics: [...json("palamas/institutions.json"), ...json("palamas/ideas.json"), ...json("athanasius/ideas.json")],
   signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),
   saintLinks: json("saint-links.json"),
   studies: [
     { self: "person:gregory-palamas", name: "Palamas", councils: json("palamas/councils.json"), life: json("palamas/life.json"), exiles: [], route: json("palamas/route.json") },
     { self: "person:athanasius", name: "Athanasius", councils: json("athanasius/councils.json"), life: json("athanasius/life.json"), exiles: json("athanasius/exiles.json"), route: json("athanasius/route.json") },
+    { self: "person:maximus", name: "Maximus", councils: json("maximus/councils.json"), life: json("maximus/life.json"), exiles: json("maximus/exiles.json"), route: json("maximus/route.json") },
   ],
 });
 
@@ -161,8 +163,9 @@ describe("links between two saints", () => {
     const claims = json("saint-link-claims.json") as Row[];
     expect(saintLinks.flatMap((l) => l.claims.map((c) => c.id))).toEqual(claims.map((c) => c.id));
     for (const c of claims) for (const e of c.evidence) expect(e.locator && ["read", "cited_via"].includes(e.access), c.id).toBeTruthy();
-    expect(linksFrom(palamas)).toEqual([{ other: athanasius, links: saintLinks }]);
-    expect(linksFrom(athanasius)).toEqual([{ other: palamas, links: saintLinks }]);
+    const between = (a: Study, b: Study) => saintLinks.filter((l) => l.between.includes(a) && l.between.includes(b));
+    for (const study of studies) expect(linksFrom(study)).toEqual(studies.filter((o) => o !== study).map((other) => ({ other, links: between(study, other) })));
+    expect([between(athanasius, palamas), between(maximus, palamas), between(athanasius, maximus)].map((l) => l.length)).toEqual([10, 2, 1]);
   });
   test("stand on the page of every idea they touch, and on no other", () => {
     for (const study of studies) for (const idea of study.ideas) {
@@ -327,6 +330,42 @@ describe("St. Athanasius", () => {
   test("is found by the same search as Palamas", () => {
     expect(search(studies, "Serdica")[0]).toMatchObject({ id: "event:serdica-343" });
     expect(search(studies, "Akindynos")[0]!.study).toBe(palamas);
+  });
+});
+
+describe("St. Maximus", () => {
+  const rows = (f: string) => json(`maximus/${f}.json`) as Row[];
+  const at = (who: string, t: number | null) => maximus.standing(`person:${who}`, t).kind;
+  test("shares no id with the other two saints", () => {
+    for (const f of ["entities", "sources", "places", "disputes", "relationships"]) {
+      const others = [...json(`${f}.json`), ...json(`athanasius/${f}.json`)] as Row[];
+      expect(rows(f).filter((r) => others.some((o) => o.id === r.id)), f).toEqual([]);
+    }
+  });
+  test("holds the people, the councils, the writings and the three exiles", () => {
+    expect([maximus.people, maximus.councils, maximus.works, maximus.exiles].map((x) => x.length)).toEqual([24, 6, 20, 3]);
+    expect(maximus.councils.filter((c) => c.signers.length).map((c) => [c.short, c.signers.length])).toEqual([["Lateran 649", 103], ["Constantinople 680", 166]]);
+  });
+  test("keeps all ten disputes open: every reading on show, and no more than one preferred", () => {
+    expect(maximus.questions).toHaveLength(10);
+    for (const q of maximus.questions) for (const c of q.readings) expect(c.assessment, c.id).toBe("disputed");
+    expect(maximus.questions.filter((q) => q.readings.some((c) => c.preferred)).map((q) => q.id)).toEqual(["dispute:cyprus-synod-date", "dispute:anastasius-death", "dispute:schemaris-site"]);
+  });
+  test("lets Pyrrhus change sides three times", () => {
+    expect([634, 640, 646, 650].map((t) => at("pyrrhus", t))).toEqual(["ally", "opponent", "ally", "opponent"]);
+    expect([634.5, 638].map((t) => at("sergius-constantinople", t))).toEqual(["patron", "opponent"]);
+  });
+  test("uses every statement once, in the order of his life", () => {
+    const acts = rows("council-acts").flatMap((a) => [...a.synopsis, ...[...a.decisions, ...a.definitions, ...a.canons.issued, ...a.canons.cited].map((x: Row) => x.claim)]);
+    expect(acts).toEqual(rows("council-act-claims").map((c) => c.id));
+    expect(rows("life").flatMap((c) => c.claims)).toEqual(rows("life-claims").map((c) => c.id));
+    const dated = rows("life").filter((c) => c.time);
+    expect(dated.map((c) => c.at)).toEqual(dated.map((c) => c.at).sort((a, b) => a - b));
+  });
+  test("holds every stay for four seconds, and reaches the end in under twelve minutes", () => {
+    const { advance } = maximus.play;
+    for (const s of maximus.route) expect(advance(s.time.from, 3.99), s.claim.id).toBeLessThanOrEqual(s.time.to);
+    expect(advance(580.1, 12 * 60)).toBeGreaterThan(681);
   });
 });
 

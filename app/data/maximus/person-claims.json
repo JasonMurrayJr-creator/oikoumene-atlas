@@ -1,0 +1,268 @@
+[
+  {
+    "id": "claim:maximus-death",
+    "entity": "person:maximus",
+    "attribute": "died_on",
+    "date": {
+      "startEarliest": 662,
+      "startLatest": 662,
+      "monthDay": "08-13",
+      "calendar": "julian"
+    },
+    "interpretation": "13 August 662 was a Saturday, so the day and the year agree.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "col. 175",
+        "role": "supports",
+        "access": "read",
+        "says": "He died on Saturday 13 August, of the fifth indiction."
+      },
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 430",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth gives the same date."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-death-24",
+    "entity": "person:anastasius-monk",
+    "attribute": "died_on",
+    "date": {
+      "startEarliest": 662,
+      "startLatest": 662,
+      "monthDay": "07-24",
+      "calendar": "julian"
+    },
+    "interpretation": "Two witnesses have this day.",
+    "assessment": "disputed",
+    "dispute": "dispute:anastasius-death",
+    "preferred": true,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hypomnesticon",
+        "locator": "col. 199",
+        "role": "supports",
+        "access": "read",
+        "says": "Theodore Spoudaios gives 24 July."
+      },
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "col. 175",
+        "role": "supports",
+        "access": "read",
+        "says": "The letter names 24 July as one of two possible days."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-death-22",
+    "entity": "person:anastasius-monk",
+    "attribute": "died_on",
+    "date": {
+      "startEarliest": 662,
+      "startLatest": 662,
+      "monthDay": "07-22",
+      "calendar": "julian"
+    },
+    "interpretation": null,
+    "assessment": "disputed",
+    "dispute": "dispute:anastasius-death",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "col. 175",
+        "role": "supports",
+        "access": "read",
+        "says": "The letter leaves open 22 July as well."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-treason-denied",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "He was innocent of the political charges.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-treason",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "cols. 112-113",
+        "role": "supports",
+        "access": "read",
+        "says": "He denied each charge and asked for proof."
+      },
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 23",
+        "role": "supports",
+        "access": "read",
+        "says": "Louth notes that usually there was none."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-treason-possible",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "Some of the charges may have been true.",
+    "assessment": "disputed",
+    "dispute": "dispute:maximus-treason",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-booth-2017",
+        "locator": "p. 428",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth says that some or all of the charges were perhaps true, and that he and Pope Theodore may have encouraged Gregory's revolt."
+      }
+    ]
+  },
+  {
+    "id": "claim:lateran-acts-his",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "The acts are mainly his work, written first in Greek.",
+    "assessment": "disputed",
+    "dispute": "dispute:lateran-acts-author",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-constas-2020",
+        "locator": "pp. 70-71",
+        "role": "supports",
+        "access": "read",
+        "says": "Constas says that he supervised the acts and was almost certainly their main author, and that the bishops read parts given to them in advance."
+      }
+    ]
+  },
+  {
+    "id": "claim:lateran-acts-staged",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "The recorded sessions are a literary work.",
+    "assessment": "disputed",
+    "dispute": "dispute:lateran-acts-author",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-riedinger",
+        "locator": null,
+        "role": "supports",
+        "access": "cited_via",
+        "via": {
+          "source": "source:max-hovorun-2003",
+          "locator": "p. 145"
+        },
+        "says": "Riedinger thought that the sessions could not have taken place as recorded."
+      }
+    ]
+  },
+  {
+    "id": "claim:lateran-acts-draft",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "He supplied a draft for a real council.",
+    "assessment": "disputed",
+    "dispute": "dispute:lateran-acts-author",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 145",
+        "role": "supports",
+        "access": "read",
+        "says": "Hovorun thinks that Riedinger goes too far. The bishops used a Greek draft made by Maximus, and their opponents never called the acts a forgery."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-exile-1",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "time": {
+      "from": 655.45,
+      "to": 656.684,
+      "label": "655 to September 656"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-trial",
+        "locator": "col. 129",
+        "role": "supports",
+        "access": "read",
+        "says": "He was sentenced to exile at Bizya in Thrace."
+      },
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 136-160",
+        "role": "supports",
+        "access": "read",
+        "says": "Bishop Theodosius came to him there in August 656."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-exile-2",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "time": {
+      "from": 656.701,
+      "to": 662.28,
+      "label": "September 656 to 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 168-169",
+        "role": "supports",
+        "access": "read",
+        "says": "After the meeting at Rhegium he was taken to Perberis under guard."
+      }
+    ]
+  },
+  {
+    "id": "claim:maximus-exile-3",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "time": {
+      "from": 662.38,
+      "to": 662.613,
+      "label": "spring to 13 August 662"
+    },
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-apocrisiarius",
+        "locator": "cols. 173-175",
+        "role": "supports",
+        "access": "read",
+        "says": "He was sent to Lazica and died there after two months."
+      }
+    ]
+  }
+]

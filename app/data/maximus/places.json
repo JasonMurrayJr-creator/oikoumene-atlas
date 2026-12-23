@@ -1,0 +1,252 @@
+[
+  {
+    "id": "place:carthage",
+    "name": "Carthage",
+    "modern": "Tunis, Tunisia",
+    "lat": 36.85306,
+    "lon": 10.32306,
+    "tier": "A",
+    "pleiades": null,
+    "basis": "Coordinates of atlas record C411-001."
+  },
+  {
+    "id": "place:chrysopolis",
+    "name": "Chrysopolis",
+    "modern": "Üsküdar, Istanbul, Turkey",
+    "lat": 41.02064,
+    "lon": 29.01286,
+    "tier": "A",
+    "pleiades": null,
+    "basis": "Coordinates of atlas record C879-119."
+  },
+  {
+    "id": "place:mesembria",
+    "name": "Mesembria",
+    "modern": "Nesebar, Bulgaria",
+    "lat": 42.65958,
+    "lon": 27.72444,
+    "tier": "A",
+    "pleiades": null,
+    "basis": "Coordinates of atlas record C681-025."
+  },
+  {
+    "id": "place:cherson",
+    "name": "Cherson",
+    "modern": "Sevastopol, Crimea",
+    "lat": 44.6111,
+    "lon": 33.4923,
+    "tier": "A",
+    "pleiades": null,
+    "basis": "Coordinates of atlas record E449-105."
+  },
+  {
+    "id": "place:ravenna",
+    "name": "Ravenna",
+    "modern": "Ravenna, Italy",
+    "lat": 44.41572,
+    "lon": 12.1966,
+    "tier": "A",
+    "pleiades": null,
+    "basis": "Coordinates of atlas record L649-005."
+  },
+  {
+    "id": "place:rhegion",
+    "name": "Rhegium, near Constantinople",
+    "modern": "Küçükçekmece, Istanbul, Turkey",
+    "lat": 41.0,
+    "lon": 28.77,
+    "tier": "C",
+    "pleiades": null,
+    "basis": "Placed by eye at the western edge of modern Istanbul. The record says only that the monastery of St. Theodore stood at Rhegium."
+  },
+  {
+    "id": "place:tsageri",
+    "name": "Tsageri and Muri, in Lechkhumi",
+    "modern": "Tsageri, Georgia",
+    "lat": 42.648,
+    "lon": 42.77,
+    "tier": "C",
+    "pleiades": null,
+    "basis": "The modern town, placed by eye. Local Georgian tradition points here."
+  },
+  {
+    "id": "place:golan",
+    "name": "The Golan",
+    "modern": "Golan Heights",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "Booth gives only the Golan as the birthplace in the Syriac Life. The circle is drawn by eye.",
+    "region": {
+      "lat": 32.95,
+      "lon": 35.8,
+      "km": 25
+    }
+  },
+  {
+    "id": "place:palaia-laura",
+    "name": "The Old Lavra (Souka)",
+    "modern": "Judean desert, south-east of Bethlehem",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "A monastery in the Judean desert. The circle is drawn by eye.",
+    "region": {
+      "lat": 31.65,
+      "lon": 35.24,
+      "km": 8
+    }
+  },
+  {
+    "id": "place:east-unknown",
+    "name": "Whereabouts unknown, in the East",
+    "modern": null,
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "No reliable source says where he was. The circle only covers the eastern Mediterranean.",
+    "region": {
+      "lat": 34.6,
+      "lon": 32.4,
+      "km": 420
+    }
+  },
+  {
+    "id": "place:crete",
+    "name": "Crete",
+    "modern": "Crete, Greece",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "The text names the island and no town.",
+    "region": {
+      "lat": 35.23,
+      "lon": 24.9,
+      "km": 110
+    }
+  },
+  {
+    "id": "place:cyprus-island",
+    "name": "Cyprus",
+    "modern": "Cyprus",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "The sources read here name the island and no town.",
+    "region": {
+      "lat": 35.05,
+      "lon": 33.25,
+      "km": 85
+    }
+  },
+  {
+    "id": "place:sicily",
+    "name": "Sicily",
+    "modern": "Sicily, Italy",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "The text names the island and no town.",
+    "region": {
+      "lat": 37.55,
+      "lon": 14.2,
+      "km": 110
+    }
+  },
+  {
+    "id": "place:roman-africa",
+    "name": "Roman Africa",
+    "modern": "Tunisia and eastern Algeria",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "The sources read here name no town. The circle is drawn by eye.",
+    "region": {
+      "lat": 36.0,
+      "lon": 9.2,
+      "km": 160
+    }
+  },
+  {
+    "id": "place:perberis",
+    "name": "Perberis",
+    "modern": "Thrace; site unknown",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "A place in Thrace. The Life sets it on the far edge of the empire. The site is unknown and the circle is drawn by eye.",
+    "region": {
+      "lat": 42.0,
+      "lon": 27.0,
+      "km": 60
+    }
+  },
+  {
+    "id": "place:lazica",
+    "name": "Lazica",
+    "modern": "Western Georgia",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "The letter from Lazica names no harbour. The circle covers the lowlands behind Phasis, drawn by eye.",
+    "region": {
+      "lat": 42.25,
+      "lon": 42.0,
+      "km": 50
+    }
+  },
+  {
+    "id": "place:schemaris",
+    "name": "Fortress of Schemaris",
+    "modern": "Upper Kodori valley, Abkhazia (probable)",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "Vinogradov's proposal, the fort of Omarishara where the Gvandra and the Klych meet. The circle is drawn by eye.",
+    "region": {
+      "lat": 43.1,
+      "lon": 41.85,
+      "km": 25
+    }
+  },
+  {
+    "id": "place:suania",
+    "name": "Suania",
+    "modern": "Svaneti, Georgia",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "The country of the Svans. The fort is not named. The circle is drawn by eye.",
+    "region": {
+      "lat": 42.95,
+      "lon": 42.6,
+      "km": 45
+    }
+  },
+  {
+    "id": "place:thusume",
+    "name": "Fortress of Thusume",
+    "modern": "Inland Abkhazia; site disputed",
+    "lat": null,
+    "lon": null,
+    "tier": null,
+    "pleiades": null,
+    "basis": "Above the village of Mochoes, by the land of the Abasgians. Vinogradov discusses two sites. The circle is drawn by eye.",
+    "region": {
+      "lat": 43.05,
+      "lon": 41.2,
+      "km": 25
+    }
+  }
+]

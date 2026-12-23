@@ -1,0 +1,20 @@
+[
+  {
+    "name": "First exile",
+    "by": "person:constans-ii",
+    "where": "Bizya in Thrace",
+    "claim": "claim:maximus-exile-1"
+  },
+  {
+    "name": "Second exile",
+    "by": "person:constans-ii",
+    "where": "Perberis in Thrace",
+    "claim": "claim:maximus-exile-2"
+  },
+  {
+    "name": "Third exile",
+    "by": "person:constans-ii",
+    "where": "Lazica, in the Caucasus",
+    "claim": "claim:maximus-exile-3"
+  }
+]
