@@ -202,6 +202,11 @@ describe("playback", () => {
     expect(route).toContain("claim:palamas-at-enters-autumn-1350");
     expect(route.filter((id) => /-(rigo|russell)$/.test(id))).toEqual([]);
   });
+  test("reaches Athos in March 1320, with the two earlier dates kept beside it", () => {
+    const dated = (json("palamas/stays.json") as Row[]).filter((s) => s.dispute === "dispute:palamas-enters-athos");
+    expect(dated.map((s) => [s.id, s.preferred])).toEqual([["claim:palamas-at-vatopedi", true], ["claim:palamas-at-athos-1314", false], ["claim:palamas-at-athos-1316", false]]);
+    expect(stays.filter((s) => s.dispute === "dispute:palamas-enters-athos").map((s) => s.id)).toEqual(["claim:palamas-at-vatopedi"]);
+  });
 });
 
 type Row = Record<string, any>;

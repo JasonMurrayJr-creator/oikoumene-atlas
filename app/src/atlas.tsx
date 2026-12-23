@@ -446,6 +446,12 @@ function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
   );
 }
 
+/* The parts of his journey that scholars date differently. The other dates are listed under the journey. */
+const DATINGS = [
+  { dispute: "dispute:palamas-enters-athos", follows: "The map follows March 1320. If he came earlier, his first years on Athos move with it." },
+  { dispute: "dispute:palamas-enters-thessalonica", follows: "The map follows autumn 1350, the reading the contemporary historian Gregoras supports best." },
+];
+
 function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; work?: string; t: number | null; onSelect: (s: Selection) => void; onTime: (t: number) => void }) {
   const self = person.id === PALAMAS;
   const stand = standing(person.id, t);
@@ -509,14 +515,14 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
         <h3>{self ? "His journey" : "Where"}</h3>
         <ol className="stays-list">{person.stays.map((s) => <StayRow key={s.claim.id} stay={s} now={t !== null && isOn(s.time, t)} onTime={onTime} />)}</ol>
       </section>
-      {self && (
-        <section>
-          <h3>Another dating</h3>
-          <p>{disputes.get("dispute:palamas-enters-thessalonica")!.summary}</p>
-          <p>The map follows autumn 1350, the reading the contemporary historian Gregoras supports best.</p>
-          <ol className="stays-list">{alternatives.map((s) => <StayRow key={s.claim.id} stay={s} now={false} />)}</ol>
+      {self && DATINGS.map(({ dispute, follows }) => (
+        <section key={dispute}>
+          <h3>{disputes.get(dispute)!.title}</h3>
+          <p>{disputes.get(dispute)!.summary}</p>
+          <p>{follows}</p>
+          <ol className="stays-list">{alternatives.filter((s) => s.claim.dispute === dispute).map((s) => <StayRow key={s.claim.id} stay={s} now={false} />)}</ol>
         </section>
-      )}
+      ))}
     </article>
   );
 }
