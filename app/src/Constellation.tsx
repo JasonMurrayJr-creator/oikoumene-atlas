@@ -12,6 +12,7 @@ const GREEK: Record<string, string> = {
   barlaam: "Βα", akindynos: "Ακ", kalekas: "Ιω", gregoras: "Γρ", "matthew-ephesus": "Μα", "joseph-ganos": "Ιωσ", dexios: "Δε", choumnaina: "Ευ", prochoros: "Πρ",
   "demetrios-kydones": "Δη", isidore: "Ισ", philotheos: "Φι", kallistos: "Κα", kantakouzenos: "Ιω", "andronikos-iii": "Αν", anna: "Αννα", "john-v": "Ιω", dusan: "Στ",
   metochites: "Θε", theoleptos: "Θε", nikodemos: "Νι", dorotheos: "Δω", makarios: "Μα", dishypatos: "Δα", kalothetos: "Ιωσ", "gregory-sinai": "Γρ", "neilos-kabasilas": "Νε", taronites: "Τα", "konstantinos-palamas": "Κων", kale: "Κα", "andronikos-ii": "Αν",
+  apokaukos: "Αλ", "nicholas-kabasilas": "Νι", "theodosios-palamas": "Θεο", epicharis: "Επ", theodote: "Θεδ", hyakinthos: "Υα", lazaros: "Λα", "arsenios-tyre": "Αρ", lapithes: "Λα", ismail: "Ισμ", "gregory-drimys": "Γρ",
 };
 export const monogram = (id: string) => GREEK[id.replace("person:", "")] ?? "";
 
@@ -21,6 +22,7 @@ const SHORT: Record<string, string> = {
   "person:gregoras": "Gregoras", "person:dexios": "Dexios", "person:choumnaina": "Choumnaina", "person:isidore": "Isidore", "person:philotheos": "Philotheos", "person:metochites": "Metochites",
   "person:theoleptos": "Theoleptos", "person:nikodemos": "Nikodemos", "person:dorotheos": "Dorotheos", "person:makarios": "Makarios", "person:dishypatos": "David Dishypatos",
   "person:kalothetos": "Joseph Kalothetos", "person:anna": "Empress Anna", "person:john-v": "John V", "person:prochoros": "Prochoros", "person:konstantinos-palamas": "Konstantinos", "person:kale": "Kale", "person:demetrios-kydones": "Demetrios Kydones",
+  "person:apokaukos": "Apokaukos", "person:theodosios-palamas": "Theodosios", "person:hyakinthos": "Hyakinthos", "person:lazaros": "Lazaros", "person:lapithes": "Lapithes",
 };
 export const shortName = (id: string, name: string) => SHORT[id] ?? name;
 

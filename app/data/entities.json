@@ -120,5 +120,16 @@
   {"id": "concept:hesychasm", "category": "concept", "subtype": "practice", "name": "Hesychasm"},
   {"id": "concept:essence-and-energies", "category": "concept", "subtype": "doctrine", "name": "Essence and energies"},
   {"id": "concept:theosis", "category": "concept", "subtype": "doctrine", "name": "Theosis"},
-  {"id": "concept:light-of-tabor", "category": "concept", "subtype": "doctrine", "name": "The light of Tabor"}
+  {"id": "concept:light-of-tabor", "category": "concept", "subtype": "doctrine", "name": "The light of Tabor"},
+  {"id": "person:apokaukos", "category": "person", "name": "Alexios Apokaukos"},
+  {"id": "person:nicholas-kabasilas", "category": "person", "name": "Nicholas Kabasilas"},
+  {"id": "person:theodosios-palamas", "category": "person", "name": "Theodosios Palamas"},
+  {"id": "person:epicharis", "category": "person", "name": "Epicharis"},
+  {"id": "person:theodote", "category": "person", "name": "Theodote"},
+  {"id": "person:hyakinthos", "category": "person", "name": "Hyakinthos of Cyprus"},
+  {"id": "person:lazaros", "category": "person", "name": "Lazaros of Jerusalem"},
+  {"id": "person:arsenios-tyre", "category": "person", "name": "Arsenios of Tyre"},
+  {"id": "person:lapithes", "category": "person", "name": "George Lapithes"},
+  {"id": "person:ismail", "category": "person", "name": "Ismail"},
+  {"id": "person:gregory-drimys", "category": "person", "name": "Gregory Drimys"}
 ]

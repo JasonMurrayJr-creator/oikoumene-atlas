@@ -127,7 +127,7 @@ function fromLiveAtlas(year: string): Signer[] {
     .filter((r) => (r.stance.party === "signed1341") === (year === "1341"))
     .map((r) => ({
       id: r.id, name: /name/.test(r.person.name) ? "Name not given" : r.person.name.replace(/[[\]]/g, ""), see: r.see.name, rank: r.rank, note: r.notes, tier: r.location.tier,
-      at: isPlaced(r) ? { lon: r.location.lon, lat: r.location.lat } : null, locator: year === "1341" ? "PG 151, 691" : "PG 151, 761-763",
+      at: isPlaced(r) ? { lon: r.location.lon, lat: r.location.lat } : null, locator: year === "1341" ? "PG 151, 691; Meyendorff 1964, p. 60" : "PG 151, 761-763",
       sign: r.stance.party === "opponent" ? "opposed" : r.stance.party === "vote" ? "voted" : r.stance.party === "present" ? "present" : "signed",
     }));
 }

@@ -5,7 +5,7 @@ import "./style.css";
 import "./atlas.css";
 import {
   against, alternatives, beginnings, councilById, councils, disputes, find, FIRST_YEAR, ideas, institutions, isOn, KIND, kinds, LAST_YEAR, life, nameOf, PALAMAS, personById, route, sees, sources, ties, topicById, works, worksAt,
-  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Tie, type Titled, type Topic, type Work,
+  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type Point, type See, type Selection, type Signer, type Stay, type Tie, type Titled, type Topic, type Work,
 } from "./atlas-data";
 import { read, same, start, write, type Scene, type Spot } from "./address";
 import { BaseMap, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
@@ -26,6 +26,9 @@ function targetOf(s: Selection | null): Target | undefined {
   }
   const place = s?.type === "see" ? sees.find((x) => x.id === s.id)! : s?.type === "institution" ? (topicById.get(s.id)!.place as { lon: number; lat: number }) : undefined;
   if (place) return { bounds: around([place]), maxZoom: s!.type === "see" ? 7.4 : 8.6 };
+  /* Someone far to the south of the others, as in Cyprus, is shown together with Palamas. */
+  const far = s?.type === "person" ? personById.get(s.id)!.home.place : undefined;
+  if (far && far.lat! < 37.5) return { bounds: around([far as Point, personById.get(PALAMAS)!.home.place as Point]), maxZoom: 7.4 };
   return s?.type === "idea" ? { ...HOME } : undefined;
 }
 const titleOf = (s: Selection | null) => (!s ? "the map" : s.type === "see" ? sees.find((x) => x.id === s.id)!.name : nameOf(s.work ?? s.id));
@@ -122,7 +125,7 @@ function Atlas() {
   }, []);
   const clear = useCallback(() => {
     setSelection((s) => {
-      if (s?.type === "council") setTarget({ ...HOME });
+      if (s?.type === "council" || (s?.type === "person" && targetOf(s))) setTarget({ ...HOME });
       return null;
     });
     setPanelOpen(false);
