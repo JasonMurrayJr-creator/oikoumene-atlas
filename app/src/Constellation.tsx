@@ -1,8 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { config } from "./council-data";
-import { against, councils, institutions, isOn, kinds, links, PALAMAS, people, route, sees, stayAt, placeOf, topicById, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
+import { against, councils, institutions, isOn, kinds, links, PALAMAS, people, personById, route, sees, stayAt, placeOf, topicById, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
 import { onScreen, type View } from "./BaseMap";
-import portrait from "./palamas.jpg";
 
 export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; letters: boolean; institutions: boolean }
 type XY = [number, number];
@@ -324,15 +323,15 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
         const [x, y] = seat.get(p.id)!;
         const faded = focus && focus !== p.id && !near.has(p.id);
         return (
-          <button key={p.id} type="button" className={`face ${standing(p.id)}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
-            <span aria-hidden="true">{monogram(p.id)}</span>
+          <button key={p.id} type="button" className={`face ${standing(p.id)}${p.portrait ? " pictured" : ""}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
+            <span aria-hidden="true">{p.portrait ? <img src={p.portrait.face} alt="" draggable={false} /> : monogram(p.id)}</span>
             <b>{shortName(p.id, p.name)}</b>
           </button>
         );
       })}
       {!quiet && seat.has(PALAMAS) && (
         <button type="button" className={`face self${palamas.moving ? " moving" : ""}`} aria-pressed={focus === PALAMAS} style={{ transform: `translate(${seat.get(PALAMAS)![0]}px, ${seat.get(PALAMAS)![1]}px)` }} onClick={() => onSelect({ type: "person", id: PALAMAS })}>
-          <span><img src={portrait} alt="" draggable={false} /></span>
+          <span><img src={personById.get(PALAMAS)!.portrait!.face} alt="" draggable={false} /></span>
           <b>Gregory Palamas</b>
         </button>
       )}

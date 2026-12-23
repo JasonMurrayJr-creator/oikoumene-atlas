@@ -135,7 +135,8 @@ export const Place = z
   })
   .refine((p) => (p.lat === null) === (p.lon === null) && (p.lat === null) === (p.tier === null), "coordinates and tier go together");
 
-export const PersonCard = z.strictObject({ person: id("person"), years: z.string().min(1), role: z.string().min(1) });
+/* `portrait` says what the likeness rests on. The picture is in src/portraits, under the person's own name. */
+export const PersonCard = z.strictObject({ person: id("person"), years: z.string().min(1), role: z.string().min(1), portrait: z.string().min(1).optional() });
 
 /* Something Palamas wrote. `person` and `place` say who it went to and where, when the map knows them. */
 export const WorkCard = z

@@ -75,7 +75,15 @@ export const links: Link[] = (relationshipRows as Relationship[]).flatMap((r) =>
   return type.kind && claim ? [{ id: r.id, from: r.subject, to: r.object, kind: type.kind, label: type.label!, inverse: type.inverse!, claim, time: claim.time! }] : [];
 });
 
-export interface Person extends PersonCard { id: string; name: string; stays: Stay[]; home: Stay; links: Link[] }
+/* A small round face for the map, and the whole picture for the panel. */
+const pictures = import.meta.glob<string>("./portraits/*.webp", { eager: true, query: "?url", import: "default" });
+export interface Portrait { face: string; full: string; note: string }
+const portraitOf = ({ person, portrait }: PersonCard): Portrait | undefined => {
+  const file = `./portraits/${person.replace("person:", "")}`;
+  return portrait ? { face: pictures[`${file}-face.webp`]!, full: pictures[`${file}.webp`]!, note: portrait } : undefined;
+};
+
+export interface Person extends Omit<PersonCard, "portrait"> { id: string; name: string; portrait?: Portrait; stays: Stay[]; home: Stay; links: Link[] }
 
 const overlap = (a: Span, b: Span) => Math.min(a.to, b.to) - Math.max(a.from, b.from);
 
@@ -86,7 +94,7 @@ export const people: Person[] = (peopleRows as PersonCard[]).map((card) => {
   /* With all years shown, a person stands where they were for most of their link with Palamas. */
   const shared = (s: Stay) => Math.max(...withPalamas.map((l) => overlap(l.time, s.time)), -99);
   const home = card.person === PALAMAS ? route.at(-1)! : own.reduce((a, b) => (shared(b) > shared(a) ? b : a));
-  return { ...card, id: card.person, name: nameOf(card.person), stays: card.person === PALAMAS ? route : own, home, links: mine };
+  return { ...card, id: card.person, name: nameOf(card.person), portrait: portraitOf(card), stays: card.person === PALAMAS ? route : own, home, links: mine };
 });
 export const personById = byId(people);
 

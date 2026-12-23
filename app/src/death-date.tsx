@@ -5,7 +5,7 @@ import "./style.css";
 import claimRows from "../data/claims.json";
 import disputes from "../data/disputes.json";
 import sourceRows from "../data/sources.json";
-import portrait from "./palamas.jpg";
+import portrait from "./portraits/gregory-palamas.webp";
 import type { Claim, Evidence, Source } from "./schema";
 import { SiteBar } from "./SiteBar";
 

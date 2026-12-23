@@ -88,6 +88,12 @@ describe("the data in the repository", () => {
     const today = (json("palamas/ideas.json") as Row[]).find((i) => i.topic === "concept:essence-and-energies")!.sections.at(-1);
     expect([today.title, claims.get(today.claims[0])]).toEqual(["Where scholars differ today", "source:pino"]);
   });
+  test("has a face and a whole picture for everyone with a portrait, and no picture without a note on what it rests on", () => {
+    const files = readdirSync(new URL("../src/portraits", import.meta.url)).sort();
+    const named = (json("people.json") as Row[]).filter((p) => p.portrait).map((p) => p.person.replace("person:", ""));
+    expect(files).toEqual(named.flatMap((n) => [`${n}-face.webp`, `${n}.webp`]).sort());
+    expect(named.length).toBe(17);
+  });
   test("says what each council did, uses every statement once, and gives a page for each", () => {
     const acts = json("palamas/council-acts.json") as Row[];
     const claims = json("palamas/council-act-claims.json") as Row[];

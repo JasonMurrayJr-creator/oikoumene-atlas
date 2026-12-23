@@ -10,7 +10,6 @@ import {
 import { read, same, start, write, type Scene, type Spot } from "./address";
 import { BaseMap, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
 import { Constellation, monogram, standing, type Shown } from "./Constellation";
-import portrait from "./palamas.jpg";
 import type { Claim, Evidence } from "./schema";
 import { advance, nextEvent, previousEvent, SPEEDS } from "./playback";
 import { SiteBar } from "./SiteBar";
@@ -450,13 +449,22 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
   return (
     <article>
       <header className="who">
-        <span className={`medallion ${standing(person.id)}`}>{self ? <img src={portrait} alt="Icon of St Gregory Palamas" /> : <i aria-hidden="true">{monogram(person.id)}</i>}</span>
+        <span className={`medallion ${standing(person.id)}`}>{person.portrait ? <img src={person.portrait.face} alt="" /> : <i aria-hidden="true">{monogram(person.id)}</i>}</span>
         <div>
           <h2>{self ? "St Gregory Palamas" : person.name}</h2>
           <p>{person.role}</p>
           <p>{person.years}</p>
         </div>
       </header>
+      {person.portrait && (
+        <details className="portrait" key={person.id}>
+          <summary>See the whole portrait</summary>
+          <figure>
+            <img src={person.portrait.full} loading="lazy" alt={`Modern illustration of ${person.name}`} />
+            <figcaption>Modern illustration. {person.portrait.note}</figcaption>
+          </figure>
+        </details>
+      )}
       {self && <p>The year of death is disputed. <a href="./palamas-death-date.html">See the evidence</a></p>}
       {self && <Life t={t} onTime={onTime} onSelect={onSelect} />}
       {self && <Writings open={work} t={t} onTime={onTime} onSelect={onSelect} />}
@@ -738,7 +746,7 @@ function Intro({ lost, onSelect }: { lost: boolean; onSelect: (s: Selection) => 
       <p>Click a face, a dot or a council. Press play to watch the years pass.</p>
       <Chips label="What they argued about" items={ideas.map((i) => ({ id: i.id, name: i.short, go: () => onSelect({ type: "idea", id: i.id }) }))} />
       <p>Every record names its source and page. All of them are still under review.</p>
-      <p>Faces are letters where no portrait has been chosen. They fan out around the place they belong to, and a thin line leads back to it.</p>
+      <p>The portraits are modern illustrations. Open a person to read what each one rests on. Letters stand for people who have no portrait yet. Faces fan out around the place they belong to, and a thin line leads back to it.</p>
       <p className="proof">Relief: Terrain Tiles on AWS (Mapzen and its data providers). Coasts and rivers: Natural Earth.</p>
     </article>
   );
