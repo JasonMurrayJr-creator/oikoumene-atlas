@@ -13,10 +13,10 @@ async function walk(browser, name, width, height, theme) {
   page.on("pageerror", (e) => expect(false, `${name}: ${e.message}`));
   page.on("console", (m) => { if (m.type() === "error") expect(false, `${name}: ${m.text()}`); });
   await page.addInitScript((t) => { if (location.protocol !== "about:") localStorage.setItem("theme", t); }, theme);
-  const open = async (hash) => {
+  const open = async (hash, sign = ".face.self") => {
     await page.goto("about:blank");
     await page.goto(`${url}#${hash}`);
-    await page.locator(".face.self").waitFor();
+    await page.locator(sign).first().waitFor();
     await page.waitForTimeout(700);
   };
   const card = () => page.locator(".chapter").innerText();
@@ -54,19 +54,19 @@ async function walk(browser, name, width, height, theme) {
   expect(stops > 18, `${name}: ${stops} events on the road`);
 
   for (const [year, on] of [["0590-00", []], ["0636-30", ["cyprus-636"]], ["0649-80", ["lateran-649"]], ["0681-00", ["constantinople-680"]]]) {
-    await open(`map--maximus--at-${year}`);
+    await open(`map--maximus--at-${year}`, ".chapter");
     const there = await page.locator("[data-council]").evaluateAll((all) => all.map((e) => e.dataset.council.replace("event:", "")));
     expect(there.join() === on.join(), `${name}: councils on the map at ${year}: ${there.join() || "none"}`);
   }
   await open("map--maximus--at-0662-60");
   expect(/Schemaris[\s\S]*Third exile, under Constans II/.test(await card()), `${name}: in August 662 he is at Schemaris`);
   expect((await page.locator("circle.region").count()) >= 1 && (await page.locator(".face.self.somewhere").count()) === 1, `${name}: a disputed site is drawn as a region`);
-  await open("map--maximus--at-0681-00");
+  await open("map--maximus--at-0681-00", ".chapter");
   expect(/did not name him/.test(await card()), `${name}: after his death the card tells of the council of 680`);
   const side = async (year) => { await range.fill(String(year)); return page.locator(".face", { hasText: "Pyrrhus" }).first().getAttribute("class").catch(() => ""); };
   const [friend, foe] = [await side(646.5), await side(654.2)];
   expect(friend !== foe, `${name}: the ring of Pyrrhus changes between 646 and 654 (${friend} / ${foe})`);
-  await open("council-lateran-649--maximus--at-0649-80");
+  await open("council-lateran-649--maximus--at-0649-80", ".panel h2");
   expect(/Lateran/.test(await page.locator(".panel h2").innerText()), `${name}: the council opens`);
 
   if (!small) expect(await page.evaluate(() => document.querySelector(".timeline").getBoundingClientRect().top - (document.querySelector(".panel")?.getBoundingClientRect().bottom ?? 0) > 0), `${name}: the panel stops above the timeline`);
