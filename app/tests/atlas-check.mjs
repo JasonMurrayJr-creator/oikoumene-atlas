@@ -122,8 +122,8 @@ async function walk(browser, name, width, height, theme, map) {
   expect(/Russell 2020, pp?\. \d/.test(await page.locator(".panel .proof").first().innerText()), `${name}: a link shows its page`);
   await page.keyboard.press("Escape");
   await page.keyboard.press("Escape");
-  /* He comes onto the map to receive the first letter, goes, and is back in the capital before the councils. */
-  for (const [year, there] of [[1335, false], [1336.42, true], [1338.5, false], [1340.9, true]]) {
+  /* He comes onto the map to receive the first letter, goes, and is back in the capital from 1340. */
+  for (const [year, there] of [[1335, false], [1336.42, true], [1338.5, false], [1340, true], [1340.9, true]]) {
     await page.getByRole("slider", { name: "Year" }).fill(String(year));
     await page.waitForTimeout(500);
     expect((await page.locator(".face", { hasText: "Akindynos" }).count() === 1) === there, `${name}: Akindynos is ${there ? "on" : "off"} the map in ${year}`);
