@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, test } from "vitest";
 import { read, start, write } from "../src/address";
-import { beginnings, councils as allCouncils, ideas, institutions, PALAMAS, sees, works, type Selection } from "../src/atlas-data";
+import { beginnings, councils as allCouncils, ideas, institutions, PALAMAS, personById, sees, stayAt, works, type Selection } from "../src/atlas-data";
 import { advance, events, nextEvent, previousEvent } from "../src/playback";
 import { applyCorrections } from "../src/corrections";
 import { presence, strength } from "../src/meetings";
@@ -231,6 +231,13 @@ describe("councils follow the timeline", () => {
     expect(strength(new Map([[c!.id, false]]), c!, c!.time.from)).toBe(0);
     expect(strength(new Map(), c!, c!.time.from)).toBe(1);
   });
+});
+
+test("everyone on the map who gets a letter is there to receive it", () => {
+  for (const w of works.filter((x) => x.kind === "letter" && x.person && x.person !== PALAMAS)) {
+    const { from, to } = w.time;
+    expect([0.2, 0.5, 0.8].some((f) => stayAt(personById.get(w.person!)!, from + (to - from) * f)), w.id).toBe(true);
+  }
 });
 
 type Row = Record<string, any>;

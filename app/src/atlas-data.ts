@@ -170,9 +170,9 @@ export const works: Work[] = (workRows as WorkCard[]).map((card) => {
   const claim = (workClaims as unknown as Claim[]).find((c) => c.entity === card.work)!;
   return { ...card, id: card.work, name: nameOf(card.work), claim, time: claim.time! };
 });
-/* The works that may belong to a moment, the most closely dated first. One dated to a day stays for three months, so that it can be read. */
+/* The works that may belong to a moment, the most closely dated first. One dated to a day stays for four months, so that it can be read and a letter is seen to arrive. */
 export const worksAt = (t: number) =>
-  works.filter((w) => w.time.from <= t && t <= Math.max(w.time.to, w.time.from + 0.25))
+  works.filter((w) => w.time.from <= t && t <= Math.max(w.time.to, w.time.from + 0.35))
     .sort((a, b) => (a.time.to - a.time.from) - (b.time.to - b.time.from) || Number(b.kind === "letter") - Number(a.kind === "letter") || b.time.from - a.time.from);
 
 /* Institutions and ideas, with the people tied to each. */

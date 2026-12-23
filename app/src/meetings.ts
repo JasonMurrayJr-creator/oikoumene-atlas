@@ -1,7 +1,7 @@
 import type { Council } from "./atlas-data";
 
 /* A council comes onto the map shortly before it meets and leaves some while after it. For Palamas that is about
-   two months before and four after; for Athanasius, whose years pass faster, nine months and twenty-one. */
+   two months before and four after. */
 const LEAD = 0.15;
 const TRAIL = 0.35;
 
