@@ -63,6 +63,12 @@ async function walk(browser, name, width, height, theme) {
   expect(/21 October 346[\s\S]*Alexandria/.test(await card()), `${name}: a link opens his return in October 346`);
   await open("map--athanasius--at-0346-70");
   expect(/Second exile/.test(await card()), `${name}: just before it he is still in his second exile`);
+  for (const [year, on] of [["0325-50", ["nicaea-325"]], ["0330-00", []], ["0343-90", ["serdica-343", "philippopolis-343"]], ["0350-00", []]]) {
+    await open(`map--athanasius--at-${year}`);
+    const there = await page.locator("[data-council]").evaluateAll((all) => all.map((e) => e.dataset.council.replace("event:", "")));
+    expect(there.join() === on.join(), `${name}: councils on the map at ${year}: ${there.join() || "none"}`);
+    expect(((await page.locator(".dot").count()) > 0) === on.length > 0, `${name}: bishops' cities at ${year} come and go with the councils`);
+  }
   await open("map--athanasius--at-0357-50");
   expect(/whereabouts unknown[\s\S]*Third exile, under Constantius II/.test(await card()), `${name}: in 357 he is in hiding`);
   expect((await page.locator("circle.region").count()) === 1 && (await page.locator(".face.self.somewhere").count()) === 1, `${name}: hiding is drawn as a region`);

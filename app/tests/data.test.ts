@@ -3,6 +3,7 @@ import { describe, expect, test } from "vitest";
 import { read, start, write } from "../src/address";
 import { search, type Selection, type Study } from "../src/atlas-data";
 import { applyCorrections } from "../src/corrections";
+import { presence, strength } from "../src/meetings";
 import { athanasius, palamas, studies } from "../src/studies";
 import { check, CorrectedRecord, Correction, CouncilRecord, type Dataset } from "../src/schema";
 
@@ -177,8 +178,13 @@ describe("links", () => {
     const scene = { ...start(), selection: null, t: 1344.56, beginning: beginnings[1]!, spot: { lon: 24.265, lat: 40.215, zoom: 6.5 } };
     scene.shown.kinds.delete("ally");
     scene.shown.letters = false;
-    scene.shown.councils.delete("event:adrianople-1346");
+    scene.shown.councils.set("event:adrianople-1346", false).set("event:constantinople-1351", true);
     expect(read(write(scene))).toEqual(scene);
+    for (const on of [true, false]) {
+      scene.shown.councils = new Map(palamas.councils.map((c) => [c.id, on]));
+      expect(write(scene)).toContain(`--${on ? "on" : "off"}-councils`);
+      expect(read(write(scene))).toEqual(scene);
+    }
   });
   test("a link to nothing is refused, and an unknown part is passed over", () => {
     expect(read("person-nobody")).toBeUndefined();
@@ -214,6 +220,24 @@ describe("playback", () => {
     const route = stays.map((s) => s.id);
     expect(route).toContain("claim:palamas-at-enters-autumn-1350");
     expect(route.filter((id) => /-(rigo|russell)$/.test(id))).toEqual([]);
+  });
+});
+
+describe("councils follow the timeline", () => {
+  test.each(studies.map((s) => [s.id, s] as const))("each council of %s is on the map while it meets, and none is at every date", (_id, { councils, years, linger }: Study) => {
+    for (const c of councils) {
+      for (const t of [c.time.from, c.time.to]) expect(presence(c, t, linger), c.id).toBe(1);
+      expect(presence(c, c.time.from - 0.2 * linger, linger), c.id).toBe(0);
+      expect(presence(c, c.time.to + 0.4 * linger, linger), c.id).toBe(0);
+      expect(presence(c, null, linger), c.id).toBe(0);
+    }
+    expect(councils.some((c) => presence(c, years.beginnings[0]!.at, linger) > 0)).toBe(false);
+  });
+  test("a switch set by hand wins over the date", () => {
+    const [c] = palamas.councils;
+    expect(strength(new Map([[c!.id, true]]), c!, 1300, palamas.linger)).toBe(1);
+    expect(strength(new Map([[c!.id, false]]), c!, c!.time.from, palamas.linger)).toBe(0);
+    expect(strength(new Map(), c!, c!.time.from, palamas.linger)).toBe(1);
   });
 });
 

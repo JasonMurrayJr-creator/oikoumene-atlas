@@ -97,9 +97,20 @@ async function walk(browser, name, width, height, theme, map) {
   await page.getByRole("switch", { name: "Show on the map" }).uncheck();
   expect((await page.locator(".house").count()) === 0, `${name}: institutions switched off`);
   await page.getByRole("switch", { name: "Show on the map" }).check();
-  await page.getByRole("button", { name: "Hide all" }).click();
+  const switches = () => page.locator(".council-list input:checked").count();
+  expect((await page.locator(".dot").count()) === 0 && (await switches()) === 0, `${name}: no council is on the map with all years shown`);
+  await page.getByRole("button", { name: "All", exact: true }).click();
+  expect((await page.locator(".dot").count()) > 0 && (await switches()) === 9, `${name}: every council can be switched on by hand`);
+  await page.getByRole("button", { name: "None", exact: true }).click();
   expect((await page.locator(".dot").count()) === 0, `${name}: councils switched off`);
-  await page.getByRole("button", { name: "Show all" }).click();
+  await page.getByRole("button", { name: "By date" }).click();
+  await layers();
+  for (const [year, on] of [[1349, 0], [1351.5, 1], [1353, 0]]) {
+    await range.fill(String(year));
+    expect((await switches()) === on && ((await page.locator(".dot").count()) > 0) === on > 0, `${name}: ${on} councils on the map in ${year}`);
+  }
+  await page.getByRole("button", { name: "All years" }).click();
+  await layers();
   await layers();
 
   await page.getByRole("searchbox").fill("zzyzx");
