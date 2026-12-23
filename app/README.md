@@ -51,6 +51,10 @@ An institution stands at a place but is never the same record as the place: Thes
 
 The address always names what is on the screen, for example `atlas.html#person-akindynos--at-1344-50--off-ally`. The first part is the subject (`person-`, `council-`, `work-`, `see-`, `institution-`, `idea-` or `map`). Later parts are the year, `controversy` for the shorter timeline, the layers that are off, and the position of the map. Only letters, digits and hyphens are used. Do not rename an id once it is published, or its links break. `src/address.ts` reads and writes them. If the page is shown inside another page, `<meta name="atlas-address" content="…">` gives the address that "Copy link" should use.
 
+## Councils by date
+
+A council and the cities of its bishops come onto the map shortly before it meets and fade some while after (`src/meetings.ts`). With all years shown there are none. A switch in the layers sets one by hand, which a link keeps as `on-` or `off-` and its name; "By date" gives them all back to the timeline. The council or see that is open is always drawn.
+
 ## Playback
 
 "Next event" steps through the councils and each move Palamas made. Playback (`src/playback.ts`) runs at three speeds. Normal is one month a second, and it holds each of Palamas's stays long enough to read the card beside it. Palamas always travels: his route draws itself behind him, and a jump in time sends him gliding to the new place. `node tests/travel-check.mjs` follows him frame by frame and fails if he leaps. The road only joins known places; no source records the way between them.

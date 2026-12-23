@@ -2,9 +2,10 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { config } from "./council-data";
 import { against, councils, institutions, isOn, links, PALAMAS, people, personById, route, sees, stayAt, placeOf, topicById, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
 import { onScreen, type View } from "./BaseMap";
+import { presence, strength, type ByHand } from "./meetings";
 import { isFresh, ring, standing } from "./standing";
 
-export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; letters: boolean; institutions: boolean }
+export interface Shown { kinds: Set<Kind>; councils: ByHand; journey: boolean; letters: boolean; institutions: boolean }
 type XY = [number, number];
 
 const GREEK: Record<string, string> = {
@@ -116,8 +117,9 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     const i = Math.min(Math.floor(p), route.length - 2);
     return part(put(route[i]!.place as Point), put(route[i + 1]!.place as Point), ROAD_BEND, p - i).end;
   });
-  const heldBy = (c: Council) => shown.councils.has(c.id) && (t === null || c.time.from <= t);
   const council = selection?.type === "council" ? councils.find((c) => c.id === selection.id) : undefined;
+  /* The council that is open is always on the map. */
+  const force = new Map(councils.map((c) => [c, c === council ? 1 : strength(shown.councils, c, t)]));
   const topic = selection?.type === "institution" || selection?.type === "idea" ? topicById.get(selection.id) : undefined;
   const focus = selection?.type === "person" ? selection.id : topic?.id;
 
@@ -175,15 +177,19 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
 
   /* Dots for the sees, larger where more councils were signed. */
   const dots = sees.flatMap((s) => {
-    const entries = s.entries.filter((e) => heldBy(e.council));
+    const picked = selection?.type === "see" && selection.id === s.id;
+    const present = s.entries.filter((e) => force.get(e.council)! > 0);
+    /* A see that is open keeps its dot between councils. */
+    const entries = present.length || !picked ? present : s.entries;
     if (!entries.length) return [];
+    const opacity = picked ? 1 : Math.max(...entries.map((e) => force.get(e.council)!));
     const [x, y] = put(s);
     if (x < -40 || y < -40 || x > view.width + 40 || y > view.height + 40) return [];
     const here = new Set(entries.map((e) => e.council.id)).size;
     const opposed = entries.some((e) => (!council || e.council === council) && e.signer.sign === "opposed");
     const later = !!council && entries.filter((e) => e.council === council).every((e) => e.signer.sign === "later");
     const lit = council ? entries.some((e) => e.council === council) : true;
-    return [{ s, x, y, r: 3 + Math.min(here, 4) * 0.9, opposed, later, lit, picked: selection?.type === "see" && selection.id === s.id }];
+    return [{ s, x, y, r: 3 + Math.min(here, 4) * 0.9, opposed, later, lit, picked, opacity: lit && opacity < 1 ? opacity : undefined }];
   });
 
   /* Names of towns, where there is room for them. */
@@ -265,14 +271,14 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
         </g>
         <g className="dots">
           {dots.map((d) => (
-            <g key={d.s.id} className={`dot${d.opposed ? " opposed" : ""}${d.lit ? "" : " dim"}${d.picked ? " picked" : ""}`} data-see={d.s.name} onClick={() => onSelect({ type: "see", id: d.s.id })}>
+            <g key={d.s.id} className={`dot${d.opposed ? " opposed" : ""}${d.lit ? "" : " dim"}${d.picked ? " picked" : ""}`} data-see={d.s.name} opacity={d.opacity} onClick={() => onSelect({ type: "see", id: d.s.id })}>
               <circle cx={d.x} cy={d.y} r={d.r * 3.6} fill={`url(#glow${d.opposed ? "-red" : ""})`} />
               {d.s.tier === "A" ? <circle className="core" cx={d.x} cy={d.y} r={d.r} />
                 : <rect className={d.s.tier === "C" ? "core open" : "core"} x={d.x - d.r} y={d.y - d.r} width={d.r * 2} height={d.r * 2} transform={d.s.tier === "C" ? `rotate(45 ${d.x} ${d.y})` : undefined} />}
               <title>{d.s.name}</title>
             </g>
           ))}
-          {names.map((d) => <text key={d.s.id} className={d.lit ? undefined : "dim"} x={d.x + d.side * (d.r + 5)} y={d.y + 4} textAnchor={d.side > 0 ? "start" : "end"}>{d.s.name}</text>)}
+          {names.map((d) => <text key={d.s.id} className={d.lit ? undefined : "dim"} opacity={d.opacity} x={d.x + d.side * (d.r + 5)} y={d.y + 4} textAnchor={d.side > 0 ? "start" : "end"}>{d.s.name}</text>)}
         </g>
         {!quiet && <g className="stems">
           {others.map(({ p, at }) => {
@@ -314,9 +320,11 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           })}
         </g>
         {readers.map((r) => <text key={r.id} className="reader" x={r.x} y={r.y}>{r.text}</text>)}
-        {councils.filter((c) => heldBy(c) && (c === council || (t !== null && t - c.time.from < 0.9))).map((c) => {
+        {councils.filter((c) => force.get(c)! > 0).map((c) => {
           const [x, y] = put(c.place as Point);
-          return <circle key={c.id} className={`ripple ${c.side}`} cx={x} cy={y} r={34} />;
+          /* One that is switched on away from its date stands still. */
+          const now = c === council || presence(c, t) > 0;
+          return <g key={c.id} opacity={force.get(c)} data-council={c.id}><circle className={`${now ? "ripple" : "ripple still"} ${c.side}`} cx={x} cy={y} r={now ? 34 : 13} /></g>;
         })}
       </svg>
       {!quiet && others.map(({ p, stand }) => {

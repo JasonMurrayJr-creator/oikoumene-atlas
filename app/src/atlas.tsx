@@ -10,6 +10,7 @@ import {
 import { read, same, start, write, type Scene, type Spot } from "./address";
 import { BaseMap, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
 import { Constellation, monogram, type Shown } from "./Constellation";
+import { strength } from "./meetings";
 import { ring, standing, stepsOf, turned } from "./standing";
 import type { Claim, Evidence } from "./schema";
 import { advance, nextEvent, previousEvent, SPEEDS } from "./playback";
@@ -114,7 +115,6 @@ function Atlas() {
     setLayersOpen(false);
     if (s.type === "council") {
       const c = councilById.get(s.id)!;
-      setShown((v) => ({ ...v, councils: new Set([...v.councils, s.id]) }));
       setT((now) => (now !== null && now < c.time.from ? c.time.to : now));
     }
     const to = s.type === "see" && !travel ? undefined : targetOf(s);
@@ -175,7 +175,7 @@ function Atlas() {
           <Search onPick={({ type, id, work }) => select({ type, id, work }, true)} />
           <button type="button" className="layers-button" aria-expanded={layersOpen} onClick={() => { setLayersOpen(!layersOpen); setPanelOpen(false); }}>Layers</button>
         </div>
-        <Layers open={layersOpen} shown={shown} setShown={setShown} current={selection} onSelect={select} onHome={() => setTarget({ ...HOME })} />
+        <Layers open={layersOpen} t={t} shown={shown} setShown={setShown} current={selection} onSelect={select} onHome={() => setTarget({ ...HOME })} />
         {panelOpen && (
           <aside className="panel" aria-label="Details">
             <button type="button" className="close" aria-label="Close details" onClick={clear}>×</button>
@@ -265,11 +265,13 @@ function Search({ onPick }: { onPick: (s: Selection) => void }) {
   );
 }
 
-interface LayersProps { open: boolean; shown: Shown; setShown: (f: (s: Shown) => Shown) => void; current: Selection | null; onSelect: (s: Selection) => void; onHome: () => void }
+interface LayersProps { open: boolean; t: number | null; shown: Shown; setShown: (f: (s: Shown) => Shown) => void; current: Selection | null; onSelect: (s: Selection) => void; onHome: () => void }
 
-function Layers({ open, shown, setShown, current, onSelect, onHome }: LayersProps) {
+function Layers({ open, t, shown, setShown, current, onSelect, onHome }: LayersProps) {
   const flip = <T,>(set: Set<T>, item: T) => { const next = new Set(set); if (!next.delete(item)) next.add(item); return next; };
-  const all = shown.councils.size === councils.length;
+  const byHand = shown.councils;
+  const every = (on: boolean) => byHand.size === councils.length && councils.every((c) => byHand.get(c.id) === on);
+  const setAll = (on?: boolean) => setShown((s) => ({ ...s, councils: new Map(on === undefined ? [] : councils.map((c) => [c.id, on])) }));
   return (
     <section className={open ? "layers open" : "layers"} aria-label="Layers">
       <h2>Saint network</h2>
@@ -290,11 +292,17 @@ function Layers({ open, shown, setShown, current, onSelect, onHome }: LayersProp
         </li>
       </ul>
       <p className="hint">Rings follow the timeline. A grey ring means no side taken yet, and a faint one that the link has ended.</p>
-      <h2>Councils <button type="button" className="plain" onClick={() => setShown((s) => ({ ...s, councils: new Set(all ? [] : councils.map((c) => c.id)) }))}>{all ? "Hide all" : "Show all"}</button></h2>
+      <h2>Councils</h2>
+      <div className="which" role="group" aria-label="Which councils to show">
+        <button type="button" aria-pressed={byHand.size === 0} onClick={() => setAll()}>By date</button>
+        <button type="button" aria-pressed={every(true)} onClick={() => setAll(true)}>All</button>
+        <button type="button" aria-pressed={every(false)} onClick={() => setAll(false)}>None</button>
+      </div>
+      <p className="hint">Each council and its bishops appear around its date, unless you switch it yourself.</p>
       <ul className="council-list">
         {councils.map((c) => (
           <li key={c.id} className={c.side}>
-            <input type="checkbox" role="switch" aria-label={`Show ${c.name}`} checked={shown.councils.has(c.id)} onChange={() => setShown((s) => ({ ...s, councils: flip(s.councils, c.id) }))} />
+            <input type="checkbox" role="switch" aria-label={`Show ${c.name}`} checked={strength(byHand, c, t) > 0} onChange={(e) => { const on = e.target.checked; setShown((s) => ({ ...s, councils: new Map(s.councils).set(c.id, on) })); }} />
             <button type="button" className="plain" aria-current={current?.id === c.id || undefined} onClick={() => onSelect({ type: "council", id: c.id })}>{c.short}</button>
             <span>{c.signers.length ? `${c.signers.length} names` : "no list"}</span>
           </li>

@@ -48,6 +48,7 @@
 .family { stroke: var(--family); stroke-dasharray: 2 4; }
 .ties .faint { opacity: 0.2; }
 .ripple { fill: none; stroke: var(--gold); stroke-width: 2; transform-box: fill-box; transform-origin: center; }
+.ripple.still { stroke-dasharray: 3 3; }
 .ripple.against { stroke: var(--opponent); }
 
 .house { pointer-events: auto; cursor: pointer; }
@@ -128,6 +129,10 @@
 .layers ul { display: grid; gap: 6px; }
 .layers label { display: flex; align-items: center; gap: 9px; cursor: pointer; }
 .stroke { flex: none; }
+.which { display: grid; grid-template-columns: 1.3fr 1fr 1fr; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+.which button { min-height: 32px; padding: 3px 6px; border: 0; border-radius: 0; font-size: 14px; }
+.which button + button { border-left: 1px solid var(--line); }
+.which button[aria-pressed="true"] { background: var(--gold); color: var(--gold-ink); }
 .council-list li { display: grid; grid-template-columns: auto 1fr auto; gap: 9px; align-items: center; }
 .names-list { grid-template-columns: 1fr 1fr; }
 /* Where one of several can be chosen, only the chosen one is underlined in gold, as in the site bar. */
@@ -360,6 +365,6 @@
   @keyframes post { from { offset-distance: 12%; opacity: 0; } 12%, 85% { opacity: 1; } to { offset-distance: 94%; opacity: 0; } }
   .words { animation: turn 0.5s ease-out both; }
   @keyframes turn { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
-  .ripple { animation: ripple 2.4s ease-out infinite; }
+  .ripple:not(.still) { animation: ripple 2.4s ease-out infinite; }
   @keyframes ripple { from { transform: scale(0.2); opacity: 1; } to { transform: scale(1.7); opacity: 0; } }
 }

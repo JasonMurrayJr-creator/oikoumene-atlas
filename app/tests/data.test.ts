@@ -4,6 +4,7 @@ import { read, start, write } from "../src/address";
 import { beginnings, councils as allCouncils, ideas, institutions, PALAMAS, sees, works, type Selection } from "../src/atlas-data";
 import { advance, events, nextEvent, previousEvent } from "../src/playback";
 import { applyCorrections } from "../src/corrections";
+import { presence, strength } from "../src/meetings";
 import { standing, stepsOf, turned } from "../src/standing";
 import { check, CorrectedRecord, Correction, CouncilRecord, type Dataset } from "../src/schema";
 
@@ -164,8 +165,13 @@ describe("links", () => {
     const scene = { ...start(), selection: null, t: 1344.56, beginning: beginnings[1], spot: { lon: 24.265, lat: 40.215, zoom: 6.5 } };
     scene.shown.kinds.delete("ally");
     scene.shown.letters = false;
-    scene.shown.councils.delete("event:adrianople-1346");
+    scene.shown.councils.set("event:adrianople-1346", false).set("event:constantinople-1351", true);
     expect(read(write(scene))).toEqual(scene);
+    for (const on of [true, false]) {
+      scene.shown.councils = new Map(allCouncils.map((c) => [c.id, on]));
+      expect(write(scene)).toContain(`--${on ? "on" : "off"}-councils`);
+      expect(read(write(scene))).toEqual(scene);
+    }
   });
   test("a link to nothing is refused, and an unknown part is passed over", () => {
     expect(read("person-nobody")).toBeUndefined();
@@ -206,6 +212,24 @@ describe("playback", () => {
     const dated = (json("palamas/stays.json") as Row[]).filter((s) => s.dispute === "dispute:palamas-enters-athos");
     expect(dated.map((s) => [s.id, s.preferred])).toEqual([["claim:palamas-at-vatopedi", true], ["claim:palamas-at-athos-1314", false], ["claim:palamas-at-athos-1316", false]]);
     expect(stays.filter((s) => s.dispute === "dispute:palamas-enters-athos").map((s) => s.id)).toEqual(["claim:palamas-at-vatopedi"]);
+  });
+});
+
+describe("councils follow the timeline", () => {
+  test("each council is on the map while it meets, and none is at every date", () => {
+    for (const c of allCouncils) {
+      for (const t of [c.time.from, c.time.to]) expect(presence(c, t), c.id).toBe(1);
+      expect(presence(c, c.time.from - 0.2), c.id).toBe(0);
+      expect(presence(c, c.time.to + 0.4), c.id).toBe(0);
+      expect(presence(c, null), c.id).toBe(0);
+    }
+    expect(allCouncils.some((c) => presence(c, beginnings[0].at) > 0)).toBe(false);
+  });
+  test("a switch set by hand wins over the date", () => {
+    const [c] = allCouncils;
+    expect(strength(new Map([[c!.id, true]]), c!, 1300)).toBe(1);
+    expect(strength(new Map([[c!.id, false]]), c!, c!.time.from)).toBe(0);
+    expect(strength(new Map(), c!, c!.time.from)).toBe(1);
   });
 });
 
