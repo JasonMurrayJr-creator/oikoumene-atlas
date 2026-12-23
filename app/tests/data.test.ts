@@ -1,11 +1,12 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, test } from "vitest";
 import { read, start, write } from "../src/address";
-import { beginnings, councils as allCouncils, ideas, institutions, PALAMAS, sees, works, type Selection } from "../src/atlas-data";
-import { advance, events, nextEvent, previousEvent } from "../src/playback";
+import { search, type Selection, type Study } from "../src/atlas-data";
 import { applyCorrections } from "../src/corrections";
-import { standing, stepsOf, turned } from "../src/standing";
+import { athanasius, palamas, studies } from "../src/studies";
 import { check, CorrectedRecord, Correction, CouncilRecord, type Dataset } from "../src/schema";
+
+const { standing, stepsOf, turned, years: { beginnings }, play: { advance, events, nextEvent, previousEvent } } = palamas;
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
 const councils = readdirSync(new URL("../data/attestations/councils", import.meta.url)).map((f) => json(`attestations/councils/${f}`));
@@ -14,11 +15,11 @@ const records = councils.flatMap((c) => c.records);
 const palamite = readdirSync(new URL("../data/attestations/palamite", import.meta.url));
 
 const data = (): Dataset => ({
-  entities: json("entities.json"),
-  sources: json("sources.json"),
-  relationshipTypes: json("relationship-types.json"),
-  relationships: json("relationships.json"),
-  disputes: json("disputes.json"),
+  entities: [...json("entities.json"), ...json("athanasius/entities.json")],
+  sources: [...json("sources.json"), ...json("athanasius/sources.json")],
+  relationshipTypes: [...json("relationship-types.json"), ...json("athanasius/relationship-types.json")],
+  relationships: [...json("relationships.json"), ...json("athanasius/relationships.json")],
+  disputes: [...json("disputes.json"), ...json("athanasius/disputes.json")],
   claims: [
     ...json("claims.json"),
     ...json("palamas/stays.json"),
@@ -29,18 +30,20 @@ const data = (): Dataset => ({
     ...json("palamas/tie-claims.json"),
     ...json("palamas/life-claims.json"),
     ...json("palamas/council-act-claims.json"),
+    ...["stays", "relationship-claims", "council-claims", "council-act-claims", "work-claims", "life-claims", "person-claims"].flatMap((f) => json(`athanasius/${f}.json`)),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
-  places: json("places.json"),
-  people: json("people.json"),
-  councils: json("palamas/councils.json"),
-  acts: json("palamas/council-acts.json"),
-  works: json("palamas/works.json"),
+  places: [...json("places.json"), ...json("athanasius/places.json")],
+  people: [...json("people.json"), ...json("athanasius/people.json")],
+  acts: [...json("palamas/council-acts.json"), ...json("athanasius/council-acts.json")],
+  works: [...json("palamas/works.json"), ...json("athanasius/works.json")],
   topics: [...json("palamas/institutions.json"), ...json("palamas/ideas.json")],
-  life: json("palamas/life.json"),
   signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),
-  route: json("palamas/route.json"),
+  studies: [
+    { self: "person:gregory-palamas", name: "Palamas", councils: json("palamas/councils.json"), life: json("palamas/life.json"), exiles: [], route: json("palamas/route.json") },
+    { self: "person:athanasius", name: "Athanasius", councils: json("athanasius/councils.json"), life: json("athanasius/life.json"), exiles: json("athanasius/exiles.json"), route: json("athanasius/route.json") },
+  ],
 });
 
 describe("the data in the repository", () => {
@@ -143,25 +146,35 @@ describe("the data in the repository", () => {
 });
 
 describe("links", () => {
-  const people = json("people.json") as Row[];
-  test("every person, council, work, see, institution and idea has its own link, and each leads back to it", () => {
+  test.each(studies.map((s) => [s.id, s] as const))("every record of %s has its own link, and each leads back to it", (_id, study: Study) => {
     const all: Selection[] = [
-      ...people.map((p) => ({ type: "person" as const, id: p.person })),
-      ...allCouncils.map((c) => ({ type: "council" as const, id: c.id })),
-      ...works.map((w) => ({ type: "person" as const, id: PALAMAS, work: w.id })),
-      ...sees.map((s) => ({ type: "see" as const, id: s.id })),
-      ...institutions.map((i) => ({ type: "institution" as const, id: i.id })),
-      ...ideas.map((i) => ({ type: "idea" as const, id: i.id })),
+      ...study.people.map((p) => ({ type: "person" as const, id: p.id })),
+      ...study.councils.map((c) => ({ type: "council" as const, id: c.id })),
+      ...study.works.map((w) => ({ type: "person" as const, id: study.self, work: w.id })),
+      ...study.sees.map((s) => ({ type: "see" as const, id: s.id })),
+      ...study.institutions.map((i) => ({ type: "institution" as const, id: i.id })),
+      ...study.ideas.map((i) => ({ type: "idea" as const, id: i.id })),
     ];
-    const links = all.map((selection) => write({ ...start(), selection }));
+    const links = all.map((selection) => write({ ...start(study), selection }));
     expect(new Set(links).size).toBe(all.length);
     links.forEach((link, i) => {
       expect(link).toMatch(/^[a-z0-9-]+$/i);
       expect(read(link)?.selection).toEqual(all[i]);
+      expect(read(link)?.study).toBe(study);
     });
   });
+  test("a link shared before the map held a second saint still leads to Palamas", () => {
+    expect(read("person-akindynos--at-1344-50--off-family")).toMatchObject({ study: palamas, selection: { id: "person:akindynos" }, t: 1344.5 });
+    expect(read("map--controversy--view-24265-40215-650")).toMatchObject({ study: palamas, selection: null, spot: { lon: 24.265 } });
+  });
+  test("a link to the fourth century keeps its year, a place west of Greenwich and its saint, even when the saint's name is lost", () => {
+    const scene = { ...start(athanasius), t: 346.8, spot: { lon: -4.779, lat: 37.885, zoom: 6 } };
+    expect(write(scene)).toBe("person-athanasius--athanasius--at-0346-80--view-w4779-37885-600");
+    expect(read(write(scene))).toEqual(scene);
+    expect(read("person-antony")?.study).toBe(athanasius);
+  });
   test("a link keeps the moment, the beginning, the layers and the place on the map", () => {
-    const scene = { ...start(), selection: null, t: 1344.56, beginning: beginnings[1], spot: { lon: 24.265, lat: 40.215, zoom: 6.5 } };
+    const scene = { ...start(), selection: null, t: 1344.56, beginning: beginnings[1]!, spot: { lon: 24.265, lat: 40.215, zoom: 6.5 } };
     scene.shown.kinds.delete("ally");
     scene.shown.letters = false;
     scene.shown.councils.delete("event:adrianople-1346");
@@ -204,6 +217,52 @@ describe("playback", () => {
   });
 });
 
+describe("St. Athanasius", () => {
+  const rows = (f: string) => json(`athanasius/${f}.json`) as Row[];
+  const at = (who: string, t: number | null) => athanasius.standing(`person:${who}`, t).kind;
+  test("shares no id with the records of Palamas", () => {
+    for (const f of ["entities", "sources", "places", "disputes", "relationships"]) expect(rows(f).filter((r) => (json(`${f}.json`) as Row[]).some((o) => o.id === r.id)), f).toEqual([]);
+    expect(athanasius.people.filter((p) => palamas.personById.has(p.id))).toEqual([]);
+  });
+  test("holds the people, the councils, the writings and the five exiles", () => {
+    expect([athanasius.people, athanasius.councils, athanasius.works, athanasius.exiles].map((x) => x.length)).toEqual([37, 14, 19, 5]);
+    expect(athanasius.councils.filter((c) => c.signers.length).map((c) => [c.short, c.signers.length])).toEqual([["Nicaea 325", 206], ["Serdica 343", 48], ["Philippopolis 343", 49]]);
+  });
+  test("keeps all twelve disputes open: every reading on show, and no more than one preferred", () => {
+    expect(athanasius.questions).toHaveLength(12);
+    for (const q of athanasius.questions) for (const c of q.readings) expect(c.assessment, c.id).toBe("disputed");
+    const free = athanasius.questions.filter((q) => !q.readings.some((c) => c.preferred)).map((q) => q.id);
+    expect(free).toEqual(["dispute:contra-gentes-date", "dispute:athanasius-violence"]);
+  });
+  test("lets emperors and accusers change sides", () => {
+    expect([338, 340, 350, 356, 362].map((t) => at("constantius", t))).toEqual([null, "opponent", "patron", "opponent", "opponent"]);
+    expect([334, 336].map((t) => at("constantine", t))).toEqual(["patron", "opponent"]);
+    expect([336, 348, 355].map((t) => at("ursacius", t))).toEqual(["opponent", "ally", "opponent"]);
+    expect(athanasius.turned.map((id) => id.replace("person:", "")).sort()).toEqual(["arsenius", "constantine", "constantius", "ischyras", "john-archaph", "julian", "ursacius", "valens-emperor", "valens-mursa"]);
+  });
+  test("uses every statement once, and gives a section or page for each one it read", () => {
+    const acts = rows("council-acts").flatMap((a) => [...a.synopsis, ...[...a.decisions, ...a.definitions, ...a.canons.issued, ...a.canons.cited].map((x: Row) => x.claim)]);
+    expect(acts).toEqual(rows("council-act-claims").map((c) => c.id));
+    expect(rows("life").flatMap((c) => c.claims)).toEqual(rows("life-claims").map((c) => c.id));
+    const dated = rows("life").filter((c) => c.time);
+    expect(dated.map((c) => c.at)).toEqual(dated.map((c) => c.at).sort((a, b) => a - b));
+  });
+  test("draws no point for a place that is only a region", () => {
+    const vague = athanasius.route.filter((s) => s.place.region).map((s) => s.place.id);
+    expect(vague).toEqual(["place:thebaid", "place:lower-egypt", "place:whereabouts-unknown", "place:whereabouts-unknown", "place:chaereu", "place:new-river-villa"]);
+  });
+  test("plays in under twelve minutes, holds every stay for four seconds, and reaches the end", () => {
+    const { advance } = athanasius.play;
+    for (const s of athanasius.route) expect(advance(s.time.from, 3.99), s.claim.id).toBeLessThanOrEqual(s.time.to);
+    expect(advance(298.6, 12 * 60)).toBeGreaterThan(373);
+    expect(advance(298.6, 4 * 60)).toBeLessThan(373);
+  });
+  test("is found by the same search as Palamas", () => {
+    expect(search(studies, "Serdica")[0]).toMatchObject({ id: "event:serdica-343" });
+    expect(search(studies, "Akindynos")[0]!.study).toBe(palamas);
+  });
+});
+
 type Row = Record<string, any>;
 const claim = (d: Dataset, id = "claim:palamas-died-1357") => d.claims.find((c) => (c as Row).id === id) as Row;
 const approve = (c: Row) => Object.assign(c, { status: "approved", approvedBy: "a", approvedOn: "2026-12-22" });
@@ -231,7 +290,7 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["a stay with no place", (d) => { delete claim(d, "claim:palamas-at-nicaea").place; }, /needs a place and a time/],
   ["a stay at a place that does not exist", (d) => { claim(d, "claim:palamas-at-nicaea").place = "place:nowhere"; }, /unknown place/],
   ["a stay that ends before it starts", (d) => { claim(d, "claim:palamas-at-nicaea").time.to = 1300; }, /reversed/],
-  ["a journey out of order", (d) => { d.route.reverse(); }, /starts before/],
+  ["a journey out of order", (d) => { d.studies[0]!.route.reverse(); }, /starts before/],
   ["a place with half its coordinates", (d) => { (d.places[0] as Row).lat = null; }, /go together/],
   ["a signature at an unknown council", (d) => { (d.signatures[0] as Row).event = "event:nowhere"; }, /unknown council/],
   ["a signature with no page", (d) => { (d.signatures[0] as Row).locator = ""; }, /locator/],
@@ -246,12 +305,16 @@ const refused: [string, (d: Dataset) => void, RegExp][] = [
   ["an institution with no place", (d) => { (d.topics as Row[]).find((t) => t.kind === "monastery")!.place = null; }, /needs a place/],
   ["a see entered as a monastery", (d) => { (d.topics as Row[]).find((t) => t.kind === "see")!.kind = "monastery"; }, /cannot be a/],
   ["a statement about an idea with no source", (d) => { claim(d, "claim:theosis-1").evidence = []; }, /needs a source/],
-  ["a chapter that repeats a statement nobody entered", (d) => { (d.life as Row[])[1]!.claims = ["claim:nothing"]; }, /no statement/],
-  ["a chapter that points to someone with no panel", (d) => { (d.life as Row[])[1]!.mentions = ["person:nobody"]; }, /no panel/],
+  ["a chapter that repeats a statement nobody entered", (d) => { (d.studies[0]!.life as Row[])[1]!.claims = ["claim:nothing"]; }, /no statement/],
+  ["a chapter that points to someone with no panel", (d) => { (d.studies[0]!.life as Row[])[1]!.mentions = ["person:nobody"]; }, /no panel/],
   ["an idea that repeats a statement nobody entered", (d) => { (d.topics as Row[]).find((t) => t.kind === "idea")!.sections[0].claims = ["claim:nothing"]; }, /no statement/],
   ["an idea that names no scholar to follow", (d) => { delete (d.topics as Row[]).find((t) => t.kind === "idea")!.guides; }, /names the scholars/],
   ["an idea that follows a work it never draws on", (d) => { (d.topics as Row[]).find((t) => t.kind === "idea")!.guides[0].source = "source:rigo-1993"; }, /no statement draws on it/],
   ["an institution tied to no person", (d) => { d.relationships = d.relationships.filter((r) => (r as Row).object !== "institution:vatopedi"); }, /tied to no person/],
+  ["an exile by someone the map does not hold", (d) => { (d.studies[1]!.exiles as Row[])[0]!.by = "person:nobody"; }, /not on the map/],
+  ["a road through a place the map cannot draw", (d) => { delete (d.places as Row[]).find((p) => p.id === "place:thebaid")!.region; }, /cannot draw/],
+  ["a region for a place that has a point", (d) => { (d.places[0] as Row).region = { lat: 1, lon: 1, km: 1 }; }, /stands in for/],
+  ["a link with Athanasius that has no time", (d) => { delete claim(d, "claim:julius-received-athanasius").time; }, /needs a time/],
   ["an unknown field", (d) => { claim(d).certainty = "high"; }, /certainty/],
 ];
 

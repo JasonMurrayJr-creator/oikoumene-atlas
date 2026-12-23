@@ -96,7 +96,7 @@ export const Claim = z
     interpretation: z.string().min(1).nullable(),
     assessment: z.enum(["attested", "strongly_supported", "inferred", "disputed", "uncertain", "unverified"]),
     dispute: id("dispute").optional(),
-    /* For a link with Palamas: how the person stood to him in that time, and after it where that is known. */
+    /* For a link with the saint a study follows: how the person stood to him in that time, and after it where that is known. */
     stance: z.strictObject({ now: z.string().min(1).max(48), after: z.string().min(1).max(56).optional() }).optional(),
     preferred: z.boolean().optional(),
     status: z.enum(["candidate", "under_review", "approved", "published", "withdrawn"]),
@@ -123,7 +123,8 @@ export const Claim = z
     else if (c.assessment === "strongly_supported" && new Set(usable.map((e) => e.source)).size < 2) ctx.addIssue("a strongly supported claim needs two sources");
   });
 
-/* A place with no coordinates stays in the data and off the map. */
+/* A place with no coordinates stays in the data and off the map, unless a region says roughly where it was.
+   The map then draws a soft circle of that size, and never a point. */
 export const Place = z
   .strictObject({
     id: id("place"),
@@ -134,13 +135,15 @@ export const Place = z
     tier: z.enum(["A", "B", "C"]).nullable(),
     pleiades: z.string().nullable(),
     basis: z.string().min(1),
+    region: z.strictObject({ lat: z.number().min(-90).max(90), lon: z.number().min(-180).max(180), km: z.number().positive() }).optional(),
   })
+  .refine((p) => !p.region || p.lat === null, "a region stands in for a place with no coordinates")
   .refine((p) => (p.lat === null) === (p.lon === null) && (p.lat === null) === (p.tier === null), "coordinates and tier go together");
 
 /* `portrait` says what the likeness rests on. The picture is in src/portraits, under the person's own name. */
 export const PersonCard = z.strictObject({ person: id("person"), years: z.string().min(1), role: z.string().min(1), portrait: z.string().min(1).optional() });
 
-/* Something Palamas wrote. `person` and `place` say who it went to and where, when the map knows them. */
+/* Something the saint of a study wrote. `person` and `place` say who it went to and where, when the map knows them. */
 export const WorkCard = z
   .strictObject({
     work: id("work"),
@@ -173,7 +176,7 @@ export const TopicCard = z
   .refine((t) => (t.kind === "idea") === (t.place === null), "an institution needs a place, and an idea has none")
   .refine((t) => (t.kind === "idea") === (t.guides !== undefined), "an idea names the scholars it follows, and an institution does not");
 
-/* A chapter in the life of Palamas. Each paragraph is a claim with a source. */
+/* A chapter in the life of a saint. Each paragraph is a claim with a source. */
 export const Chapter = z
   .strictObject({
     title: z.string().min(1),
@@ -187,13 +190,17 @@ export const Chapter = z
   .refine((c) => (c.time === undefined) === (c.at === undefined), "a chapter with dates needs a moment to show")
   .refine((c) => !c.time || (c.time.from <= c.at! && c.at! <= c.time.to), "the moment to show falls outside the chapter");
 
+/* A time a bishop was kept out of his church, and who sent him away. */
+export const Exile = z.strictObject({ name: z.string().min(1), by: id("person"), where: z.string().min(1), claim: id("claim") });
+
+/* `side` is the side the council took toward the saint of the study it belongs to. */
 export const CouncilCard = z.strictObject({
   event: id("event"),
   short: z.string().min(1),
   side: z.enum(["for", "against"]),
   presided: z.string().min(1),
   outcome: z.string().min(1),
-  /* A file in attestations/palamite, or "PAL:" and a year for the records of the 1351 page. */
+  /* A file in attestations/palamite, "PAL:" and a year for the records of the 1351 page, or "atlas:" and one of the council files, with a party where the file holds two. */
   signatures: z.string().nullable(),
   signatureNote: z.string().nullable(),
 });
@@ -282,8 +289,19 @@ export type WorkCard = z.infer<typeof WorkCard>;
 export type TopicCard = z.infer<typeof TopicCard>;
 export type Chapter = z.infer<typeof Chapter>;
 export type CouncilCard = z.infer<typeof CouncilCard>;
+export type Exile = z.infer<typeof Exile>;
 export type CouncilActs = z.infer<typeof CouncilActs>;
 export type Signature = z.infer<typeof Signature>;
+
+/* One saint, and everything the map holds around them. */
+export interface StudyRows {
+  self: string;
+  name: string;
+  councils: unknown[];
+  life: unknown[];
+  exiles: unknown[];
+  route: string[];
+}
 
 export interface Dataset {
   entities: unknown[];
@@ -296,13 +314,11 @@ export interface Dataset {
   recordIds: Set<string>;
   places: unknown[];
   people: unknown[];
-  councils: unknown[];
   acts: unknown[];
   works: unknown[];
   topics: unknown[];
-  life: unknown[];
   signatures: unknown[];
-  route: string[];
+  studies: StudyRows[];
 }
 
 /* Returns every problem found; an empty list means the data is sound. */
@@ -336,11 +352,10 @@ export function check(data: Dataset): string[] {
 
   const places = read("place", Place, data.places, (p) => p.id);
   const people = read("person card", PersonCard, data.people, (p) => p.person);
-  const councils = read("council card", CouncilCard, data.councils, (c) => c.event);
+  const councils = read("council card", CouncilCard, data.studies.flatMap((s) => s.councils), (c) => c.event);
   const acts = read("council acts", CouncilActs, data.acts, (a) => a.event);
   const works = read("work card", WorkCard, data.works, (w) => w.work);
   const topics = read("topic card", TopicCard, data.topics, (t) => t.topic);
-  const life = read("chapter", Chapter, data.life, (c) => c.title);
   const signatures = read("signature", Signature, data.signatures, (s) => s.id);
 
   const category = new Map<string, string>(entities.map((e) => [e.id, e.category]));
@@ -363,19 +378,19 @@ export function check(data: Dataset): string[] {
       for (const s of [e.source, e.via?.source])
         if (s && !has(sources, s)) problems.push(`${c.id}: unknown source ${s}`);
   }
-  /* Every link between a person and Palamas says how they stood to him, and nobody is for him and against him at once. */
-  const palamas = "person:gregory-palamas";
+  /* Every link between a person and the saint of a study says how they stood to that saint, and nobody is for and against at once. */
   const stances = claims.flatMap((c) => {
     const r = relationships.find((x) => x.id === c.relationship);
     const kind = types.find((t) => t.code === r?.type)?.kind;
-    const person = r?.object === palamas ? r.subject : r?.subject === palamas ? r.object : undefined;
-    const due = !!person && !!kind;
-    if (due !== (c.stance !== undefined)) problems.push(`${c.id}: ${due ? "needs a line on how they stood to Palamas" : "only a link with Palamas has a stance"}`);
-    return due && c.time ? [{ id: c.id, person, against: kind === "opponent", time: c.time }] : [];
+    const saint = data.studies.find((s) => r?.object === s.self || r?.subject === s.self);
+    const due = !!saint && !!kind;
+    if (due !== (c.stance !== undefined)) problems.push(`${c.id}: ${due ? `needs a line on how they stood to ${saint.name}` : "only a link with the saint of a study has a stance"}`);
+    if (due && !c.time) problems.push(`${c.id}: a link with ${saint.name} needs a time`);
+    return due && c.time ? [{ id: c.id, saint, person: r!.object === saint.self ? r!.subject : r!.object, against: kind === "opponent", time: c.time }] : [];
   });
   for (const a of stances)
     for (const b of stances)
-      if (a.person === b.person && a.against && !b.against && a.time.from <= b.time.to && b.time.from <= a.time.to) problems.push(`${a.id}: stands against Palamas while ${b.id} stands with him`);
+      if (a.saint === b.saint && a.person === b.person && a.against && !b.against && a.time.from <= b.time.to && b.time.from <= a.time.to) problems.push(`${a.id}: stands against ${a.saint.name} while ${b.id} stands with him`);
   for (const d of disputes) {
     const inside = claims.filter((c) => c.dispute === d.id);
     if (inside.filter((c) => c.preferred).length > 1) problems.push(`${d.id}: more than one preferred claim`);
@@ -412,22 +427,30 @@ export function check(data: Dataset): string[] {
     for (const c of t.councils) if (!councils.some((x) => x.event === c)) problems.push(`${t.topic}: unknown council ${c}`);
     if (!relationships.some((r) => r.object === t.topic && category.get(r.subject) === "person")) problems.push(`${t.topic}: tied to no person`);
   }
-  for (const c of life) {
-    for (const s of c.claims) if (!claims.some((x) => x.id === s && x.entity === "person:gregory-palamas" && x.attribute === "described")) problems.push(`${c.title}: no statement called ${s}`);
-    for (const m of c.mentions)
-      if (!people.some((p) => p.person === m) && !councils.some((x) => x.event === m) && !topics.some((t) => t.topic === m)) problems.push(`${c.title}: ${m} has no panel to go to`);
+  for (const study of data.studies) {
+    for (const c of read(`${study.name}, chapter`, Chapter, study.life, (x) => x.title)) {
+      for (const s of c.claims) if (!claims.some((x) => x.id === s && x.entity === study.self && x.attribute === "described")) problems.push(`${c.title}: no statement called ${s}`);
+      for (const m of c.mentions)
+        if (!people.some((p) => p.person === m) && !councils.some((x) => x.event === m) && !topics.some((t) => t.topic === m)) problems.push(`${c.title}: ${m} has no panel to go to`);
+    }
+    for (const x of read(`${study.name}, exile`, Exile, study.exiles, (e) => e.claim)) {
+      if (!people.some((p) => p.person === x.by)) problems.push(`${x.name}: ${x.by} is not on the map`);
+      if (!claims.some((c) => c.id === x.claim && c.entity === study.self && c.time)) problems.push(`${x.name}: no dated statement called ${x.claim}`);
+    }
+    study.route.forEach((stop, i) => {
+      const at = (k: string | undefined) => claims.find((c) => c.id === k);
+      const stay = at(stop);
+      const before = at(study.route[i - 1])?.time;
+      const place = places.find((p) => p.id === stay?.place);
+      if (!stay?.time) problems.push(`route: no stay called ${stop}`);
+      else if (before && before.to > stay.time.from) problems.push(`route: ${stop} starts before the stay ahead of it ends`);
+      if (place && place.lat === null && !place.region) problems.push(`route: ${stop} is at a place the map cannot draw`);
+    });
   }
   for (const s of signatures) {
     if (!councils.some((c) => c.event === s.event)) problems.push(`${s.id}: unknown council ${s.event}`);
     if (!has(places, s.place)) problems.push(`${s.id}: unknown place ${s.place}`);
     if (!has(sources, s.source)) problems.push(`${s.id}: unknown source ${s.source}`);
   }
-  data.route.forEach((stop, i) => {
-    const at = (k: string | undefined) => claims.find((c) => c.id === k)?.time;
-    const time = at(stop);
-    const before = at(data.route[i - 1]);
-    if (!time) problems.push(`route: no stay called ${stop}`);
-    else if (before && before.to > time.from) problems.push(`route: ${stop} starts before the stay ahead of it ends`);
-  });
   return problems;
 }

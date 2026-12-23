@@ -102,7 +102,7 @@ async function walk(browser, name, width, height, theme, map) {
   await page.getByRole("button", { name: "Show all" }).click();
   await layers();
 
-  await page.getByRole("searchbox").fill("nicaea");
+  await page.getByRole("searchbox").fill("zzyzx");
   expect((await page.locator(".find .none").count()) === 1, `${name}: says so when nothing matches`);
   await page.getByRole("searchbox").fill("dusan");
   await page.keyboard.press("Enter");

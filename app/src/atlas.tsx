@@ -4,43 +4,52 @@ import "./fonts";
 import "./style.css";
 import "./atlas.css";
 import {
-  against, alternatives, beginnings, councilById, councils, disputes, find, FIRST_YEAR, ideas, institutions, isOn, KIND, kinds, LAST_YEAR, life, nameOf, PALAMAS, personById, route, sees, sources, ties, topicById, works, worksAt,
-  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Tie, type Titled, type Topic, type Work,
+  against, disputes, isOn, KIND, kinds, nameOf, search, sources,
+  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type See, type Selection, type Signer, type Stay, type Study, type Tie, type Titled, type Topic, type Work,
 } from "./atlas-data";
-import { read, same, start, write, type Scene, type Spot } from "./address";
-import { BaseMap, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
-import { Constellation, monogram, type Shown } from "./Constellation";
-import { ring, standing, stepsOf, turned } from "./standing";
+import { everything, read, same, start, write, type Scene, type Spot } from "./address";
+import { BaseMap, onScreen, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
+import { Constellation, Face, type Shown } from "./Constellation";
+import { ring } from "./standing";
+import { palamas, studies, StudyProvider, useStudy } from "./studies";
+import { Centuries } from "./Centuries";
 import type { Claim, Evidence } from "./schema";
-import { advance, nextEvent, previousEvent, SPEEDS } from "./playback";
+import { SPEEDS } from "./playback";
 import { SiteBar } from "./SiteBar";
 
-const HOME: Target = { bounds: [22, 38.8, 32.4, 42.2], maxZoom: 7.6 };
+const homeOf = (study: Study): Target => ({ bounds: study.home, maxZoom: study.homeZoom });
 
 /* Where the map goes when something is opened by name or by link. */
-function targetOf(s: Selection | null): Target | undefined {
+function targetOf(study: Study, s: Selection | null): Target | undefined {
+  const { councilById, sees, topicById } = study;
   if (s?.type === "council") {
     const c = councilById.get(s.id)!;
     return { bounds: around([{ lon: c.place.lon!, lat: c.place.lat! }, ...c.signers.flatMap((x) => x.at ?? [])]), maxZoom: 7.4 };
   }
   const place = s?.type === "see" ? sees.find((x) => x.id === s.id)! : s?.type === "institution" ? (topicById.get(s.id)!.place as { lon: number; lat: number }) : undefined;
   if (place) return { bounds: around([place]), maxZoom: s!.type === "see" ? 7.4 : 8.6 };
-  return s?.type === "idea" ? { ...HOME } : undefined;
+  return s?.type === "idea" ? homeOf(study) : undefined;
 }
-const titleOf = (s: Selection | null) => (!s ? "the map" : s.type === "see" ? sees.find((x) => x.id === s.id)!.name : nameOf(s.work ?? s.id));
+const titleOf = ({ study, selection: s }: Scene) => (!s ? "the map" : s.type === "see" ? study.sees.find((x) => x.id === s.id)!.name : nameOf(s.work ?? s.id));
 interface Origin { name: string; address: string }
 const originOf = () => (history.state as { from?: Origin } | null)?.from;
+
+/* The part of a wide screen that the card with his whereabouts can cover. */
+const CARD = { right: 695, bottom: 370 };
+const NEAR = 512 * 2 ** 3.55;
 
 function Atlas() {
   const [arrival] = useState(() => read(location.hash));
   const [first] = useState<Scene>(() => arrival ?? { ...start(), selection: null });
   const [lost, setLost] = useState(!arrival);
+  const [study, setStudy] = useState(first.study);
+  const { years, play, councilById, personById, sees, topicById } = study;
   const [t, setT] = useState(first.t);
   const [beginning, setBeginning] = useState(first.beginning);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
   const [selection, setSelection] = useState(first.selection);
-  const [target, setTarget] = useState<Target>(() => (first.spot ? { spot: first.spot } : targetOf(first.selection) ?? HOME));
+  const [target, setTarget] = useState<Target>(() => (first.spot ? { spot: first.spot } : targetOf(first.study, first.selection) ?? homeOf(first.study)));
   const [shown, setShown] = useState<Shown>(first.shown);
   const small = useMedia("(max-width: 860px)");
   const short = useMedia("(max-width: 860px) and (max-height: 720px)");
@@ -58,10 +67,10 @@ function Atlas() {
   const own = useRef<string>("");
   useEffect(() => {
     const before = scene.current;
-    scene.current = { selection, t, beginning, shown };
+    scene.current = { study, selection, t, beginning, shown };
     const address = write(scene.current);
-    if (!same(before.selection, selection)) {
-      const from = { name: titleOf(before.selection), address: write(before) };
+    if (!same(before, scene.current)) {
+      const from = { name: titleOf(before), address: write(before) };
       history.replaceState({ ...history.state, spot: spot() }, "", `#${from.address}`);
       own.current = address;
       location.hash = address;
@@ -70,23 +79,24 @@ function Atlas() {
       setLost(false);
     } else if (!playing && !lost) {
       const wait = setTimeout(() => {
-        if (location.hash.slice(1) !== address) history.replaceState(history.state, "", address === write(start()) && !location.hash ? location.href : `#${address}`);
+        if (location.hash.slice(1) !== address) history.replaceState(history.state, "", address === write(start(study)) && !location.hash ? location.href : `#${address}`);
       }, 250);
       return () => clearTimeout(wait);
     }
-  }, [selection, t, beginning, shown, playing, lost]);
+  }, [study, selection, t, beginning, shown, playing, lost]);
 
   const show = useCallback((next: Scene | undefined, where?: Spot) => {
     const s = next ?? { ...start(), selection: null };
     scene.current = s;
     setPlaying(false);
     setLost(!next);
+    setStudy(s.study);
     setSelection(s.selection);
     setT(s.t);
     setBeginning(s.beginning);
     setShown(s.shown);
     setPanelOpen(!next || !!s.selection);
-    setTarget(where ?? s.spot ? { spot: (where ?? s.spot)! } : targetOf(s.selection) ?? { ...HOME });
+    setTarget(where ?? s.spot ? { spot: (where ?? s.spot)! } : targetOf(s.study, s.selection) ?? homeOf(s.study));
   }, []);
   useEffect(() => {
     const arrive = () => {
@@ -106,9 +116,20 @@ function Atlas() {
     setTimeout(() => { if (origin && location.hash === was) show(read(origin.address)); }, 600);
   };
 
-  const padding = useMemo((): Padding => (small ? { left: 62, right: 50, top: t === null ? 60 : short ? 330 : 290, bottom: short ? 150 : t === null ? 190 : 225 } : { left: 300, right: panelOpen ? 410 : 60, top: 60, bottom: t === null || low ? 155 : 195 }), [small, short, low, panelOpen, t === null]);
+  const padding = useMemo((): Padding => (small ? { left: 62, right: 50, top: t === null ? 60 : short ? 330 : 290, bottom: short ? 197 : t === null ? 237 : 272 } : { left: 300, right: panelOpen ? 410 : 60, top: 60, bottom: t === null || low ? 202 : 242 }), [small, short, low, panelOpen, t === null]);
 
-  const select = useCallback((s: Selection, travel = false) => {
+  /* Everything on the screen belongs to one saint. Going to another keeps the map and changes the rest. */
+  const enter = useCallback((next: Study) => {
+    setPlaying(false);
+    setStudy(next);
+    setT(null);
+    setBeginning(next.years.beginnings[0]!);
+    setShown(everything(next));
+    setTarget(homeOf(next));
+  }, []);
+  const select = useCallback((s: Selection, travel = false, within: Study = study) => {
+    const { councilById } = within;
+    if (within !== study) enter(within);
     setSelection(s);
     setPanelOpen(true);
     setLayersOpen(false);
@@ -117,16 +138,16 @@ function Atlas() {
       setShown((v) => ({ ...v, councils: new Set([...v.councils, s.id]) }));
       setT((now) => (now !== null && now < c.time.from ? c.time.to : now));
     }
-    const to = s.type === "see" && !travel ? undefined : targetOf(s);
+    const to = s.type === "see" && !travel ? undefined : targetOf(within, s);
     if (to) setTarget(to);
-  }, []);
+  }, [study, enter]);
   const clear = useCallback(() => {
     setSelection((s) => {
-      if (s?.type === "council") setTarget({ ...HOME });
+      if (s?.type === "council") setTarget(homeOf(study));
       return null;
     });
     setPanelOpen(false);
-  }, []);
+  }, [study]);
 
   useEffect(() => {
     if (!playing) return;
@@ -135,15 +156,15 @@ function Atlas() {
     const step = (now: number) => {
       const passed = Math.min(0.1, (now - last) / 1000);
       last = now;
-      setT((v) => Math.min(LAST_YEAR - 0.01, advance(v ?? beginnings[0].at, passed * speed)));
+      setT((v) => Math.min(years.last - 0.01, play.advance(v ?? years.beginnings[0]!.at, passed * speed)));
       frame = requestAnimationFrame(step);
     };
     frame = requestAnimationFrame(step);
     return () => cancelAnimationFrame(frame);
-  }, [playing, speed]);
+  }, [playing, speed, years, play]);
   useEffect(() => {
-    if (playing && t !== null && t >= LAST_YEAR - 0.02) setPlaying(false);
-  }, [playing, t]);
+    if (playing && t !== null && t >= years.last - 0.02) setPlaying(false);
+  }, [playing, t, years]);
 
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
@@ -153,58 +174,88 @@ function Atlas() {
     return () => window.removeEventListener("keydown", key);
   }, [clear]);
 
+  /* When his next stop is off the screen or under a card, the map moves just far enough to show it. */
+  const stop = t === null || !study.follow ? -1 : study.route.findLastIndex((s) => s.time.from <= t);
+  const clearOfCards = useRef(padding);
+  clearOfCards.current = padding;
+  useEffect(() => {
+    if (stop < 0) return;
+    /* On arrival the map is drawn a moment after this runs. */
+    let frame = 0;
+    const look = () => {
+      const seen = view.current;
+      if (!seen?.width) return void (frame = requestAnimationFrame(look));
+      /* A phone cannot show the whole empire at a readable size, so it comes closer. */
+      const closer = small ? Math.max(1, NEAR / seen.k) : 1;
+      const v = { ...seen, k: seen.k * closer, left: seen.left * closer, top: seen.top * closer };
+      const { place } = study.route[stop]!;
+      const [x, y] = onScreen(v, (place.region ?? place) as { lon: number; lat: number });
+      const { left, right, top, bottom } = clearOfCards.current;
+      const within = (n: number, low: number, high: number) => Math.max(low, Math.min(Math.max(low, high), n));
+      const down = within(y, top + 30, v.height - bottom - 60);
+      const underCard = !small && x < CARD.right && down < CARD.bottom;
+      const across = within(x, underCard ? CARD.right : left + 40, v.width - right - 50);
+      if (closer > 1 || Math.hypot(across - x, down - y) > 2) setTarget({ spot: spotOf({ ...v, left: v.left + across - x, top: v.top + down - y }) });
+    };
+    look();
+    return () => cancelAnimationFrame(frame);
+  }, [stop, study, small]);
+
   /* A moment before the left edge of the timeline moves that edge back to his birth. */
   const moveTo = (moment: number) => {
-    setT(moment);
-    if (moment < beginning.from) setBeginning(beginnings[0]);
+    setT(Math.max(years.first, moment));
+    if (moment < beginning.from) setBeginning(years.beginnings[0]!);
   };
   const goTo = useCallback((moment: number) => {
     setPlaying(false);
     moveTo(moment);
-    if (small && t === null) setTarget({ ...HOME });
-  }, [small, t === null, beginning]);
+    if (small && t === null) setTarget(homeOf(study));
+  }, [small, t === null, beginning, study]);
   return (
+    <StudyProvider value={study}>
     <div className="atlas">
       <SiteBar page="atlas" />
       <main>
-        <h1 className="visually-hidden">Gregory Palamas and the Palamite councils, on one map</h1>
+        <h1 className="visually-hidden">{study.words.heading}</h1>
         <BaseMap target={target} padding={padding} seen={view} onBackground={clear}>
-          {(view) => <Constellation view={view} t={t} shown={shown} selection={selection} onSelect={select} />}
+          {(view) => <Constellation key={study.id} view={view} t={t} shown={shown} selection={selection} onSelect={select} />}
         </BaseMap>
         <div className="search-dock">
-          <Search onPick={({ type, id, work }) => select({ type, id, work }, true)} />
+          <Search onPick={({ type, id, work, study }) => select({ type, id, work }, true, study)} />
           <button type="button" className="layers-button" aria-expanded={layersOpen} onClick={() => { setLayersOpen(!layersOpen); setPanelOpen(false); }}>Layers</button>
         </div>
-        <Layers open={layersOpen} shown={shown} setShown={setShown} current={selection} onSelect={select} onHome={() => setTarget({ ...HOME })} />
+        <Layers open={layersOpen} shown={shown} setShown={setShown} current={selection} onSelect={select} onHome={() => setTarget(homeOf(study))} />
         {panelOpen && (
           <aside className="panel" aria-label="Details">
             <button type="button" className="close" aria-label="Close details" onClick={clear}>×</button>
             <div className="ways">
               {origin && <button type="button" className="back" onClick={goBack}><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><path d="M8.5 2 3.5 7l5 5" /></svg><span>Back to {origin.name}</span></button>}
-              <CopyLink link={() => write({ selection, t, beginning, shown, spot: spot() })} />
+              <CopyLink link={() => write({ study, selection, t, beginning, shown, spot: spot() })} />
             </div>
             {selection?.type === "person" ? <PersonPanel key={selection.id + (selection.work ?? "")} person={personById.get(selection.id)!} work={selection.work} t={t} onSelect={select} onTime={goTo} />
               : selection?.type === "council" ? <CouncilPanel key={selection.id} council={councilById.get(selection.id)!} onSelect={select} />
               : selection?.type === "see" ? <SeePanel key={selection.id} see={sees.find((s) => s.id === selection.id)!} onSelect={select} />
               : selection ? <TopicPanel key={selection.id} topic={topicById.get(selection.id)!} t={t} onSelect={select} />
-              : <Intro lost={lost} onSelect={select} />}
+              : <Intro lost={lost} onSelect={select} onStudy={(next) => select({ type: "person", id: next.self }, false, next)} />}
           </aside>
         )}
-        <Timeline t={t} beginning={beginning} onBeginning={(b) => { setPlaying(false); setBeginning(b); setT(b.at); if (tight) setPanelOpen(false); }} playing={playing} speed={speed} onSpeed={setSpeed} onTime={goTo} onAll={() => { setPlaying(false); setT(null); }} onCouncil={(id) => select({ type: "council", id })} onWork={(work) => select({ type: "person", id: PALAMAS, work })}
+        <Timeline key={study.id} t={t} beginning={beginning} onBeginning={(b) => { setPlaying(false); setBeginning(b); setT(b.at); if (tight) setPanelOpen(false); }} playing={playing} speed={speed} onSpeed={setSpeed} onTime={goTo} onAll={() => { setPlaying(false); setT(null); if (study.follow) setTarget(homeOf(study)); }} onCouncil={(id) => select({ type: "council", id })} onWork={(work) => select({ type: "person", id: study.self, work })}
+          onStudy={(next) => { select({ type: "person", id: next.self }, false, next); if (tight) setPanelOpen(false); }}
           onEvent={(moment) => {
             moveTo(moment);
-            if (t === null) setTarget({ ...HOME });
+            if (t === null) setTarget(homeOf(study));
             if (tight) setPanelOpen(false);
           }}
           onPlay={() => {
             if (playing) return setPlaying(false);
-            if (t === null || t >= LAST_YEAR - 0.05) setT(beginning.at);
-            if (t === null) setTarget({ ...HOME });
+            if (t === null || t >= years.last - 0.05) setT(beginning.at);
+            if (t === null) setTarget(homeOf(study));
             if (tight) setPanelOpen(false);
             setPlaying(true);
           }} />
       </main>
     </div>
+    </StudyProvider>
   );
 }
 
@@ -247,16 +298,16 @@ function CopyLink({ link }: { link: () => string }) {
   );
 }
 
-function Search({ onPick }: { onPick: (s: Selection) => void }) {
+function Search({ onPick }: { onPick: (s: Selection & { study: Study }) => void }) {
   const [query, setQuery] = useState("");
-  const hits = find(query);
+  const hits = search(studies, query);
   return (
     <form className="find" role="search" onSubmit={(e) => { e.preventDefault(); if (hits[0]) { onPick(hits[0]); setQuery(""); } }}>
       <input type="search" aria-label="Find a person, council, idea, work or place" placeholder="Person, council, idea, work" value={query} onChange={(e) => setQuery(e.target.value)} />
       {query.trim() && (
         <ul>
           {hits.map((h) => (
-            <li key={h.type + h.id + (h.work ?? "")}><button type="button" onClick={() => { onPick(h); setQuery(""); }}>{h.name}<span>{h.detail}</span></button></li>
+            <li key={h.study.id + h.type + h.id + (h.work ?? "")}><button type="button" onClick={() => { onPick(h); setQuery(""); }}>{h.name}<span>{h.detail}{h.type === "see" && `, ${h.study.words.name}`}</span></button></li>
           ))}
           {!hits.length && <li className="none">Nothing on this map matches.</li>}
         </ul>
@@ -268,6 +319,7 @@ function Search({ onPick }: { onPick: (s: Selection) => void }) {
 interface LayersProps { open: boolean; shown: Shown; setShown: (f: (s: Shown) => Shown) => void; current: Selection | null; onSelect: (s: Selection) => void; onHome: () => void }
 
 function Layers({ open, shown, setShown, current, onSelect, onHome }: LayersProps) {
+  const { words, councils, ideas, institutions, exiles } = useStudy();
   const flip = <T,>(set: Set<T>, item: T) => { const next = new Set(set); if (!next.delete(item)) next.add(item); return next; };
   const all = shown.councils.size === councils.length;
   return (
@@ -282,7 +334,7 @@ function Layers({ open, shown, setShown, current, onSelect, onHome }: LayersProp
         ))}
         <li>
           <label><input type="checkbox" role="switch" checked={shown.journey} onChange={() => setShown((s) => ({ ...s, journey: !s.journey }))} />
-            <Stroke kind="journey" />Palamas's journey</label>
+            <Stroke kind="journey" />{words.name}'s journey</label>
         </li>
         <li>
           <label><input type="checkbox" role="switch" checked={shown.letters} onChange={() => setShown((s) => ({ ...s, letters: !s.letters }))} />
@@ -300,17 +352,18 @@ function Layers({ open, shown, setShown, current, onSelect, onHome }: LayersProp
           </li>
         ))}
       </ul>
-      <h2>Ideas</h2>
+      {ideas.length > 0 && <h2>Ideas</h2>}
       <ul className="names-list">{ideas.map((i) => <li key={i.id}><button type="button" className="plain" aria-current={current?.id === i.id || undefined} onClick={() => onSelect({ type: "idea", id: i.id })}>{i.short}</button></li>)}</ul>
-      <details open={current?.type === "institution" || undefined}>
+      {institutions.length > 0 && <details open={current?.type === "institution" || undefined}>
         <summary><h2>Institutions</h2><span>{institutions.length}</span></summary>
         <label><input type="checkbox" role="switch" checked={shown.institutions} onChange={() => setShown((s) => ({ ...s, institutions: !s.institutions }))} />Show on the map</label>
         <ul className="names-list">{institutions.map((i) => <li key={i.id}><button type="button" className="plain" aria-current={current?.id === i.id || undefined} onClick={() => onSelect({ type: "institution", id: i.id })}>{i.short}</button></li>)}</ul>
-      </details>
-      <p className="key"><i className="for" /> upheld Palamas <i className="against" /> went against him</p>
+      </details>}
+      <p className="key"><i className="for" /> {words.key.for} <i className="against" /> {words.key.against}</p>
+      {exiles.length > 0 && <p className="key"><i className="exile" /> on the timeline: his years in exile. A dashed circle on the map means that only the region is known.</p>}
       <p className="key">The dotted road joins the places he is known to have been. The way between them is not recorded.</p>
       <p className="key">Round dot: place certain. Square: probable. Open diamond: approximate.</p>
-      <button type="button" className="plain" onClick={onHome}>Back to the Aegean view</button>
+      <button type="button" className="plain" onClick={onHome}>{words.home}</button>
     </section>
   );
 }
@@ -318,7 +371,7 @@ function Layers({ open, shown, setShown, current, onSelect, onHome }: LayersProp
 const Stroke = ({ kind }: { kind: Kind | "journey" | "letter" }) => <svg className="stroke" width="30" height="10" aria-hidden="true"><path className={kind} d="M1 7Q15 0 29 5" /></svg>;
 
 /* Councils close together in time take turns on two rows. Those that would still touch are moved apart a little, so each can be clicked. */
-function markSeats(years: number): Map<string, { row: number; at: number }> {
+function markSeats(councils: Council[], years: number): Map<string, { row: number; at: number }> {
   const least = years / 46;
   const rows: { id: string; at: number }[][] = [[], []];
   for (const c of councils) {
@@ -333,40 +386,47 @@ function markSeats(years: number): Map<string, { row: number; at: number }> {
       });
   return new Map(rows.flatMap((row, i) => row.map((m) => [m.id, { row: i, at: m.at }] as const)));
 }
-const seats = new Map(beginnings.map((b) => [b.id, markSeats(LAST_YEAR - b.from)]));
-
 const yearText = (t: number) => {
   const month = new Date(2000, Math.floor((t % 1) * 12), 1).toLocaleString("en", { month: "long" });
   return `${month} ${Math.floor(t)}`;
 };
 
-interface TimelineProps { t: number | null; beginning: Beginning; onBeginning: (b: Beginning) => void; playing: boolean; speed: number; onSpeed: (rate: number) => void; onTime: (t: number) => void; onEvent: (t: number) => void; onAll: () => void; onPlay: () => void; onCouncil: (id: string) => void; onWork: (id: string) => void }
+interface TimelineProps { t: number | null; beginning: Beginning; onBeginning: (b: Beginning) => void; playing: boolean; speed: number; onSpeed: (rate: number) => void; onTime: (t: number) => void; onEvent: (t: number) => void; onAll: () => void; onPlay: () => void; onCouncil: (id: string) => void; onWork: (id: string) => void; onStudy: (s: Study) => void }
 
-function Timeline({ t, beginning, onBeginning, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, onCouncil, onWork }: TimelineProps) {
+function Timeline({ t, beginning, onBeginning, playing, speed, onSpeed, onTime, onEvent, onAll, onPlay, onCouncil, onWork, onStudy }: TimelineProps) {
+  const study = useStudy();
+  const { words, route, councils, works, worksAt, exiles, linger, play: { nextEvent, previousEvent }, years: { last, ticks, beginnings } } = study;
+  const seats = useMemo(() => markSeats(councils, last - beginning.from), [councils, last, beginning]);
   const from = beginning.from;
-  const at = (year: number) => `${((year - from) / (LAST_YEAR - from)) * 100}%`;
+  const at = (year: number) => `${((year - from) / (last - from)) * 100}%`;
   const now = t === null ? undefined : route.findLast((s) => s.time.from <= t);
   const ahead = route.find((s) => t !== null && s.time.from > t) ?? route.at(-1)!;
   const here = now && t! <= now.time.to ? now : undefined;
   const after = t !== null && t > route.at(-1)!.time.to;
   const still = !here && ahead.place === now?.place;
-  const title = after ? "After his death" : here ? here.place.name : still ? ahead.place.name : `On the way to ${ahead.place.name}`;
+  const goal = ahead.place.region ? "On the way" : `On the way to ${ahead.place.name}`;
+  const exile = t === null ? undefined : exiles.find((e) => isOn(e.time, t));
+  const title = after ? "After his death" : here ? here.place.name : still ? ahead.place.name : goal;
   const next = nextEvent(t ?? from);
   const previous = t === null ? undefined : previousEvent(t);
-  /* A council stays on the card for three months after it opens, or until the next one. */
-  const meeting = t === null ? undefined : councils.findLast((c) => c.time.from <= t && t <= c.time.from + 0.25);
+  /* A council stays on the card for a while after it opens, three months for Palamas, or until the next one. */
+  const meeting = t === null ? undefined : councils.findLast((c) => c.time.from <= t && t <= c.time.from + 0.25 * linger);
   const writing = t === null ? [] : worksAt(t);
+  /* The words stand where no work is drawn: before the first or after the last. */
+  const [earliest, latest] = [Math.min(...works.map((w) => w.time.from)), Math.max(...works.map((w) => w.time.to))];
+  const room = earliest - from > (last - from) / 6 ? { right: `calc(100% - ${at(earliest - 0.3)})` } : last - latest > (last - from) / 6 ? { left: at(latest + 0.4) } : undefined;
   const start = here ? here.time.from : now?.time.to ?? from;
-  const end = here ? here.time.to : after ? LAST_YEAR : ahead.time.from;
+  const end = here ? here.time.to : after ? last : ahead.time.from;
   return (
     <>
       {t !== null && (
         <div className="chapter" aria-live={playing ? "off" : "polite"}>
           <div key={`${title}${start}`} className="words">
-            <p className="when">{here ? here.time.label : after ? "1357 to 1368" : still ? "Between two records" : "On the road"}</p>
+            <p className="when">{here ? here.time.label : after ? words.after.when : still ? "Between two records" : "On the road"}</p>
             <h2>{title}</h2>
+            {exile && <p className="exile">{exile.name}, under {nameOf(exile.by)}</p>}
             {here && <p>{here.claim.evidence[0]!.says}</p>}
-            {after && <p>The argument went on without him. In April 1368 a synod in Constantinople proclaimed him a saint.</p>}
+            {after && <p>{words.after.text}</p>}
             {here && <p className="proof">{ASSESSMENT[here.claim.assessment] && <em>{ASSESSMENT[here.claim.assessment]}</em>}{sources.get(here.claim.evidence[0]!.source)!.short}, {here.claim.evidence[0]!.locator}</p>}
           </div>
           {meeting && <button key={meeting.id} type="button" className={`meeting ${meeting.side}`} onClick={() => onCouncil(meeting.id)}><i aria-hidden="true" />{meeting.name}</button>}
@@ -374,11 +434,12 @@ function Timeline({ t, beginning, onBeginning, playing, speed, onSpeed, onTime, 
         </div>
       )}
       <section className="timeline" aria-label="Timeline">
+        <Centuries onStudy={onStudy} />
         <button type="button" className="play" aria-label={playing ? "Pause" : "Play the years"} onClick={onPlay}>
           <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">{playing ? <path d="M4 3h3.6v12H4zM10.4 3H14v12h-3.6z" /> : <path d="M4.5 2.4 15.4 9 4.5 15.6z" />}</svg>
         </button>
         <div className="moment">
-          <b>{t === null ? `${from} to 1368` : yearText(t)}</b>
+          <b>{t === null ? `${from} to ${last - 1}` : yearText(t)}</b>
           <div className="begin" role="group" aria-label="Where the timeline begins"><span>Start at</span>
             {beginnings.map((b) => <button key={b.id} type="button" className="plain" aria-pressed={b === beginning} onClick={() => onBeginning(b)}>{b.label}</button>)}
           </div>
@@ -402,20 +463,21 @@ function Timeline({ t, beginning, onBeginning, playing, speed, onSpeed, onTime, 
           </div>
         )}
         <div className="years">
+          <div className="exiles" aria-hidden="true">{exiles.filter((e) => e.time.to > from).map((e) => <i key={e.name} title={`${e.name}, ${e.time.label}`} style={{ left: at(e.time.from), width: `calc(${at(e.time.to)} - ${at(e.time.from)})` }} />)}</div>
           <div className="stays" aria-hidden="true">
             {route.filter((s) => s.time.to > from).map((s) => (
               <i key={s.claim.id} title={`${s.place.name}, ${s.time.label}`} className={now === s && t! <= s.time.to ? "now" : undefined} style={{ left: at(Math.max(from, s.time.from)), width: `calc(${at(s.time.to)} - ${at(Math.max(from, s.time.from))})` }} />
             ))}
           </div>
-          <input type="range" aria-label="Year" min={from} max={LAST_YEAR - 0.01} step={0.02} value={t ?? LAST_YEAR - 0.01} aria-valuetext={t === null ? "All years" : yearText(t)} className={t === null ? "idle" : undefined} onChange={(e) => onTime(Number(e.target.value))} />
+          <input type="range" aria-label="Year" min={from} max={last - 0.01} step={0.02} value={t ?? last - 0.01} aria-valuetext={t === null ? "All years" : yearText(t)} className={t === null ? "idle" : undefined} onChange={(e) => onTime(Number(e.target.value))} />
           {councils.map((c) => (
-            <button key={c.id} type="button" className={`mark ${c.side}${seats.get(beginning.id)!.get(c.id)!.row ? " low" : ""}${t !== null && t < c.time.from ? " ahead" : ""}`} style={{ left: at(seats.get(beginning.id)!.get(c.id)!.at) }} aria-label={`${c.name}, ${c.time.label}`} title={c.name} onClick={() => onCouncil(c.id)} />
+            <button key={c.id} type="button" className={`mark ${c.side}${seats.get(c.id)!.row ? " low" : ""}${t !== null && t < c.time.from ? " ahead" : ""}`} style={{ left: at(seats.get(c.id)!.at) }} aria-label={`${c.name}, ${c.time.label}`} title={c.name} onClick={() => onCouncil(c.id)} />
           ))}
           <div className="pages" aria-hidden="true">
             {works.map((w) => <i key={w.id} className={writing.includes(w) ? "now" : undefined} style={{ left: at(w.time.from), width: `calc(${at(w.time.to)} - ${at(w.time.from)})` }} />)}
-            <span style={from < 1330 ? { right: `calc(100% - ${at(1331.4)})` } : { left: at(1358.3) }}>His writings</span>
+            {room && <span style={room}>His writings</span>}
           </div>
-          <div className="ticks" aria-hidden="true">{[1300, 1310, 1320, 1330, 1340, 1350, 1360].filter((y) => y >= from).map((y) => <span key={y} style={{ left: at(y) }}>{y}</span>)}</div>
+          <div className="ticks" aria-hidden="true">{ticks.filter((y) => y >= from).map((y) => <span key={y} style={{ left: at(y) }}>{y}</span>)}</div>
         </div>
       </section>
     </>
@@ -447,20 +509,22 @@ function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
 }
 
 function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; work?: string; t: number | null; onSelect: (s: Selection) => void; onTime: (t: number) => void }) {
-  const self = person.id === PALAMAS;
+  const study = useStudy();
+  const { words, ideas, institutions, ties, alternatives, standing, stepsOf } = study;
+  const self = person.id === study.self;
   const stand = standing(person.id, t);
   const steps = stepsOf(person.id);
   return (
     <article>
       <header className="who">
-        <span className={`medallion ${ring(stand)}`}>{person.portrait ? <img src={person.portrait.face} alt="" /> : <i aria-hidden="true">{monogram(person.id)}</i>}</span>
+        <span className={`medallion ${ring(stand)}`}>{person.portrait ? <Face person={person} /> : <i aria-hidden="true"><Face person={person} /></i>}</span>
         <div>
-          <h2>{self ? "St Gregory Palamas" : person.name}</h2>
+          <h2>{self ? words.title : person.name}</h2>
           <p>{person.role}</p>
           <p>{person.years}</p>
         </div>
       </header>
-      {t !== null && !self && <p className={`stance ${ring(stand)}`}><span>{Math.floor(t)}, toward Palamas</span><b>{stand.text}</b></p>}
+      {t !== null && !self && <p className={`stance ${ring(stand)}`}><span>{Math.floor(t)}, toward {words.name}</span><b>{stand.text}</b></p>}
       {person.portrait && (
         <details className="portrait" key={person.id}>
           <summary>See the whole portrait</summary>
@@ -470,13 +534,15 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
           </figure>
         </details>
       )}
-      {self && <p>The year of death is disputed. <a href="./palamas-death-date.html">See the evidence</a></p>}
+      {study === palamas && self && <p>The year of death is disputed. <a href="./palamas-death-date.html">See the evidence</a></p>}
       {self && <Life t={t} onTime={onTime} onSelect={onSelect} />}
+      {self && <Exiles t={t} onTime={onTime} onSelect={onSelect} />}
+      {self && study !== palamas && <Questions onTime={onTime} />}
       {self && <Writings open={work} t={t} onTime={onTime} onSelect={onSelect} />}
       {self && <Turns t={t} onTime={onTime} onSelect={onSelect} />}
       {steps.length > 0 && (
         <section className="steps">
-          <h3>{steps.length > 1 ? "How they stood to Palamas over time" : "Link with Palamas"}</h3>
+          <h3>{steps.length > 1 ? `How they stood to ${words.name} over time` : `Link with ${words.name}`}</h3>
           <ol className="links">
             {steps.map((l) => (
               <li key={l.id} className={t === null ? undefined : l === stand.link ? "now" : "dim"}>
@@ -509,7 +575,7 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
         <h3>{self ? "His journey" : "Where"}</h3>
         <ol className="stays-list">{person.stays.map((s) => <StayRow key={s.claim.id} stay={s} now={t !== null && isOn(s.time, t)} onTime={onTime} />)}</ol>
       </section>
-      {self && (
+      {self && study === palamas && (
         <section>
           <h3>Another dating</h3>
           <p>{disputes.get("dispute:palamas-enters-thessalonica")!.summary}</p>
@@ -523,7 +589,7 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
 
 /* His life in chapters, each paragraph with the page it rests on. */
 function Life({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) => void; onSelect: (s: Selection) => void }) {
-  const [brief, ...chapters] = life;
+  const [brief, ...chapters] = useStudy().life;
   return (
     <section className="life">
       <h3>His life</h3>
@@ -542,19 +608,72 @@ function Life({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) =
   );
 }
 
-const SHELVES: { title: string; holds: Work[] }[] = [
+/* The times he was kept out of his church. */
+function Exiles({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) => void; onSelect: (s: Selection) => void }) {
+  const { exiles } = useStudy();
+  return exiles.length > 0 && (
+    <section>
+      <h3>His exiles</h3>
+      <ol className="stays-list">
+        {exiles.map((e) => (
+          <li key={e.name} className={t !== null && isOn(e.time, t) ? "now" : undefined}>
+            <details>
+              <summary><b>{e.name}</b><span className="when">{e.time.label}</span></summary>
+              <p>{e.where}. Sent away by {nameOf(e.by)}.</p>
+              <Proof claim={e.claim} />
+              <button type="button" className="plain" onClick={() => onTime(e.time.from + 0.01)}>Show this time on the map</button>
+              <button type="button" className="plain" onClick={() => onSelect({ type: "person", id: e.by })}>Go to {nameOf(e.by)}</button>
+            </details>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+/* What the sources leave open, with every reading and the one the map follows for now. */
+function Questions({ onTime }: { onTime: (t: number) => void }) {
+  const { questions, route } = useStudy();
+  return questions.length > 0 && (
+    <section className="questions">
+      <h3>Open questions</h3>
+      <p className="reasoning">Where the sources or the scholars disagree, every reading found so far is kept. The map follows the preferred one, and none of these is closed.</p>
+      <ul>
+        {questions.map((q) => (
+          <li key={q.id}>
+            <details>
+              <summary><b>{q.title}</b><span className="when">{q.readings.length > 1 ? `${q.readings.length} readings` : "open"}</span></summary>
+              <p>{q.summary}</p>
+              {q.readings.map((c) => (
+                <div key={c.id} className="statement">
+                  <h4>{readingOf(c)}{c.preferred && <em>Followed here</em>}</h4>
+                  <Proof claim={c} />
+                  {c.time && route.some((s) => s.claim === c) && <button type="button" className="plain" onClick={() => onTime((c.time!.from + c.time!.to) / 2)}>Show this time on the map</button>}
+                </div>
+              ))}
+            </details>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+const readingOf = (c: Claim) => c.time?.label ?? (c.attribute === "died_on" && c.date?.monthDay ? new Date(`2000-${c.date.monthDay}T12:00`).toLocaleString("en", { day: "numeric", month: "long" }) : "A reading");
+
+const shelvesOf = (works: Work[]) => [
   { title: "Letters", holds: works.filter((w) => w.kind === "letter") },
   { title: "Treatises and other works", holds: works.filter((w) => w.kind !== "letter" && w.kind !== "homily") },
   { title: "Homilies with a date", holds: works.filter((w) => w.kind === "homily") },
-];
+].filter((s) => s.holds.length);
 
 function Writings({ open, t, onTime, onSelect }: { open?: string; t: number | null; onTime: (t: number) => void; onSelect: (s: Selection) => void }) {
+  const { works, ideas, years } = useStudy();
   /* A work picked on the card or in the search is opened and brought into view. */
   const show = useCallback((row: HTMLLIElement | null) => row?.scrollIntoView({ block: "center" }), []);
   return (
     <section>
       <h3><Quill />His writings</h3>
-      {SHELVES.map(({ title, holds }) => (
+      {shelvesOf(works).map(({ title, holds }) => (
         <details key={title} className="names shelf" open={holds.some((w) => w.id === open)}>
           <summary>{title} <span>{holds.length}</span></summary>
           {title.startsWith("Homilies") && <p className="reasoning">Sixty-three homilies survive. Only these can be dated closely. For three more, Homilies 6, 19 and 40, only a latest date is known, so they are left out.</p>}
@@ -567,7 +686,7 @@ function Writings({ open, t, onTime, onSelect }: { open?: string; t: number | nu
                   {w.to && <p>To {w.to}.</p>}
                   <Chips items={ideas.filter((i) => i.works.includes(w)).map((i) => ({ id: i.id, name: i.short, go: () => onSelect({ type: "idea", id: i.id }) }))} label="On" />
                   <Proof claim={w.claim} />
-                  <button type="button" className="plain" onClick={() => onTime(Math.max(FIRST_YEAR, w.time.from) + 0.005)}>Show this moment</button>
+                  <button type="button" className="plain" onClick={() => onTime(Math.max(years.first, w.time.from) + 0.005)}>Show this moment</button>
                 </details>
               </li>
             ))}
@@ -596,6 +715,7 @@ function Chips({ items, label }: { items: { id: string; name: string; go: () => 
 }
 
 function TopicPanel({ topic, t, onSelect }: { topic: Topic; t: number | null; onSelect: (s: Selection) => void }) {
+  const { self } = useStudy();
   const idea = topic.kind === "idea";
   const groups = idea ? [{ title: "Argued for it", own: topic.ties.filter((x) => !against(x)) }, { title: "Argued against", own: topic.ties.filter(against) }] : [{ title: "People", own: topic.ties }];
   return (
@@ -624,7 +744,7 @@ function TopicPanel({ topic, t, onSelect }: { topic: Topic; t: number | null; on
         </section>
       ))}
       {topic.councils.length > 0 && <section><h3>Councils</h3><Chips items={topic.councils.map((c) => ({ id: c.id, name: c.short, go: () => onSelect({ type: "council", id: c.id }) }))} /></section>}
-      {topic.works.length > 0 && <section><h3><Quill />{idea ? "Where he writes about it" : "Writings tied to it"}</h3><Chips items={topic.works.map((w) => ({ id: w.id, name: w.name, go: () => onSelect({ type: "person", id: PALAMAS, work: w.id }) }))} /></section>}
+      {topic.works.length > 0 && <section><h3><Quill />{idea ? "Where he writes about it" : "Writings tied to it"}</h3><Chips items={topic.works.map((w) => ({ id: w.id, name: w.name, go: () => onSelect({ type: "person", id: self, work: w.id }) }))} /></section>}
       {topic.place && topic.place.tier !== "A" && <p className="reasoning">Location: {topic.place.basis}</p>}
       <p className="reasoning">Drawn from the sources named above. Still to be reviewed by a specialist.</p>
     </article>
@@ -651,10 +771,11 @@ function LinkBody({ link, from, title, onSelect, onTime }: { link: Link; from: s
 }
 
 /* Just inside the stretch, so that the change is still fresh on the map. */
-const startOf = (l: Link) => Math.max(FIRST_YEAR, l.time.from) + Math.min(0.02, (l.time.to - l.time.from) / 2);
+const startOf = (l: Link) => l.time.from + Math.min(0.02, (l.time.to - l.time.from) / 2);
 
-/* In the panel of Palamas: the people who did not stand to him in one way all along. */
+/* In the panel of the saint: the people who did not stand to him in one way all along. */
 function Turns({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) => void; onSelect: (s: Selection) => void }) {
+  const { turned, stepsOf, standing } = useStudy();
   return (
     <section className="turns">
       <h3>Who changed toward him</h3>
@@ -677,20 +798,21 @@ function Turns({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) 
 }
 
 function StayRow({ stay, now, onTime }: { stay: Stay; now: boolean; onTime?: (t: number) => void }) {
-  const first = Math.max(FIRST_YEAR, stay.time.from);
+  const { years } = useStudy();
+  const first = Math.max(years.first, stay.time.from);
   return (
     <li className={now ? "now" : undefined}>
       <details>
         <summary><b>{stay.place.name}</b><span className="when">{stay.time.label}</span></summary>
         <Proof claim={stay.claim} />
         {stay.place.tier !== "A" && <p className="reasoning">Location: {stay.place.basis}</p>}
-        {onTime && stay.time.to > FIRST_YEAR && <button type="button" className="plain" onClick={() => onTime((first + stay.time.to) / 2)}>Show this time on the map</button>}
+        {onTime && stay.time.to > years.first && <button type="button" className="plain" onClick={() => onTime((first + stay.time.to) / 2)}>Show this time on the map</button>}
       </details>
     </li>
   );
 }
 
-const SIGNS: [Signer["sign"], string][] = [["signed", "Signed"], ["later", "Added their names later"], ["voted", "Gave a vote"], ["present", "Present, did not sign"], ["opposed", "Opposed to Palamas"]];
+const signsOf = ({ words }: Study): [Signer["sign"], string][] => [["signed", "Signed"], ["later", "Added their names later"], ["voted", "Gave a vote"], ["present", "Present, did not sign"], ["refused", "Refused to sign"], ["opposed", words.opposed]];
 
 /* The same four parts for every council, so that later ones can be read and compared in the same way. */
 function WhatItDid({ acts }: { acts: Acts }) {
@@ -722,11 +844,13 @@ function WhatItDid({ acts }: { acts: Acts }) {
 }
 
 function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s: Selection) => void }) {
+  const study = useStudy();
+  const { ideas, words } = study;
   const missing = c.signers.filter((s) => !s.at).length;
   return (
     <article>
       <header>
-        <p className={`side ${c.side}`}>{c.side === "for" ? "Upheld Palamas" : "Went against Palamas"}</p>
+        <p className={`side ${c.side}`}>{words.sides[c.side]}</p>
         <h2>{c.name}</h2>
         <p>{c.time.label}, {c.place.name}</p>
       </header>
@@ -743,7 +867,7 @@ function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s
         <h3>Names</h3>
         {c.signatureNote && <p>{c.signatureNote}</p>}
         {missing > 0 && <p className="reasoning">{missing} of these has no known location and is not on the map.</p>}
-        {SIGNS.map(([sign, label]) => {
+        {signsOf(study).map(([sign, label]) => {
           const own = c.signers.filter((s) => s.sign === sign);
           return own.length > 0 && (
             <details key={sign} open={c.signers.length < 20 || sign === "signed" || sign === "later"} className="names">
@@ -758,7 +882,8 @@ function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s
 }
 
 function SeePanel({ see, onSelect }: { see: See; onSelect: (s: Selection) => void }) {
-  const held = councils.filter((c) => see.entries.some((e) => e.council === c));
+  const study = useStudy();
+  const held = study.councils.filter((c) => see.entries.some((e) => e.council === c));
   return (
     <article>
       <header>
@@ -770,7 +895,7 @@ function SeePanel({ see, onSelect }: { see: See; onSelect: (s: Selection) => voi
           <h3><button type="button" className="plain" onClick={() => onSelect({ type: "council", id: c.id })}>{c.name}</button></h3>
           <ul className="entries">
             {see.entries.filter((e) => e.council === c).map(({ signer }) => (
-              <li key={signer.id}><b>{signer.name}</b>, {signer.see}. {SIGNS.find(([s]) => s === signer.sign)![1]}.
+              <li key={signer.id}><b>{signer.name}</b>, {signer.see}. {signsOf(study).find(([s]) => s === signer.sign)![1]}.
                 {signer.note && <p>{signer.note}</p>}
                 <p className="proof">{signer.locator}</p>
               </li>
@@ -782,13 +907,15 @@ function SeePanel({ see, onSelect }: { see: See; onSelect: (s: Selection) => voi
   );
 }
 
-function Intro({ lost, onSelect }: { lost: boolean; onSelect: (s: Selection) => void }) {
+function Intro({ lost, onSelect, onStudy }: { lost: boolean; onSelect: (s: Selection) => void; onStudy: (s: Study) => void }) {
+  const { words, ideas } = useStudy();
   return (
     <article>
       <header><h2>One map</h2></header>
       {lost && <p role="alert"><b>This link names something the map does not hold.</b> It may have been cut short or changed. Everything on the map can still be found by search.</p>}
-      <p className="lead">Nine councils between 1341 and 1368 argued over the teaching of Gregory Palamas. This map holds the councils, the people around him and the road he travelled.</p>
+      <p className="lead">{words.intro}</p>
       <p>Click a face, a dot or a council. Press play to watch the years pass.</p>
+      <Chips label="Whose story to follow" items={studies.map((s) => ({ id: s.id, name: s.words.title, go: () => onStudy(s) }))} />
       <Chips label="What they argued about" items={ideas.map((i) => ({ id: i.id, name: i.short, go: () => onSelect({ type: "idea", id: i.id }) }))} />
       <p>Every record names its source and page. All of them are still under review.</p>
       <p>The portraits are modern illustrations. Open a person to read what each one rests on. Letters stand for people who have no portrait yet. Faces fan out around the place they belong to, and a thin line leads back to it.</p>

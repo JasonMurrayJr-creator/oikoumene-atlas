@@ -1,0 +1,3 @@
+[
+  {"code": "reconciled_with", "definition": "Withdrew a charge against the object, or was received back into peace.", "subject": ["person"], "object": ["person"], "kind": "ally", "label": "made peace with", "inverse": "made peace with"}
+]

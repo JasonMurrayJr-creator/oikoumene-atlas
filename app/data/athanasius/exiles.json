@@ -1,0 +1,7 @@
+[
+  {"name": "First exile", "by": "person:constantine", "where": "Trier", "claim": "claim:athanasius-exile-1"},
+  {"name": "Second exile", "by": "person:constantius", "where": "Rome and the West", "claim": "claim:athanasius-exile-2"},
+  {"name": "Third exile", "by": "person:constantius", "where": "Among the monks of Egypt", "claim": "claim:athanasius-exile-3"},
+  {"name": "Fourth exile", "by": "person:julian", "where": "Upper Egypt", "claim": "claim:athanasius-exile-4"},
+  {"name": "Fifth exile", "by": "person:valens-emperor", "where": "A house by the New River", "claim": "claim:athanasius-exile-5"}
+]

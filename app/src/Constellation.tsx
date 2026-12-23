@@ -1,34 +1,24 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { config } from "./council-data";
-import { against, councils, institutions, isOn, links, PALAMAS, people, personById, route, sees, stayAt, placeOf, topicById, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
+import { against, isOn, placeOf, type Council, type Kind, type Person, type Point, type Selection, type Stay } from "./atlas-data";
 import { onScreen, type View } from "./BaseMap";
-import { isFresh, ring, standing } from "./standing";
+import { isFresh, ring } from "./standing";
+import { useStudy } from "./studies";
 
 export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; letters: boolean; institutions: boolean }
 type XY = [number, number];
 
-const GREEK: Record<string, string> = {
-  barlaam: "Βα", akindynos: "Ακ", kalekas: "Ιω", gregoras: "Γρ", "matthew-ephesus": "Μα", "joseph-ganos": "Ιωσ", dexios: "Δε", choumnaina: "Ευ", prochoros: "Πρ",
-  "demetrios-kydones": "Δη", isidore: "Ισ", philotheos: "Φι", kallistos: "Κα", kantakouzenos: "Ιω", "andronikos-iii": "Αν", anna: "Αννα", "john-v": "Ιω", dusan: "Στ",
-  metochites: "Θε", theoleptos: "Θε", nikodemos: "Νι", dorotheos: "Δω", makarios: "Μα", dishypatos: "Δα", kalothetos: "Ιωσ", "gregory-sinai": "Γρ", "neilos-kabasilas": "Νε", taronites: "Τα", "konstantinos-palamas": "Κων", kale: "Κα", "andronikos-ii": "Αν",
+/* Letters stand in where there is no portrait. */
+export const Face = ({ person }: { person: Person }) => {
+  const { initials } = useStudy();
+  return person.portrait ? <img src={person.portrait.face} alt="" draggable={false} /> : <>{initials[person.id.replace("person:", "")] ?? ""}</>;
 };
-export const monogram = (id: string) => GREEK[id.replace("person:", "")] ?? "";
-
-/* A short name for under the medallion. */
-const SHORT: Record<string, string> = {
-  "person:kalekas": "John Kalekas", "person:kantakouzenos": "Kantakouzenos", "person:gregory-palamas": "Gregory Palamas", "person:barlaam": "Barlaam", "person:akindynos": "Akindynos",
-  "person:gregoras": "Gregoras", "person:dexios": "Dexios", "person:choumnaina": "Choumnaina", "person:isidore": "Isidore", "person:philotheos": "Philotheos", "person:metochites": "Metochites",
-  "person:theoleptos": "Theoleptos", "person:nikodemos": "Nikodemos", "person:dorotheos": "Dorotheos", "person:makarios": "Makarios", "person:dishypatos": "David Dishypatos",
-  "person:kalothetos": "Joseph Kalothetos", "person:anna": "Empress Anna", "person:john-v": "John V", "person:prochoros": "Prochoros", "person:konstantinos-palamas": "Konstantinos", "person:kale": "Kale", "person:demetrios-kydones": "Demetrios Kydones",
-};
-export const shortName = (id: string, name: string) => SHORT[id] ?? name;
 
 /* The stay he is at, or the one he is heading for. The others make room for him there. */
-const berth = (t: number | null) => (t === null ? undefined : route.find((s) => t <= s.time.to)) ?? route.at(-1)!;
+const berth = (route: Stay[], t: number | null) => (t === null ? undefined : route.find((s) => t <= s.time.to)) ?? route.at(-1)!;
 
-/* How far along the route Palamas is at a moment: 4 is his fifth stay, 4.5 is halfway to the sixth.
+/* How far along the route the saint is at a moment: 4 is his fifth stay, 4.5 is halfway to the sixth.
    He sets out slowly and arrives slowly. */
-export function progressAt(t: number | null): number {
+export function progressAt(route: Stay[], t: number | null): number {
   if (t === null || t >= route.at(-1)!.time.from) return route.length - 1;
   const i = Math.max(0, route.findLastIndex((s) => s.time.from <= t));
   const f = (t - route[i]!.time.to) / (route[i + 1]!.time.from - route[i]!.time.to);
@@ -110,9 +100,10 @@ interface Props {
 }
 
 export function Constellation({ view, t, shown, selection, onSelect }: Props) {
+  const { self, words, short, mapNames, route, links, people, personById, councils, institutions, sees, topicById, worksAt, stayAt, standing, linger } = useStudy();
   const compact = view.width < 760;
   const put = (p: Point) => onScreen(view, p);
-  const palamas = useTravel(progressAt(t), view, (p) => {
+  const saint = useTravel(route, progressAt(route, t), view, (p) => {
     const i = Math.min(Math.floor(p), route.length - 2);
     return part(put(route[i]!.place as Point), put(route[i + 1]!.place as Point), ROAD_BEND, p - i).end;
   });
@@ -123,13 +114,13 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
 
   /* Who is on the map now. */
   const cast = people.flatMap((p) => {
-    const stay = p.id === PALAMAS ? p.home : stayAt(p, t);
+    const stay = p.id === self ? p.home : stayAt(p, t);
     const stand = standing(p.id, t);
     /* A group that is switched off takes away the people who belong to it at this moment. */
-    const kept = p.links.some((l) => shown.kinds.has(l.kind) && (!stand.link || l === stand.link || (l.from !== PALAMAS && l.to !== PALAMAS)));
-    return stay && (p.id === PALAMAS || kept) ? [{ p, at: stay.place as Point, stand }] : [];
+    const kept = p.links.some((l) => shown.kinds.has(l.kind) && (!stand.link || l === stand.link || (l.from !== self && l.to !== self)));
+    return stay && (p.id === self || kept) ? [{ p, at: stay.place as Point, stand }] : [];
   });
-  const others = cast.filter((c) => c.p.id !== PALAMAS);
+  const others = cast.filter((c) => c.p.id !== self);
 
   /* The fan is worked out again when the zoom settles or the company changes, not on every frame. */
   const [scale, setScale] = useState(view.k);
@@ -138,7 +129,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     return () => clearTimeout(wait);
   }, [view.k]);
   const key = others.map((o) => `${o.p.id}@${o.at.lon}`).join();
-  const room = berth(t).place;
+  const room = berth(route, t).place;
   const goal = useMemo(() => {
     const still: View = { ...view, k: scale, left: 0, top: 0 };
     const clear = onScreen(still, room as Point);
@@ -152,7 +143,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     const [dx, dy] = offsets[p.id] ?? goal[p.id] ?? [0, 0];
     return [p.id, [x + dx, y + dy]];
   }));
-  if (cast.length > others.length) seat.set(PALAMAS, palamas.at);
+  if (cast.length > others.length) seat.set(self, saint.at);
 
   /* One line for each kind of link between two people, however many stretches of time it had. */
   const ties = links.filter((l) => shown.kinds.has(l.kind) && isOn(l.time, t) && seat.has(l.from) && seat.has(l.to))
@@ -164,12 +155,12 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
   /* A council has the map to itself; the people come back when it is closed. */
   const quiet = !!council;
 
-  /* The letters of this moment, from Palamas to whoever was to read them. Letters within one city have no line. */
+  /* The letters of this moment, from the saint to whoever was to read them. Letters within one city have no line. */
   const post = t === null || quiet || !shown.letters ? [] : worksAt(t).flatMap((w) => {
     const seated = w.person ? seat.get(w.person) : undefined;
     const b = seated ?? (w.place ? put(placeOf(w.place) as Point) : undefined);
     if (w.kind !== "letter" || !b) return [];
-    const a = w.sentFrom ? put(placeOf(w.sentFrom) as Point) : palamas.at;
+    const a = w.sentFrom ? put(placeOf(w.sentFrom) as Point) : saint.at;
     return Math.hypot(a[0] - b[0], a[1] - b[1]) < (compact ? 16 : 60) ? [] : [{ w, a, b, seated: !!seated }];
   });
 
@@ -180,14 +171,14 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     const [x, y] = put(s);
     if (x < -40 || y < -40 || x > view.width + 40 || y > view.height + 40) return [];
     const here = new Set(entries.map((e) => e.council.id)).size;
-    const opposed = entries.some((e) => (!council || e.council === council) && e.signer.sign === "opposed");
+    const opposed = entries.some((e) => (!council || e.council === council) && (e.signer.sign === "opposed" || e.signer.sign === "refused"));
     const later = !!council && entries.filter((e) => e.council === council).every((e) => e.signer.sign === "later");
     const lit = council ? entries.some((e) => e.council === council) : true;
     return [{ s, x, y, r: 3 + Math.min(here, 4) * 0.9, opposed, later, lit, picked: selection?.type === "see" && selection.id === s.id }];
   });
 
   /* Names of towns, where there is room for them. */
-  const taken: [number, number, number, number][] = (quiet ? [] : [...seat].filter(([id]) => !focus || id === focus || id === PALAMAS || near.has(id))).map(([id, [x, y]]) => (id === PALAMAS ? [x - 52, y - 36, x + 52, y + 56] : [x - 44, y - 24, x + 44, y + 40]));
+  const taken: [number, number, number, number][] = (quiet ? [] : [...seat].filter(([id]) => !focus || id === focus || id === self || near.has(id))).map(([id, [x, y]]) => (id === self ? [x - 52, y - 36, x + 52, y + 56] : [x - 44, y - 24, x + 44, y + 40]));
   const free = (b: [number, number, number, number]) => !taken.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
   const readers = compact ? [] : post.flatMap(({ w, b, seated }) => {
     const text = w.name.replace(/^Letter to /, "to ");
@@ -235,11 +226,13 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
   /* The journey so far, one curve per move. The curve he is on draws itself behind him. */
   const legs = !shown.journey ? [] : route.slice(1).flatMap((next, i) => {
     const from = route[i]!;
-    const done = Math.min(1, palamas.progress - i);
+    const done = Math.min(1, saint.progress - i);
     if (from.place === next.place || done <= 0) return [];
-    return [{ id: next.claim.id, d: part(put(from.place as Point), put(next.place as Point), ROAD_BEND, done).d, uncertain: next.claim.assessment !== "attested", now: palamas.moving && done < 1 }];
+    return [{ id: next.claim.id, d: part(put(from.place as Point), put(next.place as Point), ROAD_BEND, done).d, uncertain: next.claim.assessment !== "attested", now: saint.moving && done < 1 }];
   });
-  const stops = !shown.journey ? [] : [...new Map(route.slice(0, Math.floor(palamas.progress + 0.001) + 1).map((s) => [s.place.id, s.place])).values()];
+  const stops = !shown.journey ? [] : [...new Map(route.slice(0, Math.floor(saint.progress + 0.001) + 1).filter((s) => !s.place.region).map((s) => [s.place.id, s.place])).values()];
+  /* Where only a region is known, the map shows the region and no point in it. */
+  const around = t !== null && !saint.moving && room.region ? { at: put(room as Point), r: (room.region.km / (40075 * Math.cos((room.region.lat * Math.PI) / 180))) * view.k } : undefined;
 
   return (
     <>
@@ -249,7 +242,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           <radialGradient id="glow-red"><stop offset="0" stopColor="var(--opponent)" stopOpacity="0.5" /><stop offset="1" stopColor="var(--opponent)" stopOpacity="0" /></radialGradient>
         </defs>
         <g className="map-names">
-          {[...config.mapNames, { text: "Sea of Marmara", at: [28.1, 40.72], sea: true }].map((n) => {
+          {mapNames.map((n) => {
             const [x, y] = put({ lon: n.at[0]!, lat: n.at[1]! });
             return <text key={n.text} x={x} y={y} className={n.sea ? "sea" : undefined}>{n.text}</text>;
           })}
@@ -259,10 +252,11 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
             {dots.filter((d) => d.lit).map((d) => <path key={d.s.id} className={d.later ? "later" : undefined} pathLength={1} d={curve([d.x, d.y], put(council.place as Point), 0.12)} />)}
           </g>
         )}
-        <g className={quiet || topic || (focus && focus !== PALAMAS) ? "journey quiet" : "journey"}>
+        <g className={quiet || topic || (focus && focus !== self) ? "journey quiet" : "journey"}>
           {legs.map((l) => <path key={l.id} className={l.now ? "now" : l.uncertain ? "uncertain" : undefined} d={l.d} />)}
           {stops.map((p) => { const [x, y] = put(p as Point); return <circle key={p.id} cx={x} cy={y} r={2.6} />; })}
         </g>
+        {around && !quiet && <circle className="region" cx={around.at[0]} cy={around.at[1]} r={around.r} />}
         <g className="dots">
           {dots.map((d) => (
             <g key={d.s.id} className={`dot${d.opposed ? " opposed" : ""}${d.lit ? "" : " dim"}${d.picked ? " picked" : ""}`} data-see={d.s.name} onClick={() => onSelect({ type: "see", id: d.s.id })}>
@@ -278,7 +272,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           {others.map(({ p, at }) => {
             const [x, y] = put(at);
             const [sx, sy] = seat.get(p.id)!;
-            return <line key={p.id} className={p.id === focus ? "picked" : focus && focus !== PALAMAS && !near.has(p.id) ? "faint" : undefined} x1={x} y1={y} x2={sx} y2={sy} />;
+            return <line key={p.id} className={p.id === focus ? "picked" : focus && focus !== self && !near.has(p.id) ? "faint" : undefined} x1={x} y1={y} x2={sx} y2={sy} />;
           })}
         </g>}
         {!quiet && <g className="ties">
@@ -314,38 +308,38 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           })}
         </g>
         {readers.map((r) => <text key={r.id} className="reader" x={r.x} y={r.y}>{r.text}</text>)}
-        {councils.filter((c) => heldBy(c) && (c === council || (t !== null && t - c.time.from < 0.9))).map((c) => {
+        {councils.filter((c) => heldBy(c) && (c === council || (t !== null && t - c.time.from < 0.9 * linger))).map((c) => {
           const [x, y] = put(c.place as Point);
           return <circle key={c.id} className={`ripple ${c.side}`} cx={x} cy={y} r={34} />;
         })}
       </svg>
       {!quiet && others.map(({ p, stand }) => {
-        const fresh = isFresh(stand, t);
+        const fresh = isFresh(stand, t, linger);
         const [x, y] = seat.get(p.id)!;
         const faded = focus && focus !== p.id && !near.has(p.id);
         return (
           <button key={p.id} type="button" className={`face ${ring(stand)}${fresh ? " fresh" : ""}${p.portrait ? " pictured" : ""}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
-            <span aria-hidden="true">{p.portrait ? <img src={p.portrait.face} alt="" draggable={false} /> : monogram(p.id)}</span>
-            <b>{shortName(p.id, p.name)}</b>
+            <span aria-hidden="true"><Face person={p} /></span>
+            <b>{short[p.id.replace("person:", "")] ?? p.name}</b>
             {fresh && stand.turned && !faded && <small>{stand.text}</small>}
           </button>
         );
       })}
-      {!quiet && seat.has(PALAMAS) && (
-        <button type="button" className={`face self${palamas.moving ? " moving" : ""}`} aria-pressed={focus === PALAMAS} style={{ transform: `translate(${seat.get(PALAMAS)![0]}px, ${seat.get(PALAMAS)![1]}px)` }} onClick={() => onSelect({ type: "person", id: PALAMAS })}>
-          <span><img src={personById.get(PALAMAS)!.portrait!.face} alt="" draggable={false} /></span>
-          <b>Gregory Palamas</b>
+      {!quiet && seat.has(self) && (
+        <button type="button" className={`face self${saint.moving ? " moving" : ""}${around ? " somewhere" : ""}`} aria-pressed={focus === self} style={{ transform: `translate(${seat.get(self)![0]}px, ${seat.get(self)![1]}px)` }} onClick={() => onSelect({ type: "person", id: self })}>
+          <span><Face person={personById.get(self)!} /></span>
+          <b>{words.medallion}</b>
         </button>
       )}
     </>
   );
 }
 
-/* Where Palamas is drawn. In playback he keeps to the moment. When the moment jumps, he still travels:
+/* Where the saint is drawn. In playback he keeps to the moment. When the moment jumps, he still travels:
    along his route if the place is a few stays away, straight across if it is farther. */
 const NEAR = 4;
 interface Trip { from: number; spot: XY; share: number; direct: boolean }
-function useTravel(goal: number, view: View, along: (progress: number) => XY): { at: XY; progress: number; moving: boolean } {
+function useTravel(route: Stay[], goal: number, view: View, along: (progress: number) => XY): { at: XY; progress: number; moving: boolean } {
   const [trip, setTrip] = useState<Trip | null>(null);
   /* Where he was last drawn. The spot is kept apart from the view, so the map can move under him. */
   const drawn = useRef<{ progress: number; spot: XY; direct: boolean } | null>(null);

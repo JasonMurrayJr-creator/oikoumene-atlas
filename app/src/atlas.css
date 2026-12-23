@@ -82,6 +82,10 @@
 .face.opponent > span { border-style: dashed; }
 .face > span { transition: border-color 0.6s, box-shadow 0.6s; }
 .face small { position: absolute; left: 50%; bottom: calc(100% + 9px); transform: translateX(-50%); width: max-content; max-width: 150px; padding: 3px 9px; border-radius: 10px; background: var(--panel-solid); color: var(--ink); border: 1px solid var(--ring); font: 500 12px/1.25 var(--sans); }
+/* The place is not known, only the region around him. */
+.region { fill: var(--gold); fill-opacity: 0.09; stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 5 7; }
+.face.self > span { font-size: 26px; }
+.face.self.somewhere > span { border-style: dashed; opacity: 0.82; }
 /* Someone who has just taken a side, or changed it. */
 .face.fresh { z-index: 3; }
 .face.fresh::before { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid var(--ring); animation: turn 1.6s ease-out infinite; }
@@ -150,7 +154,7 @@
 .atlas input[role="switch"]:checked { background: var(--gold); border-color: var(--gold); }
 .atlas input[role="switch"]:checked::after { transform: translateX(13px); background: var(--gold-ink); }
 
-.panel { right: 16px; top: 16px; width: 372px; max-height: calc(100% - 170px); overflow: auto; }
+.panel { right: 16px; top: 16px; width: 372px; max-height: calc(100% - 243px); overflow: auto; }
 .panel article { padding: 20px; display: grid; gap: 16px; overflow-wrap: anywhere; }
 .panel .close { position: sticky; display: block; top: 10px; margin: 10px 10px -44px auto; z-index: 1; width: 34px; height: 34px; min-height: 0; padding: 0; font-size: 20px; line-height: 1; background: var(--panel-solid); }
 .panel h2 { font-size: 26px; }
@@ -205,6 +209,10 @@
 .shelf .now { box-shadow: inset 3px 0 var(--gold); padding-left: 10px; }
 .shelf li b { font-weight: 600; }
 .entries { display: grid; gap: 10px; }
+.questions h4 { font: 600 16px/1.35 var(--sans); margin: 0 0 2px; }
+.questions h4 em { margin-left: 8px; font: 600 14px var(--sans); color: var(--link); }
+.questions li { border-top: 1px solid var(--line); }
+.questions .statement { margin-top: 13px !important; }
 .ways { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 52px 0 20px; }
 .ways button { min-height: 34px; padding: 3px 11px; font-size: 14px; }
 .ways .back { display: flex; align-items: center; gap: 7px; text-align: left; border-color: var(--gold); }
@@ -246,6 +254,17 @@
 .citations { margin-top: 4px; padding-left: 10px; border-left: 2px solid var(--gold); display: grid; gap: 4px; font-size: 14px; color: var(--soft); }
 
 .timeline { left: 300px; right: 72px; bottom: 16px; max-width: 1080px; padding: 11px 18px 7px 14px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 6px 14px; align-items: center; }
+.centuries { --span: 100cqw; grid-column: 1 / -1; position: relative; height: 42px; margin-bottom: 3px; border-bottom: 1px solid var(--line); container-type: inline-size; }
+.centuries button { position: absolute; top: 0; height: 26px; min-height: 0; padding: 0; display: flex; align-items: center; gap: 7px; border: 0; background: none; font: 600 15px/1 var(--serif); color: var(--soft); white-space: nowrap; }
+.centuries .late { flex-direction: row-reverse; }
+.centuries button i { height: 9px; min-width: 14px; border-radius: 5px; background: var(--soft); }
+.centuries button:hover { color: var(--ink); }
+.centuries button:hover i { background: var(--ink); }
+.centuries button[aria-current] { color: var(--ink); cursor: default; }
+.centuries button[aria-current] i { background: var(--gold); box-shadow: 0 0 10px color-mix(in srgb, var(--gold) 70%, transparent); }
+.centuries .brief { display: none; }
+.ages span { position: absolute; bottom: 2px; translate: -50%; font-size: 12px; line-height: 1; color: var(--soft); }
+.ages i { position: absolute; bottom: 16px; width: 2px; height: 5px; background: var(--soft); opacity: 0.6; }
 .play { width: 44px; height: 44px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
 .play path { fill: currentColor; }
 .transport, .events { display: flex; gap: 6px 12px; }
@@ -265,7 +284,7 @@
 .writing li button { max-width: 100%; height: 30px; min-height: 0; padding: 0 9px; font: 600 15px/1 var(--serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .writing small { margin-left: 4px; font: 14px var(--sans); color: var(--soft); }
 .writing .plain { flex: none; }
-.atlas main:has(.writing) .panel { max-height: calc(100% - 206px); }
+.atlas main:has(.writing) .panel { max-height: calc(100% - 279px); }
 .speed { display: flex; }
 .speed button { border-radius: 0; margin-left: -1px; }
 .speed button:first-child { border-radius: 6px 0 0 6px; margin: 0; }
@@ -295,6 +314,9 @@
 .years .stays { position: absolute; inset: 0 0 auto; height: 6px; }
 .years .stays i { position: absolute; height: 5px; min-width: 2px; background: var(--road); opacity: 0.38; border-right: 1px solid var(--panel-solid); }
 .years .stays .now { opacity: 1; background: var(--gold); }
+.exiles i { position: absolute; top: 0; height: 43px; border-radius: 2px; background: var(--opponent); opacity: 0.2; }
+.key i.exile { border-radius: 2px; background: var(--opponent); opacity: 0.45; margin-left: 0; }
+.chapter p.exile { margin: -2px 0 5px; font: 600 14px/1.3 var(--sans); color: var(--opponent); }
 .mark { position: absolute; top: 13px; width: 13px; height: 13px; min-height: 0 !important; margin-left: -6.5px; padding: 0; rotate: 45deg; border: 2px solid var(--panel-solid); border-radius: 2px; background: var(--gold); }
 .mark.against { background: var(--opponent); }
 .mark.low { top: 29px; }
@@ -342,6 +364,9 @@
   .atlas main:has(.writing) .panel { max-height: 58%; }
   .chapter h2 { font-size: 22px; }
   .chapter p { font-size: 16px; }
+  .centuries button { font-size: 13px; gap: 5px; }
+  .centuries button:not([aria-current]) .full, .ages span:nth-of-type(even) { display: none; }
+  .centuries button:not([aria-current]) .brief { display: inline; }
   .zoom-pair { display: none; }
   .face > span { transform: scale(0.84); }
   .face.self > span { transform: scale(0.8); }

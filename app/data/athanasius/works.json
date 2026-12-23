@@ -1,0 +1,21 @@
+[
+  {"work": "work:contra-gentes", "kind": "treatise", "to": null, "person": null, "place": null, "about": "A double work on idolatry and on why the Word became man."},
+  {"work": "work:festal-letters", "kind": "letter", "to": "The churches of Egypt", "person": null, "place": null, "about": "Yearly letters announcing Easter, 329 to 373."},
+  {"work": "work:encyclical-339", "kind": "letter", "to": "Bishops everywhere", "person": null, "place": null, "about": "Protests at Gregory’s entry and the violence of Easter 339."},
+  {"work": "work:letters-serdica", "kind": "letter", "to": "The church of Alexandria and the churches of the Mareotis", "person": null, "place": "place:alexandria", "sentFrom": "place:serdica", "about": "News of his acquittal."},
+  {"work": "work:apology-against-arians", "kind": "treatise", "to": null, "person": null, "place": null, "about": "The file of documents on his case from 328 to 347."},
+  {"work": "work:de-decretis", "kind": "treatise", "to": null, "person": null, "place": null, "about": "Defends the wording of the Nicene Creed."},
+  {"work": "work:letter-dracontius", "kind": "letter", "to": "Dracontius, bishop-elect", "person": "person:dracontius", "place": null, "about": "Urges a monk not to run from being made bishop."},
+  {"work": "work:apology-constantius", "kind": "treatise", "to": null, "person": "person:constantius", "place": null, "about": "Answers four charges, including friendship with Magnentius."},
+  {"work": "work:defence-of-flight", "kind": "treatise", "to": null, "person": null, "place": null, "about": "Answers those who called him a coward."},
+  {"work": "work:history-arians", "kind": "treatise", "to": null, "person": null, "place": null, "about": "A fierce account of the persecution, written for monks."},
+  {"work": "work:orations-arians", "kind": "treatise", "to": null, "person": null, "place": null, "about": "His chief work on the divinity of the Son."},
+  {"work": "work:life-of-antony", "kind": "life", "to": null, "person": "person:antony", "place": null, "about": "The most influential Life of a monk."},
+  {"work": "work:letters-serapion-spirit", "kind": "letter", "to": "Serapion of Thmuis", "person": "person:serapion", "place": "place:thmuis", "about": "Against those who made the Spirit a creature."},
+  {"work": "work:letter-serapion-arius", "kind": "letter", "to": "Serapion of Thmuis", "person": "person:serapion", "place": "place:thmuis", "about": "How Arius died at Constantinople."},
+  {"work": "work:on-the-councils", "kind": "treatise", "to": null, "person": null, "place": null, "about": "Collects and compares the creeds since Nicaea."},
+  {"work": "work:tome-antiochenes", "kind": "letter", "to": "The church of Antioch", "person": "person:paulinus-antioch", "place": "place:antioch", "sentFrom": "place:alexandria", "about": "Terms for peace between the Nicene parties at Antioch."},
+  {"work": "work:letter-jovian", "kind": "letter", "to": "The emperor Jovian", "person": "person:jovian", "place": "place:antioch", "about": "Sets out the Nicene faith at the emperor’s request."},
+  {"work": "work:letter-epictetus", "kind": "letter", "to": "Epictetus of Corinth", "person": null, "place": null, "about": "On the human body of Christ."},
+  {"work": "work:letters-orsisius", "kind": "letter", "to": "Orsisius, head of the Pachomian monasteries", "person": "person:orsisius", "place": null, "about": "On Theodore, and comfort at his death."}
+]

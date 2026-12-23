@@ -4,6 +4,8 @@ import { Map as MapLibre, setWorkerUrl, type StyleSpecification } from "maplibre
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import lines from "../data/geography/atlas-lines.json";
+import wideDark from "./relief/wide-dark.webp";
+import wideLight from "./relief/wide-light.webp";
 import reliefDark from "./relief/relief-dark.webp";
 import reliefLight from "./relief/relief-light.webp";
 import aegeanDark from "./relief/aegean-dark.webp";
@@ -26,10 +28,11 @@ export type Box = [west: number, south: number, east: number, north: number];
 export interface Padding { left: number; right: number; top: number; bottom: number }
 export type Target = { bounds: Box; maxZoom?: number } | { spot: { lon: number; lat: number; zoom: number } };
 
-/* The two paintings cover whole tiles: [zoom, first column, first row, columns, rows]. */
+/* The three paintings lie one on the other, the closest on top. They cover whole tiles: [zoom, first column, first row, columns, rows]. */
+const WIDE = [6, 25, 18, 19, 13] as const;
 const RELIEF = [7, 66, 44, 16, 10] as const;
 const AEGEAN = [9, 286, 189, 14, 8] as const;
-type Tiles = typeof RELIEF | typeof AEGEAN;
+type Tiles = typeof WIDE | typeof RELIEF | typeof AEGEAN;
 const extent = ([z, x, y, w, h]: Tiles) => ({ x0: x / 2 ** z, y0: y / 2 ** z, x1: (x + w) / 2 ** z, y1: (y + h) / 2 ** z });
 const lngLat = (x: number, y: number): [number, number] => [x * 360 - 180, (Math.atan(Math.sinh(Math.PI * (1 - 2 * y))) * 180) / Math.PI];
 const corners = (tiles: Tiles) => {
@@ -40,7 +43,9 @@ export const spotOf = (v: View) => {
   const [lon, lat] = lngLat((v.width / 2 - v.left) / v.k, (v.height / 2 - v.top) / v.k);
   return { lon, lat, zoom: Math.log2(v.k / 512) };
 };
-const LIMITS: Box = [5.8, 27.2, 46.4, 48.8];
+const LIMITS: Box = [-46, 6.5, 67, 71];
+/* Far enough out to see Trier and Upper Egypt at once on a phone. */
+const FARTHEST = 2.4;
 
 const isLight = () => document.documentElement.dataset.theme === "light";
 const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -51,6 +56,7 @@ function style(): StyleSpecification {
   return {
     version: 8,
     sources: {
+      wide: { type: "image", url: new URL(light ? wideLight : wideDark, location.href).href, coordinates: corners(WIDE) },
       relief: { type: "image", url: new URL(light ? reliefLight : reliefDark, location.href).href, coordinates: corners(RELIEF) },
       aegean: { type: "image", url: new URL(light ? aegeanLight : aegeanDark, location.href).href, coordinates: corners(AEGEAN) },
       coast: shape(lines.coast),
@@ -58,6 +64,7 @@ function style(): StyleSpecification {
     },
     layers: [
       { id: "ground", type: "background", paint: { "background-color": light ? "#c8d2c6" : "#0a1522" } },
+      { id: "wide", type: "raster", source: "wide", paint: { "raster-fade-duration": 0 } },
       { id: "relief", type: "raster", source: "relief", paint: { "raster-fade-duration": 0 } },
       { id: "aegean", type: "raster", source: "aegean", minzoom: 5.6, paint: { "raster-fade-duration": 0, "raster-opacity": ["interpolate", ["linear"], ["zoom"], 5.7, 0, 6.5, 1] } },
       { id: "rivers", type: "line", source: "rivers", paint: { "line-color": light ? "#6f97a0" : "#41738c", "line-width": 0.8, "line-opacity": 0.6 } },
@@ -98,7 +105,7 @@ function LiveMap({ target, padding, seen, onBackground, children, onFail }: Prop
     try {
       m = new MapLibre({
         container: box.current!, style: style(), ...("spot" in target ? { center: [target.spot.lon, target.spot.lat] as [number, number], zoom: target.spot.zoom } : { bounds: target.bounds, fitBoundsOptions: { padding, maxZoom: target.maxZoom } }),
-        minZoom: 3.6, maxZoom: 9.6, maxBounds: LIMITS, attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false,
+        minZoom: FARTHEST, maxZoom: 9.6, maxBounds: LIMITS, attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false,
       });
     } catch {
       onFail();
@@ -107,7 +114,7 @@ function LiveMap({ target, padding, seen, onBackground, children, onFail }: Prop
     map.current = m;
     m.touchZoomRotate.disableRotation();
     m.keyboard.disableRotation();
-    m.getCanvas().setAttribute("aria-label", "Map of the eastern Mediterranean. Search and the panels hold the same records.");
+    m.getCanvas().setAttribute("aria-label", "Map of the Mediterranean world. Search and the panels hold the same records.");
     const read = () => {
       const k = 512 * 2 ** m.getZoom();
       const middle = m.project([0, 0]);
@@ -197,7 +204,7 @@ function PaintedMap({ target, padding, seen, onBackground, children }: Props) {
   const zoom = (step: number) =>
     setView((v) => {
       if (!v) return v;
-      const k = Math.min(512 * 2 ** 9.6, Math.max(512 * 2 ** 3.6, v.k * 2 ** step));
+      const k = Math.min(512 * 2 ** 9.6, Math.max(512 * 2 ** FARTHEST, v.k * 2 ** step));
       const f = k / v.k;
       return { ...v, k, left: v.width / 2 - (v.width / 2 - v.left) * f, top: v.height / 2 - (v.height / 2 - v.top) * f };
     });
@@ -220,6 +227,7 @@ function PaintedMap({ target, padding, seen, onBackground, children }: Props) {
         }}
         onClick={(e) => { if (!drag.current?.moved && (e.target as HTMLElement).tagName === "IMG") onBackground(); }}
       >
+        {painting(WIDE, light ? wideLight : wideDark)}
         {painting(RELIEF, light ? reliefLight : reliefDark)}
         {painting(AEGEAN, light ? aegeanLight : aegeanDark)}
         <div className="plate">{view && children(view)}</div>

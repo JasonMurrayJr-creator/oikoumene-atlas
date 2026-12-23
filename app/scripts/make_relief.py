@@ -25,7 +25,8 @@ from shapely.ops import unary_union
 APP = Path(__file__).resolve().parent.parent
 TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium"
 # name: zoom, first column, first row, columns, rows, width of the soft edge. src/BaseMap.tsx repeats these.
-PAINTINGS = {"relief": (7, 66, 44, 16, 10, 0), "aegean": (9, 286, 189, 14, 8, 200)}
+# "wide" lies under the others and reaches from Britain to Aksum.
+PAINTINGS = {"wide": (6, 25, 18, 19, 13, 0), "relief": (7, 66, 44, 16, 10, 240), "aegean": (9, 286, 189, 14, 8, 200)}
 
 
 def elevation(work, z, x0, y0, nx, ny):
@@ -77,7 +78,7 @@ def land_mask(work, z, x0, y0, w, h):
                 continue
             for polygon in g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]:
                 xs, ys = [p[0] for p in polygon[0]], [p[1] for p in polygon[0]]
-                if max(xs) < 4 or min(xs) > 53 or max(ys) < 27 or min(ys) > 51:
+                if max(xs) < -41 or min(xs) > 69 or max(ys) < 4 or min(ys) > 63:
                     continue
                 draw.polygon([pixel(p) for p in polygon[0]], fill=value)
                 for hole in polygon[1:]:
@@ -144,7 +145,8 @@ def paint(work, name):
 
 
 def cut_lines(work):
-    area = box(4, 28, 51, 50)
+    near = box(4, 28, 51, 50)
+    far = box(-39, 5.7, 67, 61.5).difference(near)
 
     def parts(g):
         return [x for x in getattr(g, "geoms", [g]) if x.geom_type == "LineString" and not x.is_empty]
@@ -153,13 +155,14 @@ def cut_lines(work):
         return [[[round(x, 3), round(y, 3)] for x, y in row.coords] for row in rows]
 
     ground = [shape(f["geometry"]).buffer(0) for name in ("land", "minor_islands") for f in features(work, name)]
-    coast = unary_union([g.intersection(area) for g in ground if g.intersects(area)]).boundary
-    coast = coast.difference(area.boundary.buffer(1e-6)).simplify(0.006)
     rivers = [shape(f["geometry"]) for f in features(work, "rivers_lake_centerlines") if f["geometry"] and (f["properties"].get("scalerank") or 9) <= 6]
-    lines = {
-        "coast": rounded(line for line in parts(coast) if line.length > 0.05),
-        "rivers": rounded(line for r in rivers if r.intersects(area) for line in parts(r.intersection(area).simplify(0.015))),
-    }
+    lines = {"coast": [], "rivers": []}
+    # The far lands are only seen from high up, so their lines are cut more coarsely.
+    for area, fine, least in ((near, 1, 0.05), (far, 4, 0.25)):
+        coast = unary_union([g.intersection(area) for g in ground if g.intersects(area)]).boundary
+        coast = coast.difference(area.boundary.buffer(1e-6)).simplify(0.006 * fine)
+        lines["coast"] += rounded(line for line in parts(coast) if line.length > least)
+        lines["rivers"] += rounded(line for r in rivers if r.intersects(area) for line in parts(r.intersection(area).simplify(0.015 * fine)))
     (APP / "data" / "geography" / "atlas-lines.json").write_text(json.dumps(lines, separators=(",", ":")))
 
 

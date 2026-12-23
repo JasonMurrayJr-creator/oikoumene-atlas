@@ -2,7 +2,7 @@
 
 The unified map and two companion pages, built with React, TypeScript, Vite and MapLibre. They sit beside the live site and change none of its files.
 
-- `atlas.html`: one map with the Palamite councils of 1341 to 1368, the people around Gregory Palamas, his journeys, the institutions and ideas involved, and a timeline from his birth
+- `atlas.html`: one map across time. It holds two saints so far: St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
 - `constantinople-1351.html`: the Palamite councils of 1341 and 1351
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
 
@@ -15,7 +15,7 @@ Needs Node 24.
     npm test          # check the data
     npm run build     # check types and write dist/
 
-To walk through the map in a real browser at several sizes, with and without WebGL, start the preview server as below and run `node tests/atlas-check.mjs`. `node tests/acceptance-check.mjs` walks the sixteen steps of the charter's acceptance test; `docs/acceptance-test.md` records the result.
+To walk through the map in a real browser at several sizes, with and without WebGL, start the preview server as below and run `node tests/atlas-check.mjs`. `node tests/athanasius-check.mjs` does the same for St. Athanasius, and fails if he is out of sight at any stop on his road. Run these one at a time: together they slow the browser enough to fail. `node tests/acceptance-check.mjs` walks the sixteen steps of the charter's acceptance test; `docs/acceptance-test.md` records the result.
 
 To compare the council page with the live one, run `npm run build`, then `npm run preview -- --port 4173`, then `node tests/compare-live.mjs` in a second terminal. It allows only the differences listed in `corrections.json`.
 
@@ -33,9 +33,11 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/people.json` | Everyone on the map. `portrait` says what a picture rests on. The pictures are in `src/portraits`: `<name>-face.webp`, 176 px square, for the map, and `<name>.webp`, 760 px wide, for the panel. Without `portrait` a person is shown by letters |
 | `data/palamas/institutions.json`, `ideas.json` | What each panel says, as a list of claims under headings. The claims are in `topic-claims.json`, and the people tied to them in `tie-claims.json`. Each idea also has `guides`: the scholars it follows first (Pino and Torrance), with the work to read. Russell is the main source for history, not for ideas |
 | `data/palamas/life.json` | The life of Palamas in chapters, as a list of claims. The text and its pages are in `life-claims.json` |
+| `data/athanasius` | The same files for St. Athanasius, kept apart from those of Palamas, with his own people, places, sources and disputes. `exiles.json` holds the exiles and the claims they rest on. Every record is a `candidate`: drafted from the sources and not yet reviewed |
+| `src/studies` | One file for each saint: which data belongs to them, their words, their years and their view of the map. `src/studies.ts` lists them in order of time. To add a saint, add a data folder, a file here and a line there |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |
-| `scripts/make_relief.py` | Paints the relief in `src/relief` and cuts the coastlines |
+| `scripts/make_relief.py` | Paints the relief in `src/relief` (`wide` for the whole empire, `relief` for the eastern half, `aegean` close up) and cuts the coastlines |
 | `scripts/normalize.py` | Converts `../data`, then rebuilds every original file and compares it byte for byte |
 | `src/schema.ts` | The rules the data must pass |
 
@@ -47,17 +49,21 @@ A claim needs evidence. A source that was not opened directly must name the work
 
 An institution stands at a place but is never the same record as the place: Thessalonica the city, its see and the patriarchate are separate. An idea has no place. Everything a panel says about either is a claim with a page.
 
+A place known only as a region, such as his hiding places in the desert, has a `region` with a centre and a radius in place of coordinates. The map draws a dashed circle there and never a point. The circles are drawn by eye.
+
+Whether a council or a person stands for or against is always said of one saint, so each study has its own list of councils and its own stances.
+
 ## Links
 
-The address always names what is on the screen, for example `atlas.html#person-akindynos--at-1344-50--off-ally`. The first part is the subject (`person-`, `council-`, `work-`, `see-`, `institution-`, `idea-` or `map`). Later parts are the year, `controversy` for the shorter timeline, the layers that are off, and the position of the map. Only letters, digits and hyphens are used. Do not rename an id once it is published, or its links break. `src/address.ts` reads and writes them. If the page is shown inside another page, `<meta name="atlas-address" content="…">` gives the address that "Copy link" should use.
+The address always names what is on the screen, for example `atlas.html#person-akindynos--at-1344-50--off-ally`. The first part is the subject (`person-`, `council-`, `work-`, `see-`, `institution-`, `idea-` or `map`). Later parts are the year, `controversy` for the shorter timeline, the layers that are off, and the position of the map. A link to St. Athanasius carries `--athanasius` after the subject; one without a name leads to Palamas, so links shared before there were two saints still work. Only letters, digits and hyphens are used. Do not rename an id once it is published, or its links break. `src/address.ts` reads and writes them. If the page is shown inside another page, `<meta name="atlas-address" content="…">` gives the address that "Copy link" should use.
 
 ## Playback
 
-"Next event" steps through the councils and each move Palamas made. Playback (`src/playback.ts`) runs at three speeds. Normal is one month a second, and it holds each of Palamas's stays long enough to read the card beside it. Palamas always travels: his route draws itself behind him, and a jump in time sends him gliding to the new place. `node tests/travel-check.mjs` follows him frame by frame and fails if he leaps. The road only joins known places; no source records the way between them.
+"Next event" steps through the councils and each move Palamas made. Playback (`src/playback.ts`) runs at three speeds. Normal is one month a second for Palamas and five months a second for Athanasius, whose life is longer and less closely dated, and it holds each of Palamas's stays long enough to read the card beside it. Palamas always travels: his route draws itself behind him, and a jump in time sends him gliding to the new place. `node tests/travel-check.mjs` follows him frame by frame and fails if he leaps. The road only joins known places; no source records the way between them.
 
 The dates of the writings come from Sinkewicz's inventory of 2002, compared with Russell 2020, Meyendorff 1964, Sinkewicz 1988 and Veniamin. A date that rests on one scholar's judgement is marked `inferred`. Homilies 6, 19 and 40 are left out because only a latest date is known for them. A range stays a range on the timeline. Letters run as lines to the reader's city or see while they may have been written.
 
-Every record on the map is `under_review`. A place without a known location stays in the data and off the map. The entry into Thessalonica is disputed: the journey uses autumn 1350, and Rigo's dates and Russell's date for Lemnos are kept beside it, each under its own name.
+Every Palamas record on the map is `under_review`. A place without a known location stays in the data and off the map. The entry into Thessalonica is disputed: the journey uses autumn 1350, and Rigo's dates and Russell's date for Lemnos are kept beside it, each under its own name.
 
 ## Credits
 
