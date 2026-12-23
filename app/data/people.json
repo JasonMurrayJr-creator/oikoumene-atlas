@@ -5,7 +5,7 @@
   {"person": "person:kalekas", "years": "died 1347", "role": "Patriarch of Constantinople, 1334 to 1347", "portrait": "No likeness of Kalekas is known to us, so the face is invented."},
   {"person": "person:gregoras", "years": "1290/1 to between 1358 and 1361", "role": "Philosopher and historian", "portrait": "No likeness of Gregoras is known to us, so the face is invented. The astrolabe stands for the treatise he wrote on how to build one."},
   {"person": "person:matthew-ephesus", "years": "deposed 1351", "role": "Metropolitan of Ephesus, 1329 to 1351", "portrait": "No likeness of Matthew is known to us, so the face is invented."},
-  {"person": "person:joseph-ganos", "years": "deposed 1347 and again 1351", "role": "Metropolitan of Ganos"},
+  {"person": "person:joseph-ganos", "years": "deposed 1347 and again 1351", "role": "Metropolitan of Ganos", "portrait": "No likeness of Joseph is known to us, so the face is invented. The broken seal stands for the office he lost, and the scroll for the decision that deposed him."},
   {"person": "person:dexios", "years": "active 1351", "role": "Monk and writer", "portrait": "No likeness of Dexios is known to us, so the face is invented. The letter stands for the appeal he wrote in prison."},
   {"person": "person:choumnaina", "years": "active 1340s", "role": "Abbess of a convent in Constantinople", "portrait": "No likeness of Choumnaina is known to us, so the face is invented. The book and the letter stand for her library and her correspondence."},
   {"person": "person:prochoros", "years": "condemned 1368", "role": "Monk of the Great Lavra and translator of Aquinas", "portrait": "No likeness of Prochoros is known to us, so the face is invented. The pose follows Byzantine paintings of writers at work."},
@@ -20,8 +20,8 @@
   {"person": "person:dusan", "years": "king, later emperor, of Serbia", "role": "Ruler of Serbia; held Mount Athos from 1345", "portrait": "Based on the fresco at Lesnovo, dated 1350 and so painted in his lifetime. The halo in it is left out. The sealed charter stands for his rule over Mount Athos."},
   {"person": "person:metochites", "years": "1270 to 1332", "role": "Grand Logothete and scholar", "portrait": "Based on the mosaic in the Chora church, made in his lifetime, in which he presents the church to Christ."},
   {"person": "person:theoleptos", "years": "active to the 1320s", "role": "Metropolitan of Philadelphia", "portrait": "The likeness and dress follow a later icon, not a portrait of his lifetime. The letter stands for the letters of guidance he wrote to Irene-Eulogia Choumnaina."},
-  {"person": "person:nikodemos", "years": "died 1322, or about 1316", "role": "Hesychast monk"},
-  {"person": "person:dorotheos", "years": "active 1330s to 1370s", "role": "Monk; later metropolitan of Thessalonica"},
+  {"person": "person:nikodemos", "years": "died 1322, or about 1316", "role": "Hesychast monk", "portrait": "The likeness follows a later icon, not a portrait of his lifetime."},
+  {"person": "person:dorotheos", "years": "active 1330s to 1370s", "role": "Monk; later metropolitan of Thessalonica", "portrait": "No likeness of Dorotheos is known to us, so the face is invented. The church stands for the monastery of Vlatadon, which he founded, and is not a copy of the building."},
   {"person": "person:konstantinos-palamas", "years": "died 1301 or 1302", "role": "Senator; father of Gregory Palamas", "portrait": "No likeness of Konstantinos from his own time is known to us, so the face is invented. The sealed document stands for his rank as a senator, and the prayer rope for his becoming a monk on his deathbed."},
   {"person": "person:kale", "years": "the nun Kallone", "role": "Mother of Gregory Palamas", "portrait": "No likeness of Kale from her own time is known to us, so the face is invented. The folded veil stands for her wish to become a nun."},
   {"person": "person:andronikos-ii", "years": "emperor 1282 to 1328, died 1332", "role": "Emperor", "portrait": "Based on a miniature in a manuscript of the History of Pachymeres. The halo in it is left out."},
@@ -29,6 +29,6 @@
   {"person": "person:dishypatos", "years": "active 1340s", "role": "Monk of Paroria", "portrait": "No likeness of Dishypatos is known to us, so the face is invented. The scroll and pen stand for what he wrote in defence of Palamas."},
   {"person": "person:kalothetos", "years": "died after 1355", "role": "Monk and writer", "portrait": "No likeness of Kalothetos is known to us, so the face is invented. The book is open at the Transfiguration, because he wrote about the light of Tabor."},
   {"person": "person:gregory-sinai", "years": "died about 1346", "role": "Hesychast teacher", "portrait": "The likeness follows a later icon, not a portrait of his lifetime. The burning bush on the scroll stands for Sinai, where he became a monk."},
-  {"person": "person:neilos-kabasilas", "years": "died 1362", "role": "Metropolitan-elect of Thessalonica"},
+  {"person": "person:neilos-kabasilas", "years": "died 1362", "role": "Metropolitan-elect of Thessalonica", "portrait": "No likeness of Neilos is known to us, so the face is invented. The dove on the book stands for his writing on the Holy Spirit. The bishop's stole is folded because he was elected but never took up his see."},
   {"person": "person:taronites", "years": "active 1354", "role": "Greek physician to Orhan", "portrait": "No likeness of Taronites is known to us, so the face and dress are invented. The flask is a sign of his work as a physician."}
 ]
