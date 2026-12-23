@@ -106,7 +106,7 @@ describe("the data in the repository", () => {
     const files = readdirSync(new URL("../src/portraits", import.meta.url)).sort();
     const named = (json("people.json") as Row[]).filter((p) => p.portrait).map((p) => p.person.replace("person:", ""));
     expect(files).toEqual(named.flatMap((n) => [`${n}-face.webp`, `${n}.webp`]).sort());
-    expect(named.length).toBe(28);
+    expect(named.length).toBe(32);
   });
   test("says what each council did, uses every statement once, and gives a page for each", () => {
     const acts = json("palamas/council-acts.json") as Row[];
