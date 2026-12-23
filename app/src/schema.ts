@@ -176,6 +176,15 @@ export const TopicCard = z
   .refine((t) => (t.kind === "idea") === (t.place === null), "an institution needs a place, and an idea has none")
   .refine((t) => (t.kind === "idea") === (t.guides !== undefined), "an idea names the scholars it follows, and an institution does not");
 
+/* Something that ties two saints of the atlas to each other, with the ideas of either one that it touches. */
+export const SaintLink = z.strictObject({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  saints: z.tuple([id("person"), id("person")]).refine(([a, b]) => a !== b, "a saint cannot be linked to himself"),
+  title: z.string().min(1),
+  claims: z.array(id("claim")).min(1),
+  topics: z.array(id("concept")),
+});
+
 /* A chapter in the life of a saint. Each paragraph is a claim with a source. */
 export const Chapter = z
   .strictObject({
@@ -287,6 +296,7 @@ export type Place = z.infer<typeof Place>;
 export type PersonCard = z.infer<typeof PersonCard>;
 export type WorkCard = z.infer<typeof WorkCard>;
 export type TopicCard = z.infer<typeof TopicCard>;
+export type SaintLinkCard = z.infer<typeof SaintLink>;
 export type Chapter = z.infer<typeof Chapter>;
 export type CouncilCard = z.infer<typeof CouncilCard>;
 export type Exile = z.infer<typeof Exile>;
@@ -318,6 +328,7 @@ export interface Dataset {
   works: unknown[];
   topics: unknown[];
   signatures: unknown[];
+  saintLinks: unknown[];
   studies: StudyRows[];
 }
 
@@ -446,6 +457,11 @@ export function check(data: Dataset): string[] {
       else if (before && before.to > stay.time.from) problems.push(`route: ${stop} starts before the stay ahead of it ends`);
       if (place && place.lat === null && !place.region) problems.push(`route: ${stop} is at a place the map cannot draw`);
     });
+  }
+  for (const l of read("saint link", SaintLink, data.saintLinks, (x) => x.id)) {
+    for (const s of l.saints) if (!data.studies.some((x) => x.self === s)) problems.push(`${l.id}: ${s} has no study`);
+    for (const c of l.claims) if (!claims.some((x) => x.id === c && l.saints.some((s) => s === x.entity) && x.attribute === "described")) problems.push(`${l.id}: no statement called ${c}`);
+    for (const t of l.topics) if (!topics.some((x) => x.topic === t)) problems.push(`${l.id}: ${t} has no panel to go to`);
   }
   for (const s of signatures) {
     if (!councils.some((c) => c.event === s.event)) problems.push(`${s.id}: unknown council ${s.event}`);

@@ -76,6 +76,23 @@ async function walk(browser, name, width, height, theme) {
   const [friend, foe] = [await side(346.9), await side(356.2)];
   expect(friend !== foe, `${name}: the ring of Constantius changes between 346 and 356 (${friend} / ${foe})`);
 
+  for (const idea of ["true-son", "word-became-man", "gods-by-grace", "spirit-not-a-creature", "monks-of-egypt", "books-of-scripture"]) {
+    await open(`idea-${idea}--athanasius`);
+    expect((await page.locator(".panel .guides li").count()) > 0 && (await page.locator(".panel .statement").count()) > 8, `${name}: ${idea} opens with its scholars and its statements`);
+    expect(await page.locator(".panel").evaluate((e) => e.scrollWidth <= e.clientWidth), `${name}: ${idea} fits its panel`);
+  }
+  /* From a link between the two saints to an idea of the other one, and back. */
+  await open("person-gregory-palamas");
+  const link = page.locator(".other-saint details").first();
+  await link.locator("summary").click();
+  await link.getByRole("button", { name: "Gods by grace" }).click();
+  await page.waitForTimeout(400);
+  expect(/#idea-gods-by-grace--athanasius$/.test(page.url()) && (await page.locator(".face").count()) === 37, `${name}: a link between the saints leads across to the fourth century`);
+  await page.locator(".panel .back").click();
+  await page.waitForTimeout(500);
+  expect(/St Gregory Palamas/.test(await page.locator(".panel h2").innerText()), `${name}: Back returns to Palamas`);
+
+  await open("map--athanasius--at-0356-20");
   await page.getByRole("searchbox").fill("Akindynos");
   await page.locator(".find li button").first().click();
   await page.waitForTimeout(300);

@@ -68,5 +68,11 @@
   {"id": "person:basil", "category": "person", "name": "Basil of Caesarea"},
   {"id": "person:frumentius", "category": "person", "name": "Frumentius of Aksum"},
   {"id": "person:peter-ii", "category": "person", "name": "Peter of Alexandria"},
-  {"id": "person:pachomius", "category": "person", "name": "Pachomius"}
+  {"id": "person:pachomius", "category": "person", "name": "Pachomius"},
+  {"id": "concept:true-son", "category": "concept", "subtype": "doctrine", "name": "The Son is truly God"},
+  {"id": "concept:word-became-man", "category": "concept", "subtype": "doctrine", "name": "Why the Word became man"},
+  {"id": "concept:gods-by-grace", "category": "concept", "subtype": "doctrine", "name": "How people become gods by grace"},
+  {"id": "concept:spirit-not-a-creature", "category": "concept", "subtype": "doctrine", "name": "The Holy Spirit is not a creature"},
+  {"id": "concept:monks-of-egypt", "category": "concept", "subtype": "practice", "name": "The monks of Egypt"},
+  {"id": "concept:books-of-scripture", "category": "concept", "subtype": "doctrine", "name": "The books of Scripture"}
 ]

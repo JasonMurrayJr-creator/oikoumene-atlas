@@ -51,6 +51,8 @@ An institution stands at a place but is never the same record as the place: Thes
 
 A place known only as a region, such as his hiding places in the desert, has a `region` with a centre and a radius in place of coordinates. The map draws a dashed circle there and never a point. The circles are drawn by eye.
 
+`data/saint-links.json` holds what ties two saints to each other, such as a quotation or a shared argument. Each card names two saints, its statements (in `saint-link-claims.json`) and the ideas it touches, and the map shows it in the panels of both saints and of those ideas. Any two saints with a study can be linked.
+
 Whether a council or a person stands for or against is always said of one saint, so each study has its own list of councils and its own stances.
 
 ## Links

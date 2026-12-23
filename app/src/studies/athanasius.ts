@@ -8,6 +8,9 @@ import workRows from "../../data/athanasius/works.json";
 import workClaims from "../../data/athanasius/work-claims.json";
 import lifeRows from "../../data/athanasius/life.json";
 import lifeClaims from "../../data/athanasius/life-claims.json";
+import ideaRows from "../../data/athanasius/ideas.json";
+import topicClaims from "../../data/athanasius/topic-claims.json";
+import tieClaims from "../../data/athanasius/tie-claims.json";
 import personClaims from "../../data/athanasius/person-claims.json";
 import exileRows from "../../data/athanasius/exiles.json";
 import routeIds from "../../data/athanasius/route.json";
@@ -64,7 +67,7 @@ export const athanasius = createStudy({
     { text: "Thebaid", at: [31.3, 25.2] }, { text: "Syria", at: [38.2, 34.7] }, { text: "Asia Minor", at: [32.2, 38.7] }, { text: "Illyricum", at: [19, 43.9] }, { text: "Aksum", at: [38.4, 15.2] },
   ],
   route: routeIds,
-  works: workRows, councils: councilRows, acts: actRows, institutions: [], ideas: [], life: lifeRows, exiles: exileRows,
-  claims: { stays: stayClaims, links: linkClaims, ties: [], councils: councilClaims, acts: actClaims, works: workClaims, topics: [], life: lifeClaims, person: personClaims },
+  works: workRows, councils: councilRows, acts: actRows, institutions: [], ideas: ideaRows, life: lifeRows, exiles: exileRows,
+  claims: { stays: stayClaims, links: linkClaims, ties: tieClaims, councils: councilClaims, acts: actClaims, works: workClaims, topics: topicClaims, life: lifeClaims, person: personClaims },
   signers: (card) => (card.signatures ? LISTS[card.signatures]!() : []),
 });

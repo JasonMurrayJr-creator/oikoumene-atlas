@@ -43,5 +43,16 @@
   {"id": "rel:basil-allied-with-athanasius", "subject": "person:basil", "type": "allied_with", "object": "person:athanasius"},
   {"id": "rel:athanasius-consecrated-frumentius", "subject": "person:athanasius", "type": "consecrated", "object": "person:frumentius"},
   {"id": "rel:athanasius-consecrated-peter-ii", "subject": "person:athanasius", "type": "consecrated", "object": "person:peter-ii"},
-  {"id": "rel:pachomius-allied-with-athanasius", "subject": "person:pachomius", "type": "allied_with", "object": "person:athanasius"}
+  {"id": "rel:pachomius-allied-with-athanasius", "subject": "person:pachomius", "type": "allied_with", "object": "person:athanasius"},
+  {"id": "rel:athanasius-defended-true-son", "subject": "person:athanasius", "type": "defended", "object": "concept:true-son"},
+  {"id": "rel:alexander-alexandria-defended-true-son", "subject": "person:alexander-alexandria", "type": "defended", "object": "concept:true-son"},
+  {"id": "rel:arius-disputed-true-son", "subject": "person:arius", "type": "disputed", "object": "concept:true-son"},
+  {"id": "rel:eusebius-nicomedia-disputed-true-son", "subject": "person:eusebius-nicomedia", "type": "disputed", "object": "concept:true-son"},
+  {"id": "rel:athanasius-defended-word-became-man", "subject": "person:athanasius", "type": "defended", "object": "concept:word-became-man"},
+  {"id": "rel:athanasius-defended-gods-by-grace", "subject": "person:athanasius", "type": "defended", "object": "concept:gods-by-grace"},
+  {"id": "rel:athanasius-defended-spirit-not-a-creature", "subject": "person:athanasius", "type": "defended", "object": "concept:spirit-not-a-creature"},
+  {"id": "rel:paulinus-antioch-defended-spirit-not-a-creature", "subject": "person:paulinus-antioch", "type": "defended", "object": "concept:spirit-not-a-creature"},
+  {"id": "rel:antony-taught-practice-monks-of-egypt", "subject": "person:antony", "type": "taught_practice", "object": "concept:monks-of-egypt"},
+  {"id": "rel:athanasius-defended-monks-of-egypt", "subject": "person:athanasius", "type": "defended", "object": "concept:monks-of-egypt"},
+  {"id": "rel:athanasius-defended-books-of-scripture", "subject": "person:athanasius", "type": "defended", "object": "concept:books-of-scripture"}
 ]

@@ -229,13 +229,13 @@
 .chips span { flex: 1 0 100%; color: var(--soft); font-size: 14px; }
 .chips button { min-height: 32px; padding: 3px 11px; font: 600 15px/1.25 var(--serif); text-align: left; }
 .chapters { margin-top: 12px; }
-.life details[open] { padding-bottom: 14px; }
-.life details .statement { margin-top: 10px; }
-.life summary .when { display: block; margin-left: 16px; max-width: none; text-align: left; }
-.life .now { box-shadow: inset 3px 0 var(--gold); padding-left: 10px; }
+.life details[open], .other-saint details[open] { padding-bottom: 14px; }
+.life details .statement, .other-saint details .statement { margin-top: 10px; }
+.life summary .when, .other-saint summary .when { display: block; margin-left: 16px; max-width: none; text-align: left; }
+.life .now, .other-saint .now { box-shadow: inset 3px 0 var(--gold); padding-left: 10px; }
 .statement + .statement { margin-top: 13px; }
 .statement .proof, .statement .reasoning { margin-top: 3px; }
-.topic .statement > p:first-child, .life .statement > p:not(.proof, .reasoning) { font: 17px/1.45 var(--serif); }
+.topic .statement > p:first-child, .life .statement > p:not(.proof, .reasoning), .other-saint .statement > p:not(.proof, .reasoning) { font: 17px/1.45 var(--serif); }
 .acts .statement > p:not(.proof, .reasoning) { font: 17px/1.45 var(--serif); }
 .acts h4 { font: 600 16px/1.35 var(--sans); margin: 0 0 2px; }
 .parts { margin-top: 18px; border-bottom: 1px solid var(--line); }

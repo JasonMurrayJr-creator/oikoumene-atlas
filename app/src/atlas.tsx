@@ -14,6 +14,7 @@ import { strength } from "./meetings";
 import { ring } from "./standing";
 import { palamas, studies, StudyProvider, useStudy } from "./studies";
 import { Centuries } from "./Centuries";
+import { linksFrom } from "./saint-links";
 import type { Claim, Evidence } from "./schema";
 import { SPEEDS } from "./playback";
 import { SiteBar } from "./SiteBar";
@@ -522,7 +523,10 @@ const DATINGS = [
   { dispute: "dispute:palamas-enters-thessalonica", follows: "The map follows autumn 1350, the reading the contemporary historian Gregoras supports best." },
 ];
 
-function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; work?: string; t: number | null; onSelect: (s: Selection) => void; onTime: (t: number) => void }) {
+/* Opens something in the panel, in the story of another saint when one is named. */
+type Go = (s: Selection, travel?: boolean, within?: Study) => void;
+
+function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; work?: string; t: number | null; onSelect: Go; onTime: (t: number) => void }) {
   const study = useStudy();
   const { words, ideas, institutions, ties, alternatives, standing, stepsOf } = study;
   const self = person.id === study.self;
@@ -550,6 +554,7 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
       )}
       {study === palamas && self && <p>The year of death is disputed. <a href="./palamas-death-date.html">See the evidence</a></p>}
       {self && <Life t={t} onTime={onTime} onSelect={onSelect} />}
+      {self && <OtherSaints onSelect={onSelect} />}
       {self && <Exiles t={t} onTime={onTime} onSelect={onSelect} />}
       {self && study !== palamas && <Questions onTime={onTime} />}
       {self && <Writings open={work} t={t} onTime={onTime} onSelect={onSelect} />}
@@ -620,6 +625,26 @@ function Life({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) =
       </div>
     </section>
   );
+}
+
+/* What ties him, or one of his ideas, to another saint of the atlas. */
+function OtherSaints({ topic, onSelect }: { topic?: Topic; onSelect: Go }) {
+  const study = useStudy();
+  return linksFrom(study, topic?.id).map(({ other, links }) => (
+    <section key={other.id} className="other-saint">
+      <h3>{topic ? "In the story of" : "Links with"} {other.words.title}</h3>
+      <div className="chapters">
+        {links.map((l) => (
+          <details key={l.id} className="names">
+            <summary><b>{l.title}</b></summary>
+            {l.claims.map((c) => <div key={c.id} className="statement"><Proof claim={c} /></div>)}
+            <Chips label="Read more" items={l.topics.filter((x) => x.topic !== topic).map((x) => ({ id: x.topic.id, name: x.topic.short, go: () => onSelect({ type: "idea", id: x.topic.id }, false, x.study) }))} />
+          </details>
+        ))}
+      </div>
+      <button type="button" className="plain" onClick={() => onSelect({ type: "person", id: other.self }, false, other)}>Go to {other.words.title}</button>
+    </section>
+  ));
 }
 
 /* The times he was kept out of his church. */
@@ -728,7 +753,7 @@ function Chips({ items, label }: { items: { id: string; name: string; go: () => 
   return items.length > 0 && <p className="chips">{label && <span>{label}</span>}{items.map((i) => <button key={i.id} type="button" onClick={i.go}>{i.name}</button>)}</p>;
 }
 
-function TopicPanel({ topic, t, onSelect }: { topic: Topic; t: number | null; onSelect: (s: Selection) => void }) {
+function TopicPanel({ topic, t, onSelect }: { topic: Topic; t: number | null; onSelect: Go }) {
   const { self } = useStudy();
   const idea = topic.kind === "idea";
   const groups = idea ? [{ title: "Argued for it", own: topic.ties.filter((x) => !against(x)) }, { title: "Argued against", own: topic.ties.filter(against) }] : [{ title: "People", own: topic.ties }];
@@ -751,6 +776,7 @@ function TopicPanel({ topic, t, onSelect }: { topic: Topic; t: number | null; on
           )}
         </section>
       ))}
+      <OtherSaints topic={topic} onSelect={onSelect} />
       {groups.map((g) => g.own.length > 0 && (
         <section key={g.title}>
           <h3>{idea && <i className={g.title === "Argued for it" ? "pro" : "con"} aria-hidden="true" />}{g.title}</h3>
