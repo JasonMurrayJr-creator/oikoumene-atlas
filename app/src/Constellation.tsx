@@ -139,6 +139,7 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, scale, compact, room]);
   const offsets = useGlide(goal);
+  const leaving = useLeaving(others.map((o) => ({ ...o, offset: offsets[o.p.id] ?? goal[o.p.id] ?? [0, 0] })));
 
   const seat = new Map<string, XY>(others.map(({ p, at }) => {
     const [x, y] = put(at);
@@ -163,8 +164,12 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
     const b = seated ?? (w.place ? put(placeOf(w.place) as Point) : undefined);
     if (w.kind !== "letter" || !b) return [];
     const a = w.sentFrom ? put(placeOf(w.sentFrom) as Point) : saint.at;
-    return Math.hypot(a[0] - b[0], a[1] - b[1]) < (compact ? 16 : 60) ? [] : [{ w, a, b, seated: !!seated }];
+    const far = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    /* A letter to a neighbour rises in a high arc, clear of the faces and names between them. */
+    const path = curve(a, b, far < 200 ? (b[0] < a[0] ? 1 : -1) * Math.min(90 / far, 0.9) : -0.2);
+    return far < (compact ? 16 : 60) ? [] : [{ w, b, path, seated: !!seated, brief: w.time.to - w.time.from < 0.5 }];
   });
+  const readersNow = new Map(post.filter((l) => l.seated).map((l) => [l.w.person, l.w.id]));
 
   /* Dots for the sees, larger where more councils were signed. */
   const dots = sees.flatMap((s) => {
@@ -302,16 +307,12 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           ))}
         </g>
         <g className="post">
-          {post.map(({ w, a, b, seated }, i) => {
-            const path = curve(a, b, -0.2);
-            return (
-              <g key={w.id} data-letter={w.id}>
-                <path d={path} />
-                {!seated && <circle cx={b[0]} cy={b[1]} r={3.4} />}
-                <g className="envelope" style={{ offsetPath: `path("${path}")`, animationDelay: `${-i * 0.7}s` }}><rect x={-8} y={-5.5} width={16} height={11} rx={1.5} /><path d="M-7.5 -4.5L0 1.5L7.5 -4.5" /></g>
-              </g>
-            );
-          })}
+          {post.map(({ w, b, seated, path }) => (
+            <g key={w.id} data-letter={w.id}>
+              <path d={path} />
+              {!seated && <circle cx={b[0]} cy={b[1]} r={3.4} />}
+            </g>
+          ))}
         </g>
         {readers.map((r) => <text key={r.id} className="reader" x={r.x} y={r.y}>{r.text}</text>)}
         {councils.filter((c) => force.get(c)! > 0).map((c) => {
@@ -321,13 +322,22 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           return <g key={c.id} opacity={force.get(c)} data-council={c.id}><circle className={`${now ? "ripple" : "ripple still"} ${c.side}`} cx={x} cy={y} r={now ? 34 : 13} /></g>;
         })}
       </svg>
+      {!quiet && leaving.map(({ p, at, offset, stand }) => {
+        const [x, y] = put(at);
+        return (
+          <div key={`${p.id}-leaving`} aria-hidden="true" className={`face leaving ${ring(stand)}${p.portrait ? " pictured" : ""}`} style={{ transform: `translate(${x + offset[0]}px, ${y + offset[1]}px)` }}>
+            <span><Face person={p} /></span>
+            <b>{short[p.id.replace("person:", "")] ?? p.name}</b>
+          </div>
+        );
+      })}
       {!quiet && others.map(({ p, stand }) => {
         const fresh = isFresh(stand, t, linger);
         const [x, y] = seat.get(p.id)!;
         const faded = focus && focus !== p.id && !near.has(p.id);
         return (
-          <button key={p.id} type="button" className={`face ${ring(stand)}${fresh ? " fresh" : ""}${p.portrait ? " pictured" : ""}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
-            <span aria-hidden="true"><Face person={p} /></span>
+          <button key={p.id} type="button" className={`face ${ring(stand)}${fresh ? " fresh" : ""}${readersNow.has(p.id) ? " reading" : ""}${p.portrait ? " pictured" : ""}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
+            <span key={readersNow.get(p.id)} aria-hidden="true"><Face person={p} /></span>
             <b>{short[p.id.replace("person:", "")] ?? p.name}</b>
             {fresh && stand.turned && !faded && <small>{stand.text}</small>}
           </button>
@@ -339,6 +349,12 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           <b>{words.medallion}</b>
         </button>
       )}
+      {/* The letters themselves pass over the faces, so that they are seen to leave and to arrive. */}
+      <svg className="mail" width={view.width} height={view.height} aria-hidden="true">
+        {post.map(({ w, path, brief }, i) => (
+          <g key={w.id} className={brief ? "envelope brief" : "envelope"} style={{ offsetPath: `path("${path}")`, animationDelay: brief ? undefined : `${-i * 0.7}s` }}><rect x={-10} y={-7} width={20} height={14} rx={1.5} /><path d="M-9.5 -6L0 1.5L9.5 -6" /></g>
+        ))}
+      </svg>
     </>
   );
 }
@@ -385,6 +401,24 @@ function useTravel(route: Stay[], goal: number, view: View, along: (progress: nu
 }
 
 /* Moves each offset smoothly to its new place. */
+interface Placed { p: Person; at: Point; stand: ReturnType<ReturnType<typeof useStudy>["standing"]>; offset: XY }
+/* Those who have just left the map, kept where they stood until they have faded. */
+function useLeaving(present: Placed[]): Placed[] {
+  const [gone, setGone] = useState<Placed[]>([]);
+  const last = useRef(present);
+  const ids = present.map((o) => o.p.id).join();
+  useEffect(() => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const left = last.current.filter((o) => !ids.split(",").includes(o.p.id));
+    setGone(left);
+    const wait = setTimeout(() => setGone([]), 900);
+    return () => clearTimeout(wait);
+  }, [ids]);
+  /* After the comparison above, so that it still sees who was here before. */
+  useEffect(() => { last.current = present; });
+  return gone;
+}
+
 function useGlide(goal: Record<string, XY>) {
   const [now, setNow] = useState(goal);
   const current = useRef(goal);

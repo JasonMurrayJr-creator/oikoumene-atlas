@@ -241,6 +241,13 @@ describe("councils follow the timeline", () => {
   });
 });
 
+test.each(studies.map((s) => [s.id, s] as const))("everyone on the map of %s who gets a letter is there to receive it", (_id, { works, personById, self, stayAt }: Study) => {
+  for (const w of works.filter((x) => x.kind === "letter" && x.person && x.person !== self)) {
+    const { from, to } = w.time;
+    expect([0.2, 0.5, 0.8].some((f) => stayAt(personById.get(w.person!)!, from + (to - from) * f)), w.id).toBe(true);
+  }
+});
+
 describe("St. Athanasius", () => {
   const rows = (f: string) => json(`athanasius/${f}.json`) as Row[];
   const at = (who: string, t: number | null) => athanasius.standing(`person:${who}`, t).kind;

@@ -122,9 +122,16 @@ async function walk(browser, name, width, height, theme, map) {
   expect(/Russell 2020, pp?\. \d/.test(await page.locator(".panel .proof").first().innerText()), `${name}: a link shows its page`);
   await page.keyboard.press("Escape");
   await page.keyboard.press("Escape");
+  /* He comes onto the map to receive the first letter, goes, and is back in the capital before the councils. */
+  for (const [year, there] of [[1335, false], [1336.42, true], [1338.5, false], [1340.9, true]]) {
+    await page.getByRole("slider", { name: "Year" }).fill(String(year));
+    await page.waitForTimeout(500);
+    expect((await page.locator(".face", { hasText: "Akindynos" }).count() === 1) === there, `${name}: Akindynos is ${there ? "on" : "off"} the map in ${year}`);
+    if (year === 1336.42) expect((await page.locator('[data-letter="work:letter-akindynos-1"]').count()) === 1, `${name}: the first letter goes to him`);
+  }
   /* A disciple who became an opponent, and a patriarch who first ruled for Palamas. */
   const rings = async (year) => { await page.getByRole("slider", { name: "Year" }).fill(String(year)); await page.waitForTimeout(300); return page.evaluate(() => Object.fromEntries([...document.querySelectorAll(".face")].map((f) => [f.querySelector("b").textContent, f.className]))); };
-  const [friend, ruled, foe] = [await rings(1340.5), await rings(1341.46), await rings(1341.9)];
+  const [friend, ruled, foe] = [await rings(1340.9), await rings(1341.46), await rings(1341.9)];
   expect(/ally/.test(friend.Akindynos) && /unsided/.test(friend["John Kalekas"]), `${name}: in 1340 Akindynos is a friend and Kalekas has taken no side`);
   expect(/ally/.test(ruled["John Kalekas"]), `${name}: in June 1341 Kalekas rules for Palamas`);
   expect(/opponent/.test(foe.Akindynos) && /opponent fresh/.test(foe["John Kalekas"]), `${name}: at the end of 1341 both are opponents`);
