@@ -13,6 +13,13 @@
         "role": "supports",
         "access": "read",
         "says": "Only the Syriac Life tells of this council. Forty-six took part, among them Cyrus of Alexandria, a deacon of Pope Honorius, eight bishops of Sophronius and Anastasius the disciple of Maximus."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 239-240",
+        "role": "supports",
+        "access": "read",
+        "says": "Maximus was afraid to come himself. Booth sees one possible hint of the council in his own letters, in Opusculum 12."
       }
     ]
   },
@@ -71,6 +78,13 @@
         "role": "supports",
         "access": "read",
         "says": "Pope John sent the decision to Constantinople. Heraclius wrote back that the Ekthesis was the work of Sergius, not his own."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 260",
+        "role": "challenges",
+        "access": "read",
+        "says": "Booth does not trust this story. A surviving piece of a letter from Heraclius to John still speaks of one will."
       }
     ]
   },
@@ -134,6 +148,23 @@
     "status": "candidate",
     "evidence": [
       {
+        "source": "source:max-price-2014",
+        "locator": "p. 135",
+        "role": "supports",
+        "access": "read",
+        "says": "Price thinks that the letters fall well short of showing that all Africa was on this side. Byzacena had once had 115 sees."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-africa-646-4",
+    "entity": "event:africa-646",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
         "source": "source:max-hovorun-2003",
         "locator": "p. 139 n. 2",
         "role": "supports",
@@ -190,6 +221,13 @@
         "role": "supports",
         "access": "read",
         "says": "A monk named Maximus stands in the list under the petition of the Greek monks. He is presumed to be the Confessor."
+      },
+      {
+        "source": "source:max-price-2014",
+        "locator": "pp. 138, 155",
+        "role": "supports",
+        "access": "read",
+        "says": "His is the thirty-fourth of thirty-six names. The acts mention him nowhere else."
       }
     ]
   },
@@ -202,11 +240,11 @@
     "status": "candidate",
     "evidence": [
       {
-        "source": "source:max-hovorun-2003",
-        "locator": "p. 146",
+        "source": "source:max-price-2014",
+        "locator": "pp. 60-62",
         "role": "supports",
         "access": "read",
-        "says": "Theodore of Pharan, Cyrus, Sergius, Pyrrhus and Paul were placed under anathema."
+        "says": "The speeches in the acts were written in Greek and then put into Latin, although the bishops spoke Latin. The Greek monks around Maximus must have written them."
       }
     ]
   },
@@ -223,12 +261,29 @@
         "locator": "p. 146",
         "role": "supports",
         "access": "read",
-        "says": "The council condemned both the Ekthesis of Heraclius and the Typos of Constans."
+        "says": "Theodore of Pharan, Cyrus, Sergius, Pyrrhus and Paul were placed under anathema."
       }
     ]
   },
   {
     "id": "claim:act-lateran-649-6",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-hovorun-2003",
+        "locator": "p. 146",
+        "role": "supports",
+        "access": "read",
+        "says": "The council condemned both the Ekthesis of Heraclius and the Typos of Constans."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-7",
     "entity": "event:lateran-649",
     "attribute": "described",
     "interpretation": null,
@@ -245,7 +300,7 @@
     ]
   },
   {
-    "id": "claim:act-lateran-649-7",
+    "id": "claim:act-lateran-649-8",
     "entity": "event:lateran-649",
     "attribute": "described",
     "interpretation": null,
@@ -258,6 +313,64 @@
         "role": "supports",
         "access": "read",
         "says": "The council confirmed that Christ has two operations and two wills."
+      },
+      {
+        "source": "source:max-price-2014",
+        "locator": "p. 376",
+        "role": "supports",
+        "access": "read",
+        "says": "It repeated the definition of Chalcedon and added to it two natural wills and two natural operations, divine and human."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-9",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-price-2014",
+        "locator": "p. 379",
+        "role": "supports",
+        "access": "read",
+        "says": "They condemn anyone who does not confess two wills in Christ, divine and human, joined together, and two operations in the same way."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-10",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-price-2014",
+        "locator": "p. 380",
+        "role": "supports",
+        "access": "read",
+        "says": "One may not hold both one will and two, and one may not refuse to speak of either. Price takes the second as aimed at the Typos."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-11",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-price-2014",
+        "locator": "pp. 381-382",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns a long list of older heretics, then Theodore of Pharan, Cyrus, Sergius, Pyrrhus and Paul, and with them the Ekthesis and the Typos. It blames the patriarchs for both documents, not the emperors."
       }
     ]
   },
@@ -287,11 +400,11 @@
     "status": "candidate",
     "evidence": [
       {
-        "source": "source:max-bizya",
-        "locator": "cols. 169-172",
+        "source": "source:max-booth-2013",
+        "locator": "p. 323",
         "role": "supports",
         "access": "read",
-        "says": "The council placed Maximus, Anastasius, Pope Martin, Sophronius and all who held with them under anathema."
+        "says": "Macarius of Antioch later said that his own predecessor and a deputy from Alexandria were there, with the Senate."
       }
     ]
   },
@@ -308,7 +421,31 @@
         "locator": "cols. 169-172",
         "role": "supports",
         "access": "read",
-        "says": "The sentence was flogging, the loss of the tongue and the right hand, and exile to Lazica."
+        "says": "The council placed Maximus, Anastasius, Pope Martin, Sophronius and all who held with them under anathema."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-constantinople-662-4",
+    "entity": "event:constantinople-662",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-bizya",
+        "locator": "cols. 169-172",
+        "role": "supports",
+        "access": "read",
+        "says": "All three were sent to Lazica for life."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "pp. 25, 119",
+        "role": "supports",
+        "access": "read",
+        "says": "The two men named Anastasius were to be flogged. Maximus and the envoy Anastasius were to lose the tongue and the right hand."
       }
     ]
   },

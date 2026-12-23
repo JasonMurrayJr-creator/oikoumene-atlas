@@ -42,16 +42,17 @@
     "event": "event:africa-646",
     "synopsis": [
       "claim:act-africa-646-1",
-      "claim:act-africa-646-2"
+      "claim:act-africa-646-2",
+      "claim:act-africa-646-3"
     ],
     "decisions": [
       {
         "name": "Letters of protest",
-        "claim": "claim:act-africa-646-3"
+        "claim": "claim:act-africa-646-4"
       }
     ],
     "definitions": [],
-    "definitionNote": "Their letters survive in the Lateran acts and were not read for this map.",
+    "definitionNote": "Their letters survive in the Lateran acts. Only Price's account of them was read for this map.",
     "canons": {
       "issued": [],
       "cited": []
@@ -63,48 +64,63 @@
     "synopsis": [
       "claim:act-lateran-649-1",
       "claim:act-lateran-649-2",
-      "claim:act-lateran-649-3"
+      "claim:act-lateran-649-3",
+      "claim:act-lateran-649-4"
     ],
     "decisions": [
       {
         "name": "Five men condemned",
-        "claim": "claim:act-lateran-649-4"
-      },
-      {
-        "name": "Two imperial documents rejected",
         "claim": "claim:act-lateran-649-5"
       },
       {
-        "name": "The acts sent to East and West",
+        "name": "Two imperial documents rejected",
         "claim": "claim:act-lateran-649-6"
+      },
+      {
+        "name": "The acts sent to East and West",
+        "claim": "claim:act-lateran-649-7"
       }
     ],
     "definitions": [
       {
         "name": "Two wills and two operations",
-        "claim": "claim:act-lateran-649-7"
+        "claim": "claim:act-lateran-649-8"
       }
     ],
     "definitionNote": null,
     "canons": {
-      "issued": [],
+      "issued": [
+        {
+          "name": "Canons 10 and 11: two wills, two operations",
+          "claim": "claim:act-lateran-649-9"
+        },
+        {
+          "name": "Canons 13 and 14: no middle way",
+          "claim": "claim:act-lateran-649-10"
+        },
+        {
+          "name": "Canon 18: the names",
+          "claim": "claim:act-lateran-649-11"
+        }
+      ],
       "cited": []
     },
-    "canonNote": "The acts end with a series of anathemas, often called canons. They were not read for this map."
+    "canonNote": "The council closed with twenty canons. All were read in Price's translation, and the five that bear most on this quarrel are given here."
   },
   {
     "event": "event:constantinople-662",
     "synopsis": [
-      "claim:act-constantinople-662-1"
+      "claim:act-constantinople-662-1",
+      "claim:act-constantinople-662-2"
     ],
     "decisions": [
       {
         "name": "Five men condemned",
-        "claim": "claim:act-constantinople-662-2"
+        "claim": "claim:act-constantinople-662-3"
       },
       {
         "name": "Handed over for punishment",
-        "claim": "claim:act-constantinople-662-3"
+        "claim": "claim:act-constantinople-662-4"
       }
     ],
     "definitions": [],

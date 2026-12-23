@@ -875,7 +875,7 @@ function WhatItDid({ acts }: { acts: Acts }) {
       <div className="parts">
         {part("Decisions", String(acts.decisions.length), list(acts.decisions))}
         {part("Definitions", acts.definitions.length ? String(acts.definitions.length) : "none known", <>{acts.definitionNote && <p className="reasoning">{acts.definitionNote}</p>}{list(acts.definitions)}</>)}
-        {part("Canons", [acts.issued.length ? `${acts.issued.length} issued` : acts.cited.length ? "none issued" : "none known", acts.cited.length && `${acts.cited.length} older cited`].filter(Boolean).join(", "), (
+        {part("Canons", [acts.issued.length ? `${acts.issued.length} ${acts.canonNote ? "listed" : "issued"}` : acts.cited.length ? "none issued" : "none known", acts.cited.length && `${acts.cited.length} older cited`].filter(Boolean).join(", "), (
           <>
             {acts.canonNote && <p className="reasoning">{acts.canonNote}</p>}
             {list(acts.issued)}

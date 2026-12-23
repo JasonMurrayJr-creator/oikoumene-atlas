@@ -30,6 +30,16 @@
     "basis": "Coordinates of atlas record C681-025."
   },
   {
+    "id": "place:trebizond",
+    "name": "Trebizond",
+    "modern": "Trabzon, Turkey",
+    "lat": 41.00427,
+    "lon": 39.72331,
+    "tier": "A",
+    "pleiades": "857359",
+    "basis": "Coordinates of atlas record C681-153."
+  },
+  {
     "id": "place:cherson",
     "name": "Cherson",
     "modern": "Sevastopol, Crimea",

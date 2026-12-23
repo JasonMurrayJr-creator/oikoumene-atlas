@@ -6,7 +6,7 @@
   },
   {
     "person": "person:sophronius-jerusalem",
-    "years": "patriarch from 633 or 634, died about 639",
+    "years": "patriarch from 634, died in 638 or 639",
     "role": "Monk, then patriarch of Jerusalem; his spiritual father"
   },
   {
@@ -17,7 +17,7 @@
   {
     "person": "person:anastasius-apocrisiarius",
     "years": "died 11 October 666",
-    "role": "Papal envoy at Constantinople, exiled with him"
+    "role": "Papal envoy, exiled in 648; condemned with him in 662"
   },
   {
     "person": "person:thalassius",
@@ -42,7 +42,7 @@
   {
     "person": "person:peter-illustris",
     "years": "active in the 630s and 640s",
-    "role": "General in Africa, sent to Egypt"
+    "role": "Received letters from him; perhaps the general of Numidia"
   },
   {
     "person": "person:george-prefect",
@@ -57,7 +57,7 @@
   {
     "person": "person:pope-theodore",
     "years": "pope from 642 to 649",
-    "role": "Pope from Palestine who prepared the Lateran council"
+    "role": "Pope of Greek family who prepared the Lateran council"
   },
   {
     "person": "person:pope-martin",
@@ -71,7 +71,7 @@
   },
   {
     "person": "person:theodore-spoudaios",
-    "years": "wrote about 668",
+    "years": "wrote in 668 or 669",
     "role": "Collected the memory of the exiles and travelled to Lazica"
   },
   {
@@ -116,7 +116,7 @@
   },
   {
     "person": "person:troilus",
-    "years": "active 654 to 656",
+    "years": "active 653 to 656",
     "role": "Official at the trials of Pope Martin and of Maximus"
   }
 ]
