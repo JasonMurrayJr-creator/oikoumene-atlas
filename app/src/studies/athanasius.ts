@@ -34,7 +34,7 @@ export const athanasius = createStudy({
   words: {
     name: "Athanasius", title: "St. Athanasius of Alexandria", medallion: "Athanasius",
     heading: "St. Athanasius of Alexandria and the councils of his case, on one map",
-    intro: "Fourteen councils between 325 and 362 touched the case of St. Athanasius of Alexandria. This part of the map holds the councils, the people for and against him, and the road of his five exiles from Egypt to the Rhine.",
+    intro: "Between 325 and 362, fourteen councils had to do with St. Athanasius of Alexandria. This part of the map shows those councils, the people for and against him, and the places his five exiles took him.",
     sides: { for: "On the side of Athanasius", against: "Against Athanasius" }, key: { for: "on his side", against: "against him" }, opposed: "Signed against Athanasius",
     after: { when: "2 May 373", text: "He had been bishop for almost forty-five years. Peter, one of his presbyters, followed him." },
     home: "Back to the Mediterranean view",
