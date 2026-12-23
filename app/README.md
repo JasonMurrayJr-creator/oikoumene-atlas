@@ -1,7 +1,9 @@
 # Oikoumene app
 
-The unified map and two companion pages, built with React, TypeScript, Vite and MapLibre. They sit beside the live site and change none of its files.
+The home page, the unified map and the council pages, built with React, TypeScript, Vite and MapLibre. They sit beside the live site and change none of its files.
 
+- `index.html`: the home page, with all 36 councils on one line of time, the three saints, how sure the places are, and the data
+- `nicaea-325.html`: the First Council of Nicaea, the first of the old council pages to be rebuilt in the shared look. The other councils still open their old pages
 - `atlas.html`: one map across time. It holds three saints so far: St. Maximus the Confessor, with six councils from 636 to 681 and his three exiles; St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
 - `constantinople-1351.html`: the Palamite councils of 1341 and 1351
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
@@ -19,13 +21,17 @@ To walk through the map in a real browser at several sizes, with and without Web
 
 To compare the council page with the live one, run `npm run build`, then `npm run preview -- --port 4173`, then `node tests/compare-live.mjs` in a second terminal. It allows only the differences listed in `corrections.json`.
 
+`node tests/nicaea-check.mjs` compares the rebuilt Nicaea page with the old one record by record, then opens it and the home page on a desktop and a phone.
+
 ## Where things are
 
 | Folder | Contents |
 | --- | --- |
 | `data/attestations/councils` | All 36 council files (4,370 records) converted from `../data`. Do not edit by hand. |
 | `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files; `../data` and the live page keep the old values |
-| `data/councils` | How a council page is shown: filters, colours, views |
+| `data/councils` | How a council page is shown: filters, colours, views, names on the map |
+| `data/site` | What the home page and the line of councils need: `councils.json` and `points.json`. Written by `node scripts/make_home_data.mjs`; do not edit by hand |
+| `data/geography/roman-325.json` | Main roads and the frontier, sketched by hand on the old page. They have no source |
 | `data/*.json` | People, sources, relationships, claims and disputes |
 | `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. A relationship can have several claims, one for each stretch of time, and every link with Palamas has a `stance`: how the person stood to him then, and after it where that is known. The rings follow it. |
 | `data/palamas/works.json` | Everything Palamas wrote that can be dated, with recipients. `work-claims.json` holds the date of each, its page and where scholars differ |
@@ -43,6 +49,17 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `src/schema.ts` | The rules the data must pass |
 
 To convert again after a change in `../data`: `python3 scripts/normalize.py ../data data/attestations`. It also writes `report.json`, which is not kept.
+
+## The shared look
+
+`src/look.css` holds what every page has in common: the colours of Midnight and Vellum, the type, the bar at the top, the glass cards, the painted ground and the line of councils. A page adds only its own layout. Gold marks what is chosen or can be pressed. Dots, squares and hollow diamonds always mean a place that is firm, within its district, or uncertain.
+
+## Rebuilding another council page
+
+1. Write `data/councils/<id>.json` after the pattern of `nicaea-325.json`. The filters and colours name fields in the converted records, so no code changes.
+2. Copy `nicaea-325.html` and `src/nicaea-325.tsx` under the new name and point them at that file, the records and what the council decided.
+3. Add the page to `vite.config.ts` and to the built pages in `src/site.ts`. The home page and the line of councils then lead to it.
+4. Copy `tests/nicaea-check.mjs` and compare it with the old page.
 
 ## Rules the data checks enforce
 

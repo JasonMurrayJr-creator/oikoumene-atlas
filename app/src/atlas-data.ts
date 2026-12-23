@@ -1,7 +1,6 @@
 import placeRows from "../data/places.json";
 import entityRows from "../data/entities.json";
 import peopleRows from "../data/people.json";
-import sourceRows from "../data/sources.json";
 import disputeRows from "../data/disputes.json";
 import typeRows from "../data/relationship-types.json";
 import relationshipRows from "../data/relationships.json";
@@ -11,13 +10,13 @@ import athanasiusEntities from "../data/athanasius/entities.json";
 import maximusEntities from "../data/maximus/entities.json";
 import athanasiusPeople from "../data/athanasius/people.json";
 import maximusPeople from "../data/maximus/people.json";
-import athanasiusSources from "../data/athanasius/sources.json";
-import maximusSources from "../data/maximus/sources.json";
 import athanasiusDisputes from "../data/athanasius/disputes.json";
 import maximusDisputes from "../data/maximus/disputes.json";
 import athanasiusTypes from "../data/athanasius/relationship-types.json";
 import athanasiusRelationships from "../data/athanasius/relationships.json";
 import maximusRelationships from "../data/maximus/relationships.json";
+import { resolveActs, type Acts } from "./acts";
+import { sources } from "./sources";
 import { playback } from "./playback";
 import { standings } from "./standing";
 import { isOn, type Span } from "./time";
@@ -27,6 +26,8 @@ import type { Chapter as ChapterCard, Claim, CouncilActs, CouncilCard, Dispute, 
    writings and road. All studies share the same places, sources and kinds of link, and the same map. */
 
 export { isOn, type Span } from "./time";
+export { sources } from "./sources";
+export type { Acts, Titled } from "./acts";
 export type Kind = NonNullable<RelationshipType["kind"]>;
 export type Point = { lon: number; lat: number };
 
@@ -46,7 +47,6 @@ const byId = <T extends { id: string }>(rows: T[]) => new Map(rows.map((r) => [r
 export type Place = PlaceRow;
 const places = byId(([...placeRows, ...athanasiusPlaces, ...maximusPlaces] as PlaceRow[]).map((p): Place => (p.region ? { ...p, lat: p.region.lat, lon: p.region.lon } : p)));
 const entities = byId([...entityRows, ...athanasiusEntities, ...maximusEntities] as Entity[]);
-export const sources = byId([...sourceRows, ...athanasiusSources, ...maximusSources] as Source[]);
 export const disputes = byId([...disputeRows, ...athanasiusDisputes, ...maximusDisputes] as Dispute[]);
 const types = new Map(([...typeRows, ...athanasiusTypes] as RelationshipType[]).map((t) => [t.code, t]));
 const relationships = [...relationshipRows, ...athanasiusRelationships, ...maximusRelationships] as Relationship[];
@@ -71,9 +71,6 @@ export interface Person extends Omit<PersonCard, "portrait"> { id: string; name:
 const overlap = (a: Span, b: Span) => Math.min(a.to, b.to) - Math.max(a.from, b.from);
 
 export interface Signer { id: string; name: string; see: string; at: Point | null; tier: string | null; note: string | null; rank: string; locator: string; sign: "signed" | "later" | "voted" | "present" | "opposed" | "refused" }
-export interface Titled { name: string; claim: Claim }
-/* What happened at a council, what it decided and taught, and the canons it issued or relied on. */
-export interface Acts { synopsis: Claim[]; decisions: Titled[]; definitions: Titled[]; definitionNote: string | null; issued: Titled[]; cited: Titled[]; canonNote: string | null }
 export interface Council extends CouncilCard { id: string; name: string; claim: Claim; time: Span; place: Place; signers: Signer[]; acts: Acts }
 /* A dot on the map: one town, with everyone who signed or voted from there. */
 export interface See extends Point { id: string; /* Its name in a link. */ slug: string; name: string; tier: string; entries: { council: Council; signer: Signer }[] }
@@ -158,14 +155,7 @@ export function createStudy(input: StudyInput) {
   const personById = byId(people);
 
   const stated = byId(claimsOf(input.claims.acts));
-  function actsOf(event: string): Acts {
-    const a = (input.acts as CouncilActs[]).find((x) => x.event === event)!;
-    const titled = (rows: { name: string; claim: string }[]) => rows.map((r) => ({ name: r.name, claim: stated.get(r.claim)! }));
-    return {
-      synopsis: a.synopsis.map((c) => stated.get(c)!), decisions: titled(a.decisions), definitions: titled(a.definitions), definitionNote: a.definitionNote,
-      issued: titled(a.canons.issued), cited: titled(a.canons.cited), canonNote: a.canonNote,
-    };
-  }
+  const actsOf = (event: string) => resolveActs((input.acts as CouncilActs[]).find((x) => x.event === event)!, stated);
 
   const councils: Council[] = (input.councils as CouncilCard[]).map((card) => {
     const claim = claimsOf(input.claims.councils).find((c) => c.entity === card.event)!;

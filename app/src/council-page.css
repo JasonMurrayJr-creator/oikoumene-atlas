@@ -1,0 +1,78 @@
+/* A council in the look of the unified map. The cards, search and panel come from atlas.css. */
+.council-map .pick { display: grid; gap: 4px; }
+.council-map .pick button { display: flex; justify-content: space-between; gap: 10px; min-height: 32px; padding: 4px 10px; text-align: left; }
+.council-map .pick span, .legend span { font-variant-numeric: tabular-nums; opacity: 0.8; }
+.council-map .field { display: grid; gap: 4px; align-items: stretch; cursor: default; color: var(--soft); }
+.council-map .field select { color: var(--ink); width: 100%; min-height: 36px; }
+.council-map .legend { gap: 5px; }
+.legend li { display: grid; grid-template-columns: 11px 1fr auto; gap: 9px; align-items: center; }
+.legend i { width: 11px; height: 11px; border-radius: 50%; }
+.council-map .layers label { align-items: flex-start; }
+.ring-key { display: grid; margin-top: 2px; color: var(--soft); }
+.ring-key span { display: flex; align-items: center; gap: 7px; }
+.ring-key i { width: 11px; height: 11px; border-radius: 50%; }
+.shapes li { display: flex; align-items: center; gap: 9px; color: var(--soft); }
+.shapes svg { fill: var(--soft); }
+.shapes .hollow { fill: none; stroke: var(--soft); stroke-width: 2; }
+
+.spokes path { fill: none; stroke-width: 1; opacity: 0.42; }
+.spokes.quiet path { opacity: 0.13; }
+.own-spoke { fill: none; stroke: var(--gold); stroke-width: 2.4; filter: drop-shadow(0 0 5px var(--gold)); }
+.roads path { fill: none; stroke: var(--parchment); stroke-width: 1.6; opacity: 0.6; stroke-linejoin: round; }
+.frontier path { fill: none; stroke: var(--opponent); stroke-width: 1.7; stroke-dasharray: 8 5; opacity: 0.75; }
+.sees g { pointer-events: auto; cursor: pointer; }
+.sees .host { fill: var(--gold); stroke: var(--halo); stroke-width: 1.2; }
+.sees .cross { fill: none; stroke-width: 1.6; }
+.sees .chosen { fill: color-mix(in srgb, var(--gold) 24%, transparent); stroke: var(--gold); stroke-width: 2; }
+.see-names .strong { font-weight: 700; font-size: 15px; fill: var(--gold); }
+.plate .hover-card { position: absolute; display: grid; width: max-content; max-width: 254px; padding: 8px 12px; font-size: 14px; }
+.hover-card b { font: 600 16px/1.25 var(--serif); }
+.hover-card span { color: var(--soft); }
+
+.received { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; font-size: 14px; }
+.received span { color: var(--soft); margin-right: 3px; }
+.received b { font-weight: 500; padding: 1px 9px; border: 1px solid var(--line); border-radius: 20px; }
+.council-map .gap { margin-top: 8px; }
+.onward { display: grid; gap: 6px; }
+.council-map .panel { max-height: calc(100% - 32px - var(--bar)); }
+.see-record dl { display: grid; grid-template-columns: 112px 1fr; gap: 6px 12px; font-size: 14px; border-block: 1px solid var(--line); padding-block: 14px; }
+.see-record dt { color: var(--soft); }
+.see-record .contested h3 { color: var(--crimson); }
+.stance a { font-size: 14px; }
+
+.council-map { --bar: 172px; }
+.council-map .council-bar { display: flex; flex-wrap: wrap; gap: 8px 12px; max-width: none; right: 72px; padding: 11px 16px 8px; }
+.council-bar .views { display: flex; flex-wrap: wrap; gap: 5px; flex: 1; }
+.council-bar button { min-height: 32px; padding: 3px 10px; font-size: 14px; }
+.council-bar .count { color: var(--soft); font-size: 14px; font-variant-numeric: tabular-nums; }
+.council-bar .council-strip { flex: 1 0 100%; }
+.reopen { position: absolute; z-index: 5; right: 16px; top: 16px; padding: 9px 14px; }
+.roll { position: absolute; z-index: 6; left: 300px; right: 404px; top: 16px; bottom: calc(var(--bar) + 28px); overflow: auto; background: var(--panel-solid); }
+main:not(.with-panel) .roll { right: 180px; }
+.roll table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.roll th { position: sticky; top: 0; z-index: 1; background: var(--panel-solid); text-align: left; font-weight: 600; }
+.roll th, .roll td { padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.roll td .plain { font: 600 16px/1.3 var(--serif); }
+.roll tr[aria-selected="true"] { background: color-mix(in srgb, var(--gold) 14%, transparent); }
+
+@media (max-width: 1180px) { .roll th:nth-child(3), .roll td:nth-child(3) { display: none; } }
+@media (min-width: 861px) and (max-width: 1180px) {
+  .council-map .panel { width: 320px; }
+  .roll { right: 352px; }
+}
+@media (max-width: 860px) {
+  .council-map .panel { max-height: 46%; }
+  .council-map .with-panel .council-bar { display: none; }
+  .council-map .council-bar { right: 10px; padding: 10px 12px 6px; }
+  .council-bar .views { flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .council-bar .views button { flex: none; }
+  .council-bar .count { flex: 1; align-self: center; }
+  .council-bar button:not(.council-mark), .council-map .pick button { min-height: 40px; }
+  .reopen { top: 68px; right: 10px; }
+  .roll, main:not(.with-panel) .roll { left: 10px; right: 10px; top: 122px; bottom: 206px; }
+  .roll th:nth-child(4), .roll td:nth-child(4) { display: none; }
+  .roll th, .roll td { padding: 8px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .spokes path { stroke-dasharray: 1; animation: draw 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+}

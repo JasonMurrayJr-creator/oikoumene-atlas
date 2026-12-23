@@ -1,11 +1,12 @@
-import { StrictMode, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { StrictMode, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./fonts";
 import "./style.css";
 import "./atlas.css";
+import { ASSESSMENT, Proof, WhatItDid } from "./proof";
 import {
   against, disputes, isOn, KIND, kinds, nameOf, search, sources,
-  type Acts, type Beginning, type Council, type Kind, type Link, type Person, type Point, type See, type Selection, type Signer, type Stay, type Study, type Tie, type Titled, type Topic, type Work,
+  type Beginning, type Council, type Kind, type Link, type Person, type Point, type See, type Selection, type Signer, type Stay, type Study, type Tie, type Topic, type Work,
 } from "./atlas-data";
 import { everything, read, same, start, write, type Scene, type Spot } from "./address";
 import { BaseMap, onScreen, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
@@ -15,7 +16,7 @@ import { ring } from "./standing";
 import { palamas, studies, StudyProvider, useStudy } from "./studies";
 import { Centuries } from "./Centuries";
 import { linksFrom } from "./saint-links";
-import type { Claim, Evidence } from "./schema";
+import type { Claim } from "./schema";
 import { SPEEDS } from "./playback";
 import { SiteBar } from "./SiteBar";
 
@@ -500,28 +501,6 @@ function Timeline({ t, beginning, onBeginning, playing, speed, onSpeed, onTime, 
 
 const Quill = () => <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M15 1C9 1 4.6 4.4 3.6 10L1.4 14.6l1 .4 1.9-3.7C10 11.4 14 7.6 15 1Z" /></svg>;
 
-const ASSESSMENT: Record<Claim["assessment"], string> = {
-  attested: "", strongly_supported: "", inferred: "Inferred", disputed: "Disputed", uncertain: "Uncertain", unverified: "Not verified",
-};
-const ACCESS: Record<Evidence["access"], string> = { read: "", cited_via: "", catalogue_only: "Not opened.", legacy_unchecked: "Page not reopened." };
-
-function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
-  const [cited, setCited] = useState(false);
-  return (
-    <>
-      {!plain && claim.evidence.map((e, i) => <p key={i}>{e.says}</p>)}
-      {claim.interpretation && <p className="reasoning">{claim.interpretation}</p>}
-      <p className="proof">
-        {ASSESSMENT[claim.assessment] && <em>{ASSESSMENT[claim.assessment]}</em>}
-        {claim.evidence.map((e, i) => (
-          <span key={i}><button type="button" className="cite" aria-expanded={cited} title="Show the full reference" onClick={() => setCited(!cited)}>{sources.get(e.source)!.short}{e.locator && `, ${e.locator}`}{e.via && `, as reported in ${sources.get(e.via.source)!.short}, ${e.via.locator}`}.</button> {ACCESS[e.access]} </span>
-        ))}
-      </p>
-      {cited && <ul className="citations">{[...new Set(claim.evidence.flatMap((e) => [e.source, ...(e.via ? [e.via.source] : [])]))].map((s) => <li key={s}>{sources.get(s)!.citation}</li>)}</ul>}
-    </>
-  );
-}
-
 /* The parts of the journey of Palamas that scholars date differently. The other dates are listed under the journey. */
 const DATINGS = [
   { dispute: "dispute:palamas-enters-athos", follows: "The map follows March 1320. If he came earlier, his first years on Athos move with it." },
@@ -860,33 +839,8 @@ function StayRow({ stay, now, onTime }: { stay: Stay; now: boolean; onTime?: (t:
 const signsOf = ({ words }: Study): [Signer["sign"], string][] => [["signed", "Signed"], ["later", "Added their names later"], ["voted", "Gave a vote"], ["present", "Present, did not sign"], ["refused", "Refused to sign"], ["opposed", words.opposed]];
 
 /* The same four parts for every council, so that later ones can be read and compared in the same way. */
-function WhatItDid({ acts }: { acts: Acts }) {
-  const list = (rows: Titled[]) => rows.map((r) => <div key={r.claim.id} className="statement"><h4>{r.name}</h4><Proof claim={r.claim} /></div>);
-  const part = (title: string, count: string, body: ReactNode) => (
-    <details className="part">
-      <summary>{title} <span>{count}</span></summary>
-      {body}
-    </details>
-  );
-  return (
-    <section className="acts">
-      <h3>What happened</h3>
-      {acts.synopsis.map((c) => <div key={c.id} className="statement"><Proof claim={c} /></div>)}
-      <div className="parts">
-        {part("Decisions", String(acts.decisions.length), list(acts.decisions))}
-        {part("Definitions", acts.definitions.length ? String(acts.definitions.length) : "none known", <>{acts.definitionNote && <p className="reasoning">{acts.definitionNote}</p>}{list(acts.definitions)}</>)}
-        {part("Canons", [acts.issued.length ? `${acts.issued.length} issued` : acts.cited.length ? "none issued" : "none known", acts.cited.length && `${acts.cited.length} older cited`].filter(Boolean).join(", "), (
-          <>
-            {acts.canonNote && <p className="reasoning">{acts.canonNote}</p>}
-            {list(acts.issued)}
-            {acts.issued.length > 0 && acts.cited.length > 0 && <h4 className="older">Older canons and rulings it relied on</h4>}
-            {list(acts.cited)}
-          </>
-        ))}
-      </div>
-    </section>
-  );
-}
+/* The councils that have a page of their own in this look. */
+const PAGES: Record<string, string> = { "event:nicaea-325": "./nicaea-325.html", "event:constantinople-1351": "./constantinople-1351.html" };
 
 function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s: Selection) => void }) {
   const study = useStudy();
@@ -906,7 +860,7 @@ function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s
         <h3>Presiding</h3>
         <p>{c.presided}</p>
         <Proof claim={c.claim} />
-        {c.id === "event:constantinople-1351" && <p><a href="./constantinople-1351.html">Open the full council page</a></p>}
+        {PAGES[c.id] && <p><a href={PAGES[c.id]}>Open the full council page</a></p>}
       </section>
       <section>
         <h3>Names</h3>

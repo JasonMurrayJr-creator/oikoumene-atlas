@@ -7,6 +7,6 @@ export default defineConfig({
   plugins: [react()],
   build: {
     chunkSizeWarningLimit: 1200,
-    rolldownOptions: { input: ["atlas.html", "constantinople-1351.html", "palamas-death-date.html"] },
+    rolldownOptions: { input: ["index.html", "atlas.html", "nicaea-325.html", "constantinople-1351.html", "palamas-death-date.html"] },
   },
 });

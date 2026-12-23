@@ -4,51 +4,23 @@ import { Map as MapLibre, setWorkerUrl, type StyleSpecification } from "maplibre
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import lines from "../data/geography/atlas-lines.json";
-import wideDark from "./relief/wide-dark.webp";
-import wideLight from "./relief/wide-light.webp";
-import reliefDark from "./relief/relief-dark.webp";
-import reliefLight from "./relief/relief-light.webp";
+import { AEGEAN, corners, extent, mercator, relief, RELIEF, still, theme, wide, WIDE, type Tiles, type View } from "./ground";
 import aegeanDark from "./relief/aegean-dark.webp";
 import aegeanLight from "./relief/aegean-light.webp";
 
-setWorkerUrl(workerUrl);
+export { mercator, onScreen, spotOf, type View } from "./ground";
 
-/* Mercator positions run from 0 to 1. On screen: x = k * mercatorX + left. */
-export interface View { k: number; left: number; top: number; width: number; height: number }
-export const mercator = (lon: number, lat: number): [number, number] => [
-  (lon + 180) / 360,
-  0.5 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / (2 * Math.PI),
-];
-export const onScreen = (v: View, p: { lon: number; lat: number }): [number, number] => {
-  const [x, y] = mercator(p.lon, p.lat);
-  return [x * v.k + v.left, y * v.k + v.top];
-};
+setWorkerUrl(workerUrl);
 
 export type Box = [west: number, south: number, east: number, north: number];
 export interface Padding { left: number; right: number; top: number; bottom: number }
 export type Target = { bounds: Box; maxZoom?: number } | { spot: { lon: number; lat: number; zoom: number } };
 
-/* The three paintings lie one on the other, the closest on top. They cover whole tiles: [zoom, first column, first row, columns, rows]. */
-const WIDE = [6, 25, 18, 19, 13] as const;
-const RELIEF = [7, 66, 44, 16, 10] as const;
-const AEGEAN = [9, 286, 189, 14, 8] as const;
-type Tiles = typeof WIDE | typeof RELIEF | typeof AEGEAN;
-const extent = ([z, x, y, w, h]: Tiles) => ({ x0: x / 2 ** z, y0: y / 2 ** z, x1: (x + w) / 2 ** z, y1: (y + h) / 2 ** z });
-const lngLat = (x: number, y: number): [number, number] => [x * 360 - 180, (Math.atan(Math.sinh(Math.PI * (1 - 2 * y))) * 180) / Math.PI];
-const corners = (tiles: Tiles) => {
-  const { x0, y0, x1, y1 } = extent(tiles);
-  return [lngLat(x0, y0), lngLat(x1, y0), lngLat(x1, y1), lngLat(x0, y1)] as [[number, number], [number, number], [number, number], [number, number]];
-};
-export const spotOf = (v: View) => {
-  const [lon, lat] = lngLat((v.width / 2 - v.left) / v.k, (v.height / 2 - v.top) / v.k);
-  return { lon, lat, zoom: Math.log2(v.k / 512) };
-};
 const LIMITS: Box = [-46, 6.5, 67, 71];
 /* Far enough out to see Trier and Upper Egypt at once on a phone. */
 const FARTHEST = 2.4;
 
-const isLight = () => document.documentElement.dataset.theme === "light";
-const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+const isLight = () => theme() === "light";
 
 function style(): StyleSpecification {
   const light = isLight();
@@ -56,8 +28,8 @@ function style(): StyleSpecification {
   return {
     version: 8,
     sources: {
-      wide: { type: "image", url: new URL(light ? wideLight : wideDark, location.href).href, coordinates: corners(WIDE) },
-      relief: { type: "image", url: new URL(light ? reliefLight : reliefDark, location.href).href, coordinates: corners(RELIEF) },
+      wide: { type: "image", url: new URL(wide[light ? "light" : "dark"], location.href).href, coordinates: corners(WIDE) },
+      relief: { type: "image", url: new URL(relief[light ? "light" : "dark"], location.href).href, coordinates: corners(RELIEF) },
       aegean: { type: "image", url: new URL(light ? aegeanLight : aegeanDark, location.href).href, coordinates: corners(AEGEAN) },
       coast: shape(lines.coast),
       rivers: shape(lines.rivers),
@@ -126,14 +98,14 @@ function LiveMap({ target, padding, seen, onBackground, children, onFail }: Prop
     m.on("click", (e) => {
       if (e.originalEvent.target === m.getCanvas()) latest.current.onBackground();
     });
-    const theme = () => m.setStyle(style(), { diff: false });
-    window.addEventListener("themechange", theme);
+    const repaint = () => m.setStyle(style(), { diff: false });
+    window.addEventListener("themechange", repaint);
     const plate = document.createElement("div");
     plate.className = "plate";
     m.getCanvasContainer().append(plate);
     setLayer(plate);
     return () => {
-      window.removeEventListener("themechange", theme);
+      window.removeEventListener("themechange", repaint);
       m.remove();
       map.current = null;
     };
@@ -179,9 +151,9 @@ function PaintedMap({ target, padding, seen, onBackground, children }: Props) {
   const drag = useRef<{ x: number; y: number; moved: boolean } | null>(null);
 
   useEffect(() => {
-    const theme = () => setLight(isLight());
-    window.addEventListener("themechange", theme);
-    return () => window.removeEventListener("themechange", theme);
+    const repaint = () => setLight(isLight());
+    window.addEventListener("themechange", repaint);
+    return () => window.removeEventListener("themechange", repaint);
   }, []);
 
   useEffect(() => {
@@ -227,8 +199,8 @@ function PaintedMap({ target, padding, seen, onBackground, children }: Props) {
         }}
         onClick={(e) => { if (!drag.current?.moved && (e.target as HTMLElement).tagName === "IMG") onBackground(); }}
       >
-        {painting(WIDE, light ? wideLight : wideDark)}
-        {painting(RELIEF, light ? reliefLight : reliefDark)}
+        {painting(WIDE, wide[light ? "light" : "dark"])}
+        {painting(RELIEF, relief[light ? "light" : "dark"])}
         {painting(AEGEAN, light ? aegeanLight : aegeanDark)}
         <div className="plate">{view && children(view)}</div>
       </div>

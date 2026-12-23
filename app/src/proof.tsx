@@ -1,0 +1,56 @@
+import { useState, type ReactNode } from "react";
+import type { Acts, Titled } from "./acts";
+import type { Claim, Evidence } from "./schema";
+import { sources } from "./sources";
+
+/* How the site shows a statement with its evidence. Every page uses these. */
+
+export const ASSESSMENT: Record<Claim["assessment"], string> = {
+  attested: "", strongly_supported: "", inferred: "Inferred", disputed: "Disputed", uncertain: "Uncertain", unverified: "Not verified",
+};
+const ACCESS: Record<Evidence["access"], string> = { read: "", cited_via: "", catalogue_only: "Not opened.", legacy_unchecked: "Page not reopened." };
+
+export function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
+  const [cited, setCited] = useState(false);
+  return (
+    <>
+      {!plain && claim.evidence.map((e, i) => <p key={i}>{e.says}</p>)}
+      {claim.interpretation && <p className="reasoning">{claim.interpretation}</p>}
+      <p className="proof">
+        {ASSESSMENT[claim.assessment] && <em>{ASSESSMENT[claim.assessment]}</em>}
+        {claim.evidence.map((e, i) => (
+          <span key={i}><button type="button" className="cite" aria-expanded={cited} title="Show the full reference" onClick={() => setCited(!cited)}>{sources.get(e.source)!.short}{e.locator && `, ${e.locator}`}{e.via && `, as reported in ${sources.get(e.via.source)!.short}, ${e.via.locator}`}.</button> {ACCESS[e.access]} </span>
+        ))}
+      </p>
+      {cited && <ul className="citations">{[...new Set(claim.evidence.flatMap((e) => [e.source, ...(e.via ? [e.via.source] : [])]))].map((s) => <li key={s}>{sources.get(s)!.citation}</li>)}</ul>}
+    </>
+  );
+}
+
+export function WhatItDid({ acts, open = false }: { acts: Acts; open?: boolean }) {
+  const list = (rows: Titled[]) => rows.map((r) => <div key={r.claim.id} className="statement"><h4>{r.name}</h4><Proof claim={r.claim} /></div>);
+  const part = (title: string, count: string, body: ReactNode) => (
+    <details className="part" open={open}>
+      <summary>{title} <span>{count}</span></summary>
+      {body}
+    </details>
+  );
+  return (
+    <section className="acts">
+      <h3>What happened</h3>
+      {acts.synopsis.map((c) => <div key={c.id} className="statement"><Proof claim={c} /></div>)}
+      <div className="parts">
+        {part("Decisions", String(acts.decisions.length), list(acts.decisions))}
+        {part("Definitions", acts.definitions.length ? String(acts.definitions.length) : "none known", <>{acts.definitionNote && <p className="reasoning">{acts.definitionNote}</p>}{list(acts.definitions)}</>)}
+        {part("Canons", [acts.issued.length ? `${acts.issued.length} issued` : acts.cited.length ? "none issued" : "none known", acts.cited.length && `${acts.cited.length} older cited`].filter(Boolean).join(", "), (
+          <>
+            {acts.canonNote && <p className="reasoning">{acts.canonNote}</p>}
+            {list(acts.issued)}
+            {acts.issued.length > 0 && acts.cited.length > 0 && <h4 className="older">Older canons and rulings it relied on</h4>}
+            {list(acts.cited)}
+          </>
+        ))}
+      </div>
+    </section>
+  );
+}

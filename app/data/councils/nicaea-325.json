@@ -1,0 +1,272 @@
+{
+ "id": "nicaea-325",
+ "event": "event:nicaea-325",
+ "title": "First Council of Nicaea",
+ "when": "Summer 325",
+ "where": "Nicaea in Bithynia, now İznik",
+ "host": "NIC-135",
+ "represented": "206 sees and 207 people. Rome sent two priests in place of its bishop.",
+ "list": "The original signatures are lost. This list is rebuilt from later copies in several languages, so a name here is a name in those lists.",
+ "basis": "Gelzer, Hilgenfeld and Cuntz (1898), Patrum Nicaenorum nomina, checked against Honigmann (1939), Turner (1899–1904) and Mladjov in Kim (2021). Places follow Pleiades and the Barrington Atlas (WGS 84).",
+ "numbers": [
+  [ "GHC", "list.ghc_number" ],
+  [ "Honigmann", "list.honigmann_number" ]
+ ],
+ "facts": [
+  [ "Civil diocese", "see.civil_diocese" ],
+  [ "Province in 325", "see.province" ],
+  [ "Language", "primary_language" ]
+ ],
+ "regions": { "label": "Civil diocese", "field": "see.civil_diocese" },
+ "standing": "stance.doctrinal_status",
+ "badges": [
+  {
+   "when": { "field": "flags.eusebian_party", "is": true },
+   "text": "One of the 17 counted in the party of Eusebius"
+  }
+ ],
+ "filters": [
+  {
+   "id": "eusebian",
+   "label": "Party of Eusebius",
+   "when": { "field": "flags.eusebian_party", "is": true }
+  },
+  {
+   "id": "meletian",
+   "label": "Meletian rivals",
+   "when": { "field": "dispute.note", "has": "Melitian" }
+  },
+  {
+   "id": "contested",
+   "label": "Contested or dual claims",
+   "when": { "field": "dispute.note", "any": true }
+  },
+  {
+   "id": "beyond",
+   "label": "Beyond the empire",
+   "when": { "field": "see.civil_diocese", "is": "Extra-imperial" }
+  },
+  {
+   "id": "chorepiscopi",
+   "label": "Country bishops",
+   "when": { "field": "rank", "is": "Chorepiscopus" }
+  }
+ ],
+ "colorings": [
+  {
+   "id": "diocese",
+   "label": "Civil diocese in 325",
+   "groups": [
+    {
+     "label": "Oriens",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": { "field": "see.civil_diocese", "is": "Oriens" }
+    },
+    {
+     "label": "Asiana",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": { "field": "see.civil_diocese", "is": "Asiana" }
+    },
+    {
+     "label": "Pontica",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": { "field": "see.civil_diocese", "is": "Pontica" }
+    },
+    {
+     "label": "Moesiae and Macedonia",
+     "dark": "#82aef5",
+     "light": "#2b569c",
+     "when": { "field": "see.civil_diocese", "is": "Moesiae/Macedonia" }
+    },
+    {
+     "label": "Thracia",
+     "dark": "#b7a3f2",
+     "light": "#573f9b",
+     "when": { "field": "see.civil_diocese", "is": "Thracia" }
+    },
+    {
+     "label": "The Latin West",
+     "dark": "#f4e8c8",
+     "light": "#4b4030",
+     "when": { "field": "see.region_macro", "is": "West" }
+    },
+    {
+     "label": "Beyond the empire",
+     "dark": "#f29bc4",
+     "light": "#a02f6c",
+     "when": { "field": "see.civil_diocese", "is": "Extra-imperial" }
+    }
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Standing at the council",
+   "groups": [
+    {
+     "label": "Refused to sign and was exiled",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": { "field": "stance.doctrinal_status", "is": "Refused and Exiled" }
+    },
+    {
+     "label": "Signed, party of Eusebius",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": { "field": "flags.eusebian_party", "is": true }
+    },
+    {
+     "label": "Signed, later deposed",
+     "dark": "#b7a3f2",
+     "light": "#573f9b",
+     "when": { "field": "stance.doctrinal_status", "has": "Later Deposed" }
+    },
+    { "label": "Signed", "dark": "#82aef5", "light": "#2b569c" }
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {
+     "label": "Firmly placed",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": { "field": "location.tier", "is": "A" }
+    },
+    {
+     "label": "Placed within its district",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": { "field": "location.tier", "is": "B" }
+    },
+    {
+     "label": "Uncertain or disputed",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": { "field": "location.tier", "is": "C" }
+    }
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Contested or dual claims",
+   "groups": [
+    {
+     "label": "Meletian rival in Egypt",
+     "dark": "#b7a3f2",
+     "light": "#573f9b",
+     "when": { "field": "dispute.note", "has": "Melitian" }
+    },
+    {
+     "label": "Censured at Antioch early in 325",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": { "field": "dispute.note", "has": "Synod of Antioch" }
+    },
+    {
+     "label": "Donatist schism at Carthage",
+     "dark": "#82aef5",
+     "light": "#2b569c",
+     "when": { "field": "dispute.note", "has": "Donatist" }
+    },
+    {
+     "label": "Two entries for Sebaste",
+     "dark": "#f29bc4",
+     "light": "#a02f6c",
+     "when": { "field": "dispute.note", "has": "Sebaste" }
+    },
+    {
+     "label": "Exile, deposition or other claim",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": { "field": "dispute.note", "any": true }
+    },
+    { "label": "No dispute recorded", "dark": "#93a1ac", "light": "#75684f" }
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "label": "party of Eusebius",
+   "dark": "#f0c05a",
+   "light": "#a8660a",
+   "when": { "field": "flags.eusebian_party", "is": true }
+  },
+  {
+   "label": "Meletian rival",
+   "dark": "#b7a3f2",
+   "light": "#573f9b",
+   "dashed": true,
+   "when": { "field": "dispute.note", "has": "Melitian" }
+  }
+ ],
+ "crossed": { "field": "stance.doctrinal_status", "is": "Refused and Exiled" },
+ "weights": [
+  {
+   "weight": 92,
+   "when": { "field": "stance.doctrinal_status", "is": "Refused and Exiled" }
+  },
+  {
+   "weight": 84,
+   "when": { "field": "see.civil_diocese", "is": "Extra-imperial" }
+  },
+  {
+   "weight": 82,
+   "when": { "field": "see.region_macro", "is": "West" }
+  },
+  {
+   "weight": 70,
+   "when": { "field": "flags.eusebian_party", "is": true }
+  },
+  {
+   "weight": 55,
+   "when": { "field": "rank", "is": "Provincial Metropolitan" }
+  },
+  {
+   "weight": 5,
+   "when": { "field": "rank", "is": "Chorepiscopus" }
+  }
+ ],
+ "foremost": [ "NIC-001", "NIC-002", "NIC-003", "NIC-023", "NIC-050", "NIC-134" ],
+ "shortLabels": { "NIC-135": "Nicaea", "NIC-023": "Jerusalem", "NIC-050": "Antioch", "NIC-003": "Alexandria", "NIC-081": "Persia", "NIC-120": "Armenia", "NIC-205": "Gothia", "NIC-206": "Bosporus", "NIC-202": "Calabria?", "NIC-204": "Dea Augusta" },
+ "people": {
+  "NIC-003": { "text": "He raised and ordained St. Athanasius", "href": "./atlas.html#person-alexander-alexandria--athanasius" },
+  "NIC-001": { "text": "See him on the map", "href": "./atlas.html#person-hosius--athanasius" },
+  "NIC-130": { "text": "See him on the map", "href": "./atlas.html#person-marcellus--athanasius" },
+  "NIC-134": { "text": "See him on the map", "href": "./atlas.html#person-eusebius-nicomedia--athanasius" }
+ },
+ "links": [
+  { "text": "See the council in the life of St. Athanasius", "href": "./atlas.html#council-nicaea-325--athanasius" }
+ ],
+ "views": [
+  { "id": "full", "label": "Whole council", "bounds": [ -7.5, 24.8, 46.5, 47 ] },
+  { "id": "anatolia", "label": "Asia Minor", "bounds": [ 25.6, 35.5, 37.2, 42.3 ] },
+  { "id": "levant", "label": "Levant and Mesopotamia", "bounds": [ 32.5, 29.3, 42.5, 37.8 ] },
+  { "id": "egypt", "label": "Egypt and Libya", "bounds": [ 19.5, 25.6, 36.2, 33.8 ] },
+  { "id": "west", "label": "Balkans and West", "bounds": [ -7, 35, 29.5, 46.5 ] },
+  { "id": "frontier", "label": "Eastern frontier", "bounds": [ 26, 31.5, 48.5, 46.8 ] }
+ ],
+ "mapNames": [
+  { "text": "Mediterranean Sea", "at": [ 18, 34.6 ], "sea": true },
+  { "text": "Black Sea", "at": [ 34.2, 43.2 ], "sea": true },
+  { "text": "Aegean Sea", "at": [ 25.2, 38.5 ], "sea": true },
+  { "text": "Hispaniae", "at": [ -3.2, 40.5 ] },
+  { "text": "Galliae", "at": [ 3, 45.8 ] },
+  { "text": "Italia", "at": [ 12.2, 43.7 ] },
+  { "text": "Africa", "at": [ 7, 35.4 ] },
+  { "text": "Pannonia", "at": [ 18, 46.1 ] },
+  { "text": "Moesiae", "at": [ 22.3, 43.5 ] },
+  { "text": "Thracia", "at": [ 25.8, 42.3 ] },
+  { "text": "Asiana", "at": [ 29.1, 38.7 ] },
+  { "text": "Pontica", "at": [ 35.3, 40.3 ] },
+  { "text": "Oriens", "at": [ 38, 34.4 ] },
+  { "text": "Aegyptus", "at": [ 29.2, 27.6 ] },
+  { "text": "Sasanian Empire", "at": [ 44.5, 34.8 ] },
+  { "text": "Armenia Major", "at": [ 43.2, 41.2 ] },
+  { "text": "Gothia", "at": [ 26.8, 46 ] },
+  { "text": "Bosporan Kingdom", "at": [ 37.4, 46.3 ] }
+ ]
+}

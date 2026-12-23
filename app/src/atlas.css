@@ -1,21 +1,9 @@
 /* The unified map */
-:root { --teacher: #e9c36c; --ally: #5fd0bd; --opponent: #ef7d6e; --patron: #b7a3f2; --family: #f4e8c8; --road: #fff6dc; --halo: #081320; --glass: #0d1c2bdb; --parchment: #f3dcae; }
-:root[data-theme="light"] { --teacher: #96640f; --ally: #12695c; --opponent: #a52f24; --patron: #573f9b; --family: #57492f; --road: #2e2413; --halo: #f6ecd2; --glass: #fdf8eaeb; --parchment: #9a6a22; }
-.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .atlas { height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr); }
 .atlas main { position: relative; overflow: hidden; }
-.base { position: absolute !important; inset: 0; }
-.base.painted { overflow: hidden; background: #0a1522; touch-action: none; cursor: grab; }
-:root[data-theme="light"] .base.painted { background: #c8d2c6; }
-.painted > img { position: absolute; max-width: none; user-select: none; }
-.plate { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.plate > svg { position: absolute; inset: 0; display: block; }
 .atlas main::after { content: ""; position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 160px #040a12b0; }
 :root[data-theme="light"] .atlas main::after { box-shadow: inset 0 0 150px #6e4f1f55; }
 
-.plate text { paint-order: stroke; stroke: var(--halo); stroke-width: 3px; stroke-linejoin: round; fill: var(--ink); font: 13px var(--serif); }
-.plate .map-names text { text-anchor: middle; font-size: 15px; letter-spacing: 0.16em; fill: var(--soft); stroke-width: 2px; opacity: 0.75; }
-.plate .map-names .sea { font-style: italic; letter-spacing: 0.08em; }
 .dot { pointer-events: auto; cursor: pointer; }
 .dot .core { fill: var(--gold); stroke: var(--halo); stroke-width: 1; }
 .dot.opposed .core { fill: var(--opponent); }
@@ -116,7 +104,6 @@
 /* Floating cards */
 .layers, .panel { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .layers, .panel, .timeline { position: absolute; z-index: 5; background: var(--glass); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 14px 40px #0005; backdrop-filter: blur(9px); }
-.plain { border: 0; padding: 0; min-height: 0 !important; color: var(--link); text-decoration: underline; text-underline-offset: 3px; text-align: left; font-size: inherit; }
 .search-dock { position: absolute; z-index: 7; left: 16px; top: 16px; width: 268px; display: flex; gap: 8px; }
 .layers-button { display: none; background: var(--glass); }
 .find { position: relative; flex: 1; }
@@ -202,9 +189,6 @@
 .when { color: var(--soft); font-size: 14px; text-align: right; max-width: 170px; }
 .panel li details[open] { padding-bottom: 12px; }
 .panel li details[open] > * + * { margin-top: 6px; }
-.reasoning { color: var(--soft); font-size: 14px; }
-.proof { color: var(--soft); font-size: 14px; }
-.proof em { font-style: normal; font-weight: 600; color: var(--crimson); margin-right: 8px; }
 .side { font-weight: 600; color: var(--gold) !important; }
 .side.against { color: var(--opponent) !important; }
 .names { border-top: 1px solid var(--line); padding: 8px 0; }
@@ -226,27 +210,12 @@
 .ways .back path { fill: none; stroke: currentColor; stroke-width: 2; }
 .ways input { flex: 1 0 100%; min-width: 0; font-size: 14px; }
 .ways + article { padding-top: 14px; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.chips span { flex: 1 0 100%; color: var(--soft); font-size: 14px; }
-.chips button { min-height: 32px; padding: 3px 11px; font: 600 15px/1.25 var(--serif); text-align: left; }
 .chapters { margin-top: 12px; }
 .life details[open], .other-saint details[open] { padding-bottom: 14px; }
 .life details .statement, .other-saint details .statement { margin-top: 10px; }
 .life summary .when, .other-saint summary .when { display: block; margin-left: 16px; max-width: none; text-align: left; }
 .life .now, .other-saint .now { box-shadow: inset 3px 0 var(--gold); padding-left: 10px; }
-.statement + .statement { margin-top: 13px; }
-.statement .proof, .statement .reasoning { margin-top: 3px; }
 .topic .statement > p:first-child, .life .statement > p:not(.proof, .reasoning), .other-saint .statement > p:not(.proof, .reasoning) { font: 17px/1.45 var(--serif); }
-.acts .statement > p:not(.proof, .reasoning) { font: 17px/1.45 var(--serif); }
-.acts h4 { font: 600 16px/1.35 var(--sans); margin: 0 0 2px; }
-.parts { margin-top: 18px; border-bottom: 1px solid var(--line); }
-.part { border-top: 1px solid var(--line); padding: 10px 0; }
-.part[open] { padding-bottom: 16px; }
-.part > summary { cursor: pointer; font-weight: 600; }
-.part > summary span { color: var(--soft); font-weight: 400; margin-left: 4px; }
-.part > summary + * { margin-top: 10px; }
-.part .reasoning + .statement { margin-top: 13px; }
-.part .older { margin: 16px 0 10px; color: var(--soft); }
 .topic .lead > p:first-child { font-size: 19px; }
 .guides { margin-top: 18px; padding: 12px 14px; border: 1px solid var(--line); border-left: 3px solid var(--gold); }
 .topic .guides h3 { margin: 0 0 8px; }
@@ -256,9 +225,6 @@
 .guides cite { display: block; margin-top: 2px; font-size: 14px; font-style: normal; color: var(--soft); }
 .topic h3 i { width: 11px; height: 11px; border-radius: 50%; background: var(--ally); }
 .topic h3 .con { background: var(--opponent); }
-.cite { display: inline; min-height: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; text-decoration: underline dotted; text-underline-offset: 3px; cursor: pointer; }
-.cite:hover { color: var(--ink); background: none; }
-.citations { margin-top: 4px; padding-left: 10px; border-left: 2px solid var(--gold); display: grid; gap: 4px; font-size: 14px; color: var(--soft); }
 
 .timeline { left: 300px; right: 72px; bottom: 16px; max-width: 1080px; padding: 11px 18px 7px 14px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 6px 14px; align-items: center; }
 .centuries { --span: 100cqw; grid-column: 1 / -1; position: relative; height: 42px; margin-bottom: 3px; border-bottom: 1px solid var(--line); container-type: inline-size; }
@@ -336,8 +302,6 @@
 .ticks { position: absolute; inset: 58px 0 auto; color: var(--soft); font-size: 13px; }
 .ticks span { position: absolute; transform: translateX(-50%); }
 .ticks span:first-child { transform: none; }
-.zoom-pair { position: absolute; z-index: 5; right: 16px; bottom: 16px; display: grid; gap: 5px; }
-.zoom-pair button { width: 40px; height: 40px; padding: 0; font-size: 21px; border-radius: 50%; background: var(--glass); }
 
 @media (max-width: 1180px) {
   .timeline { grid-template-columns: auto minmax(0, 1fr) auto; }

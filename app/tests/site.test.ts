@@ -1,0 +1,29 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { expect, test } from "vitest";
+import { createCouncil, field, type CouncilConfig } from "../src/council-model";
+
+const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
+const site = json("site/councils.json");
+const points = json("site/points.json");
+const converted = readdirSync(new URL("../data/attestations/councils", import.meta.url)).flatMap((f) => json(`attestations/councils/${f}`).records);
+
+test("the home page counts every record of every council", () => {
+  expect(site.councils).toHaveLength(36);
+  expect(site.tiers.A + site.tiers.B + site.tiers.C).toBe(converted.length);
+  const shown = site.collections.flatMap((c: { groups: { councils: string[] }[] }) => c.groups.flatMap((g) => g.councils)).sort();
+  expect(shown).toEqual(site.councils.map((c: { id: string }) => c.id).sort());
+  for (const c of site.councils) expect(points[c.id].length, c.id).toBeGreaterThan(0);
+});
+
+for (const id of ["nicaea-325"]) {
+  const config = json(`councils/${id}.json`) as CouncilConfig;
+  const council = createCouncil(config, json(`attestations/councils/${id.replace("-", "_")}.json`).records, json("attestations/corrections.json"));
+  test(`${id}: the file that shapes the page fits its records`, () => {
+    expect(council.host.id).toBe(config.host);
+    for (const key of [...config.foremost, ...Object.keys(config.shortLabels), ...Object.keys(config.people)]) expect(council.byId.has(key), key).toBe(true);
+    const paths = [config.standing, config.regions.field, ...config.facts.map((f) => f[1]), ...config.numbers.map((n) => n[1])];
+    for (const path of paths) expect(council.records.every((r) => field(r, path) !== undefined), path).toBe(true);
+    for (const c of config.colorings) for (const r of council.records) expect(council.groupOf(r, c), `${c.id} ${r.id}`).toBeDefined();
+    for (const f of config.filters) expect(council.records.some((r) => council.groupOf(r, { id: "", label: "", groups: [{ ...f, dark: "", light: "" }] })), f.id).toBe(true);
+  });
+}

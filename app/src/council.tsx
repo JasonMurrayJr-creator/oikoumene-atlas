@@ -67,7 +67,7 @@ function Page() {
   const off = visible.filter((r) => !isPlaced(r)).length;
   return (
     <div className="council-page">
-      <SiteBar page="council" />
+      <SiteBar page="councils" />
       <main>
         <section className="controls" aria-label="Map controls">
           <h1>{config.title} <span>{config.years}</span></h1>

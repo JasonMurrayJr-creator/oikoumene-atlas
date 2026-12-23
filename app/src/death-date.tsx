@@ -62,7 +62,7 @@ function EvidenceItem({ e }: { e: Evidence }) {
 function Page() {
   return (
     <div className="death-page">
-      <SiteBar page="death-date" />
+      <SiteBar />
       <main>
         <section className="hero">
           <div>
