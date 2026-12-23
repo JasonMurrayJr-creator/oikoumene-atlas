@@ -19,6 +19,8 @@ interface Props { council: CouncilModel; story: Story }
 interface Layers { names: boolean; rings: boolean; lines: boolean; roads: boolean; frontier: boolean }
 
 const around = (r: PlacedRecord): Target => ({ bounds: [r.location.lon - 3.2, r.location.lat - 2.2, r.location.lon + 3.2, r.location.lat + 2.2] });
+/* A council that fills the map needs room at the sides, so that it can sit clear of the cards. */
+const WAY_OUT: Bounds = [-100, -45, 120, 80];
 const isPhone = () => matchMedia("(max-width: 860px)").matches;
 const room = (): Padding => (isPhone() ? { left: 24, right: 24, top: 76, bottom: innerHeight * 0.46 } : { left: 316, right: 412, top: 36, bottom: 190 });
 const TIERS = { A: "Firmly placed", B: "Placed within its district", C: "Uncertain or disputed" };
@@ -91,7 +93,7 @@ export function CouncilPage({ council, story }: Props) {
       <SiteBar page="councils" />
       <main className={open ? "with-panel" : undefined}>
         <h1 className="visually-hidden">{config.title}, {config.when}</h1>
-        <BaseMap target={target} padding={padding} seen={seen} onBackground={() => { if (selected) select(null); }}>
+        <BaseMap limits={WAY_OUT} target={target} padding={padding} seen={seen} onBackground={() => { if (selected) select(null); }}>
           {(view) => <Sees view={view} council={council} rows={visible} selected={record} layers={layers} colorOf={(r) => colour(council.groupOf(r, coloring))} colour={colour} onSelect={select} />}
         </BaseMap>
 

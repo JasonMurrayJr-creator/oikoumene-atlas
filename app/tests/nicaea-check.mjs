@@ -98,6 +98,7 @@ await Promise.all([["desktop", 1440, 900, "dark"], ["phone", 390, 844, "light"]]
   await p.getByRole("link", { name: "Open this council" }).click();
   await p.locator(".sees g").first().waitFor();
   expect(p.url().includes("nicaea-325.html"), `${name}: the home page leads to Nicaea`);
+  expect(await p.getByTestId("atlas-map").count() === 1, `${name}: Nicaea has the live map, not the plain picture that stands in for it`);
   await fitsScreen("the Nicaea page");
   same(`${name}: the theme carries over`, await p.evaluate(() => document.documentElement.dataset.theme), theme);
   await p.goto("about:blank");

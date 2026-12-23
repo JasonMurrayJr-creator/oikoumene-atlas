@@ -55,7 +55,7 @@ function supportsWebGL() {
 }
 
 /* `seen` always holds the latest view, so that a link can say where the map was. */
-interface Props { target: Target; padding: Padding; seen: RefObject<View | null>; onBackground: () => void; children: (view: View) => ReactNode }
+interface Props { limits?: Box; target: Target; padding: Padding; seen: RefObject<View | null>; onBackground: () => void; children: (view: View) => ReactNode }
 
 /* Paints the land and sea, and hands every movement to the drawing on top. */
 export function BaseMap(props: Props) {
@@ -63,7 +63,7 @@ export function BaseMap(props: Props) {
   return failed ? <PaintedMap {...props} /> : <LiveMap {...props} onFail={() => setFailed(true)} />;
 }
 
-function LiveMap({ target, padding, seen, onBackground, children, onFail }: Props & { onFail: () => void }) {
+function LiveMap({ limits = LIMITS, target, padding, seen, onBackground, children, onFail }: Props & { onFail: () => void }) {
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibre | null>(null);
   const [view, setView] = useState<View | null>(null);
@@ -76,10 +76,12 @@ function LiveMap({ target, padding, seen, onBackground, children, onFail }: Prop
     let m: MapLibre;
     try {
       m = new MapLibre({
-        container: box.current!, style: style(), ...("spot" in target ? { center: [target.spot.lon, target.spot.lat] as [number, number], zoom: target.spot.zoom } : { bounds: target.bounds, fitBoundsOptions: { padding, maxZoom: target.maxZoom } }),
-        minZoom: FARTHEST, maxZoom: 9.6, maxBounds: LIMITS, attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false,
+        container: box.current!, style: style(), ...("spot" in target ? { center: [target.spot.lon, target.spot.lat] as [number, number], zoom: target.spot.zoom } : { bounds: target.bounds, fitBoundsOptions: { padding, maxZoom: target.maxZoom ?? 8 } }),
+        minZoom: FARTHEST, maxZoom: 9.6, maxBounds: limits, attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false,
       });
-    } catch {
+    } catch (e) {
+      // The plain picture takes over, so without a word here nobody would notice.
+      console.error("The live map could not start:", e);
       onFail();
       return;
     }

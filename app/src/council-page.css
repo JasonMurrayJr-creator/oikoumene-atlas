@@ -46,6 +46,11 @@
 .council-bar button { min-height: 32px; padding: 3px 10px; font-size: 14px; }
 .council-bar .count { color: var(--soft); font-size: 14px; font-variant-numeric: tabular-nums; }
 .council-bar .council-strip { flex: 1 0 100%; }
+@media (max-width: 1320px) {
+  .council-map { --bar: 188px; }
+  .council-bar .views { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .council-bar .views button { flex: none; }
+}
 .reopen { position: absolute; z-index: 5; right: 16px; top: 16px; padding: 9px 14px; }
 .roll { position: absolute; z-index: 6; left: 300px; right: 404px; top: 16px; bottom: calc(var(--bar) + 28px); overflow: auto; background: var(--panel-solid); }
 main:not(.with-panel) .roll { right: 180px; }
