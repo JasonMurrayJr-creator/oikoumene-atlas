@@ -96,6 +96,8 @@ export const Claim = z
     interpretation: z.string().min(1).nullable(),
     assessment: z.enum(["attested", "strongly_supported", "inferred", "disputed", "uncertain", "unverified"]),
     dispute: id("dispute").optional(),
+    /* For a link with Palamas: how the person stood to him in that time, and after it where that is known. */
+    stance: z.strictObject({ now: z.string().min(1).max(48), after: z.string().min(1).max(56).optional() }).optional(),
     preferred: z.boolean().optional(),
     status: z.enum(["candidate", "under_review", "approved", "published", "withdrawn"]),
     approvedBy: z.string().min(1).optional(),
@@ -361,6 +363,19 @@ export function check(data: Dataset): string[] {
       for (const s of [e.source, e.via?.source])
         if (s && !has(sources, s)) problems.push(`${c.id}: unknown source ${s}`);
   }
+  /* Every link between a person and Palamas says how they stood to him, and nobody is for him and against him at once. */
+  const palamas = "person:gregory-palamas";
+  const stances = claims.flatMap((c) => {
+    const r = relationships.find((x) => x.id === c.relationship);
+    const kind = types.find((t) => t.code === r?.type)?.kind;
+    const person = r?.object === palamas ? r.subject : r?.subject === palamas ? r.object : undefined;
+    const due = !!person && !!kind;
+    if (due !== (c.stance !== undefined)) problems.push(`${c.id}: ${due ? "needs a line on how they stood to Palamas" : "only a link with Palamas has a stance"}`);
+    return due && c.time ? [{ id: c.id, person, against: kind === "opponent", time: c.time }] : [];
+  });
+  for (const a of stances)
+    for (const b of stances)
+      if (a.person === b.person && a.against && !b.against && a.time.from <= b.time.to && b.time.from <= a.time.to) problems.push(`${a.id}: stands against Palamas while ${b.id} stands with him`);
   for (const d of disputes) {
     const inside = claims.filter((c) => c.dispute === d.id);
     if (inside.filter((c) => c.preferred).length > 1) problems.push(`${d.id}: more than one preferred claim`);

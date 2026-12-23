@@ -9,7 +9,8 @@ import {
 } from "./atlas-data";
 import { read, same, start, write, type Scene, type Spot } from "./address";
 import { BaseMap, spotOf, type Box, type Padding, type Target, type View } from "./BaseMap";
-import { Constellation, monogram, standing, type Shown } from "./Constellation";
+import { Constellation, monogram, type Shown } from "./Constellation";
+import { ring, standing, stepsOf, turned } from "./standing";
 import type { Claim, Evidence } from "./schema";
 import { advance, nextEvent, previousEvent, SPEEDS } from "./playback";
 import { SiteBar } from "./SiteBar";
@@ -288,6 +289,7 @@ function Layers({ open, shown, setShown, current, onSelect, onHome }: LayersProp
             <Stroke kind="letter" />His letters</label>
         </li>
       </ul>
+      <p className="hint">Rings follow the timeline. A grey ring means no side taken yet, and a faint one that the link has ended.</p>
       <h2>Councils <button type="button" className="plain" onClick={() => setShown((s) => ({ ...s, councils: new Set(all ? [] : councils.map((c) => c.id)) }))}>{all ? "Hide all" : "Show all"}</button></h2>
       <ul className="council-list">
         {councils.map((c) => (
@@ -446,16 +448,19 @@ function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
 
 function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; work?: string; t: number | null; onSelect: (s: Selection) => void; onTime: (t: number) => void }) {
   const self = person.id === PALAMAS;
+  const stand = standing(person.id, t);
+  const steps = stepsOf(person.id);
   return (
     <article>
       <header className="who">
-        <span className={`medallion ${standing(person.id)}`}>{person.portrait ? <img src={person.portrait.face} alt="" /> : <i aria-hidden="true">{monogram(person.id)}</i>}</span>
+        <span className={`medallion ${ring(stand)}`}>{person.portrait ? <img src={person.portrait.face} alt="" /> : <i aria-hidden="true">{monogram(person.id)}</i>}</span>
         <div>
           <h2>{self ? "St Gregory Palamas" : person.name}</h2>
           <p>{person.role}</p>
           <p>{person.years}</p>
         </div>
       </header>
+      {t !== null && !self && <p className={`stance ${ring(stand)}`}><span>{Math.floor(t)}, toward Palamas</span><b>{stand.text}</b></p>}
       {person.portrait && (
         <details className="portrait" key={person.id}>
           <summary>See the whole portrait</summary>
@@ -468,12 +473,26 @@ function PersonPanel({ person, work, t, onSelect, onTime }: { person: Person; wo
       {self && <p>The year of death is disputed. <a href="./palamas-death-date.html">See the evidence</a></p>}
       {self && <Life t={t} onTime={onTime} onSelect={onSelect} />}
       {self && <Writings open={work} t={t} onTime={onTime} onSelect={onSelect} />}
+      {self && <Turns t={t} onTime={onTime} onSelect={onSelect} />}
+      {steps.length > 0 && (
+        <section className="steps">
+          <h3>{steps.length > 1 ? "How they stood to Palamas over time" : "Link with Palamas"}</h3>
+          <ol className="links">
+            {steps.map((l) => (
+              <li key={l.id} className={t === null ? undefined : l === stand.link ? "now" : "dim"}>
+                <LinkBody link={l} from={person.id} title={l.claim.stance!.now} onSelect={onSelect} onTime={onTime} />
+                {l.claim.stance!.after && <p className="after">Then: {l.claim.stance!.after}</p>}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
       {kinds.map((k) => {
-        const own = person.links.filter((l) => l.kind === k.id);
+        const own = person.links.filter((l) => l.kind === k.id && !steps.includes(l));
         return own.length > 0 && (
           <section key={k.id}>
             <h3><Stroke kind={k.id} />{k.label}</h3>
-            <ul className="links">{own.map((l) => <LinkRow key={l.id} link={l} from={person.id} dim={!isOn(l.time, t)} onSelect={onSelect} />)}</ul>
+            <ul className="links">{own.map((l) => <li key={l.id} className={isOn(l.time, t) ? undefined : "dim"}><LinkBody link={l} from={person.id} onSelect={onSelect} /></li>)}</ul>
           </section>
         );
       })}
@@ -612,22 +631,48 @@ function TopicPanel({ topic, t, onSelect }: { topic: Topic; t: number | null; on
   );
 }
 
-function LinkRow({ link, from, dim, onSelect }: { link: Link; from: string; dim: boolean; onSelect: (s: Selection) => void }) {
+/* A link between two people. `title` replaces the other person's name where the panel is already about the two of them. */
+function LinkBody({ link, from, title, onSelect, onTime }: { link: Link; from: string; title?: string; onSelect: (s: Selection) => void; onTime?: (t: number) => void }) {
   const out = link.from === from;
   const other = out ? link.to : link.from;
-  const phrase = out ? link.label : link.inverse;
+  const phrase = `${out ? link.label : link.inverse}${title ? ` ${nameOf(other)}` : ""}`;
   return (
-    <li className={dim ? "dim" : undefined}>
-      <details>
-        <summary>
-          <span>{phrase[0]!.toUpperCase() + phrase.slice(1)}</span>
-          <b>{nameOf(other)}</b>
-          <span className="when">{link.time.label}</span>
-        </summary>
-        <Proof claim={link.claim} />
-        <button type="button" className="plain" onClick={() => onSelect({ type: "person", id: other })}>Go to {nameOf(other)}</button>
-      </details>
-    </li>
+    <details>
+      <summary>
+        <span><Stroke kind={link.kind} />{phrase[0]!.toUpperCase() + phrase.slice(1)}</span>
+        <b>{title ?? nameOf(other)}</b>
+        <span className="when">{link.time.label}</span>
+      </summary>
+      <Proof claim={link.claim} />
+      {onTime && <button type="button" className="plain" onClick={() => onTime(startOf(link))}>Show this time on the map</button>}
+      <button type="button" className="plain" onClick={() => onSelect({ type: "person", id: other })}>Go to {nameOf(other)}</button>
+    </details>
+  );
+}
+
+/* Just inside the stretch, so that the change is still fresh on the map. */
+const startOf = (l: Link) => Math.max(FIRST_YEAR, l.time.from) + Math.min(0.02, (l.time.to - l.time.from) / 2);
+
+/* In the panel of Palamas: the people who did not stand to him in one way all along. */
+function Turns({ t, onTime, onSelect }: { t: number | null; onTime: (t: number) => void; onSelect: (s: Selection) => void }) {
+  return (
+    <section className="turns">
+      <h3>Who changed toward him</h3>
+      <ul>
+        {turned.map((id) => (
+          <li key={id}>
+            <button type="button" className="plain" onClick={() => onSelect({ type: "person", id })}>{nameOf(id)}</button>
+            <ol>
+              {stepsOf(id).map((l) => (
+                <li key={l.id} className={t !== null && standing(id, t).link === l ? "now" : undefined}>
+                  <button type="button" title="Show this time on the map" onClick={() => onTime(startOf(l))}><Stroke kind={l.kind} /><b>{l.claim.stance!.now}</b><span className="when">{l.time.label}</span></button>
+                </li>
+              ))}
+            </ol>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

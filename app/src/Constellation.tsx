@@ -1,7 +1,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { config } from "./council-data";
-import { against, councils, institutions, isOn, kinds, links, PALAMAS, people, personById, route, sees, stayAt, placeOf, topicById, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
+import { against, councils, institutions, isOn, links, PALAMAS, people, personById, route, sees, stayAt, placeOf, topicById, worksAt, type Council, type Kind, type Point, type Selection } from "./atlas-data";
 import { onScreen, type View } from "./BaseMap";
+import { isFresh, ring, standing } from "./standing";
 
 export interface Shown { kinds: Set<Kind>; councils: Set<string>; journey: boolean; letters: boolean; institutions: boolean }
 type XY = [number, number];
@@ -21,13 +22,6 @@ const SHORT: Record<string, string> = {
   "person:kalothetos": "Joseph Kalothetos", "person:anna": "Empress Anna", "person:john-v": "John V", "person:prochoros": "Prochoros", "person:konstantinos-palamas": "Konstantinos", "person:kale": "Kale", "person:demetrios-kydones": "Demetrios Kydones",
 };
 export const shortName = (id: string, name: string) => SHORT[id] ?? name;
-
-/* How a person stands to Palamas, for the colour of the ring. */
-export const standing = (id: string): Kind | "self" => {
-  if (id === PALAMAS) return "self";
-  const own = links.filter((l) => (l.from === id && l.to === PALAMAS) || (l.to === id && l.from === PALAMAS));
-  return kinds.find((k) => k.id !== "teacher" && own.some((l) => l.kind === k.id))?.id ?? "teacher";
-};
 
 /* The stay he is at, or the one he is heading for. The others make room for him there. */
 const berth = (t: number | null) => (t === null ? undefined : route.find((s) => t <= s.time.to)) ?? route.at(-1)!;
@@ -129,9 +123,11 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
 
   /* Who is on the map now. */
   const cast = people.flatMap((p) => {
-    const mine = p.links.filter((l) => shown.kinds.has(l.kind));
     const stay = p.id === PALAMAS ? p.home : stayAt(p, t);
-    return stay && (p.id === PALAMAS || mine.length) ? [{ p, at: stay.place as Point }] : [];
+    const stand = standing(p.id, t);
+    /* A group that is switched off takes away the people who belong to it at this moment. */
+    const kept = p.links.some((l) => shown.kinds.has(l.kind) && (!stand.link || l === stand.link || (l.from !== PALAMAS && l.to !== PALAMAS)));
+    return stay && (p.id === PALAMAS || kept) ? [{ p, at: stay.place as Point, stand }] : [];
   });
   const others = cast.filter((c) => c.p.id !== PALAMAS);
 
@@ -158,7 +154,9 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
   }));
   if (cast.length > others.length) seat.set(PALAMAS, palamas.at);
 
-  const ties = links.filter((l) => shown.kinds.has(l.kind) && isOn(l.time, t) && seat.has(l.from) && seat.has(l.to));
+  /* One line for each kind of link between two people, however many stretches of time it had. */
+  const ties = links.filter((l) => shown.kinds.has(l.kind) && isOn(l.time, t) && seat.has(l.from) && seat.has(l.to))
+    .filter((l, i, all) => all.findIndex((o) => o.from === l.from && o.to === l.to && o.kind === l.kind) === i);
   const near = new Set(ties.filter((l) => l.from === focus || l.to === focus).flatMap((l) => [l.from, l.to]));
   /* An idea or an institution brings its own people forward. */
   const sides = new Map((topic?.ties ?? []).filter((x) => isOn(x.time, t)).map((x) => [x.person, against(x) ? "con" : "pro"]));
@@ -284,9 +282,11 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           })}
         </g>}
         {!quiet && <g className="ties">
-          {ties.map((l) => {
+          {ties.map((l, i) => {
+            /* Two people can have more than one link over all the years. Each gets its own curve. */
+            const bow = 0.14 + 0.07 * ties.slice(0, i).filter((o) => o.from === l.from && o.to === l.to).length;
             const loud = topic ? near.has(l.from) && near.has(l.to) : !focus || l.from === focus || l.to === focus;
-            return <path key={l.id} data-link={l.id} className={`${l.kind}${loud ? "" : " faint"}`} d={curve(seat.get(l.from)!, seat.get(l.to)!, l.from < l.to ? 0.14 : -0.14)} />;
+            return <path key={l.id} data-link={l.id} className={`${l.kind}${loud ? "" : " faint"}`} d={curve(seat.get(l.from)!, seat.get(l.to)!, l.from < l.to ? bow : -bow)} />;
           })}
         </g>}
         {open && !quiet && <g className="bonds">{[...sides.keys()].filter((id) => seat.has(id)).map((id) => <path key={id} d={curve(open.at, seat.get(id)!, 0.1)} />)}</g>}
@@ -319,13 +319,15 @@ export function Constellation({ view, t, shown, selection, onSelect }: Props) {
           return <circle key={c.id} className={`ripple ${c.side}`} cx={x} cy={y} r={34} />;
         })}
       </svg>
-      {!quiet && others.map(({ p }) => {
+      {!quiet && others.map(({ p, stand }) => {
+        const fresh = isFresh(stand, t);
         const [x, y] = seat.get(p.id)!;
         const faded = focus && focus !== p.id && !near.has(p.id);
         return (
-          <button key={p.id} type="button" className={`face ${standing(p.id)}${p.portrait ? " pictured" : ""}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
+          <button key={p.id} type="button" className={`face ${ring(stand)}${fresh ? " fresh" : ""}${p.portrait ? " pictured" : ""}${faded ? " faded" : ""}${topic?.kind === "idea" && sides.has(p.id) ? ` ${sides.get(p.id)}` : ""}`} aria-pressed={focus === p.id} style={{ transform: `translate(${x}px, ${y}px)` }} onClick={() => onSelect({ type: "person", id: p.id })}>
             <span aria-hidden="true">{p.portrait ? <img src={p.portrait.face} alt="" draggable={false} /> : monogram(p.id)}</span>
             <b>{shortName(p.id, p.name)}</b>
+            {fresh && stand.turned && !faded && <small>{stand.text}</small>}
           </button>
         );
       })}

@@ -21,7 +21,7 @@ async function walk(browser, name, width, height, theme, map) {
   await page.locator(".face.self").waitFor();
   expect((await page.locator(`[data-testid=${map}]`).count()) === 1, `${name}: uses ${map}`);
   expect((await page.locator(".face").count()) === 32, `${name}: 32 people with all years shown`);
-  expect((await page.locator(".ties path").count()) === 46, `${name}: 46 links`);
+  expect((await page.locator(".ties path").count()) === 47, `${name}: 47 links`);
 
   const range = page.getByRole("slider", { name: "Year" });
   const seen = {};
@@ -110,6 +110,14 @@ async function walk(browser, name, width, height, theme, map) {
   await page.locator(".panel .links summary").first().click();
   expect(/Russell 2020, pp?\. \d/.test(await page.locator(".panel .proof").first().innerText()), `${name}: a link shows its page`);
   await page.keyboard.press("Escape");
+  await page.keyboard.press("Escape");
+  /* A disciple who became an opponent, and a patriarch who first ruled for Palamas. */
+  const rings = async (year) => { await page.getByRole("slider", { name: "Year" }).fill(String(year)); await page.waitForTimeout(300); return page.evaluate(() => Object.fromEntries([...document.querySelectorAll(".face")].map((f) => [f.querySelector("b").textContent, f.className]))); };
+  const [friend, ruled, foe] = [await rings(1340.5), await rings(1341.46), await rings(1341.9)];
+  expect(/ally/.test(friend.Akindynos) && /unsided/.test(friend["John Kalekas"]), `${name}: in 1340 Akindynos is a friend and Kalekas has taken no side`);
+  expect(/ally/.test(ruled["John Kalekas"]), `${name}: in June 1341 Kalekas rules for Palamas`);
+  expect(/opponent/.test(foe.Akindynos) && /opponent fresh/.test(foe["John Kalekas"]), `${name}: at the end of 1341 both are opponents`);
+  expect((await page.locator(".face small", { hasText: "Turns against him" }).count()) === 1, `${name}: the map says so when Kalekas turns`);
   expect((await page.locator(".panel").count()) === 0, `${name}: Escape closes the panel`);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${name}: no sideways scrolling`);
   await page.close();

@@ -4,6 +4,7 @@ import { read, start, write } from "../src/address";
 import { beginnings, councils as allCouncils, ideas, institutions, PALAMAS, sees, works, type Selection } from "../src/atlas-data";
 import { advance, events, nextEvent, previousEvent } from "../src/playback";
 import { applyCorrections } from "../src/corrections";
+import { standing, stepsOf, turned } from "../src/standing";
 import { check, CorrectedRecord, Correction, CouncilRecord, type Dataset } from "../src/schema";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
@@ -56,6 +57,18 @@ describe("the data in the repository", () => {
       expect(d.relationships!.some((r) => r.subject === person || r.object === person), person).toBe(true);
     }
     for (const r of d.relationships!) expect(d.claims!.some((c) => c.relationship === r.id && c.evidence.length), r.id).toBe(true);
+  });
+  test("lets people change sides, each step with a page, and nobody for and against Palamas at once", () => {
+    const at = (who: string, t: number | null) => { const s = standing(`person:${who}`, t); return [s.kind, s.phase]; };
+    expect([1338, 1341.3, 1343, null].map((t) => at("akindynos", t))).toEqual([["ally", "now"], ["ally", "after"], ["opponent", "now"], ["opponent", "all"]]);
+    expect([1338, 1341.45, 1344].map((t) => at("kalekas", t))).toEqual([[null, "before"], ["ally", "now"], ["opponent", "now"]]);
+    expect([1346.8, 1348, 1350.8, 1351.5].map((t) => at("matthew-ephesus", t))).toEqual([[null, "before"], ["opponent", "now"], ["opponent", "after"], ["opponent", "now"]]);
+    expect([1335, 1344, 1346.5, 1349].map((t) => standing("person:anna", t).text)).toEqual(["No side taken yet", "Regent while he is in prison", "Moves away from Kalekas and hears his case", "Turns to him"]);
+    expect(turned.map((id) => id.replace("person:", ""))).toEqual(["akindynos", "kalekas", "anna", "matthew-ephesus", "john-v"]);
+    for (const id of turned) for (const l of stepsOf(id)) for (const e of l.claim.evidence) expect(e.locator && e.access === "read", l.id).toBeTruthy();
+    const d = data();
+    const clash = d.claims.map((c) => ((c as Row).id === "claim:akindynos-opposed-palamas" ? { ...(c as Row), time: { from: 1340, to: 1347, label: "x" } } : c));
+    expect(check({ ...d, claims: clash })).toEqual(["claim:akindynos-opposed-palamas: stands against Palamas while claim:akindynos-disciple-of-palamas stands with him"]);
   });
   test("keeps the signature counts the sources give", () => {
     const count = (f: string) => json(`attestations/palamite/${f}.json`).length;

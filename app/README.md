@@ -27,7 +27,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files; `../data` and the live page keep the old values |
 | `data/councils` | How a council page is shown: filters, colours, views |
 | `data/*.json` | People, sources, relationships, claims and disputes |
-| `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. |
+| `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. A relationship can have several claims, one for each stretch of time, and every link with Palamas has a `stance`: how the person stood to him then, and after it where that is known. The rings follow it. |
 | `data/palamas/works.json` | Everything Palamas wrote that can be dated, with recipients. `work-claims.json` holds the date of each, its page and where scholars differ |
 | `data/palamas/council-acts.json` | What each council did: what happened, its decisions, its definitions, and the canons it issued or relied on. The text and its pages are in `council-act-claims.json`. Councils of any century can use the same form. One without definitions or canons must carry a note saying so |
 | `data/people.json` | Everyone on the map. `portrait` says what a picture rests on. The pictures are in `src/portraits`: `<name>-face.webp`, 176 px square, for the map, and `<name>.webp`, 760 px wide, for the panel. Without `portrait` a person is shown by letters |

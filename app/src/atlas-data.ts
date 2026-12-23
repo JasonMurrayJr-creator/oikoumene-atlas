@@ -68,11 +68,13 @@ const stays: Stay[] = (stayClaims as unknown as Claim[]).map((claim) => ({ claim
 export const route: Stay[] = routeIds.map((id) => stays.find((s) => s.claim.id === id)!);
 export const alternatives: Stay[] = stays.filter((s) => s.claim.entity === PALAMAS && !route.includes(s));
 
+/* A relationship has one claim for each stretch of time in which it was different, so it can give more than one link. */
 export interface Link { id: string; from: string; to: string; kind: Kind; label: string; inverse: string; claim: Claim; time: Span }
 export const links: Link[] = (relationshipRows as Relationship[]).flatMap((r) => {
   const type = types.get(r.type)!;
-  const claim = (linkClaims as unknown as Claim[]).find((c) => c.relationship === r.id);
-  return type.kind && claim ? [{ id: r.id, from: r.subject, to: r.object, kind: type.kind, label: type.label!, inverse: type.inverse!, claim, time: claim.time! }] : [];
+  const { kind } = type;
+  return !kind ? [] : (linkClaims as unknown as Claim[]).filter((c) => c.relationship === r.id)
+    .map((claim) => ({ id: claim.id, from: r.subject, to: r.object, kind, label: type.label!, inverse: type.inverse!, claim, time: claim.time! }));
 });
 
 /* A small round face for the map, and the whole picture for the panel. */
