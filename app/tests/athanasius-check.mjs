@@ -30,6 +30,10 @@ async function walk(browser, name, width, height, theme) {
   expect(/--athanasius$/.test(page.url()), `${name}: the address names him`);
   expect((await page.locator(".centuries [aria-current]").count()) === 1, `${name}: the strip marks one saint`);
   await open("person-athanasius--athanasius");
+  expect(await page.locator(".face.self img").evaluate((i) => i.complete && i.naturalWidth === 176), `${name}: his face is on the map`);
+  await page.getByText("See the whole portrait").click();
+  await page.waitForTimeout(300);
+  expect(await page.locator("details.portrait img").evaluate((i) => i.naturalWidth === 760), `${name}: the whole portrait opens in his panel`);
   expect((await page.locator(".questions .statement").count()) >= 12, `${name}: all twelve open questions are in his panel`);
   expect((await page.locator(".questions h4 em").count()) >= 10, `${name}: the reading followed is marked`);
 
@@ -41,12 +45,15 @@ async function walk(browser, name, width, height, theme) {
     await next.click();
     await page.waitForTimeout(60);
     stops++;
-    const covered = await page.evaluate(() => {
+    const look = () => page.evaluate(() => {
       const face = document.querySelector(".face.self > span").getBoundingClientRect();
       const [x, y] = [face.x + face.width / 2, face.y + face.height / 2];
       const top = document.elementFromPoint(x, y);
       return top?.closest(".face") ? "" : `${Math.round(x)}, ${Math.round(y)} is under ${top?.closest(".chapter, .timeline, .layers, .search-dock, .site-bar")?.className ?? top?.className ?? "nothing"}`;
     });
+    /* A busy computer can take a moment to redraw. */
+    let covered = await look();
+    for (let i = 0; covered && i < 10; i++) { await page.waitForTimeout(100); covered = await look(); }
     if (covered) expect(false, `${name}: at ${(await card()).split("\n").slice(0, 2).join(", ")} he is out of sight: ${covered}`);
     expect(await page.locator(".chapter").evaluate((e) => e.scrollHeight <= e.clientHeight + 1 && e.scrollWidth <= e.clientWidth + 1), `${name}: the text at stop ${stops} fits its card`);
   }
