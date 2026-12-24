@@ -17,8 +17,8 @@ const records = councils.flatMap((c) => c.records);
 const palamite = readdirSync(new URL("../data/attestations/palamite", import.meta.url));
 
 const data = (): Dataset => ({
-  entities: [...json("entities.json"), ...json("athanasius/entities.json"), ...json("maximus/entities.json")],
-  sources: [...json("sources.json"), ...json("athanasius/sources.json"), ...json("maximus/sources.json")],
+  entities: [...json("entities.json"), ...json("athanasius/entities.json"), ...json("maximus/entities.json"), ...json("ecumenical/entities.json")],
+  sources: [...json("sources.json"), ...json("athanasius/sources.json"), ...json("maximus/sources.json"), ...json("ecumenical/sources.json")],
   relationshipTypes: [...json("relationship-types.json"), ...json("athanasius/relationship-types.json")],
   relationships: [...json("relationships.json"), ...json("athanasius/relationships.json"), ...json("maximus/relationships.json")],
   disputes: [...json("disputes.json"), ...json("athanasius/disputes.json"), ...json("maximus/disputes.json")],
@@ -35,12 +35,14 @@ const data = (): Dataset => ({
     ...["stays", "relationship-claims", "council-claims", "council-act-claims", "work-claims", "life-claims", "person-claims", "topic-claims", "tie-claims"].flatMap((f) => json(`athanasius/${f}.json`)),
     ...["stays", "relationship-claims", "council-claims", "council-act-claims", "work-claims", "life-claims", "person-claims"].flatMap((f) => json(`maximus/${f}.json`)),
     ...json("saint-link-claims.json"),
+    ...json("ecumenical/council-claims.json"),
+    ...json("ecumenical/council-act-claims.json"),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
   places: [...json("places.json"), ...json("athanasius/places.json"), ...json("maximus/places.json")],
   people: [...json("people.json"), ...json("athanasius/people.json"), ...json("maximus/people.json")],
-  acts: [...json("palamas/council-acts.json"), ...json("athanasius/council-acts.json"), ...json("maximus/council-acts.json")],
+  acts: [...json("palamas/council-acts.json"), ...json("ecumenical/council-acts.json"), ...json("athanasius/council-acts.json"), ...json("maximus/council-acts.json")],
   works: [...json("palamas/works.json"), ...json("athanasius/works.json"), ...json("maximus/works.json")],
   topics: [...json("palamas/institutions.json"), ...json("palamas/ideas.json"), ...json("athanasius/ideas.json")],
   signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),

@@ -5,6 +5,8 @@
  "when": "Summer 325",
  "where": "Nicaea in Bithynia, now İznik",
  "host": "NIC-135",
+ "story": { "study": "athanasius", "events": [ "event:nicaea-325" ] },
+ "sketch": true,
  "represented": "206 sees and 207 people. Rome sent two priests in place of its bishop.",
  "list": "The original signatures are lost. This list is rebuilt from later copies in several languages, so a name here is a name in those lists.",
  "basis": "Gelzer, Hilgenfeld and Cuntz (1898), Patrum Nicaenorum nomina, checked against Honigmann (1939), Turner (1899–1904) and Mladjov in Kim (2021). Places follow Pleiades and the Barrington Atlas (WGS 84).",

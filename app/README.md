@@ -1,11 +1,11 @@
 # Oikoumene app
 
-The home page, the unified map and the council pages, built with React, TypeScript, Vite and MapLibre. They sit beside the live site and change none of its files.
+The home page, the unified map and the council pages, built with React, TypeScript, Vite and MapLibre. Together they are the live site.
 
 - `index.html`: the home page, with all 36 councils on one line of time, the three saints, how sure the places are, and the data
-- `nicaea-325.html`: the First Council of Nicaea, the first of the old council pages to be rebuilt in the shared look. The other councils still open their old pages
+- `nicaea-325.html` and 35 more, one for each council: who took part, where they came from and how sure the place is. All 36 share one design
+- `ephesus-431-acts.html` and `chalcedon-451-acts.html`: the acts of these two councils, step by step
 - `atlas.html`: one map across time. It holds three saints so far: St. Maximus the Confessor, with six councils from 636 to 681 and his three exiles; St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
-- `constantinople-1351.html`: the Palamite councils of 1341 and 1351
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
 
 ## Run it
@@ -19,9 +19,11 @@ Needs Node 24.
 
 To walk through the map in a real browser at several sizes, with and without WebGL, start the preview server as below and run `node tests/atlas-check.mjs`. `node tests/athanasius-check.mjs` does the same for St. Athanasius, and fails if he is out of sight at any stop on his road. Run these one at a time: together they slow the browser enough to fail. `node tests/acceptance-check.mjs` walks the sixteen steps of the charter's acceptance test; `docs/acceptance-test.md` records the result.
 
-To compare the council page with the live one, run `npm run build`, then `npm run preview -- --port 4173`, then `node tests/compare-live.mjs` in a second terminal. It allows only the differences listed in `corrections.json`.
+These need `npm run build`, then `npm run preview -- --port 4173` in a second terminal, and the path of a browser in `CHROME`:
 
-`node tests/nicaea-check.mjs` compares the rebuilt Nicaea page with the old one record by record, then opens it and the home page on a desktop and a phone.
+- `node tests/councils-check.mjs` compares each council page with its page on the first site, record by record: every value, colour, filter, region and search. Name councils after it to check only those. It reports differences on three pages, and they are right: the old buttons "Lands taken from the Visigoths" (Orléans 511) and "From the mission in Kent" (Paris 614) found nobody, and a metropolitan of 1590 whose name is not known was called "—".
+- `node tests/acts-check.mjs` compares every step of the two pages of acts in the same way.
+- `node tests/nicaea-check.mjs` does it for Nicaea, then opens it and the home page on a desktop and a phone.
 
 ## Where things are
 
@@ -40,6 +42,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/palamas/institutions.json`, `ideas.json` | What each panel says, as a list of claims under headings. The claims are in `topic-claims.json`, and the people tied to them in `tie-claims.json`. Each idea also has `guides`: the scholars it follows first (Pino and Torrance), with the work to read. Russell is the main source for history, not for ideas |
 | `data/palamas/life.json` | The life of Palamas in chapters, as a list of claims. The text and its pages are in `life-claims.json` |
 | `data/athanasius` | The same files for St. Athanasius, kept apart from those of Palamas, with his own people, places, sources and disputes. `exiles.json` holds the exiles and the claims they rest on. Every record is a `candidate`: drafted from the sources and not yet reviewed |
+| `data/ecumenical` | What the councils of 381, 431, 451, 553 and 787 decided, and their canons, from Percival's translation (NPNF2-14) |
 | `data/maximus` | The same for St. Maximus the Confessor. Every record is a `candidate`, and he has no idea pages yet. `node tests/maximus-check.mjs` walks through his map. |
 | `src/studies` | One file for each saint: which data belongs to them, their words, their years and their view of the map. `src/studies.ts` lists them in order of time. To add a saint, add a data folder, a file here and a line there |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
@@ -58,12 +61,12 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 
 `npm run build`, then `node scripts/publish.mjs`, copies the pages to the top of the repository and what they load to `built/`. GitHub Pages serves the `main` branch from there. The old site stays whole in `archive/first-site`, and the checks compare the new pages with it.
 
-## Rebuilding another council page
+## Adding or changing a council page
 
-1. Write `data/councils/<id>.json` after the pattern of `nicaea-325.json`. The filters and colours name fields in the converted records, so no code changes.
-2. Copy `nicaea-325.html` and `src/nicaea-325.tsx` under the new name and point them at that file, the records and what the council decided.
-3. Add the page to `vite.config.ts` and to the built pages in `src/site.ts`. The home page and the line of councils then lead to it.
-4. Copy `tests/nicaea-check.mjs` and compare it with the old page.
+1. The records are in `data/attestations/councils/<id>.json`, and `data/councils/<id>.json` says how to show them: the facts, filters, colours, views and names on the map. The filters and colours name fields in the records, so no code changes. `src/council-model.ts` describes every field.
+2. Add the council to `data/site/councils.json`, then run `node scripts/make_council_pages.mjs`, which writes the HTML files. The build, the home page and the line of councils pick it up from there.
+3. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical` or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
+4. The two pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`.
 
 ## Rules the data checks enforce
 

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "source:percival-1900",
+  "kind": "translation",
+  "short": "Percival, The Seven Ecumenical Councils",
+  "citation": "Henry R. Percival, ed., The Seven Ecumenical Councils of the Undivided Church, NPNF 2nd series, vol. 14 (1900). Read in the electronic text of the Christian Classics Ethereal Library."
+ },
+ {
+  "id": "source:price-graumann-2020",
+  "kind": "translation",
+  "short": "Price and Graumann 2020",
+  "citation": "Richard Price and Thomas Graumann, The Council of Ephesus of 431: Documents and Proceedings, Translated Texts for Historians 72 (Liverpool, 2020)."
+ },
+ {
+  "id": "source:price-gaddis-2005",
+  "kind": "translation",
+  "short": "Price and Gaddis 2005",
+  "citation": "Richard Price and Michael Gaddis, The Acts of the Council of Chalcedon, 3 vols, Translated Texts for Historians 45 (Liverpool, 2005)."
+ }
+]

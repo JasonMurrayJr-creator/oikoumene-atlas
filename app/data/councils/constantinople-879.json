@@ -1,0 +1,117 @@
+{
+ "id": "constantinople-879",
+ "event": "event:constantinople-879",
+ "title": "Council of Constantinople",
+ "when": "November 879 to March 880",
+ "where": "Constantinople, now Istanbul",
+ "host": "C879-001",
+ "lead": "The council that restored Photius to the patriarchal throne with the agreement of Pope John VIII’s legates, from the attendance list of the first session (Mansi XVII). 75 of the 384 names are not yet identified.",
+ "presided": "Photius of Constantinople.",
+ "represented": "309 sees, from 384 names in the list of the first session.",
+ "list": "The names come from an open dataset by I. Lazaridis and have not yet been checked against the printed edition.",
+ "basis": "Attendance list of the first session, Mansi XVII, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against the edition. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
+ "numbers": [["List number", "list.number"]],
+ "facts": [["Region", "see.region"], ["Province (late Roman name)", "see.province"], ["Language", "primary_language"]],
+ "regions": {"label": "Region", "field": "see.region"},
+ "standing": "council_role",
+ "party": {
+  "label": "What he did",
+  "names": {
+   "presided": "Photius, who presided",
+   "rome": "Legates of Pope John VIII",
+   "east": "Legate of the patriarch of Jerusalem",
+   "present": "Present at the council restoring Photius"
+  },
+  "method": "Photius (presided), the legates of Pope John VIII and of the patriarch of Jerusalem individually; all other bishops at group level as present at the council."
+ },
+ "badges": [{"when": {"field": "stance.party", "in": ["east", "rome"]}, "text": "Legate of Rome or of Jerusalem"}],
+ "filters": [
+  {"id": "legates", "label": "Legates", "when": {"field": "stance.party", "in": ["east", "rome"]}},
+  {"id": "italy", "label": "Sees in Italy and Sicily", "when": {"field": "see.region", "is": "Italy & Sicily"}},
+  {"id": "bulgaria", "label": "Sees in Bulgaria", "when": {"field": "see.region", "is": "Bulgaria"}},
+  {"id": "contested", "label": "Not certain which see is meant", "when": {"field": "dispute.note", "any": true}}
+ ],
+ "colorings": [
+  {
+   "id": "area",
+   "label": "Region",
+   "groups": [
+    {"label": "Western Asia Minor", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.region", "is": "Western Asia Minor"}},
+    {
+     "label": "Central and Pontic Asia Minor",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {"field": "see.region", "is": "Central & Pontic Asia Minor"}
+    },
+    {"label": "Constantinople and Thrace", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "see.region", "is": "Constantinople & Thrace"}},
+    {"label": "Greece and Macedonia", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "see.region", "is": "Greece & Macedonia"}},
+    {"label": "Islands", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "see.region", "is": "Islands"}},
+    {"label": "Italy and Sicily", "dark": "#f4e8c8", "light": "#4b4030", "when": {"field": "see.region", "is": "Italy & Sicily"}},
+    {"label": "Crimea and Caucasus", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "see.region", "is": "Crimea & Caucasus"}},
+    {"label": "Bulgaria", "dark": "#bcd672", "light": "#59701a", "when": {"field": "see.region", "is": "Bulgaria"}},
+    {"label": "Jerusalem", "dark": "#93d8f0", "light": "#1f6d8a", "when": {"field": "see.region", "is": "Jerusalem"}}
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {"label": "Presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "council_role", "starts": "Presided"}},
+    {"label": "Legate of Rome or Jerusalem", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "stance.party", "in": ["east", "rome"]}},
+    {"label": "Present at the first session", "dark": "#82aef5", "light": "#2b569c"}
+   ]
+  },
+  {
+   "id": "party",
+   "label": "Part in the council, in detail",
+   "groups": [
+    {"label": "Present at the council restoring Photius", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "stance.party", "is": "present"}},
+    {"label": "Photius, who presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "is": "presided"}},
+    {"label": "Legate of the patriarch of Jerusalem", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "stance.party", "is": "east"}},
+    {"label": "Legates of Pope John VIII", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "stance.party", "is": "rome"}}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
+    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Not certain which see is meant", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "starts": "Identification"}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [{"label": "legate of Rome or of Jerusalem", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "in": ["east", "rome"]}}],
+ "weights": [{"weight": 90, "when": {"some": [{"field": "rank", "is": "Patriarch"}, {"field": "stance.party", "in": ["east", "rome"]}]}}],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [12, 31.2, 41.5, 46.2]},
+  {"id": "anatolia", "label": "Asia Minor", "bounds": [25.5, 35.6, 42, 42.4]},
+  {"id": "thrace", "label": "Constantinople and Thrace", "bounds": [22.5, 39.6, 30.5, 43.4]},
+  {"id": "greece", "label": "Greece and the islands", "bounds": [19, 34.6, 29, 41.6]},
+  {"id": "italy", "label": "Southern Italy and Sicily", "bounds": [12, 36.4, 19.5, 42.4]},
+  {"id": "pontus", "label": "Black Sea", "bounds": [27, 40.2, 41, 46.4]}
+ ],
+ "mapNames": [
+  {"text": "Mediterranean Sea", "at": [18.5, 35.2], "sea": true},
+  {"text": "Black Sea", "at": [34, 43.3], "sea": true},
+  {"text": "Aegean Sea", "at": [25.1, 38.9], "sea": true},
+  {"text": "Byzantine Empire", "at": [31.5, 39.4]},
+  {"text": "Abbasid Caliphate", "at": [40.5, 35.2]},
+  {"text": "Bulgaria", "at": [25, 43.6]},
+  {"text": "Khazars", "at": [39.5, 46.3]},
+  {"text": "Italy", "at": [14.5, 41.8]},
+  {"text": "Armenia", "at": [44, 41.3]}
+ ]
+}

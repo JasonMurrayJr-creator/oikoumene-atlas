@@ -1,0 +1,147 @@
+{
+ "council": "ephesus-431",
+ "title": "Council of Ephesus",
+ "book": "Price and Graumann",
+ "kinds": {
+  "protest": [
+   "Signatures to a protest",
+   "All 68 signed before the session; the colours show where each stood on 21 June."
+  ],
+  "att": [
+   "Attendance list",
+   "154 bishops and the African deacon Bessulas. Price and Graumann find nothing suspicious in this list (p. 621)."
+  ],
+  "esubs": [
+   "Signatures to the decree",
+   "Two versions survive, one more complete than the other; 54 names in all (p. 622)."
+  ],
+  "claimed": [
+   "A list made by the other side",
+   "Cyril's council sent these names to the emperor as John's only supporters; Price and Graumann put his party at about 60 (p. 622)."
+  ],
+  "legates": [
+   "Signatures",
+   "The three legates sign the minutes (doc. 69)."
+  ],
+  "condemned": [
+   "A list made by the other side",
+   "The bishops Cyril's council excluded. The Greek gives 33 or 34 names and the Latin 37; Price and Graumann put John's support at about double (p. 386 n. 245)."
+  ],
+  "subs2": [
+   "Signatures",
+   "The attendance list of this session is copied from 22 June and lacks authority, so it is not used; the signatures are independent and Price and Graumann accept them (p. 621)."
+  ],
+  "mandate": [
+   "Signatures to the mandate",
+   "140 signatures, the best guide to who was still on Cyril's side in Ephesus (p. 621)."
+  ],
+  "letter": [
+   "Signatures to a letter",
+   "Over 40 signatures; with the eight delegates at Chalcedon, John's party still numbered about 50 (p. 622)."
+  ]
+ },
+ "groups": {
+  "CALLERS": "Cyril, Memnon and Juvenal",
+  "NESTORIUS": "Nestorius at Constantinople",
+  "SUMMONS1": "Envoys of the first summons",
+  "WITNESSES": "Theodotus and Acacius",
+  "CARTHAGE": "Carthage (the deacon Bessulas)",
+  "JOHN": "John of Antioch",
+  "CYRMEM": "Cyril and Memnon",
+  "ROME": "The Roman legation",
+  "ALEX": "Cyril of Alexandria",
+  "JUVENAL": "Juvenal of Jerusalem",
+  "SUMMONS17": "Envoys of the third summons",
+  "PHILADELPHIA": "Philadelphia (Charisius)",
+  "ARRESTED": "Placed under guard",
+  "CYPRUS": "The Cypriot petitioners",
+  "ENV_C": "Envoys of Cyril's council",
+  "ENV_E": "Envoys of the Easterners",
+  "CPLE": "Constantinople",
+  "EPHESUS": "Ephesus"
+ },
+ "lists": {
+  "P37": "Protest of 21 June (doc. 37)",
+  "A22J": "Attendance, 22 June (doc. 39)",
+  "VC": "Verdict on Cyril's letter, 22 June",
+  "VN": "Verdict on Nestorius' letter, 22 June",
+  "S22J": "Signed the deposition, 22 June (doc. 39)",
+  "N49": "Nestorius' report to the emperor (doc. 49)",
+  "E53": "Signed the Easterners' decree, 26 June (doc. 53)",
+  "E62": "Easterners' letter to Hierapolis (doc. 62)",
+  "C362": "Named by Cyril's council, 1 July (doc. 66)",
+  "ROMESIG": "Signed as legate, 11 July (doc. 69)",
+  "C397": "Excluded by Cyril's council, 17 July (docs 73–4)",
+  "A22Jul": "Attendance, ‘22 July’ (doc. 86)",
+  "S22Jul": "Signed, ‘22 July’ (doc. 86)",
+  "E91": "Easterners' letter to Antioch (doc. 91)",
+  "M108": "Signed the mandate, September (doc. 108)",
+  "E114": "Easterners' letter, mid-September (doc. 114)"
+ },
+ "ghosts": {
+  "S22J": "Signed on 22 June (shown faintly)",
+  "A22J": "In the 22 June attendance list",
+  "E53": "Signed the decree of 26 June",
+  "E62": "On John's side in the lists of late June",
+  "P37": "Signed the protest of 21 June"
+ },
+ "about": [
+  {
+   "title": "Sources and method",
+   "text": []
+  },
+  {
+   "title": "The text",
+   "text": [
+    "Every quotation, date, figure and document reference comes from Richard Price and Thomas Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020). Quotations are cited by page and by the translators' document number. Each was checked word for word against the translation; footnote markers inside a quotation are left out. The summaries are paraphrases of the translators' introductions, cited by page."
+   ]
+  },
+  {
+   "title": "Two councils, not one",
+   "text": [
+    "The bishops never met together. From 22 June Cyril's council met in the church called Mary or in Memnon's episcopal palace; from 26 June John of Antioch's council, which Price and Graumann call the Easterners, met in John's lodgings. The timeline marks each stop by who acted: blue for Cyril's council, orange for the Easterners, grey for the emperor and his officials."
+   ]
+  },
+  {
+   "title": "Which sees light up",
+   "text": [
+    "Only a few documents carry lists of names: the protest of 21 June, the attendance list and signatures of 22 June, the Easterners' decree of 26 June, the minutes dated 22 July, the mandate of September, and some letters. A see lights up when the translators' index of bishops (pp. 675–86) places its bishop in that list. Where the index gives no number for a leading bishop (Cyril, Juvenal, Memnon, John of Antioch and a few others), the list itself was read. Sessions with no list show the last lists faintly, so you can see who was in Ephesus.",
+    "The lists are not a register of who was in the room. Price and Graumann trust the attendance list of 22 June. The signatures of 22 June were kept open for days and perhaps to the end of the council, so they include later recruits and even some who stayed with John. The attendance list of 22 July is copied from 22 June and is not used here; its signatures are independent. Cyril's council played down John's numbers: its lists of his supporters give 33 to 37 names, while the Easterners' own documents show about 60 (Appendix 1, pp. 621–7)."
+   ]
+  },
+  {
+   "title": "Colours",
+   "text": [
+    "The colours are those of the main Ephesus map, which follows the allegiance Price and Graumann give each bishop: blue, Cyril's council from the start; teal, came over to Cyril during the council; orange, Nestorius' supporters and John of Antioch's council; gold, the Roman legation. On 21 June the bishops who later went over to Cyril are shown in orange, as they then stood."
+   ]
+  },
+  {
+   "title": "The diagram",
+   "text": [
+    "The diagram is not a seating plan: nothing in the Acts says where the bishops sat. Each dot is a bishop in the latest list of each council at that point, so you can watch the protesters of 21 June move to Cyril's side."
+   ]
+  },
+  {
+   "title": "What was left out",
+   "text": [
+    "Precise days for Count John's arrival and the mandates of September are not given, so those stops are placed by month. The meeting of Cyril's council said to have welcomed John on his arrival, the Easterners' second session (doc. 61), the disciplinary rulings that carry no date (docs 102, 104–5) and the colloquia at Chalcedon, of which no minutes survive, have no stops of their own. The timeline is drawn at a larger scale from 21 June to 23 July than after it."
+   ]
+  },
+  {
+   "title": "Data",
+   "text": [
+    "The playback data lists, for each stop, its moments, quotations and references, and for each see the lists in which it appears."
+   ]
+  }
+ ],
+ "shortLists": {
+  "P37": "the protest of 21 June",
+  "A22J": "the attendance list of 22 June",
+  "S22J": "the signatures of 22 June",
+  "E53": "the decree of 26 June",
+  "E62": "the letter of late June (doc. 62)",
+  "S22Jul": "the signatures of ‘22 July’",
+  "M108": "the mandate of September",
+  "E114": "the letter of mid-September"
+ }
+}

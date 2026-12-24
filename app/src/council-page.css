@@ -81,3 +81,13 @@ main:not(.with-panel) .roll { right: 180px; }
 @media (prefers-reduced-motion: no-preference) {
   .spokes path { stroke-dasharray: 1; animation: draw 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 }
+
+/* Parts that only some councils have. */
+.story { display: grid; gap: inherit; }
+.story .assembly { font-size: 21px; }
+.story + .story { border-top: 1px solid var(--line); padding-top: 20px; }
+.which { font: 600 21px/1.25 var(--serif); }
+.unplaced ul { display: grid; gap: 9px; font-size: 14px; padding-top: 8px; }
+.unplaced li span { display: block; color: var(--soft); }
+.other-place path { fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.other-place path + path { fill: var(--halo); stroke-dasharray: none; }

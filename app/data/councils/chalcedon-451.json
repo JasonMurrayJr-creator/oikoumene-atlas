@@ -1,0 +1,169 @@
+{
+ "id": "chalcedon-451",
+ "event": "event:chalcedon-451",
+ "title": "Council of Chalcedon",
+ "when": "October 451",
+ "where": "Chalcedon, now Kadıköy in Istanbul",
+ "host": "CHA-018",
+ "story": {"study": "ecumenical", "events": ["event:chalcedon-451"]},
+ "lead": "The bishops at Chalcedon from Price and Gaddis’s translation of the Acts: signatories, proxies, the absent named by their metropolitans, and where each stood on Ephesus II (449).",
+ "sketch": true,
+ "represented": "475 sees, with the absent bishops whose metropolitans signed for them.",
+ "list": "",
+ "basis": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): the signatures to the Definition (session VI.9, including the block lists of absent bishops, nos 342-450), Dionysius Exiguus' Latin list (VI.9D), and the attendance list of session I (I.3), read through the translators' index of bishops and Appendix 2 on attendance. Pleiades Gazetteer and Barrington Atlas (Talbert 2000). The earlier build (Latin list of the Collectio Dionysiana aucta, ACO II.2.2) is used only for coordinates already checked.",
+ "numbers": [["List number", "list.number"]],
+ "facts": [["Civil diocese in 451", "see.civil_diocese"], ["Province in 451", "see.province"], ["Language", "primary_language"]],
+ "regions": {"label": "Civil diocese in 451", "field": "see.civil_diocese"},
+ "standing": "council_role",
+ "party": {
+  "label": "Where he stood on Ephesus in 449",
+  "names": {
+   "leader449": "Presided with Dioscorus in 449",
+   "victim449": "Deposed in 449, restored at Chalcedon",
+   "dioscorus": "Stayed with Dioscorus (Egyptian bishops)",
+   "crossed": "Crossed over from Dioscorus in session 1",
+   "e449": "At Ephesus II in 449, then signed at Chalcedon",
+   "rome": "Roman legation",
+   "signed": "Signed the Definition; no recorded part in 449"
+  },
+  "method": "From the Acts as translated by Price and Gaddis: the presidents of Ephesus II named at I.1068; the three bishops deposed in 449 and restored; Dioscorus and the Egyptian bishops who stayed with him or petitioned in session IV (IV.25); the crossings in session I (I.282-98, individually or by province); attendance at Ephesus II from the lists read in session I (I.78, 884, 1067); all other present bishops as signatories of the Definition. Absent bishops are unassigned."
+ },
+ "badges": [],
+ "filters": [
+  {"id": "legates", "label": "Roman legates", "when": {"field": "council_role", "starts": "Legate"}},
+  {"id": "e449", "label": "Leaders or victims of 449", "when": {"field": "stance.party", "in": ["leader449", "victim449"]}},
+  {"id": "crossed", "label": "Crossed over in session 1", "when": {"field": "stance.party", "is": "crossed"}},
+  {
+   "id": "refused",
+   "label": "Deposed or refused",
+   "when": {"some": [{"field": "council_role", "starts": "Deposed"}, {"field": "council_role", "starts": "Refused"}]}
+  },
+  {"id": "proxy", "label": "Signed through someone else", "when": {"field": "council_role", "starts": "Signed through"}},
+  {"id": "absent", "label": "Absent, named by metropolitan", "when": {"field": "council_role", "starts": "Absent"}},
+  {"id": "contested", "label": "Doubtful or contested", "when": {"field": "dispute.note", "any": true}}
+ ],
+ "colorings": [
+  {
+   "id": "area",
+   "label": "Civil diocese in 451",
+   "groups": [
+    {"label": "Asiana", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.civil_diocese", "is": "Asiana"}},
+    {"label": "Oriens", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "see.civil_diocese", "is": "Oriens"}},
+    {"label": "Pontica", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "see.civil_diocese", "is": "Pontica"}},
+    {"label": "Macedonia", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "see.civil_diocese", "is": "Macedonia"}},
+    {"label": "Aegyptus", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "see.civil_diocese", "is": "Aegyptus"}},
+    {"label": "Thracia", "dark": "#f4e8c8", "light": "#4b4030", "when": {"field": "see.civil_diocese", "is": "Thracia"}},
+    {"label": "Italia", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "see.civil_diocese", "is": "Italia"}},
+    {"label": "Africa", "dark": "#bcd672", "light": "#59701a", "when": {"field": "see.civil_diocese", "is": "Africa"}},
+    {"label": "Dacia", "dark": "#93d8f0", "light": "#1f6d8a", "when": {"field": "see.civil_diocese", "is": "Dacia"}}
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {
+     "label": "Deposed or refused to sign",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {"some": [{"field": "council_role", "starts": "Deposed"}, {"field": "council_role", "starts": "Refused"}]}
+    },
+    {"label": "Legate of Pope Leo", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "council_role", "starts": "Legate"}},
+    {"label": "Signed through a proxy", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "council_role", "starts": "Signed through"}},
+    {"label": "Absent, named by his metropolitan", "dark": "#93a1ac", "light": "#75684f", "when": {"field": "council_role", "starts": "Absent"}},
+    {"label": "Signed or present", "dark": "#82aef5", "light": "#2b569c"}
+   ]
+  },
+  {
+   "id": "party",
+   "label": "Where he stood on Ephesus in 449",
+   "groups": [
+    {
+     "label": "Signed the Definition; no recorded part in 449",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {"field": "stance.party", "is": "signed"}
+    },
+    {
+     "label": "At Ephesus II in 449, then signed at Chalcedon",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {"field": "stance.party", "is": "e449"}
+    },
+    {"label": "Crossed over from Dioscorus in session 1", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "stance.party", "is": "crossed"}},
+    {"label": "Stayed with Dioscorus (Egyptian bishops)", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "stance.party", "is": "dioscorus"}},
+    {"label": "Presided with Dioscorus in 449", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "stance.party", "is": "leader449"}},
+    {"label": "Roman legation", "dark": "#f4e8c8", "light": "#4b4030", "when": {"field": "stance.party", "is": "rome"}},
+    {"label": "Deposed in 449, restored at Chalcedon", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "stance.party", "is": "victim449"}},
+    {"label": "Not assigned", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
+    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Doubtful reading in the list", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "dispute.note", "starts": "Textual"}},
+    {"label": "Lists disagree, or disputed see", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "any": true}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "label": "deposed or refused to sign",
+   "dark": "#ee7b6c",
+   "light": "#a52f24",
+   "dashed": true,
+   "when": {"some": [{"field": "council_role", "starts": "Deposed"}, {"field": "council_role", "starts": "Refused"}]}
+  }
+ ],
+ "crossed": {"some": [{"field": "council_role", "starts": "Deposed"}, {"field": "council_role", "starts": "Refused"}]},
+ "weights": [
+  {"weight": 90, "when": {"field": "rank", "is": "Bishop of a Major See"}},
+  {"weight": 88, "when": {"some": [{"field": "council_role", "starts": "Deposed"}, {"field": "council_role", "starts": "Refused"}]}},
+  {"weight": 70, "when": {"field": "stance.party", "in": ["leader449", "victim449", "rome", "dioscorus"]}},
+  {"weight": 55, "when": {"field": "rank", "is": "Provincial Metropolitan"}},
+  {"weight": 5, "when": {"field": "council_role", "starts": "Absent"}}
+ ],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [{"text": "Follow the acts of the council, step by step", "href": "./chalcedon-451-acts.html"}],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [-7.5, 24.8, 49.8, 47]},
+  {"id": "anatolia", "label": "Asia Minor", "bounds": [25.6, 35.5, 37.2, 42.3]},
+  {"id": "levant", "label": "Levant and Mesopotamia", "bounds": [32.5, 29.3, 42.5, 37.8]},
+  {"id": "egypt", "label": "Egypt and Libya", "bounds": [19.5, 25.6, 36.2, 33.8]},
+  {"id": "west", "label": "Balkans and West", "bounds": [-7, 35, 29.5, 46.5]},
+  {"id": "frontier", "label": "Eastern and northern frontier", "bounds": [26, 31.5, 48.5, 46.8]}
+ ],
+ "mapNames": [
+  {"text": "Mediterranean Sea", "at": [16, 34.8], "sea": true},
+  {"text": "Black Sea", "at": [34.2, 43.2], "sea": true},
+  {"text": "Aegean Sea", "at": [25.2, 38.5], "sea": true},
+  {"text": "Hispaniae", "at": [-3.2, 40.5]},
+  {"text": "Galliae", "at": [3, 45.8]},
+  {"text": "Italia", "at": [12.2, 43.7]},
+  {"text": "Africa", "at": [7, 35.4]},
+  {"text": "Pannonia", "at": [18, 46.1]},
+  {"text": "Moesiae", "at": [22.3, 43.5]},
+  {"text": "Thracia", "at": [25.8, 42.3]},
+  {"text": "Asiana", "at": [29.1, 38.7]},
+  {"text": "Pontica", "at": [35.3, 40.3]},
+  {"text": "Oriens", "at": [38, 34.4]},
+  {"text": "Aegyptus", "at": [29.2, 27.6]},
+  {"text": "Sasanian Empire", "at": [44.5, 34.8]},
+  {"text": "Armenia Major", "at": [43.2, 41.2]},
+  {"text": "Gothia", "at": [26.8, 46]},
+  {"text": "Bosporan Kingdom", "at": [37.4, 46.3]}
+ ]
+}

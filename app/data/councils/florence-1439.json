@@ -1,0 +1,116 @@
+{
+ "id": "florence-1439",
+ "event": "event:florence-1439",
+ "title": "Council of Ferrara-Florence",
+ "when": "1438 to 1445; the union was signed on 6 July 1439",
+ "where": "Ferrara, then Florence",
+ "host": "FLO-001",
+ "lead": "The bishops who signed the decree of union Laetentur caeli on 6 July 1439 (Mansi XXXI), Latin and Greek, with St Mark of Ephesus and the others who refused.",
+ "presided": "Pope Eugene IV.",
+ "represented": "86 bishops with a known see.",
+ "list": "The names come from an open dataset by I. Lazaridis and have not yet been checked against the printed edition. Abbots and other clergy who signed are left out.",
+ "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI, bishops only, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against the edition. Coordinates follow the dataset.",
+ "numbers": [["List number", "list.number"]],
+ "facts": [["Region", "see.region"], ["Copy of the decree", "see.province"], ["Language", "primary_language"]],
+ "regions": {"label": "Region", "field": "see.region"},
+ "standing": "council_role",
+ "party": {
+  "label": "What he did",
+  "names": {"pope": "Pope Eugene IV", "latin": "Latin signers", "greek": "Greek and eastern signers", "refused": "Eastern bishops who did not sign"},
+  "method": "Pope Eugene IV; Latin signers; Greek and other eastern signers; eastern bishops who did not sign (St Mark Eugenikos and others)."
+ },
+ "badges": [{"when": {"field": "stance.party", "in": ["greek", "refused"]}, "text": "Eastern bishop"}],
+ "filters": [
+  {"id": "latin", "label": "Latin signers", "when": {"some": [{"field": "stance.party", "is": "pope"}, {"field": "stance.party", "is": "latin"}]}},
+  {"id": "greek", "label": "Greek signers", "when": {"field": "stance.party", "is": "greek"}},
+  {"id": "refused", "label": "Did not sign", "when": {"field": "stance.party", "is": "refused"}},
+  {"id": "contested", "label": "Not certain which see is meant", "when": {"field": "dispute.note", "any": true}}
+ ],
+ "colorings": [
+  {
+   "id": "area",
+   "label": "Region",
+   "groups": [
+    {"label": "Italy", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.region", "is": "Italy"}},
+    {
+     "label": "Greek and other eastern sees",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {"field": "see.region", "is": "Greek and other eastern sees"}
+    },
+    {
+     "label": "France, Iberia and the north",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {"field": "see.region", "is": "France, Iberia and the north"}
+    },
+    {
+     "label": "Latin sees in the Adriatic, Greece and the East",
+     "dark": "#82aef5",
+     "light": "#2b569c",
+     "when": {"field": "see.region", "is": "Latin sees in the Adriatic, Greece and the East"}
+    }
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {"label": "Presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "council_role", "starts": "Presided"}},
+    {"label": "Signed the Greek copy", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "council_role", "starts": "Signatory (Greek"}},
+    {"label": "Did not sign", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "council_role", "is": "Did not sign"}},
+    {"label": "Signed the Latin copy", "dark": "#82aef5", "light": "#2b569c"}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Not certain which see is meant", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "starts": "Identification"}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [
+  {"label": "Eastern bishop", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "in": ["greek", "refused"]}},
+  {"label": "did not sign", "dark": "#ee7b6c", "light": "#a52f24", "dashed": true, "when": {"field": "council_role", "is": "Did not sign"}}
+ ],
+ "crossed": {"field": "council_role", "is": "Did not sign"},
+ "weights": [
+  {"weight": 95, "when": {"field": "rank", "is": "Pope"}},
+  {"weight": 90, "when": {"field": "stance.party", "is": "refused"}},
+  {"weight": 60, "when": {"some": [{"field": "rank", "is": "Metropolitan"}, {"field": "rank", "is": "Archbishop"}]}}
+ ],
+ "foremost": [],
+ "shortLabels": {"FLO-084": "Ephesus (St. Mark)"},
+ "people": {},
+ "links": [],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [-10, 29.6, 45.5, 51.6]},
+  {"id": "italy", "label": "Italy", "bounds": [6.5, 36.4, 19, 47.2]},
+  {"id": "west", "label": "France and Iberia", "bounds": [-10, 36, 8, 51.4]},
+  {"id": "east", "label": "Greek and eastern sees", "bounds": [20, 29.6, 45.5, 51.6]}
+ ],
+ "mapNames": [
+  {"text": "Mediterranean Sea", "at": [6, 38.2], "sea": true},
+  {"text": "Black Sea", "at": [34, 43.4], "sea": true},
+  {"text": "Aegean Sea", "at": [25.1, 38.9], "sea": true},
+  {"text": "France", "at": [2.4, 47.2]},
+  {"text": "Holy Roman Empire", "at": [10.5, 50.6]},
+  {"text": "Castile", "at": [-4.2, 40]},
+  {"text": "Hungary", "at": [19.5, 47]},
+  {"text": "Poland and Lithuania", "at": [25, 52.6]},
+  {"text": "Byzantine Empire", "at": [28.6, 41.6]},
+  {"text": "Ottoman Empire", "at": [32, 39]},
+  {"text": "Mamluks", "at": [31, 30.4]},
+  {"text": "Georgia", "at": [43.8, 41.9]}
+ ]
+}

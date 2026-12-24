@@ -1,0 +1,213 @@
+{
+ "id": "serdica-343",
+ "event": "event:serdica-343",
+ "title": "Council of Serdica",
+ "when": "343",
+ "where": "Serdica, now Sofia, and Philippopolis, now Plovdiv",
+ "host": "S343-015",
+ "story": {"study": "athanasius", "events": ["event:serdica-343", "event:philippopolis-343"]},
+ "presided": "Ossius of Córdoba at Serdica. The sources read for this map do not name who presided at Philippopolis.",
+ "represented": "97 bishops with a known see, from 59 western and 73 eastern names.",
+ "list": "Each side kept its own list, and both survive only because Hilary of Poitiers copied them.",
+ "basis": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops); and Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis); read name by name by this atlas, with the corrections of corrupt names in Migne's notes, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas.",
+ "numbers": [["List (W/E) and number", "list.number"]],
+ "facts": [["Region", "see.region"], ["Province (late Roman name)", "see.province"], ["Language", "primary_language"]],
+ "regions": {"label": "Region", "field": "see.region"},
+ "standing": "council_role",
+ "party": {
+  "label": "Which council he sat in",
+  "names": {"presided": "Ossius of Córdoba, who presided", "west": "Western council at Serdica", "east": "Eastern council at Philippopolis"},
+  "method": "Every bishop individually by the list he stands in: the western council at Serdica, with Ossius presiding, or the eastern council at Philippopolis; those condemned by the other side are flagged."
+ },
+ "badges": [
+  {
+   "when": {
+    "field": "id",
+    "in": [
+     "S343-001",
+     "S343-010",
+     "S343-011",
+     "S343-015",
+     "S343-017",
+     "S343-028",
+     "S343-029",
+     "S343-049",
+     "S343-051",
+     "S343-055",
+     "S343-056",
+     "S343-089",
+     "S343-097"
+    ]
+   },
+   "text": "Condemned or deposed by the other council"
+  }
+ ],
+ "filters": [
+  {"id": "west", "label": "Western council", "when": {"some": [{"field": "stance.party", "is": "west"}, {"field": "stance.party", "is": "presided"}]}},
+  {"id": "east", "label": "Eastern council", "when": {"field": "stance.party", "is": "east"}},
+  {
+   "id": "cond",
+   "label": "Condemned by the other side",
+   "when": {
+    "field": "id",
+    "in": [
+     "S343-001",
+     "S343-010",
+     "S343-011",
+     "S343-015",
+     "S343-017",
+     "S343-028",
+     "S343-029",
+     "S343-049",
+     "S343-051",
+     "S343-055",
+     "S343-056",
+     "S343-089",
+     "S343-097"
+    ]
+   }
+  },
+  {"id": "contested", "label": "Not certain which see is meant", "when": {"field": "dispute.note", "any": true}}
+ ],
+ "colorings": [
+  {
+   "id": "party",
+   "label": "Which council he sat in",
+   "groups": [
+    {"label": "Eastern council at Philippopolis", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "stance.party", "is": "east"}},
+    {"label": "Western council at Serdica", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "is": "west"}},
+    {"label": "Ossius of Córdoba, who presided", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "stance.party", "is": "presided"}}
+   ]
+  },
+  {
+   "id": "area",
+   "label": "Region",
+   "groups": [
+    {"label": "Asia Minor", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.region", "is": "Asia Minor"}},
+    {"label": "Macedonia and Greece", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "see.region", "is": "Macedonia and Greece"}},
+    {"label": "Syria and the East", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "see.region", "is": "Syria and the East"}},
+    {"label": "Thrace and Moesia", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "see.region", "is": "Thrace and Moesia"}},
+    {"label": "Italy", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "see.region", "is": "Italy"}},
+    {"label": "Spain", "dark": "#f4e8c8", "light": "#4b4030", "when": {"field": "see.region", "is": "Spain"}},
+    {"label": "Egypt", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "see.region", "is": "Egypt"}},
+    {"label": "Pannonia and the Danube", "dark": "#bcd672", "light": "#59701a", "when": {"field": "see.region", "is": "Pannonia and the Danube"}},
+    {"label": "Gaul and Germany", "dark": "#93d8f0", "light": "#1f6d8a", "when": {"field": "see.region", "is": "Gaul and Germany"}}
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {"label": "Presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "is": "presided"}},
+    {
+     "label": "Condemned by the other side",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {
+      "field": "id",
+      "in": [
+       "S343-001",
+       "S343-010",
+       "S343-011",
+       "S343-015",
+       "S343-017",
+       "S343-028",
+       "S343-029",
+       "S343-049",
+       "S343-051",
+       "S343-055",
+       "S343-056",
+       "S343-089",
+       "S343-097"
+      ]
+     }
+    },
+    {"label": "Western council", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "stance.party", "is": "west"}},
+    {"label": "Eastern council", "dark": "#b7a3f2", "light": "#573f9b"}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
+    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Not certain which see is meant", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "starts": "Identification"}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "label": "condemned or deposed by the other council",
+   "dark": "#f0c05a",
+   "light": "#a8660a",
+   "when": {
+    "field": "id",
+    "in": [
+     "S343-001",
+     "S343-010",
+     "S343-011",
+     "S343-015",
+     "S343-017",
+     "S343-028",
+     "S343-029",
+     "S343-049",
+     "S343-051",
+     "S343-055",
+     "S343-056",
+     "S343-089",
+     "S343-097"
+    ]
+   }
+  }
+ ],
+ "weights": [
+  {"weight": 95, "when": {"field": "stance.party", "is": "presided"}},
+  {
+   "weight": 70,
+   "when": {
+    "field": "id",
+    "in": [
+     "S343-001",
+     "S343-010",
+     "S343-011",
+     "S343-015",
+     "S343-017",
+     "S343-028",
+     "S343-029",
+     "S343-049",
+     "S343-051",
+     "S343-055",
+     "S343-056",
+     "S343-089",
+     "S343-097"
+    ]
+   }
+  }
+ ],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [{"text": "See the council in the life of St. Athanasius", "href": "./atlas.html#council-serdica-343--athanasius"}],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [-10, 28.5, 40, 50]},
+  {"id": "west", "label": "Spain, Gaul and Italy", "bounds": [-10, 36, 18, 48]},
+  {"id": "balkans", "label": "The Balkans and Greece", "bounds": [14, 35.5, 30, 47]},
+  {"id": "east", "label": "Asia Minor, Syria and Egypt", "bounds": [24, 28.5, 40, 43]}
+ ],
+ "mapNames": [
+  {"text": "Mediterranean Sea", "at": [18, 34], "sea": true},
+  {"text": "Black Sea", "at": [34, 43.3], "sea": true},
+  {"text": "Aegean Sea", "at": [25.1, 38.6], "sea": true},
+  {"text": "Empire of Constans", "at": [4, 46.8]},
+  {"text": "Empire of Constantius II", "at": [34.5, 39]}
+ ]
+}

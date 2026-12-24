@@ -1,0 +1,54 @@
+/* The acts of a council, step by step. Everything else comes from the council page. */
+.acts-map { --bar: 84px; }
+.acts-map .layers { top: 16px; max-height: calc(100% - 48px - var(--bar)); width: 340px; }
+.acts-map .panel { bottom: 112px; }
+.acts-map .ways { padding-right: 20px; }
+.acts-key li { grid-template-columns: 11px 1fr; }
+.acts-key i { box-sizing: border-box; }
+.diagram { margin: 0; }
+.diagram svg { width: 100%; display: block; }
+.diagram rect, .diagram .wall { fill: color-mix(in srgb, var(--ink) 5%, transparent); stroke: var(--line); }
+.diagram .bench { fill: var(--panel-solid); }
+.diagram line { stroke: var(--soft); stroke-dasharray: 2.5 2; }
+.diagram text { font: 11.5px var(--sans); fill: var(--soft); text-anchor: middle; }
+.diagram .head { font-weight: 600; font-size: 13px; fill: var(--ink); }
+.diagram .start { text-anchor: start; }
+.diagram .end { text-anchor: end; }
+.diagram figcaption span { display: block; }
+.diagram .book rect { fill: var(--crimson); stroke: none; }
+.diagram .book path { stroke: var(--gold); }
+.diagram figcaption { color: var(--soft); font-size: 13px; margin-top: 6px; }
+.seats circle { transition: transform 1s ease, opacity 0.4s ease; }
+.acts-links path { fill: none; stroke-width: 1.4; opacity: 0.75; }
+.sees g[data-how="ghost"] { cursor: default; }
+
+.button-like { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 7px; padding: 4px 11px; min-height: 34px; text-decoration: none; }
+.moments { list-style: none; padding: 0; margin: 0; }
+.moments li { border-top: 1px solid var(--line); padding: 10px 0; }
+.moments li[aria-current] { border-top-color: var(--gold); }
+.moments button { display: grid; grid-template-columns: 1fr auto; gap: 10px; width: 100%; text-align: left; align-items: baseline; }
+.moments button b { font: 600 17px/1.3 var(--serif); }
+.moments button span { color: var(--soft); font-size: 13px; }
+.moments li[aria-current] button b { color: var(--gold); }
+.moments li > div { display: grid; gap: 10px; padding-top: 8px; }
+.moments blockquote { margin: 0; padding-left: 14px; border-left: 3px solid var(--gold); }
+.moments blockquote > p { font: italic 18px/1.45 var(--serif); }
+
+.acts-map .acts-bar { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; left: 16px; right: 72px; max-width: none; padding: 10px 16px; align-items: center; }
+.player { display: flex; gap: 6px; align-items: center; font-size: 14px; }
+.player svg path { fill: none; stroke: currentColor; stroke-width: 2; }
+.player button { min-height: 38px; min-width: 38px; }
+.player .go { min-width: 78px; background: var(--gold); border-color: var(--gold); color: var(--gold-ink); font-weight: 600; }
+.player span { color: var(--soft); margin-left: 6px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.acts-bar ol { display: flex; gap: 4px; list-style: none; margin: 0; padding: 4px 0; overflow-x: auto; scrollbar-width: none; position: relative; }
+.acts-bar li { flex: 1 0 auto; }
+.acts-bar li button { width: 100%; display: grid; gap: 5px; justify-items: center; padding: 5px 9px; font-size: 13px; white-space: nowrap; }
+.acts-bar li button[aria-current] { border-color: var(--gold); }
+.pips { display: flex; gap: 3px; }
+.pips i { width: 7px; height: 3px; border-radius: 2px; background: var(--line); }
+.pips .done { background: var(--gold); }
+@media (max-width: 860px) {
+  .acts-map .layers { top: 64px; width: auto; max-height: calc(100% - 76px); }
+  .acts-map .panel { bottom: 118px; max-height: 44%; border-radius: 16px; left: 10px; right: 10px; }
+  .acts-map .acts-bar { left: 10px; right: 10px; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 8px 10px; z-index: 8; background: var(--panel-solid); }
+}

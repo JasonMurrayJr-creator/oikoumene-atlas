@@ -839,8 +839,8 @@ function StayRow({ stay, now, onTime }: { stay: Stay; now: boolean; onTime?: (t:
 const signsOf = ({ words }: Study): [Signer["sign"], string][] => [["signed", "Signed"], ["later", "Added their names later"], ["voted", "Gave a vote"], ["present", "Present, did not sign"], ["refused", "Refused to sign"], ["opposed", words.opposed]];
 
 /* The same four parts for every council, so that later ones can be read and compared in the same way. */
-/* The councils that have a page of their own in this look. */
-const PAGES: Record<string, string> = { "event:nicaea-325": "./nicaea-325.html", "event:constantinople-1351": "./constantinople-1351.html" };
+/* The councils that have a page of their own. */
+const PAGES: Record<string, string> = Object.fromEntries([["nicaea-325"], ["serdica-343"], ["philippopolis-343", "serdica-343"], ["lateran-649"], ["constantinople-680", "constantinople-681"], ["constantinople-1341-june", "constantinople-1351"], ["constantinople-1351"]].map(([event, page = event]) => [`event:${event}`, `./${page}.html`]));
 
 function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s: Selection) => void }) {
   const study = useStudy();

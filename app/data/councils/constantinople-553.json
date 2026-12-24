@@ -1,0 +1,172 @@
+{
+ "id": "constantinople-553",
+ "event": "event:constantinople-553",
+ "title": "Second Council of Constantinople",
+ "when": "May and June 553",
+ "where": "Constantinople, now Istanbul",
+ "host": "C553-001",
+ "story": {"study": "ecumenical", "events": ["event:constantinople-553"]},
+ "lead": "The bishops who condemned the Three Chapters under Justinian, from the subscriptions to session VIII, with the sees of Illyricum and Africa that took part while Pope Vigilius stayed away.",
+ "presided": "Eutychius of Constantinople.",
+ "represented": "168 sees, one for each signature that can be placed.",
+ "list": "",
+ "basis": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, checked against R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, Appendix II, with Firmus of Tipasa and Phocas of Stobi added from the attendance list. Transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated); then checked line by line. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
+ "numbers": [["List number", "list.number"]],
+ "facts": [["Region (late Roman diocese)", "see.civil_diocese"], ["Province", "see.province"], ["Language", "primary_language"]],
+ "regions": {"label": "Region (late Roman diocese)", "field": "see.civil_diocese"},
+ "standing": "council_role",
+ "party": {
+  "label": "What he did",
+  "names": {
+   "patriarch": "Patriarchs and those signing for Jerusalem",
+   "askidas": "Theodore Askidas, the court theologian",
+   "roman": "Sees under Rome, taking part without Pope Vigilius",
+   "signed": "Signed the condemnation of the Three Chapters"
+  },
+  "method": "All signatories condemned the Three Chapters. Individually documented: Eutychius of Constantinople (presided), Apollinarius of Alexandria, Domninus of Antioch, the three bishops signing for Eustochius of Jerusalem, and Theodore Askidas. Bishops of Illyricum and Africa are grouped as sees under Rome that took part while Pope Vigilius refused to attend. All others are assigned at group level."
+ },
+ "badges": [{"when": {"field": "flags.see_under_roman_jurisdiction", "is": true}, "text": "See under Rome’s jurisdiction"}],
+ "filters": [
+  {"id": "patriarchs", "label": "Patriarchs and their deputies", "when": {"field": "stance.party", "is": "patriarch"}},
+  {"id": "west", "label": "Under Rome's jurisdiction", "when": {"field": "flags.see_under_roman_jurisdiction", "is": true}},
+  {
+   "id": "also",
+   "label": "Signed for others",
+   "when": {
+    "some": [
+     {"field": "council_role", "has": "also signed for"},
+     {"field": "council_role", "starts": "Signed for"},
+     {"field": "council_role", "starts": "Signed through"}
+    ]
+   }
+  },
+  {"id": "contested", "label": "Not certain which see is meant", "when": {"field": "dispute.note", "any": true}}
+ ],
+ "colorings": [
+  {
+   "id": "area",
+   "label": "Region (late Roman diocese)",
+   "groups": [
+    {"label": "Asiana", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.civil_diocese", "is": "Asiana"}},
+    {"label": "Oriens", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "see.civil_diocese", "is": "Oriens"}},
+    {"label": "Pontica", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "see.civil_diocese", "is": "Pontica"}},
+    {"label": "Thracia", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "see.civil_diocese", "is": "Thracia"}},
+    {"label": "Aegyptus", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "see.civil_diocese", "is": "Aegyptus"}},
+    {"label": "Africa", "dark": "#f4e8c8", "light": "#4b4030", "when": {"field": "see.civil_diocese", "is": "Africa"}},
+    {"label": "Macedonia", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "see.civil_diocese", "is": "Macedonia"}},
+    {"label": "Crimea and Caucasus", "dark": "#bcd672", "light": "#59701a", "when": {"field": "see.civil_diocese", "is": "Crimea & Caucasus"}},
+    {"label": "Dacia", "dark": "#93d8f0", "light": "#1f6d8a", "when": {"field": "see.civil_diocese", "is": "Dacia"}}
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {"label": "Presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "council_role", "starts": "Presided"}},
+    {
+     "label": "Signed for Eustochius of Jerusalem",
+     "dark": "#b7a3f2",
+     "light": "#573f9b",
+     "when": {"field": "council_role", "starts": "Signed for Eustochius"}
+    },
+    {"label": "Also signed for another bishop", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "council_role", "has": "also signed for"}},
+    {"label": "Signed through a proxy", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "council_role", "starts": "Signed through"}},
+    {"label": "Attended, name missing from the list", "dark": "#93a1ac", "light": "#75684f", "when": {"field": "council_role", "starts": "Attended"}},
+    {
+     "label": "Signed later, not in the attendance list",
+     "dark": "#bcd672",
+     "light": "#59701a",
+     "when": {"field": "council_role", "has": "not in the attendance list"}
+    },
+    {"label": "Signed", "dark": "#82aef5", "light": "#2b569c"}
+   ]
+  },
+  {
+   "id": "party",
+   "label": "Part in the council, in detail",
+   "groups": [
+    {
+     "label": "Signed the condemnation of the Three Chapters",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {"field": "stance.party", "is": "signed"}
+    },
+    {
+     "label": "Sees under Rome, taking part without Pope Vigilius",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {"field": "stance.party", "is": "roman"}
+    },
+    {
+     "label": "Patriarchs and those signing for Jerusalem",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {"field": "stance.party", "is": "patriarch"}
+    },
+    {"label": "Theodore Askidas, the court theologian", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "stance.party", "is": "askidas"}}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
+    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Not certain which see is meant", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "starts": "Identification"}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "label": "see under Rome’s jurisdiction",
+   "dark": "#f0c05a",
+   "light": "#a8660a",
+   "when": {"field": "flags.see_under_roman_jurisdiction", "is": true}
+  }
+ ],
+ "weights": [
+  {"weight": 90, "when": {"field": "rank", "is": "Bishop of a Major See"}},
+  {"weight": 80, "when": {"some": [{"field": "stance.party", "is": "askidas"}, {"field": "council_role", "starts": "Signed for Eustochius"}]}},
+  {"weight": 70, "when": {"field": "flags.see_under_roman_jurisdiction", "is": true}},
+  {"weight": 55, "when": {"field": "rank", "is": "Provincial Metropolitan"}}
+ ],
+ "foremost": [],
+ "shortLabels": {"C553-157": "Tunes (for Carthage)"},
+ "people": {},
+ "links": [],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [-7.5, 24.8, 49.8, 47]},
+  {"id": "anatolia", "label": "Asia Minor", "bounds": [25.6, 35.5, 37.2, 42.3]},
+  {"id": "levant", "label": "Levant and Mesopotamia", "bounds": [32.5, 29.3, 42.5, 37.8]},
+  {"id": "egypt", "label": "Egypt and Libya", "bounds": [19.5, 25.6, 36.2, 33.8]},
+  {"id": "west", "label": "Balkans and West", "bounds": [-7, 35, 29.5, 46.5]},
+  {"id": "frontier", "label": "Eastern and northern frontier", "bounds": [26, 31.5, 48.5, 46.8]}
+ ],
+ "mapNames": [
+  {"text": "Mediterranean Sea", "at": [16, 34.8], "sea": true},
+  {"text": "Black Sea", "at": [34.2, 43.2], "sea": true},
+  {"text": "Aegean Sea", "at": [25.2, 38.5], "sea": true},
+  {"text": "Hispaniae", "at": [-3.2, 40.5]},
+  {"text": "Galliae", "at": [3, 45.8]},
+  {"text": "Italia", "at": [12.2, 43.7]},
+  {"text": "Africa", "at": [7, 35.4]},
+  {"text": "Pannonia", "at": [18, 46.1]},
+  {"text": "Moesiae", "at": [22.3, 43.5]},
+  {"text": "Thracia", "at": [25.8, 42.3]},
+  {"text": "Asiana", "at": [29.1, 38.7]},
+  {"text": "Pontica", "at": [35.3, 40.3]},
+  {"text": "Oriens", "at": [38, 34.4]},
+  {"text": "Aegyptus", "at": [29.2, 27.6]},
+  {"text": "Sasanian Empire", "at": [44.5, 34.8]},
+  {"text": "Armenia Major", "at": [43.2, 41.2]},
+  {"text": "Bosporus", "at": [37.4, 46.3]}
+ ]
+}

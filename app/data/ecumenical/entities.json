@@ -1,0 +1,32 @@
+[
+ {
+  "id": "event:constantinople-381",
+  "category": "event",
+  "subtype": "council",
+  "name": "First Council of Constantinople"
+ },
+ {
+  "id": "event:ephesus-431",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Ephesus"
+ },
+ {
+  "id": "event:chalcedon-451",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Chalcedon"
+ },
+ {
+  "id": "event:constantinople-553",
+  "category": "event",
+  "subtype": "council",
+  "name": "Second Council of Constantinople"
+ },
+ {
+  "id": "event:nicaea-787",
+  "category": "event",
+  "subtype": "council",
+  "name": "Second Council of Nicaea"
+ }
+]

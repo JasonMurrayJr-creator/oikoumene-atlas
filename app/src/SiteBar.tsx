@@ -1,7 +1,7 @@
 import { useState } from "react";
 import navigation from "../data/navigation.json";
 import name from "./brand/halo-name.svg?raw";
-import { isBuilt, pageOf } from "./site";
+import { pageOf } from "./site";
 
 type Theme = "dark" | "light";
 const current = () => (document.documentElement.dataset.theme === "light" ? "light" : "dark");
@@ -36,7 +36,7 @@ export function SiteBar({ page }: { page?: "home" | "atlas" | "councils" }) {
                 <h2>{group.label}</h2>
                 {group.links.map((link) => {
                   const id = link.page.replace(".html", "");
-                  return <a key={id} className={isBuilt(id) ? "built" : undefined} href={pageOf(id)}>{link.label}</a>;
+                  return <a key={id} href={pageOf(id)}>{link.label}</a>;
                 })}
               </section>
             ))}

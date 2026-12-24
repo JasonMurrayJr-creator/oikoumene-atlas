@@ -417,7 +417,7 @@ export function check(data: Dataset): string[] {
   }
   for (const c of councils) if (!acts.some((a) => a.event === c.event)) problems.push(`${c.event}: nothing says what it did`);
   for (const a of acts) {
-    if (!councils.some((c) => c.event === a.event)) problems.push(`council acts: unknown council ${a.event}`);
+    if (!claims.some((c) => c.entity === a.event && c.attribute === "took_place")) problems.push(`council acts: unknown council ${a.event}`);
     for (const c of [...a.synopsis, ...[...a.decisions, ...a.definitions, ...a.canons.issued, ...a.canons.cited].map((x) => x.claim)])
       if (!claims.some((x) => x.id === c && x.entity === a.event && x.attribute === "described")) problems.push(`${a.event}: no statement called ${c}`);
   }

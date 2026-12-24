@@ -19,19 +19,25 @@ import spr1347 from "../../data/attestations/palamite/constantinople-1347-spring
 import jul1347 from "../../data/attestations/palamite/constantinople-1347-july.json";
 import apr1368 from "../../data/attestations/palamite/constantinople-1368.json";
 import { createStudy, placeOf, sources, type Signer } from "../atlas-data";
-import { config, isPlaced, records } from "../council-data";
+import config from "../../data/councils/constantinople-1351.json";
+import file1351 from "../../data/attestations/councils/constantinople_1341_1351.json";
+import corrections from "../../data/attestations/corrections.json";
+import { applyCorrections } from "../corrections";
+import { isPlaced, type CouncilRecord } from "../council-model";
 import type { Signature } from "../schema";
 
 const palamite = [...feb1347, ...late1347, ...spr1347, ...jul1347, ...apr1368] as Signature[];
 
+const records = applyCorrections(file1351.records, corrections) as unknown as CouncilRecord[];
+
 /* The 45 records of the 1351 page serve two councils. */
 function fromLiveAtlas(year: string): Signer[] {
   return records
-    .filter((r) => (r.stance.party === "signed1341") === (year === "1341"))
+    .filter((r) => (r.stance!.party === "signed1341") === (year === "1341"))
     .map((r) => ({
       id: r.id, name: /name/.test(r.person.name) ? "Name not given" : r.person.name.replace(/[[\]]/g, ""), see: r.see.name, rank: r.rank, note: r.notes, tier: r.location.tier,
       at: isPlaced(r) ? { lon: r.location.lon, lat: r.location.lat } : null, locator: year === "1341" ? "PG 151, 691; Meyendorff 1964, p. 60" : "PG 151, 761-763",
-      sign: r.stance.party === "opponent" ? "opposed" : r.stance.party === "vote" ? "voted" : r.stance.party === "present" ? "present" : "signed",
+      sign: r.stance!.party === "opponent" ? "opposed" : r.stance!.party === "vote" ? "voted" : r.stance!.party === "present" ? "present" : "signed",
     }));
 }
 

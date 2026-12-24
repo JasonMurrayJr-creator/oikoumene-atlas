@@ -1,0 +1,1 @@
+export{t as default}from"./council-acts-C2nKwGO8.js";

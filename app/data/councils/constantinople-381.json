@@ -1,0 +1,149 @@
+{
+ "id": "constantinople-381",
+ "event": "event:constantinople-381",
+ "title": "First Council of Constantinople",
+ "when": "May to July 381",
+ "where": "Constantinople, now Istanbul",
+ "host": "CON-001",
+ "story": {"study": "ecumenical", "events": ["event:constantinople-381"]},
+ "lead": "The eastern bishops who confirmed the Nicene faith under Theodosius, from the Syriac subscription list of AD 501, with presiding bishops, proxies, and the Macedonian withdrawal.",
+ "presided": "St. Meletius of Antioch, then St. Gregory of Nazianzus, then Nectarius of Constantinople.",
+ "sketch": true,
+ "represented": "147 sees and 149 people.",
+ "list": "",
+ "basis": "Syriac subscription list of AD 501 (BL Add. 14528), tr. B. H. Cowper, Syriac Miscellanies (1861), with his notes of Mansi III Latin readings; head of the Latin list checked in the Collectio Hispana Gallica Augustodunensis (MGH); Codex Theodosianus 16.1.3; Socrates, Sozomen and Theodoret on the council; Pleiades Gazetteer and Barrington Atlas (Talbert 2000). Cross-checked against the open dataset github.com/iosiflazaridis/ecumenical-councils. Not checked: the Greek list (Turner EOMIA II.3; Mansi III 568ff.), Schulthess (1908), Honigmann (1936).",
+ "numbers": [["Syriac list number", "list.syriac_number"]],
+ "facts": [["Civil diocese in 381", "see.civil_diocese"], ["Province in 381", "see.province"], ["Language", "primary_language"]],
+ "regions": {"label": "Civil diocese in 381", "field": "see.civil_diocese"},
+ "standing": "council_role",
+ "party": {
+  "label": "Church party",
+  "names": {
+   "meletian": "Nicene majority, communion of Meletius",
+   "egypt": "Egyptians, aligned with Paulinus and Rome",
+   "macedonian": "Macedonians (Pneumatomachi), withdrew"
+  },
+  "method": "Parties: Nicene majority in the communion of Meletius of Antioch, the late-arriving Egyptians, and the withdrawing Macedonians. Individual assignments follow Socrates HE 5.8, Sozomen HE 7.7, Theodoret HE 5.7-8, Gregory of Nazianzus De vita sua and CTh 16.1.3; all other signatories are assigned at group level."
+ },
+ "badges": [
+  {
+   "when": {"field": "flags.named_in_cth_16_1_3", "is": true},
+   "text": "Named in the law of 30 July 381 as a bishop to be in communion with (Theodosian Code 16.1.3)"
+  }
+ ],
+ "filters": [
+  {"id": "cth", "label": "Named in the law of 381", "when": {"field": "flags.named_in_cth_16_1_3", "is": true}},
+  {"id": "presided", "label": "Presided", "when": {"field": "council_role", "starts": "Presided"}},
+  {"id": "proxy", "label": "Signed through someone else", "when": {"field": "council_role", "starts": "Signed"}},
+  {"id": "contested", "label": "Doubtful or contested", "when": {"field": "dispute.note", "any": true}},
+  {"id": "withdrew", "label": "Withdrew", "when": {"field": "council_role", "starts": "Withdrew"}}
+ ],
+ "colorings": [
+  {
+   "id": "area",
+   "label": "Civil diocese in 381",
+   "groups": [
+    {"label": "Oriens", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.civil_diocese", "is": "Oriens"}},
+    {"label": "Asiana", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "see.civil_diocese", "is": "Asiana"}},
+    {"label": "Pontica", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "see.civil_diocese", "is": "Pontica"}},
+    {"label": "Thracia", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "see.civil_diocese", "is": "Thracia"}},
+    {"label": "Aegyptus", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "see.civil_diocese", "is": "Aegyptus"}},
+    {"label": "Extra-imperial", "dark": "#f4e8c8", "light": "#4b4030", "when": {"field": "see.civil_diocese", "is": "Extra-imperial"}}
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {"label": "Withdrew with the Macedonians", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "council_role", "starts": "Withdrew"}},
+    {"label": "Presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "council_role", "starts": "Presided"}},
+    {"label": "Signed through someone else", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "council_role", "starts": "Signed"}},
+    {"label": "Signed", "dark": "#82aef5", "light": "#2b569c"}
+   ]
+  },
+  {
+   "id": "party",
+   "label": "Church party",
+   "groups": [
+    {"label": "Nicene majority, communion of Meletius", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "stance.party", "is": "meletian"}},
+    {"label": "Egyptians, aligned with Paulinus and Rome", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "is": "egypt"}},
+    {"label": "Macedonians (Pneumatomachi), withdrew", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "stance.party", "is": "macedonian"}}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
+    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Schism at Antioch", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "has": "schism"}},
+    {
+     "label": "See of Constantinople",
+     "dark": "#f29bc4",
+     "light": "#a02f6c",
+     "when": {"some": [{"field": "dispute.note", "has": "Maximus"}, {"field": "dispute.note", "has": "enthroned in Constantinople"}]}
+    },
+    {"label": "Withdrew with the Macedonians", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "dispute.note", "has": "Macedonian"}},
+    {"label": "Doubtful reading in the lists", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "dispute.note", "any": true}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [
+  {"label": "named in the law of 381", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "flags.named_in_cth_16_1_3", "is": true}},
+  {
+   "label": "withdrew with the Macedonians",
+   "dark": "#ee7b6c",
+   "light": "#a52f24",
+   "dashed": true,
+   "when": {"field": "council_role", "starts": "Withdrew"}
+  }
+ ],
+ "crossed": {"field": "council_role", "starts": "Withdrew"},
+ "weights": [
+  {"weight": 92, "when": {"field": "council_role", "starts": "Withdrew"}},
+  {"weight": 88, "when": {"field": "id", "in": ["CON-002", "CON-022", "CON-004", "CON-063"]}},
+  {"weight": 84, "when": {"field": "see.civil_diocese", "is": "Extra-imperial"}},
+  {"weight": 70, "when": {"field": "flags.named_in_cth_16_1_3", "is": true}},
+  {"weight": 55, "when": {"field": "rank", "is": "Provincial Metropolitan"}}
+ ],
+ "foremost": [],
+ "shortLabels": {"CON-001": "Constantinople", "CON-022": "Antioch", "CON-004": "Jerusalem", "CON-143": "Chersonesus (Cherson)", "CON-145": "Haemimontus (?)"},
+ "people": {},
+ "links": [],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [-7.5, 24.8, 49.8, 47]},
+  {"id": "anatolia", "label": "Asia Minor", "bounds": [25.6, 35.5, 37.2, 42.3]},
+  {"id": "levant", "label": "Levant and Mesopotamia", "bounds": [32.5, 29.3, 42.5, 37.8]},
+  {"id": "egypt", "label": "Egypt and Libya", "bounds": [19.5, 25.6, 36.2, 33.8]},
+  {"id": "west", "label": "Balkans and West", "bounds": [-7, 35, 29.5, 46.5]},
+  {"id": "frontier", "label": "Eastern and northern frontier", "bounds": [26, 31.5, 48.5, 46.8]}
+ ],
+ "mapNames": [
+  {"text": "Mediterranean Sea", "at": [16, 34.8], "sea": true},
+  {"text": "Black Sea", "at": [34.2, 43.2], "sea": true},
+  {"text": "Aegean Sea", "at": [25.2, 38.5], "sea": true},
+  {"text": "Hispaniae", "at": [-3.2, 40.5]},
+  {"text": "Galliae", "at": [3, 45.8]},
+  {"text": "Italia", "at": [12.2, 43.7]},
+  {"text": "Africa", "at": [7, 35.4]},
+  {"text": "Pannonia", "at": [18, 46.1]},
+  {"text": "Moesiae", "at": [22.3, 43.5]},
+  {"text": "Thracia", "at": [25.8, 42.3]},
+  {"text": "Asiana", "at": [29.1, 38.7]},
+  {"text": "Pontica", "at": [35.3, 40.3]},
+  {"text": "Oriens", "at": [38, 34.4]},
+  {"text": "Aegyptus", "at": [29.2, 27.6]},
+  {"text": "Sasanian Empire", "at": [44.5, 34.8]},
+  {"text": "Armenia Major", "at": [43.2, 41.2]},
+  {"text": "Gothia", "at": [26.8, 46]},
+  {"text": "Bosporan Kingdom", "at": [37.4, 46.3]}
+ ]
+}

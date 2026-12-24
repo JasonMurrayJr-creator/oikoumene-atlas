@@ -3,7 +3,10 @@ import { applyCorrections, type Correction } from "./corrections";
 /* A council page is made from three things: the converted records, what has been corrected in them since,
    and a file in data/councils that says how to show them. Nothing here belongs to one council. */
 
-export type When = { field: string; is?: string | boolean; has?: string; any?: boolean };
+/* A rule about a record. A field is a given value, starts with or holds some words, is one of several values, or is filled in at all. */
+export type When =
+  | { field: string; is?: string | boolean; has?: string; starts?: string; in?: string[]; any?: boolean }
+  | { all: When[] } | { some: When[] } | { not: When };
 interface Shade { label: string; dark: string; light: string }
 export interface Group extends Shade { when?: When }
 export interface Coloring { id: string; label: string; groups: Group[] }
@@ -17,11 +20,19 @@ export interface CouncilConfig {
   regions: { label: string; field: string };
   /* The field that says how a person stood at the council. */
   standing: string;
+  /* A second note on where the person stood, for councils whose records hold one. */
+  party?: { label: string; names: Record<string, string>; method: string };
+  /* What the page opens with, when no statement with sources says it, and who presided. */
+  lead?: string; presided?: string;
+  /* Where the statements on what the council did are kept: the folder in data, and the councils in it. */
+  story?: { study: string; events: string[] };
+  /* Whether the sketch of Roman roads and the frontier fits the time. */
+  sketch?: boolean;
   badges: { when: When; text: string }[];
   filters: { id: string; label: string; when: When }[];
   colorings: Coloring[];
   rings: Ring[];
-  crossed: When;
+  crossed?: When;
   weights: { weight: number; when: When }[];
   foremost: string[];
   shortLabels: Record<string, string>;
@@ -37,16 +48,30 @@ export interface CouncilRecord {
   rank: string;
   dispute: { note: string | null };
   see: { name: string; variants: string | null; province: string };
+  stance?: { party?: string | null; certainty?: string | null; basis?: string | null };
   primary_language: string;
   location: {
     modern_locality: string | null; modern_country: string | null; lat: number | null; lon: number | null;
     pleiades_id: string | null; barrington_ref: string | null; tier: "A" | "B" | "C"; tier_label: string;
+    alternatives?: { name: string; lat: number; lon: number; note: string }[];
   };
-  sources: { text: string };
+  sources: { text: string; references?: string[] };
   notes: string | null;
 }
 export type PlacedRecord = CouncilRecord & { location: { lat: number; lon: number } };
 export const isPlaced = (r: CouncilRecord): r is PlacedRecord => r.location.lat !== null && r.location.lon !== null;
+
+/* The records of 424 were made first and keep some things under other names. This gives them the shape of the rest. */
+type Early = CouncilRecord & { record_category: string; person: { name_syriac: string | null }; see: { variants: string[] | string | null }; dispute: { type: string | null } };
+export function inOneShape(row: CouncilRecord): CouncilRecord {
+  if (!("record_category" in row)) return row;
+  const r = row as Early;
+  return {
+    ...r, person: { name: r.person.name ?? "No bishop named", name_original: r.person.name_syriac },
+    see: { ...r.see, variants: ([] as (string | null)[]).concat(r.see.variants).join(", ") },
+    dispute: { ...r.dispute, note: r.dispute.type },
+  };
+}
 
 export function field(record: CouncilRecord, path: string): unknown {
   let value: unknown = record;
@@ -55,27 +80,35 @@ export function field(record: CouncilRecord, path: string): unknown {
 }
 export function fits(record: CouncilRecord, when?: When): boolean {
   if (!when) return true;
+  if ("all" in when) return when.all.every((w) => fits(record, w));
+  if ("some" in when) return when.some.some((w) => fits(record, w));
+  if ("not" in when) return !fits(record, when.not);
   const value = field(record, when.field);
   if (when.any) return value !== null && value !== undefined && value !== "";
   if (when.has !== undefined) return typeof value === "string" && value.includes(when.has);
+  if (when.starts !== undefined) return typeof value === "string" && value.startsWith(when.starts);
+  if (when.in) return when.in.includes(value as string);
   return value === when.is;
 }
 
 /* Search ignores accents and case, so "Iznik" finds İznik. */
 const plain = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").replace(/ı/g, "i").toLowerCase();
 
-export function createCouncil(config: CouncilConfig, rows: readonly { id: string }[], corrections: readonly Correction[]) {
-  const records = applyCorrections(rows, corrections) as unknown as CouncilRecord[];
+/* A name in the lists whose see nobody can place. */
+export interface Unplaced { name: string; see_as_written: string; list_no: string; note: string }
+
+export function createCouncil(config: CouncilConfig, rows: readonly { id: string }[], corrections: readonly Correction[], unplaced: Unplaced[] = []) {
+  const records = (applyCorrections(rows, corrections) as unknown as CouncilRecord[]).map(inOneShape);
   const byId = new Map(records.map((r) => [r.id, r]));
   const weigh = (r: CouncilRecord) => (r.id === config.host ? 100 : config.foremost.includes(r.id) ? 88 : config.weights.find((w) => fits(r, w.when))?.weight ?? 25);
   const weights = new Map(records.map((r) => [r.id, weigh(r)]));
   return {
-    config, records, byId,
+    config, records, byId, unplaced,
     host: byId.get(config.host) as PlacedRecord,
     weight: (r: CouncilRecord) => weights.get(r.id)!,
     /* The first group that fits. The order in the config file matters, and the last may take all the rest. */
     groupOf: (r: CouncilRecord, c: Coloring) => c.groups.find((g) => fits(r, g.when))!,
-    regions: [...new Set(records.map((r) => String(field(r, config.regions.field))))].sort(),
+    regions: [...new Set(records.flatMap((r) => (field(r, config.regions.field) as string | null) ?? []))].sort(),
     labelOf: (r: CouncilRecord) => config.shortLabels[r.id] ?? r.see.name.replace(/\s*[[(].*?[\])]/g, "").trim(),
     search(query: string): CouncilRecord[] {
       const q = plain(query.trim());

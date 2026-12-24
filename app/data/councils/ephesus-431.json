@@ -1,0 +1,156 @@
+{
+ "id": "ephesus-431",
+ "event": "event:ephesus-431",
+ "title": "Council of Ephesus",
+ "when": "June and July 431",
+ "where": "Ephesus, near modern Selçuk",
+ "host": "EPH-006",
+ "story": {"study": "ecumenical", "events": ["event:ephesus-431"]},
+ "lead": "Both rival assemblies of 431, from the lists in Price and Graumann’s translation: Cyril’s council, John of Antioch’s synod, the Roman legates, and the bishops who changed sides.",
+ "presided": "St. Cyril of Alexandria led the larger council and John of Antioch the smaller one.",
+ "sketch": true,
+ "represented": "269 sees. The bishops met as two rival councils, and both are on the map.",
+ "list": "",
+ "basis": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): the attendance and subscription lists of the sessions of 22 June and 22 July, the mandates of September, the protest of 21 June, Nestorius' report, the Easterners' session of 26 June and their later letters, read through the translators' index of bishops (pp. 676-86). Pleiades Gazetteer and Barrington Atlas (Talbert 2000). Earlier build (Guillén Pérez de Ploch 2001; Hefele) used only for coordinates already checked.",
+ "numbers": [["First list", "list.number"]],
+ "facts": [["Civil diocese in 431", "see.civil_diocese"], ["Province in 431", "see.province"], ["Language", "primary_language"]],
+ "regions": {"label": "Civil diocese in 431", "field": "see.civil_diocese"},
+ "standing": "council_role",
+ "party": {
+  "label": "Side he took",
+  "names": {
+   "cyril": "Cyril's council from the start",
+   "became": "Came over to Cyril during the council",
+   "rome": "Roman legation, joined Cyril",
+   "orient": "Nestorius' supporters and John of Antioch's synod"
+  },
+  "method": "Each bishop is placed by the lists he signed (Price and Graumann 2020, Appendix 1): Cyrillian lists only = Cyril's council; the protest of 21 June or Nestorius' report and later Cyrillian lists only = came over to Cyril; any later anti-Cyrillian list = John of Antioch's side. Three bishops listed on both sides are flagged as contested."
+ },
+ "badges": [{"when": {"field": "flags.roman_delegation", "is": true}, "text": "Roman delegation"}],
+ "filters": [
+  {
+   "id": "cyril",
+   "label": "Cyril's council",
+   "when": {
+    "some": [
+     {"all": [{"field": "council_role", "has": "Cyril's council"}, {"not": {"field": "council_role", "starts": "Deposed"}}]},
+     {"field": "council_role", "starts": "Represented"},
+     {"field": "flags.roman_delegation", "is": true}
+    ]
+   }
+  },
+  {"id": "john", "label": "John's side", "when": {"field": "council_role", "has": "John of Antioch"}},
+  {"id": "changed", "label": "Changed sides", "when": {"field": "council_role", "starts": "Changed"}},
+  {"id": "rome", "label": "Roman delegation", "when": {"field": "flags.roman_delegation", "is": true}},
+  {"id": "contested", "label": "Doubtful or contested", "when": {"field": "dispute.note", "any": true}}
+ ],
+ "colorings": [
+  {
+   "id": "party",
+   "label": "Side he took",
+   "groups": [
+    {"label": "Cyril's council from the start", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "stance.party", "is": "cyril"}},
+    {
+     "label": "Nestorius' supporters and John of Antioch's synod",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {"field": "stance.party", "is": "orient"}
+    },
+    {"label": "Came over to Cyril during the council", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "stance.party", "is": "became"}},
+    {"label": "Roman legation, joined Cyril", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "stance.party", "is": "rome"}}
+   ]
+  },
+  {
+   "id": "area",
+   "label": "Civil diocese in 431",
+   "groups": [
+    {"label": "Asiana", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.civil_diocese", "is": "Asiana"}},
+    {"label": "Oriens", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "see.civil_diocese", "is": "Oriens"}},
+    {"label": "Aegyptus", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "see.civil_diocese", "is": "Aegyptus"}},
+    {"label": "Pontica", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "see.civil_diocese", "is": "Pontica"}},
+    {"label": "Macedonia", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "see.civil_diocese", "is": "Macedonia"}},
+    {"label": "Thracia", "dark": "#f4e8c8", "light": "#4b4030", "when": {"field": "see.civil_diocese", "is": "Thracia"}},
+    {"label": "Italia", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "see.civil_diocese", "is": "Italia"}},
+    {"label": "Dacia", "dark": "#bcd672", "light": "#59701a", "when": {"field": "see.civil_diocese", "is": "Dacia"}},
+    {"label": "Africa", "dark": "#93d8f0", "light": "#1f6d8a", "when": {"field": "see.civil_diocese", "is": "Africa"}}
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {
+     "label": "John of Antioch's side, with Nestorius",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {"field": "council_role", "has": "John of Antioch"}
+    },
+    {
+     "label": "Roman legates and the envoy of Carthage",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {"field": "flags.roman_delegation", "is": true}
+    },
+    {"label": "Presided over Cyril's council", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "council_role", "starts": "Presided;"}},
+    {"label": "Changed sides and joined Cyril", "dark": "#b7a3f2", "light": "#573f9b", "when": {"field": "council_role", "starts": "Changed"}},
+    {"label": "Represented by a proxy", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "council_role", "starts": "Represented"}},
+    {"label": "Member of Cyril's council", "dark": "#82aef5", "light": "#2b569c"}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
+    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Listed on both sides, or presence doubtful", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "any": true}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [{"label": "Roman delegation", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "flags.roman_delegation", "is": true}}],
+ "weights": [
+  {"weight": 90, "when": {"field": "rank", "is": "Bishop of a Major See"}},
+  {"weight": 80, "when": {"field": "flags.roman_delegation", "is": true}},
+  {"weight": 55, "when": {"field": "rank", "is": "Provincial Metropolitan"}}
+ ],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [{"text": "Follow the acts of the council, step by step", "href": "./ephesus-431-acts.html"}],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [-7.5, 24.8, 49.8, 47]},
+  {"id": "anatolia", "label": "Asia Minor", "bounds": [25.6, 35.5, 37.2, 42.3]},
+  {"id": "levant", "label": "Levant and Mesopotamia", "bounds": [32.5, 29.3, 42.5, 37.8]},
+  {"id": "egypt", "label": "Egypt and Libya", "bounds": [19.5, 25.6, 36.2, 33.8]},
+  {"id": "west", "label": "Balkans and West", "bounds": [-7, 35, 29.5, 46.5]},
+  {"id": "frontier", "label": "Eastern and northern frontier", "bounds": [26, 31.5, 48.5, 46.8]}
+ ],
+ "mapNames": [
+  {"text": "Mediterranean Sea", "at": [16, 34.8], "sea": true},
+  {"text": "Black Sea", "at": [34.2, 43.2], "sea": true},
+  {"text": "Aegean Sea", "at": [25.2, 38.5], "sea": true},
+  {"text": "Hispaniae", "at": [-3.2, 40.5]},
+  {"text": "Galliae", "at": [3, 45.8]},
+  {"text": "Italia", "at": [12.2, 43.7]},
+  {"text": "Africa", "at": [7, 35.4]},
+  {"text": "Pannonia", "at": [18, 46.1]},
+  {"text": "Moesiae", "at": [22.3, 43.5]},
+  {"text": "Thracia", "at": [25.8, 42.3]},
+  {"text": "Asiana", "at": [29.1, 38.7]},
+  {"text": "Pontica", "at": [35.3, 40.3]},
+  {"text": "Oriens", "at": [38, 34.4]},
+  {"text": "Aegyptus", "at": [29.2, 27.6]},
+  {"text": "Sasanian Empire", "at": [44.5, 34.8]},
+  {"text": "Armenia Major", "at": [43.2, 41.2]},
+  {"text": "Gothia", "at": [26.8, 46]},
+  {"text": "Bosporan Kingdom", "at": [37.4, 46.3]}
+ ]
+}

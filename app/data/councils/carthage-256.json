@@ -1,0 +1,79 @@
+{
+ "id": "carthage-256",
+ "event": "event:carthage-256",
+ "title": "Council of Carthage",
+ "when": "1 September 256",
+ "where": "Carthage, near modern Tunis",
+ "host": "C256-060",
+ "lead": "Cyprian’s council on the baptism of heretics, from the opinions of its 87 bishops, each given in turn.",
+ "presided": "St. Cyprian of Carthage.",
+ "represented": "60 of the 87 bishops who gave their opinion.",
+ "list": "",
+ "basis": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), read bishop by bishop by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas; sees whose site is not known are listed and not placed.",
+ "numbers": [["List number", "list.number"]],
+ "facts": [["Province (later Roman name)", "see.region"], ["Language", "primary_language"]],
+ "regions": {"label": "Province (later Roman name)", "field": "see.region"},
+ "standing": "council_role",
+ "party": {
+  "label": "What he did",
+  "names": {"presided": "Cyprian of Carthage, who presided", "voted": "Gave his opinion in person", "proxy": "Voted through another bishop"},
+  "method": "Every bishop individually from his opinion in the acts: Cyprian, who presided; those who spoke in person; and the two absent bishops for whom Natalis of Oea voted."
+ },
+ "badges": [{"when": {"field": "stance.party", "is": "proxy"}, "text": "Voted through another bishop"}],
+ "filters": [
+  {"id": "proxy", "label": "Voted through another bishop", "when": {"field": "stance.party", "is": "proxy"}},
+  {"id": "contested", "label": "Not certain which see is meant", "when": {"field": "dispute.note", "any": true}}
+ ],
+ "colorings": [
+  {
+   "id": "area",
+   "label": "Province (later Roman name)",
+   "groups": [
+    {"label": "Africa Proconsularis", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "see.region", "is": "Africa Proconsularis"}},
+    {"label": "Numidia", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "see.region", "is": "Numidia"}},
+    {"label": "Byzacena", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "see.region", "is": "Byzacena"}},
+    {"label": "Tripolitania", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "see.region", "is": "Tripolitania"}}
+   ]
+  },
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {"label": "Presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "is": "presided"}},
+    {"label": "Voted through another bishop", "dark": "#f29bc4", "light": "#a02f6c", "when": {"field": "stance.party", "is": "proxy"}},
+    {"label": "Gave his opinion", "dark": "#82aef5", "light": "#2b569c"}
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
+    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+   ]
+  },
+  {
+   "id": "contested",
+   "label": "Doubts about the see or the man",
+   "groups": [
+    {"label": "Not certain which see is meant", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "dispute.note", "starts": "Identification"}},
+    {"label": "No doubt recorded", "dark": "#93a1ac", "light": "#75684f"}
+   ]
+  }
+ ],
+ "rings": [{"label": "voted through another bishop", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "is": "proxy"}}],
+ "weights": [{"weight": 95, "when": {"field": "stance.party", "is": "presided"}}],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [],
+ "views": [
+  {"id": "full", "label": "Whole council", "bounds": [4.5, 31.8, 15, 37.8]},
+  {"id": "proc", "label": "Proconsularis", "bounds": [8.4, 35.4, 11.4, 37.5]},
+  {"id": "byz", "label": "Byzacena", "bounds": [8, 33.6, 11.5, 36.4]},
+  {"id": "numidia", "label": "Numidia", "bounds": [4.5, 34.2, 9.5, 37.2]},
+  {"id": "trip", "label": "Tripolitania", "bounds": [10, 32, 15, 34.2]}
+ ],
+ "mapNames": [{"text": "Mediterranean Sea", "at": [14, 35.4], "sea": true}, {"text": "Numidia", "at": [6.2, 34.6]}, {"text": "Tripolitania", "at": [12.6, 31.4]}]
+}

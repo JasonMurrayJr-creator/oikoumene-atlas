@@ -5,17 +5,18 @@ import { BaseMap, onScreen, type Padding, type Target, type View } from "./BaseM
 import { field, fits, isPlaced, type Bounds, type Coloring, type CouncilModel, type CouncilRecord, type Group, type PlacedRecord } from "./council-model";
 import { Edges } from "./Edges";
 import { CouncilStrip } from "./CouncilStrip";
-import { theme } from "./ground";
 import { Proof, WhatItDid } from "./proof";
 import type { Claim } from "./schema";
 import { churchOf, councilById, councils, LIVE_SITE, pageOf } from "./site";
 import { SiteBar } from "./SiteBar";
+import { useTheme } from "./use-theme";
 
 /* The page of one council, in the look of the unified map: the painted ground, glass cards on it,
    the council or one record in the panel, and the line of all councils below. */
 
-export interface Story { outcome: string; presided: string; date: Claim; acts: Acts }
-interface Props { council: CouncilModel; story: Story }
+/* What a council did, with its sources. A page can cover more than one council. */
+export interface Story { name: string; outcome?: string; presided?: string; date?: Claim; acts: Acts }
+interface Props { council: CouncilModel; stories: Story[] }
 interface Layers { names: boolean; rings: boolean; lines: boolean; roads: boolean; frontier: boolean }
 
 const around = (r: PlacedRecord): Target => ({ bounds: [r.location.lon - 3.2, r.location.lat - 2.2, r.location.lon + 3.2, r.location.lat + 2.2] });
@@ -25,7 +26,7 @@ const isPhone = () => matchMedia("(max-width: 860px)").matches;
 const room = (): Padding => (isPhone() ? { left: 24, right: 24, top: 76, bottom: innerHeight * 0.46 } : { left: 316, right: 412, top: 36, bottom: 190 });
 const TIERS = { A: "Firmly placed", B: "Placed within its district", C: "Uncertain or disputed" };
 
-export function CouncilPage({ council, story }: Props) {
+export function CouncilPage({ council, stories }: Props) {
   const { config, records, byId } = council;
   const fromAddress = () => byId.get(location.hash.slice(1))?.id ?? null;
   const [selected, setSelected] = useState<string | null>(fromAddress);
@@ -126,13 +127,13 @@ export function CouncilPage({ council, story }: Props) {
           <ul>
             <Switch id="names" on={layers.names} set={(names) => setLayers({ ...layers, names })}>Names of sees</Switch>
             <Switch id="lines" on={layers.lines} set={(lines) => setLayers({ ...layers, lines })}>Lines to the council</Switch>
-            <Switch id="rings" on={layers.rings} set={(rings) => setLayers({ ...layers, rings })}>Rings
+            {config.rings.length > 0 && <Switch id="rings" on={layers.rings} set={(rings) => setLayers({ ...layers, rings })}>Rings
               <span className="ring-key">{config.rings.map((r) => <span key={r.label}><i style={{ border: `2px ${r.dashed ? "dashed" : "solid"} ${colour(r)}` }} />{r.label}</span>)}</span>
-            </Switch>
-            <Switch id="roads" on={layers.roads} set={(roads) => setLayers({ ...layers, roads })}>Main Roman roads</Switch>
-            <Switch id="frontier" on={layers.frontier} set={(frontier) => setLayers({ ...layers, frontier })}>Roman frontier</Switch>
+            </Switch>}
+            {config.sketch && <Switch id="roads" on={layers.roads} set={(roads) => setLayers({ ...layers, roads })}>Main Roman roads</Switch>}
+            {config.sketch && <Switch id="frontier" on={layers.frontier} set={(frontier) => setLayers({ ...layers, frontier })}>Roman frontier</Switch>}
           </ul>
-          <p className="hint">Lines join each see to the meeting place and are not routes. Roads and frontier are sketched by hand.</p>
+          <p className="hint">Lines join each see to the meeting place and are not routes.{config.sketch && " Roads and frontier are sketched by hand."}</p>
           <ul className="shapes">
             <li><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="5" /></svg>Firmly placed</li>
             <li><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d={SQUARE(4.6)} /></svg>Placed within its district</li>
@@ -152,7 +153,7 @@ export function CouncilPage({ council, story }: Props) {
             {record ? (
               <Record key={record.id} council={council} record={record} nearby={nearby} coloring={coloring} colour={colour} onPick={(id) => select(id, nearby)} onZoom={(r) => { setAsList(false); setViewId(""); setTarget(around(r)); }} onBack={() => select(null)} />
             ) : (
-              <About council={council} story={story} />
+              <About council={council} stories={stories} />
             )}
           </aside>
         ) : (
@@ -170,16 +171,6 @@ export function CouncilPage({ council, story }: Props) {
       </main>
     </div>
   );
-}
-
-function useTheme() {
-  const [now, set] = useState<"dark" | "light">(theme);
-  useEffect(() => {
-    const change = () => set(theme());
-    addEventListener("themechange", change);
-    return () => removeEventListener("themechange", change);
-  }, []);
-  return now;
 }
 
 function Switch({ id, on, set, children }: { id: string; on: boolean; set: (on: boolean) => void; children: React.ReactNode }) {
@@ -279,6 +270,10 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
         {layers.roads && <g className="roads">{roman.roads.map((l, i) => <path key={i} d={path(l)} />)}</g>}
         {layers.lines && <g className={`spokes${selected ? " quiet" : ""}`}>{dots.map((d) => <path key={d.r.id} d={bend([d.x, d.y], centre)} stroke={colorOf(d.r)} pathLength={1} />)}</g>}
         {selected && isPlaced(selected) && selected !== host && <path className="own-spoke" d={bend(put(selected.location.lon, selected.location.lat), centre)} />}
+        {selected && isPlaced(selected) && selected.location.alternatives?.map((a) => {
+          const [from, to] = [put(selected.location.lon, selected.location.lat), put(a.lon, a.lat)];
+          return <g key={a.name} className="other-place"><path d={`M${from}L${to}`} /><path transform={`translate(${to})`} d={DIAMOND(6)} /></g>;
+        })}
         <circle cx={centre[0]} cy={centre[1]} r="34" fill="url(#glow)" />
         <g className="sees">
           {inside.map(({ r, x, y, size }) => {
@@ -291,7 +286,7 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
                 {r === selected && <circle className="chosen" r={size + 8} />}
                 {ring.map((o, i) => <circle key={o.label} r={size + 3.4 + i * 2.6} fill="none" stroke={colour(o)} strokeWidth="1.5" strokeDasharray={o.dashed ? "2.6 2" : undefined} />)}
                 {r === host ? <path className="host" d={STAR} /> : <path d={r.location.tier === "A" ? `M${-size},0a${size},${size} 0 1 0 ${size * 2},0a${size},${size} 0 1 0 ${-size * 2},0Z` : r.location.tier === "B" ? SQUARE(size * 0.88) : DIAMOND(size * 1.25)} fill={open ? "var(--halo)" : own} stroke={open ? own : "var(--halo)"} strokeWidth={open ? 2 : 1} />}
-                {fits(r, config.crossed) && <path className="cross" stroke={open ? own : "var(--halo)"} d={`M${-size * 0.5},${-size * 0.5}L${size * 0.5},${size * 0.5}M${size * 0.5},${-size * 0.5}L${-size * 0.5},${size * 0.5}`} />}
+                {config.crossed && fits(r, config.crossed) && <path className="cross" stroke={open ? own : "var(--halo)"} d={`M${-size * 0.5},${-size * 0.5}L${size * 0.5},${size * 0.5}M${size * 0.5},${-size * 0.5}L${-size * 0.5},${size * 0.5}`} />}
               </g>
             );
           })}
@@ -309,29 +304,41 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
   );
 }
 
-function About({ council: { config, records }, story }: { council: CouncilModel; story: Story }) {
+function About({ council: { config, records, unplaced }, stories }: { council: CouncilModel; stories: Story[] }) {
   const entry = councilById.get(config.id)!;
   const at = councils.indexOf(entry);
   const [before, after] = [councils[at - 1], councils[at + 1]];
+  const presided = config.presided ?? stories[0]?.presided;
   return (
     <article>
       <header>
         <h2>{config.title}</h2>
         <p>{config.when}, {config.where}</p>
       </header>
-      <p className="lead">{story.outcome}</p>
+      <p className="lead">{config.lead ?? stories[0]?.outcome}</p>
       <Received id={config.id} />
-      <WhatItDid acts={story.acts} open />
-      <section>
-        <h3>When it met</h3>
-        <Proof claim={{ ...story.date, evidence: story.date.evidence.slice(-1) }} />
-      </section>
-      <section><h3>Who presided</h3><p>{story.presided}</p></section>
+      {stories.map((s, i) => (
+        <div key={s.name} className="story">
+          {stories.length > 1 && <h3 className="assembly">{s.name}</h3>}
+          {i > 0 && <p className="gap">{s.outcome}</p>}
+          <WhatItDid acts={s.acts} open={i === 0} />
+          {s.date && <section><h3>When it met</h3><Proof claim={{ ...s.date, evidence: s.date.evidence.slice(-1) }} /></section>}
+        </div>
+      ))}
+      {!stories.length && <p className="proof">This page shows who took part. What the council decided is not written up here yet.</p>}
+      {presided && <section><h3>Who presided</h3><p>{presided}</p></section>}
       <section>
         <h3>The {records.length} names on the map</h3>
         <p>{config.represented}</p>
-        <p className="gap">{config.list}</p>
+        {config.list && <p className="gap">{config.list}</p>}
+        {unplaced.length > 0 && (
+          <details className="part unplaced">
+            <summary>Names that cannot be placed <span>{unplaced.length}</span></summary>
+            <ul>{unplaced.map((u, i) => <li key={i}><b>{u.name}</b>{u.see_as_written && u.see_as_written !== "—" && `, ${u.see_as_written}`}{u.list_no && ` (${u.list_no})`}<span>{u.note}</span></li>)}</ul>
+          </details>
+        )}
         <p className="proof gap">{config.basis}</p>
+        {config.party?.method && <p className="proof gap">{config.party.method}</p>}
         <p className="gap"><a href={`${LIVE_SITE}data/${entry.data}`}>Get the data behind this map (GeoJSON)</a></p>
       </section>
       <section>
@@ -377,6 +384,7 @@ function Record({ council, record: r, nearby, coloring, colour, onPick, onZoom, 
   const { config, byId, labelOf, groupOf } = council;
   const at = r.location;
   const person = config.people[r.id];
+  const party = config.party && (config.party.names[r.stance?.party ?? ""] ?? "Not assigned");
   const [copied, setCopied] = useState(false);
   return (
     <>
@@ -398,26 +406,37 @@ function Record({ council, record: r, nearby, coloring, colour, onPick, onZoom, 
         </header>
         <section className="stance" style={{ "--ring": colour(groupOf(r, coloring)) } as React.CSSProperties}>
           <b>{r.person.name}</b>
-          {r.person.name_original && <span lang="el">{r.person.name_original}</span>}
+          {r.person.name_original && <span lang={/\p{Script=Greek}/u.test(r.person.name_original) ? "el" : /\p{Script=Syriac}/u.test(r.person.name_original) ? "syr" : "la"}>{r.person.name_original}</span>}
           <span>{r.rank}. {String(field(r, config.standing))}.</span>
           {config.badges.filter((b) => fits(r, b.when)).map((b) => <span key={b.text}>{b.text}.</span>)}
           {person && <a href={person.href}>{person.text}</a>}
         </section>
+        {config.party && (
+          <section className="party">
+            <h3>{config.party.label}</h3>
+            <p>{party}.</p>
+            <p className="proof">{r.stance?.party ? `${r.stance.certainty}. ${basisOf(r)}` : "The sources used for this map do not say where this person stood."}</p>
+          </section>
+        )}
         {r.notes && <p className="lead">{r.notes}</p>}
         {r.dispute.note && <section className="contested"><h3>Contested or dual claim</h3><p>{r.dispute.note}</p></section>}
         <dl>
           <dt>Record</dt><dd>{[r.id, ...config.numbers.flatMap(([label, path]) => (field(r, path) ? [`${label} ${field(r, path)}`] : []))].join(", ")}</dd>
-          {config.facts.map(([label, path]) => <Fact key={label} label={label} value={String(field(r, path))} />)}
+          {config.facts.map(([label, path]) => field(r, path) != null && <Fact key={label} label={label} value={String(field(r, path))} />)}
           <Fact label="Location" value={at.tier_label.replace(" - ", ", ")} />
           <Fact label="Coordinates" value={isPlaced(r) ? `${r.location.lat.toFixed(4)}°N, ${Math.abs(r.location.lon).toFixed(4)}°${r.location.lon >= 0 ? "E" : "W"}` : "None given"} />
           <dt>Pleiades</dt><dd>{at.pleiades_id ? <a href={`https://pleiades.stoa.org/places/${at.pleiades_id}`}>{at.pleiades_id}</a> : "No entry used"}</dd>
           <Fact label="Barrington Atlas" value={at.barrington_ref ?? "No entry used"} />
           <Fact label="In the lists" value={r.see.variants ?? "No variant recorded"} />
         </dl>
-        <section><h3>Sources</h3><p className="proof">{r.sources.text}.</p></section>
+        {!!at.alternatives?.length && <section><h3>Other places proposed</h3>{at.alternatives.map((a) => <p key={a.name}><b>{a.name}.</b> {a.note}</p>)}</section>}
+        <section><h3>Sources</h3><p className="proof">{r.sources.text}.{r.sources.references && ` ${r.sources.references.join("; ")}.`}</p></section>
       </article>
     </>
   );
 }
+
+/* The records begin the reason with the certainty, which the page has already said. */
+const basisOf = (r: CouncilRecord) => (r.stance?.basis ?? "").replace(/^(Documented|Group-level|Probable): (.)/, (_, __, first: string) => first.toUpperCase());
 
 const Fact = ({ label, value }: { label: string; value: string }) => <><dt>{label}</dt><dd>{value}</dd></>;
