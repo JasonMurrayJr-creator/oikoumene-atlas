@@ -140,8 +140,9 @@ export const Place = z
   .refine((p) => !p.region || p.lat === null, "a region stands in for a place with no coordinates")
   .refine((p) => (p.lat === null) === (p.lon === null) && (p.lat === null) === (p.tier === null), "coordinates and tier go together");
 
-/* `portrait` says what the likeness rests on. The picture is in src/portraits, under the person's own name. */
-export const PersonCard = z.strictObject({ person: id("person"), years: z.string().min(1), role: z.string().min(1), portrait: z.string().min(1).optional() });
+/* `saint` says in which calendar the person is venerated. The name then carries "St.", and only then.
+   `portrait` says what the likeness rests on. The picture is in src/portraits, under the person's own name. */
+export const PersonCard = z.strictObject({ person: id("person"), saint: z.string().min(1).optional(), years: z.string().min(1), role: z.string().min(1), portrait: z.string().min(1).optional() });
 
 /* Something the saint of a study wrote. `person` and `place` say who it went to and where, when the map knows them. */
 export const WorkCard = z
@@ -411,6 +412,8 @@ export function check(data: Dataset): string[] {
     if (category.get(l.person) !== "person") problems.push(`person link ${l.attestation}: ${l.person} is not a person`);
   }
   for (const p of people) if (category.get(p.person) !== "person") problems.push(`person card: ${p.person} is not a person`);
+  const titled = new Set(entities.filter((e) => /(^|^Pope )St\. /.test(e.name)).map((e) => e.id));
+  for (const p of people) if (titled.has(p.person) !== (p.saint !== undefined)) problems.push(`person card: ${p.person} ${p.saint ? "is venerated and needs" : "has no calendar given for the"} "St." in the name`);
   for (const c of councils) {
     if (category.get(c.event) !== "event") problems.push(`council card: ${c.event} is not an event`);
     if (!claims.some((x) => x.entity === c.event && x.attribute === "took_place")) problems.push(`${c.event}: no claim says where and when it met`);

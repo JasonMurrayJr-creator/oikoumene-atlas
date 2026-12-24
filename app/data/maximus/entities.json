@@ -2,27 +2,27 @@
   {
     "id": "person:maximus",
     "category": "person",
-    "name": "Maximus the Confessor"
+    "name": "St. Maximus the Confessor"
   },
   {
     "id": "person:sophronius-jerusalem",
     "category": "person",
-    "name": "Sophronius of Jerusalem"
+    "name": "St. Sophronius of Jerusalem"
   },
   {
     "id": "person:anastasius-monk",
     "category": "person",
-    "name": "Anastasius the monk"
+    "name": "St. Anastasius the monk"
   },
   {
     "id": "person:anastasius-apocrisiarius",
     "category": "person",
-    "name": "Anastasius the apocrisiarius"
+    "name": "St. Anastasius the apocrisiarius"
   },
   {
     "id": "person:thalassius",
     "category": "person",
-    "name": "Thalassius the abbot"
+    "name": "St. Thalassius the abbot"
   },
   {
     "id": "person:marinus-cyprus",
@@ -57,12 +57,12 @@
   {
     "id": "person:pope-theodore",
     "category": "person",
-    "name": "Pope Theodore I"
+    "name": "Pope St. Theodore I"
   },
   {
     "id": "person:pope-martin",
     "category": "person",
-    "name": "Pope Martin I"
+    "name": "Pope St. Martin I"
   },
   {
     "id": "person:stephen-dora",
@@ -183,7 +183,7 @@
   {
     "id": "work:max-thalassius",
     "category": "work",
-    "name": "Questions to Thalassius"
+    "name": "Questions to St. Thalassius"
   },
   {
     "id": "work:max-lords-prayer",
@@ -198,7 +198,7 @@
   {
     "id": "work:max-letter-8",
     "category": "work",
-    "name": "Letter 8, to Sophronius"
+    "name": "Letter 8, to St. Sophronius"
   },
   {
     "id": "work:max-letter-13",
@@ -253,6 +253,6 @@
   {
     "id": "work:max-letter-anastasius",
     "category": "work",
-    "name": "Letter to the monk Anastasius"
+    "name": "Letter to the monk St. Anastasius"
   }
 ]

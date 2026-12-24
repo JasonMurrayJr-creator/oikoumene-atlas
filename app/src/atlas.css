@@ -235,7 +235,6 @@
 .centuries button:hover i { background: var(--ink); }
 .centuries button[aria-current] { color: var(--ink); cursor: default; }
 .centuries button[aria-current] i { background: var(--gold); box-shadow: 0 0 10px color-mix(in srgb, var(--gold) 70%, transparent); }
-.centuries em { font-style: normal; }
 .ages span { position: absolute; bottom: 2px; translate: -50%; font-size: 12px; line-height: 1; color: var(--soft); }
 .ages i { position: absolute; bottom: 16px; width: 2px; height: 5px; background: var(--soft); opacity: 0.6; }
 .play { width: 44px; height: 44px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
@@ -336,10 +335,11 @@
   .chapter h2 { font-size: 22px; }
   .chapter p { font-size: 16px; }
   /* Three names in the width of a phone: each stands over its bar. */
-  .centuries button, .centuries .late { flex-direction: column-reverse; align-items: flex-start; justify-content: flex-end; gap: 3px; font-size: 13px; }
+  .centuries button, .centuries .late { flex-direction: column-reverse; align-items: flex-start; justify-content: flex-end; gap: 3px; font-size: 12px; }
+  .centuries button:first-of-type span { margin-left: -15px; }
   .centuries .late { align-items: flex-end; }
   .centuries button i { height: 5px; }
-  .centuries em, .ages span:nth-of-type(even) { display: none; }
+  .ages span:nth-of-type(even) { display: none; }
   .zoom-pair { display: none; }
   .face > span { transform: scale(0.84); }
   .face.self > span { transform: scale(0.8); }

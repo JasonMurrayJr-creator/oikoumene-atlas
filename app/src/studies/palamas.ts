@@ -45,10 +45,10 @@ export const palamas = createStudy({
   id: "palamas",
   self: "person:gregory-palamas",
   words: {
-    name: "Palamas", title: "St Gregory Palamas", medallion: "Gregory Palamas",
-    heading: "Gregory Palamas and the Palamite councils, on one map",
-    intro: "Nine councils between 1341 and 1368 argued over the teaching of Gregory Palamas. This map holds the councils, the people around him and the road he travelled.",
-    sides: { for: "Upheld Palamas", against: "Went against Palamas" }, key: { for: "upheld Palamas", against: "went against him" }, opposed: "Opposed to Palamas",
+    name: "St. Gregory Palamas", title: "St. Gregory Palamas", medallion: "St. Gregory Palamas",
+    heading: "St. Gregory Palamas and the Palamite councils, on one map",
+    intro: "Nine councils between 1341 and 1368 argued over the teaching of St. Gregory Palamas. This map holds the councils, the people around him and the road he travelled.",
+    sides: { for: "Upheld St. Gregory Palamas", against: "Went against St. Gregory Palamas" }, key: { for: "upheld him", against: "went against him" }, opposed: "Opposed to St. Gregory Palamas",
     after: { when: "1357 to 1368", text: "The argument went on without him. In April 1368 a synod in Constantinople proclaimed him a saint." },
     home: "Back to the Aegean view",
   },
@@ -61,10 +61,10 @@ export const palamas = createStudy({
   /* A short name for under the medallion. */
   short: {
   kalekas: "John Kalekas", kantakouzenos: "Kantakouzenos", barlaam: "Barlaam", akindynos: "Akindynos",
-  gregoras: "Gregoras", dexios: "Dexios", choumnaina: "Choumnaina", isidore: "Isidore", philotheos: "Philotheos", metochites: "Metochites",
-  theoleptos: "Theoleptos", nikodemos: "Nikodemos", dorotheos: "Dorotheos", makarios: "Makarios", dishypatos: "David Dishypatos",
-  kalothetos: "Joseph Kalothetos", anna: "Empress Anna", "john-v": "John V", prochoros: "Prochoros", "konstantinos-palamas": "Konstantinos", kale: "Kale", "demetrios-kydones": "Demetrios Kydones",
-  apokaukos: "Apokaukos", "theodosios-palamas": "Theodosios", hyakinthos: "Hyakinthos", lazaros: "Lazaros", lapithes: "Lapithes",
+  gregoras: "Gregoras", dexios: "Dexios", choumnaina: "Choumnaina", isidore: "St. Isidore", philotheos: "St. Philotheos", metochites: "Metochites",
+  theoleptos: "St. Theoleptos", nikodemos: "St. Nikodemos", dorotheos: "Dorotheos", makarios: "St. Makarios", dishypatos: "David Dishypatos",
+  kalothetos: "Joseph Kalothetos", anna: "Empress Anna", "john-v": "John V", prochoros: "Prochoros", "konstantinos-palamas": "St. Konstantinos", kale: "St. Kale", "demetrios-kydones": "Demetrios Kydones",
+  apokaukos: "Apokaukos", "theodosios-palamas": "St. Theodosios", hyakinthos: "Hyakinthos", lazaros: "Lazaros", lapithes: "Lapithes",
 },
   years: {
     first: 1295, last: 1369, ticks: [1300, 1310, 1320, 1330, 1340, 1350, 1360],

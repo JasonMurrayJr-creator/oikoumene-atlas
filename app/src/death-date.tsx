@@ -66,14 +66,14 @@ function Page() {
       <main>
         <section className="hero">
           <div>
-            <h1>When did Gregory Palamas die?</h1>
+            <h1>When did St. Gregory Palamas die?</h1>
             <p className="answer">This atlas prefers <strong>14 November {yearOf(preferred)}</strong>.</p>
             <p>The day is agreed: he died just after the feast of St John Chrysostom. The year is disputed. Sources from his own century point to 1357, 1358 or 1359.</p>
             <p><a href="./constantinople-1351.html#PAL-003">See Palamas on the map of the council of 1351</a></p>
           </div>
           <figure>
             <img src={portrait} width="760" height="890" alt="Illustration of a bearded bishop saint with a gold halo, holding a red Gospel book" />
-            <figcaption>St Gregory Palamas. Modern illustration.</figcaption>
+            <figcaption>St. Gregory Palamas. Modern illustration.</figcaption>
           </figure>
         </section>
 

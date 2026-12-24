@@ -31,10 +31,10 @@ export const maximus = createStudy({
   id: "maximus",
   self: "person:maximus",
   words: {
-    name: "Maximus", title: "St. Maximus the Confessor", medallion: "Maximus",
+    name: "St. Maximus", title: "St. Maximus the Confessor", medallion: "St. Maximus",
     heading: "St. Maximus the Confessor and the dispute over the two wills of Christ, on one map",
     intro: "St. Maximus the Confessor fled the wars of the seventh century, settled in Africa and Rome, and was exiled three times for teaching that Christ has a human will as well as a divine one. This part of the map shows his road, the people for and against him, and six councils from 636 to 681.",
-    sides: { for: "On the side of Maximus", against: "Against Maximus" }, key: { for: "on his side", against: "against him" }, opposed: "Signed against Maximus",
+    sides: { for: "On the side of St. Maximus", against: "Against St. Maximus" }, key: { for: "on his side", against: "against him" }, opposed: "Signed against St. Maximus",
     after: { when: "13 August 662", text: "He died at Schemaris in the Caucasus. In 680 and 681 a council in Constantinople taught what he had taught, and did not name him." },
     home: "Back to the Mediterranean view",
   },
@@ -44,8 +44,8 @@ export const maximus = createStudy({
     pyrrhus: "Πύ", "cyrus-alexandria": "Κῦ", "paul-constantinople-ii": "Πα", "peter-constantinople": "Πέ", heraclius: "Ἡρ", "constans-ii": "Κω", "theodosius-caesarea": "Θε", troilus: "Τρ",
   },
   short: {
-    "sophronius-jerusalem": "Sophronius", "anastasius-monk": "Anastasius", "anastasius-apocrisiarius": "Anastasius the envoy", thalassius: "Thalassius", "marinus-cyprus": "Marinus", "john-cyzicus": "John of Cyzicus", "john-cubicularius": "John the Chamberlain",
-    "peter-illustris": "Peter the general", "george-prefect": "George", "gregory-exarch": "Gregory", "pope-theodore": "Pope Theodore", "pope-martin": "Pope Martin", "stephen-dora": "Stephen of Dora", "theodore-spoudaios": "Theodore Spoudaios",
+    "sophronius-jerusalem": "St. Sophronius", "anastasius-monk": "St. Anastasius", "anastasius-apocrisiarius": "St. Anastasius the envoy", thalassius: "St. Thalassius", "marinus-cyprus": "Marinus", "john-cyzicus": "John of Cyzicus", "john-cubicularius": "John the Chamberlain",
+    "peter-illustris": "Peter the general", "george-prefect": "George", "gregory-exarch": "Gregory", "pope-theodore": "Pope St. Theodore", "pope-martin": "Pope St. Martin", "stephen-dora": "Stephen of Dora", "theodore-spoudaios": "Theodore Spoudaios",
     "sergius-constantinople": "Sergius", pyrrhus: "Pyrrhus", "cyrus-alexandria": "Cyrus", "paul-constantinople-ii": "Paul II", "peter-constantinople": "Peter", heraclius: "Heraclius", "constans-ii": "Constans II", "theodosius-caesarea": "Theodosius", troilus: "Troilus",
   },
   years: {

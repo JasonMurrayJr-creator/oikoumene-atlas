@@ -90,7 +90,7 @@ async function walk(browser, name, width, height, theme) {
   expect(/#idea-gods-by-grace--athanasius$/.test(page.url()) && (await page.locator(".face").count()) === 37, `${name}: a link between the saints leads across to the fourth century`);
   await page.locator(".panel .back").click();
   await page.waitForTimeout(500);
-  expect(/St Gregory Palamas/.test(await page.locator(".panel h2").innerText()), `${name}: Back returns to Palamas`);
+  expect(/St\. Gregory Palamas/.test(await page.locator(".panel h2").innerText()), `${name}: Back returns to Palamas`);
 
   await open("map--athanasius--at-0356-20");
   await page.getByRole("searchbox").fill("Akindynos");

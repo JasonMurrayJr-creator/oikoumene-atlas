@@ -1,27 +1,32 @@
 [
   {
     "person": "person:maximus",
+    "saint": "Orthodox calendar, 21 January and 13 August",
     "years": "about 580 to 13 August 662",
     "role": "Monk and theologian; tried in 655 and 662, died in exile",
     "portrait": "The likeness and dress follow a later icon, not a portrait of his lifetime. The words on the scroll are from his Ambiguum 42 (PG 91, 1332C), in English."
   },
   {
     "person": "person:sophronius-jerusalem",
+    "saint": "Orthodox calendar, 11 March",
     "years": "patriarch from 633 or 634, died about 639",
     "role": "Monk, then patriarch of Jerusalem; his spiritual father"
   },
   {
     "person": "person:anastasius-monk",
+    "saint": "Orthodox calendar, 21 January and 20 September",
     "years": "died 22 or 24 July 662",
     "role": "His disciple for thirty-seven years, exiled with him"
   },
   {
     "person": "person:anastasius-apocrisiarius",
+    "saint": "Orthodox calendar, 20 September",
     "years": "died 11 October 666",
     "role": "Papal envoy at Constantinople, exiled with him"
   },
   {
     "person": "person:thalassius",
+    "saint": "Orthodox calendar, 20 May",
     "years": "active in the 630s and 640s",
     "role": "Abbot in Africa, whose questions on Scripture he answered"
   },
@@ -33,7 +38,7 @@
   {
     "person": "person:john-cyzicus",
     "years": "bishop in the 620s",
-    "role": "Bishop who asked him about hard passages in Gregory the Theologian"
+    "role": "Bishop who asked him about hard passages in St. Gregory the Theologian"
   },
   {
     "person": "person:john-cubicularius",
@@ -57,18 +62,20 @@
   },
   {
     "person": "person:pope-theodore",
+    "saint": "Orthodox calendar, 18 May",
     "years": "pope from 642 to 649",
     "role": "Pope from Palestine who prepared the Lateran council"
   },
   {
     "person": "person:pope-martin",
+    "saint": "Orthodox calendar, 14 April",
     "years": "pope from 649, died 16 September 655",
     "role": "Held the Lateran council of 649; died in exile in Cherson"
   },
   {
     "person": "person:stephen-dora",
     "years": "active 634 to 649",
-    "role": "Bishop in Palestine, sent to Rome by Sophronius"
+    "role": "Bishop in Palestine, sent to Rome by St. Sophronius"
   },
   {
     "person": "person:theodore-spoudaios",
@@ -118,6 +125,6 @@
   {
     "person": "person:troilus",
     "years": "active 654 to 656",
-    "role": "Official at the trials of Pope Martin and of Maximus"
+    "role": "Official at the trials of Pope St. Martin and of St. Maximus"
   }
 ]

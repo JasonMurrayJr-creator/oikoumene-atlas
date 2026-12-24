@@ -27,9 +27,9 @@ for (const [size, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]
 
   await page.getByRole("searchbox").fill("palamas");
   const first = page.locator(".find li button").first();
-  test("Search for Gregory Palamas", /^Gregory Palamas/.test(await first.innerText()));
+  test("Search for Gregory Palamas", /^St\. Gregory Palamas/.test(await first.innerText()));
   await first.click();
-  test("Retrieve his canonical person record", (await heading()) === "St Gregory Palamas");
+  test("Retrieve his canonical person record", (await heading()) === "St. Gregory Palamas");
   test("Open his dossier", (await panel.locator("section").count()) > 6, `${await panel.locator("section").count()} sections`);
   const chapter = panel.locator(".life details", { hasText: "A year among the Turks" });
   await chapter.locator("summary").click();
@@ -47,7 +47,7 @@ for (const [size, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]
   await page.keyboard.press("Enter");
   test("Inspect relevant institutions", (await heading()) === "Great Lavra" && /963/.test(await panel.innerText()) && (await page.locator(".house.picked").count()) === 1);
   await panel.locator(".links summary", { hasText: "Gregory Palamas" }).first().click();
-  await panel.getByRole("button", { name: "Go to Gregory Palamas" }).click();
+  await panel.getByRole("button", { name: "Go to St. Gregory Palamas" }).click();
   const shown = await panel.locator(".links summary").count();
   test("View documented relationships", shown > 40, `${shown} listed`);
   await close();
@@ -88,7 +88,7 @@ for (const [size, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]
   await settle();
   await panel.getByRole("button", { name: "Back to The light of Tabor" }).click();
   await settle();
-  await panel.getByRole("button", { name: "Back to Gregory Palamas" }).click();
+  await panel.getByRole("button", { name: "Back to St. Gregory Palamas" }).click();
   await page.waitForTimeout(900);
   const back = await state();
   test("Return to Palamas without losing the intended research context", JSON.stringify(left) === JSON.stringify(back), `${back.title}, ${back.year}, ${back.hash}`);
@@ -104,7 +104,7 @@ for (const [size, width, height] of [["desktop", 1440, 900], ["phone", 390, 844]
   await other.locator(".face.self").waitFor();
   await other.waitForTimeout(400);
   note("a copied link opens the same view", (await other.locator(".panel h2").first().innerText()) === "The light of Tabor" && (await other.locator(".ties .ally").count()) === 0 && Math.abs(Number(await other.locator("input[type=range]").inputValue()) - Number(left.year)) < 0.011, copied.replace(/.*#/, "#"));
-  for (const [address, title] of [["person-akindynos", "Gregory Akindynos"], ["council-constantinople-1351", "Council of Constantinople, 1351"], ["work-triads-1", "St Gregory Palamas"], ["see-ephesus", "Ephesus"], ["institution-see-of-thessalonica", "See of Thessalonica"], ["idea-theosis", "Theosis"], ["person-nobody", "One map"]]) {
+  for (const [address, title] of [["person-akindynos", "Gregory Akindynos"], ["council-constantinople-1351", "Council of Constantinople, 1351"], ["work-triads-1", "St. Gregory Palamas"], ["see-ephesus", "Ephesus"], ["institution-see-of-thessalonica", "See of Thessalonica"], ["idea-theosis", "Theosis"], ["person-nobody", "One map"]]) {
     await other.goto(`${url}#${address}`);
     await other.waitForTimeout(500);
     const got = await other.locator(".panel h2").first().innerText();

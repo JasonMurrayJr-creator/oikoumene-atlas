@@ -30,6 +30,6 @@
   {"id": "place:thebaid", "name": "The Thebaid", "modern": null, "lat": null, "lon": null, "tier": null, "pleiades": null, "basis": "A region of Upper Egypt, not a point.", "region": {"lat": 26.3, "lon": 32.3, "km": 150}},
   {"id": "place:lower-egypt", "name": "The lower country", "modern": null, "lat": null, "lon": null, "tier": null, "pleiades": null, "basis": "A region of the Nile Delta, not a point.", "region": {"lat": 30.75, "lon": 31.0, "km": 95}},
   {"id": "place:whereabouts-unknown", "name": "In hiding, whereabouts unknown", "modern": null, "lat": null, "lon": null, "tier": null, "pleiades": null, "basis": "Deliberately without coordinates. He names no place, so the map must not invent one.", "region": {"lat": 28.3, "lon": 30.8, "km": 330}},
-  {"id": "place:upper-egypt-desert", "name": "Monasteries and deserts of Egypt", "modern": null, "lat": null, "lon": null, "tier": null, "pleiades": null, "basis": "A region, not a point. Antony’s own retreat lay three days’ journey into the desert.", "region": {"lat": 28.9, "lon": 31.9, "km": 170}},
+  {"id": "place:upper-egypt-desert", "name": "Monasteries and deserts of Egypt", "modern": null, "lat": null, "lon": null, "tier": null, "pleiades": null, "basis": "A region, not a point. Anthony’s own retreat lay three days’ journey into the desert.", "region": {"lat": 28.9, "lon": 31.9, "km": 170}},
   {"id": "place:mursa", "name": "Mursa", "modern": "Osijek, Croatia", "lat": 45.56002, "lon": 18.67575, "tier": "A", "pleiades": "197389", "basis": "Coordinates of atlas record S343-097."}
 ]

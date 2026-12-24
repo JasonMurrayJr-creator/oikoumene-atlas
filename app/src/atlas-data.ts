@@ -1,5 +1,6 @@
 import placeRows from "../data/places.json";
 import entityRows from "../data/entities.json";
+import saintSigners from "../data/saint-signers.json";
 import peopleRows from "../data/people.json";
 import disputeRows from "../data/disputes.json";
 import typeRows from "../data/relationship-types.json";
@@ -67,6 +68,9 @@ const portraitOf = ({ person, portrait }: PersonCard): Portrait | undefined => {
 };
 
 export interface Person extends Omit<PersonCard, "portrait"> { id: string; name: string; portrait?: Portrait; stays: Stay[]; home: Stay; links: Link[] }
+
+/* Bishops in the lists who are venerated as saints, as far as each has been checked. */
+const venerated = new Set(saintSigners.map((s) => s.id));
 
 const overlap = (a: Span, b: Span) => Math.min(a.to, b.to) - Math.max(a.from, b.from);
 
@@ -159,7 +163,7 @@ export function createStudy(input: StudyInput) {
 
   const councils: Council[] = (input.councils as CouncilCard[]).map((card) => {
     const claim = claimsOf(input.claims.councils).find((c) => c.entity === card.event)!;
-    const signers = input.signers(card);
+    const signers = input.signers(card).map((s) => (venerated.has(s.id) ? { ...s, name: `St. ${s.name}` } : s));
     return { ...card, id: card.event, name: nameOf(card.event), claim, time: claim.time!, place: placeOf(claim.place!), signers, acts: actsOf(card.event) };
   });
   const councilById = byId(councils);

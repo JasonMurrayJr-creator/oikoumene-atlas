@@ -23,7 +23,7 @@ export function Centuries({ onStudy }: { onStudy: (s: Study) => void }) {
         const late = first > (FROM + TO) / 2;
         return (
           <button key={s.id} type="button" aria-label={s.words.title} aria-current={s === here ? "true" : undefined} className={late ? "late" : undefined} style={late ? { right: `calc(100% - ${at(last)})` } : { left: at(first) }} onClick={() => s !== here && onStudy(s)}>
-            <i aria-hidden="true" style={{ width: `calc(var(--span) * ${(last - first) / (TO - FROM)})` }} /><span className="brief" aria-hidden="true"><em>St. </em>{s.words.name}</span>
+            <i aria-hidden="true" style={{ width: `calc(var(--span) * ${(last - first) / (TO - FROM)})` }} /><span className="brief" aria-hidden="true">{s.words.medallion}</span>
           </button>
         );
       })}

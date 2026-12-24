@@ -35,10 +35,10 @@ export const athanasius = createStudy({
   id: "athanasius",
   self: "person:athanasius",
   words: {
-    name: "Athanasius", title: "St. Athanasius of Alexandria", medallion: "Athanasius",
+    name: "St. Athanasius", title: "St. Athanasius of Alexandria", medallion: "St. Athanasius",
     heading: "St. Athanasius of Alexandria and the councils of his case, on one map",
     intro: "Between 325 and 362, fourteen councils had to do with St. Athanasius of Alexandria. This part of the map shows those councils, the people for and against him, and the places his five exiles took him.",
-    sides: { for: "On the side of Athanasius", against: "Against Athanasius" }, key: { for: "on his side", against: "against him" }, opposed: "Signed against Athanasius",
+    sides: { for: "On the side of St. Athanasius", against: "Against St. Athanasius" }, key: { for: "on his side", against: "against him" }, opposed: "Signed against St. Athanasius",
     after: { when: "2 May 373", text: "He had been bishop for almost forty-five years. Peter, one of his presbyters, followed him." },
     home: "Back to the Mediterranean view",
   },
@@ -48,9 +48,9 @@ export const athanasius = createStudy({
     arsenius: "Ἀρ", philagrius: "Φι", syrianus: "Συ", liberius: "Λι", lucifer: "Λου", "eusebius-vercelli": "Εὐ", "paulinus-antioch": "Πα", dracontius: "Δρ", orsisius: "Ὀρ", basil: "Βα", frumentius: "Φρ", "peter-ii": "Πέ", pachomius: "Πα",
   },
   short: {
-    "alexander-alexandria": "Alexander", antony: "Antony", serapion: "Serapion", julius: "Julius", hosius: "Hosius", marcellus: "Marcellus", "paul-constantinople": "Paul", constans: "Constans", "constantine-ii": "Constantine II", constantine: "Constantine",
+    "alexander-alexandria": "St. Alexander", antony: "St. Anthony", serapion: "St. Serapion", julius: "Pope St. Julius", hosius: "St. Hosius", marcellus: "Marcellus", "paul-constantinople": "St. Paul", constans: "Constans", "constantine-ii": "Constantine II", constantine: "St. Constantine",
     constantius: "Constantius", julian: "Julian", jovian: "Jovian", "valens-emperor": "Valens", "eusebius-nicomedia": "Eusebius", "gregory-cappadocian": "Gregory", "george-cappadocian": "George", "valens-mursa": "Valens of Mursa",
-    "john-archaph": "John Archaph", liberius: "Liberius", lucifer: "Lucifer", "eusebius-vercelli": "Eusebius of Vercelli", "paulinus-antioch": "Paulinus", basil: "Basil", "peter-ii": "Peter",
+    "john-archaph": "John Archaph", liberius: "Pope St. Liberius", lucifer: "Lucifer", "eusebius-vercelli": "St. Eusebius of Vercelli", "paulinus-antioch": "Paulinus", basil: "St. Basil", "peter-ii": "Peter",
   },
   years: {
     first: 295, last: 374, ticks: [300, 310, 320, 330, 340, 350, 360, 370],

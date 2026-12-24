@@ -1,0 +1,20 @@
+[
+  {"id": "NIC-001", "feast": "27 August"},
+  {"id": "NIC-003", "feast": "29 May"},
+  {"id": "NIC-004", "feast": "11 September"},
+  {"id": "NIC-009", "feast": "18 May"},
+  {"id": "NIC-023", "feast": "10 March"},
+  {"id": "NIC-050", "feast": "21 February"},
+  {"id": "NIC-078", "feast": "13 January"},
+  {"id": "S343-001", "feast": "27 August"},
+  {"id": "S343-028", "feast": "18 January and 2 May"},
+  {"id": "L649-001", "feast": "14 April"},
+  {"id": "C681-009", "feast": "18 August"},
+  {"id": "PAL-001", "feast": "20 June"},
+  {"id": "PAL-002", "feast": "11 October"},
+  {"id": "PAL-003", "feast": "14 November"},
+  {"id": "constantinople-1347-february-12", "feast": "common feast of the Athonite Fathers"},
+  {"id": "constantinople-1347-after-may-01", "feast": "11 October"},
+  {"id": "constantinople-1347-after-may-02", "feast": "14 November"},
+  {"id": "constantinople-1368-01", "feast": "11 October"}
+]

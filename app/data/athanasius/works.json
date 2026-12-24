@@ -10,7 +10,7 @@
   {"work": "work:defence-of-flight", "kind": "treatise", "to": null, "person": null, "place": null, "about": "He answers those who called him a coward for fleeing."},
   {"work": "work:history-arians", "kind": "treatise", "to": null, "person": null, "place": null, "about": "A fierce account of the persecution, written for monks."},
   {"work": "work:orations-arians", "kind": "treatise", "to": null, "person": null, "place": null, "about": "His chief work on the divinity of the Son."},
-  {"work": "work:life-of-antony", "kind": "life", "to": null, "person": "person:antony", "place": null, "about": "The life of the hermit Antony, the most influential Life of a monk."},
+  {"work": "work:life-of-antony", "kind": "life", "to": null, "person": "person:antony", "place": null, "about": "The life of the hermit Anthony, the most influential Life of a monk."},
   {"work": "work:letters-serapion-spirit", "kind": "letter", "to": "Serapion of Thmuis", "person": "person:serapion", "place": "place:thmuis", "about": "Against those who made the Spirit a creature."},
   {"work": "work:letter-serapion-arius", "kind": "letter", "to": "Serapion of Thmuis", "person": "person:serapion", "place": "place:thmuis", "about": "How Arius died at Constantinople."},
   {"work": "work:on-the-councils", "kind": "treatise", "to": null, "person": null, "place": null, "about": "He collects and compares the creeds written since Nicaea."},
