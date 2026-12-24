@@ -16,6 +16,8 @@ export type Bounds = [west: number, south: number, east: number, north: number];
 export interface CouncilConfig {
   id: string; event: string; title: string; when: string; where: string; host: string;
   represented: string; list: string; basis: string;
+  /* Where the map does not follow the edition it is based on, and why. */
+  differs?: { title: string; items: { name: string; text: string }[] };
   numbers: [string, string][]; facts: [string, string][];
   regions: { label: string; field: string };
   /* The field that says how a person stood at the council. */

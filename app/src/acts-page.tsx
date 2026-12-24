@@ -226,7 +226,9 @@ function Notes({ acts: { guide } }: { acts: ActsModel }) {
   return (
     <article>
       <header><h2>How this was made</h2></header>
-      {guide.about.filter((a) => a.text.length).map((a) => <section key={a.title}><h3>{a.title}</h3>{a.text.map((t) => <p key={t} className="gap">{t}</p>)}</section>)}
+      {guide.about.filter((a) => a.text.length).map((a) => (a.closed
+        ? <details key={a.title} className="part"><summary>{a.title} <span>{a.text.length}</span></summary><div>{a.text.map((t) => <p key={t} className="gap">{t}</p>)}</div></details>
+        : <section key={a.title}><h3>{a.title}</h3>{a.text.map((t) => <p key={t} className="gap">{t}</p>)}</section>))}
       <p><a href={`./data/${guide.council.replaceAll("-", "_")}_acts.json`}>Get the data behind these steps (JSON)</a></p>
     </article>
   );

@@ -337,6 +337,12 @@ function About({ council: { config, records, unplaced }, stories }: { council: C
             <ul>{unplaced.map((u, i) => <li key={i}><b>{u.name}</b>{u.see_as_written && u.see_as_written !== "—" && `, ${u.see_as_written}`}{u.list_no && ` (${u.list_no})`}<span>{u.note}</span></li>)}</ul>
           </details>
         )}
+        {config.differs && (
+          <details className="part unplaced">
+            <summary>{config.differs.title} <span>{config.differs.items.length}</span></summary>
+            <ul>{config.differs.items.map((d) => <li key={d.name}><b>{d.name}</b><span>{d.text}</span></li>)}</ul>
+          </details>
+        )}
         <p className="proof gap">{config.basis}</p>
         {config.party?.method && <p className="proof gap">{config.party.method}</p>}
         <p className="gap"><a href={`${LIVE_SITE}data/${entry.data}`}>Get the data behind this map (GeoJSON)</a></p>

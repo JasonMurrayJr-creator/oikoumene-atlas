@@ -3439,9 +3439,9 @@
   },
   {
    "id": "L649-107",
-   "see": "Hatria",
+   "see": "Atria",
    "bishop": "Callionistus",
-   "province": "Samnium",
+   "province": "Venetia",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -3449,14 +3449,14 @@
     "ATT3",
     "SIG"
    ],
-   "longitude": 13.98108,
-   "latitude": 42.5802
+   "longitude": 12.0562,
+   "latitude": 45.0577
   },
   {
    "id": "L649-108",
-   "see": "Vicosabinae",
+   "see": "Vicohabentia",
    "bishop": "John",
-   "province": "Valeria",
+   "province": "Flaminia",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -3464,8 +3464,8 @@
     "ATT3",
     "SIG"
    ],
-   "longitude": 12.59,
-   "latitude": 42.24
+   "longitude": 11.75613,
+   "latitude": 44.75329
   },
   {
    "id": "L649-109",

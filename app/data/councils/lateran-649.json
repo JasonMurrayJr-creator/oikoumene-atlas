@@ -8,7 +8,8 @@
  "story": {"study": "maximus", "events": ["event:lateran-649"]},
  "represented": "109 of the 110 signers are on the map.",
  "list": "",
- "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Sees, provinces, names and numbers then follow Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), wherever he differs, except that Rome is kept apart from Tuscia. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns, and Vicosabinae from Price's map.",
+ "differs": {"title": "Where this map differs from Price", "items": [{"name": "Callionistus (no. 98)", "text": "Price reads his see as Atri. This map has Adria near Venice, because Atri had no known diocese before 1252 and the bishops listed around him came from the north-east."}, {"name": "John (no. 99)", "text": "Price puts him in the Sabine country north of Rome. This map has Voghenza near Ferrara, again because of his neighbours in the list."}, {"name": "Rome", "text": "Price’s table lists the city under Tuscia. Here it stands on its own, because it had its own government."}]},
+ "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Sees, provinces, names and numbers then follow Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), wherever he differs, with the few exceptions noted above. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns.",
  "numbers": [["List number", "list.number"]],
  "facts": [["Region", "see.region"], ["Province (late Roman name)", "see.province"], ["Language", "primary_language"]],
  "regions": {"label": "Region", "field": "see.region"},
@@ -74,8 +75,7 @@
    "label": "How sure the place is",
    "groups": [
     {"label": "Firmly placed", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "location.tier", "is": "A"}},
-    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}},
-    {"label": "Uncertain or disputed", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "location.tier", "is": "C"}}
+    {"label": "Placed within its district", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "location.tier", "is": "B"}}
    ]
   },
   {

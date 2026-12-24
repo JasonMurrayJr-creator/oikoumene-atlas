@@ -18,7 +18,7 @@ export interface Session {
 export interface ActsFile { sessions: Session[]; groups: Record<string, string[]>; sees: ActsSee[] }
 export interface Guide {
   council: string; title: string; book: string; kinds: Record<string, [string, string]>; groups: Record<string, string>; lists: Record<string, string>; ghosts: Record<string, string>;
-  about: { title: string; text: string[] }[]; shortLists?: Record<string, string>; seating?: Record<string, string>; accused?: Accused[];
+  about: { title: string; text: string[]; closed?: boolean }[]; shortLists?: Record<string, string>; seating?: Record<string, string>; accused?: Accused[];
 }
 /* Someone on trial, with the steps ("S1-2") at which he is accused, his own words are read out, and he is condemned. */
 export interface Accused { name: string; named: string; read: string; condemned: string }
