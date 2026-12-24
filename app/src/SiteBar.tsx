@@ -1,5 +1,6 @@
 import { useState } from "react";
 import navigation from "../data/navigation.json";
+import name from "./brand/halo-name.svg?raw";
 import { isBuilt, pageOf } from "./site";
 
 type Theme = "dark" | "light";
@@ -23,7 +24,7 @@ export function SiteBar({ page }: { page?: "home" | "atlas" | "councils" }) {
   return (
     <header className="site-bar">
       <a className="brand" href="./index.html" aria-current={page === "home" ? "page" : undefined}>
-        Oikoumene <span>A Historical Atlas of the Christian World</span>
+        <i role="img" aria-label="Oikoumene" dangerouslySetInnerHTML={{ __html: name }} /> <span>A Historical Atlas of the Christian World</span>
       </a>
       <nav aria-label="Site">
         <a href="./atlas.html" aria-current={page === "atlas" ? "page" : undefined}>The map</a>

@@ -95,8 +95,8 @@ Elevation: Terrain Tiles on AWS (Mapzen and its data providers, https://github.c
 
 Library PDFs never go in this repository.
 
-## The scrolling opening and the logos
+## The scrolling opening and the logo
 
 `src/Journey.tsx` is the opening of the home page. Everything on its stage follows from one number, how far the reader has scrolled. The opening and Nicaea run from 0 to 1, with their times in `AT`. The six stops after them are in `src/stops.ts`, where each has its part of the map, its names and its roads. `src/camera.ts` moves the view over the painted ground. Instrument Serif (`--display`) is for the name and for large titles only.
 
-`scripts/make_logo.py` draws the two proposed logos in `src/brand` from the letters of that font. The home page uses the halo until one is chosen.
+`scripts/make_logo.py` draws the logo, the halo and dot, in `src/brand` from the letters of that font: with the subtitle for the home page, the name alone for the bar on every page, the symbol alone, and the picture for the browser tab.
