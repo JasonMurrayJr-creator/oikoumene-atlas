@@ -106,11 +106,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:hefele-leclercq-4-1",
-    "locator": "p. 586",
+    "source": "source:dvornik-1948",
+    "locator": "pp. 189–190, 194",
     "role": "supports",
     "access": "read",
-    "says": "The second session was held on 17 November 879 and the seventh on 13 March 880."
+    "says": "The first session met in Hagia Sophia early in November 879, on a day the acts do not give, and the second on 17 November. The sixth was held in the palace on 3 March 880, and the last in Hagia Sophia ten days later."
    }
   ]
  },
@@ -120,20 +120,20 @@
   "attribute": "took_place",
   "place": "place:blachernai",
   "time": {
-   "from": 1285.0,
-   "to": 1285.99,
-   "label": "1285"
+   "from": 1285.09,
+   "to": 1285.66,
+   "label": "February to August 1285"
   },
   "interpretation": null,
   "assessment": "attested",
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:pg-142-tomos-1285",
-    "locator": "cols. 109–113",
+    "source": "source:papadakis-1997",
+    "locator": "pp. 83–84, 88",
     "role": "supports",
     "access": "read",
-    "says": "The introduction in Migne gives a different year from the date of 1285 used on this page, which follows Laurent’s edition of the signatures."
+    "says": "It opened on 5 February 1285 in the palace of Blachernae. Four sessions were held that month, and a fifth in August."
    }
   ]
  },

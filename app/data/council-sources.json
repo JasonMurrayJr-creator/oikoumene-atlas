@@ -82,5 +82,17 @@
   "kind": "scholarship",
   "short": "Mouravieff, History of the Church of Russia",
   "citation": "A. N. Mouravieff, A History of the Church of Russia, trans. R. W. Blackmore (Oxford: J. H. Parker, 1842). The council's letter is translated in the appendix. Public domain."
+ },
+ {
+  "id": "source:dvornik-1948",
+  "kind": "scholarship",
+  "short": "Dvornik, The Photian Schism",
+  "citation": "F. Dvornik, The Photian Schism: History and Legend (Cambridge: Cambridge University Press, 1948)."
+ },
+ {
+  "id": "source:papadakis-1997",
+  "kind": "scholarship",
+  "short": "Papadakis, Crisis in Byzantium",
+  "citation": "A. Papadakis, Crisis in Byzantium: The Filioque Controversy in the Patriarchate of Gregory II of Cyprus (1283-1289), rev. ed. (Crestwood, NY: St Vladimir's Seminary Press, 1997). Appendix I translates the tomos of 1285."
  }
 ]

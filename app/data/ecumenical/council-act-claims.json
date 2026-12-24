@@ -523,6 +523,13 @@
     "role": "supports",
     "access": "read",
     "says": "Imperial officials asked each bishop whether the letter of Pope Leo agreed with the creeds of Nicaea and Constantinople. After 161 separate answers the rest agreed together."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, p. 118",
+    "role": "supports",
+    "access": "read",
+    "says": "Price and Gaddis count 158 statements. The bishops of Illyricum and Palestine said that they had doubted the letter until the legates assured them that Leo did not divide Christ."
    }
   ]
  },
@@ -540,6 +547,13 @@
     "role": "supports",
     "access": "read",
     "says": "Most bishops wanted to keep a first draft of the definition. The Roman legates threatened to go home, the emperor threatened a council in the West, and a committee wrote it again."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 183–185",
+    "role": "supports",
+    "access": "read",
+    "says": "The minutes leave out the first draft. The complaint against it was that Dioscorus could have accepted it, because it did not say plainly that there are two natures in Christ."
    }
   ]
  },
@@ -557,6 +571,13 @@
     "role": "supports",
     "access": "read",
     "says": "He was summoned three times and did not come. The letter to him gives this as a reason, with his contempt for the canons and other offences."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, pp. 45–46; vol. 2, pp. 69–70",
+    "role": "supports",
+    "access": "read",
+    "says": "The legates of St. Leo pronounced the sentence on 13 October. Dioscorus was never condemned for heresy."
    }
   ]
  },
@@ -574,6 +595,13 @@
     "role": "supports",
     "access": "read",
     "says": "Jerusalem kept the three Palestines. Antioch kept the two Phoenicias and Arabia."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 244–245",
+    "role": "supports",
+    "access": "read",
+    "says": "This undid the Council of Ephesus of 449, which had given Jerusalem all of these provinces."
    }
   ]
  },
@@ -591,6 +619,13 @@
     "role": "supports",
     "access": "read",
     "says": "Bassianus and Stephen had each been installed against the canons. Both kept the rank of bishop and were given a pension, and a new bishop was to be chosen."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 3, p. 22",
+    "role": "supports",
+    "access": "read",
+    "says": "The pension was two hundred gold pieces a year from the church of Ephesus."
    }
   ]
  },
@@ -608,6 +643,13 @@
     "role": "supports",
     "access": "read",
     "says": "Nicaea kept the title of metropolis as an honour only."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 3, pp. 23, 32",
+    "role": "supports",
+    "access": "read",
+    "says": "The quarrel began over which of the two cities had charge of the church in Basilinopolis."
    }
   ]
  },
@@ -625,6 +667,13 @@
     "role": "supports",
     "access": "read",
     "says": "One and the same Christ is perfect in Godhead and perfect in manhood, known in two natures, without confusion, change, division or separation, in one person and subsistence."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, p. 204",
+    "role": "supports",
+    "access": "read",
+    "says": "The council forbade anyone to write or teach another creed."
    }
   ]
  },
@@ -812,6 +861,13 @@
     "role": "supports",
     "access": "read",
     "says": "Poor travellers receive letters of peace. Letters of commendation are kept for people who are under suspicion."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 3, p. 98",
+    "role": "supports",
+    "access": "read",
+    "says": "Price and Gaddis translate the last phrase the other way, as letters kept for people “of standing”. The Greek word allows both."
    }
   ]
  },
@@ -1101,6 +1157,166 @@
     "role": "supports",
     "access": "read",
     "says": "Constantinople, as New Rome, has privileges equal to those of Old Rome and ranks second after it. Its bishop ordains the metropolitans of Pontus, Asia and Thrace."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 3, pp. 67–68, 76",
+    "role": "supports",
+    "access": "read",
+    "says": "This was a separate decree, passed at a meeting that the Roman legates did not attend. 182 bishops signed it, and the legates protested the next day."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-37",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, pp. 41–43",
+    "role": "supports",
+    "access": "read",
+    "says": "About 370 bishops or their deputies were there. The number 520, given at the time, seems to count absent bishops whose metropolitans signed for them. Officials of the emperor ran almost every session, although St. Leo’s legates held the formal presidency."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-38",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 119, 153",
+    "role": "supports",
+    "access": "read",
+    "says": "Thirteen Egyptian bishops condemned Eutyches but would not sign Leo’s letter before Alexandria had a new bishop. They were allowed to wait."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-39",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, p. 51",
+    "role": "supports",
+    "access": "read",
+    "says": "St. Leo accepted the council’s decisions on the faith in March 453. He never accepted the decree on Constantinople, known as Canon 28."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-40",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, p. 119",
+    "role": "supports",
+    "access": "read",
+    "says": "Juvenal of Jerusalem and four other metropolitans had been suspended with Dioscorus at the end of the first session. They signed Leo’s letter and were given back their seats."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-41",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 303–304",
+    "role": "supports",
+    "access": "read",
+    "says": "The leading bishops declared that nothing done there should stand, except that Maximus stayed bishop of Antioch. They asked the emperor to confirm this by law."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-42",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 250, 256",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops would not let him explain his teaching at length. They took him back once he had condemned Nestorius."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-43",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 265, 308–309",
+    "role": "supports",
+    "access": "read",
+    "says": "He was given back his see after he condemned Nestorius and Eutyches. His letter to Mari, which was read out in the hearing, was condemned at Constantinople in 553."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-44",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 310–311",
+    "role": "supports",
+    "access": "read",
+    "says": "Domnus gave up his claim to Antioch, and his successor Maximus proposed that he be paid a pension from its revenues."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-45",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 3, p. 34",
+    "role": "supports",
+    "access": "read",
+    "says": "Athanasius had got the see back at Ephesus in 449, and the council decided against him. His rival Sabinianus had to wait for a council at Antioch before he was fully restored."
    }
   ]
  },

@@ -133,13 +133,36 @@
   "event": "event:chalcedon-451",
   "synopsis": [
    "claim:act-chalcedon-451-1",
+   "claim:act-chalcedon-451-37",
    "claim:act-chalcedon-451-2",
-   "claim:act-chalcedon-451-3"
+   "claim:act-chalcedon-451-3",
+   "claim:act-chalcedon-451-38",
+   "claim:act-chalcedon-451-39"
   ],
   "decisions": [
    {
     "name": "Dioscorus of Alexandria deposed",
     "claim": "claim:act-chalcedon-451-4"
+   },
+   {
+    "name": "Five other bishops taken back",
+    "claim": "claim:act-chalcedon-451-40"
+   },
+   {
+    "name": "The Council of Ephesus of 449 annulled",
+    "claim": "claim:act-chalcedon-451-41"
+   },
+   {
+    "name": "Theodoret of Cyrus restored",
+    "claim": "claim:act-chalcedon-451-42"
+   },
+   {
+    "name": "Ibas of Edessa restored",
+    "claim": "claim:act-chalcedon-451-43"
+   },
+   {
+    "name": "A pension for Domnus of Antioch",
+    "claim": "claim:act-chalcedon-451-44"
    },
    {
     "name": "Jerusalem and Antioch divide their provinces",
@@ -152,6 +175,10 @@
    {
     "name": "Nicomedia stays the metropolis of Bithynia",
     "claim": "claim:act-chalcedon-451-7"
+   },
+   {
+    "name": "The see of Perrhe",
+    "claim": "claim:act-chalcedon-451-45"
    }
   ],
   "definitions": [
@@ -278,7 +305,7 @@
    ],
    "cited": []
   },
-  "canonNote": "Many collections print two more, numbered 29 and 30. They are passages from the minutes of the council and not canons of their own (Percival, pp. 290-291)."
+  "canonNote": "Price and Gaddis think that Anatolius of Constantinople issued Canons 1 to 27 in the council’s name after it had ended, since no session records a vote on them (vol. 3, pp. 92–93). Many collections print two more, numbered 29 and 30. They are passages from the minutes of the council and not canons of their own (Percival, pp. 290-291)."
  },
  {
   "event": "event:constantinople-553",

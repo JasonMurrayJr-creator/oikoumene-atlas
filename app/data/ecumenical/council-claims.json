@@ -75,9 +75,9 @@
    },
    {
     "source": "source:price-gaddis-2005",
-    "locator": null,
+    "locator": "vol. 1, p. 44",
     "role": "supports",
-    "access": "legacy_unchecked",
+    "access": "read",
     "says": "It opened on 8 October 451 and its last session was on 1 November."
    }
   ]

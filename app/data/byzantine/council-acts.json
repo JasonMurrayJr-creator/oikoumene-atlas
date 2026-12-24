@@ -127,46 +127,53 @@
    "claim:act-ephesus-449-2",
    "claim:act-ephesus-449-3",
    "claim:act-ephesus-449-4",
-   "claim:act-ephesus-449-5"
+   "claim:act-ephesus-449-5",
+   "claim:act-ephesus-449-6",
+   "claim:act-ephesus-449-7",
+   "claim:act-ephesus-449-8"
   ],
   "decisions": [
    {
     "name": "Eutyches restored",
-    "claim": "claim:act-ephesus-449-6"
-   },
-   {
-    "name": "Flavian and Eusebius deposed",
-    "claim": "claim:act-ephesus-449-7"
-   },
-   {
-    "name": "Ibas and Daniel deposed",
-    "claim": "claim:act-ephesus-449-8"
-   },
-   {
-    "name": "Irenaeus and Aquilinus deposed",
     "claim": "claim:act-ephesus-449-9"
    },
    {
-    "name": "Sophronius of Tella referred",
+    "name": "Flavian and Eusebius deposed",
     "claim": "claim:act-ephesus-449-10"
    },
    {
-    "name": "Theodoret of Cyrus deposed",
+    "name": "Ibas and Daniel deposed",
     "claim": "claim:act-ephesus-449-11"
    },
    {
-    "name": "Domnus of Antioch deposed",
+    "name": "Irenaeus and Aquilinus deposed",
     "claim": "claim:act-ephesus-449-12"
    },
    {
-    "name": "The emperor confirms the council",
+    "name": "Sophronius of Tella referred",
     "claim": "claim:act-ephesus-449-13"
+   },
+   {
+    "name": "Theodoret of Cyrus deposed",
+    "claim": "claim:act-ephesus-449-14"
+   },
+   {
+    "name": "Domnus of Antioch deposed",
+    "claim": "claim:act-ephesus-449-15"
+   },
+   {
+    "name": "Provinces given to Jerusalem",
+    "claim": "claim:act-ephesus-449-16"
+   },
+   {
+    "name": "The emperor confirms the council",
+    "claim": "claim:act-ephesus-449-17"
    }
   ],
   "definitions": [
    {
     "name": "Nothing to be added to Nicaea",
-    "claim": "claim:act-ephesus-449-14"
+    "claim": "claim:act-ephesus-449-18"
    }
   ],
   "definitionNote": null,
@@ -625,22 +632,24 @@
    "claim:act-constantinople-869-1",
    "claim:act-constantinople-869-2",
    "claim:act-constantinople-869-3",
-   "claim:act-constantinople-869-4"
+   "claim:act-constantinople-869-4",
+   "claim:act-constantinople-869-5",
+   "claim:act-constantinople-869-6"
   ],
   "decisions": [
    {
     "name": "Photius condemned",
-    "claim": "claim:act-constantinople-869-5"
+    "claim": "claim:act-constantinople-869-7"
    },
    {
     "name": "St. Ignatius confirmed",
-    "claim": "claim:act-constantinople-869-6"
+    "claim": "claim:act-constantinople-869-8"
    }
   ],
   "definitions": [
    {
     "name": "One soul in each person",
-    "claim": "claim:act-constantinople-869-7"
+    "claim": "claim:act-constantinople-869-9"
    }
   ],
   "definitionNote": null,
@@ -648,111 +657,111 @@
    "issued": [
     {
      "name": "Canon 1",
-     "claim": "claim:act-constantinople-869-8"
-    },
-    {
-     "name": "Canon 2",
-     "claim": "claim:act-constantinople-869-9"
-    },
-    {
-     "name": "Canon 3",
      "claim": "claim:act-constantinople-869-10"
     },
     {
-     "name": "Canon 4",
+     "name": "Canon 2",
      "claim": "claim:act-constantinople-869-11"
     },
     {
-     "name": "Canon 5",
+     "name": "Canon 3",
      "claim": "claim:act-constantinople-869-12"
     },
     {
-     "name": "Canon 6",
+     "name": "Canon 4",
      "claim": "claim:act-constantinople-869-13"
     },
     {
-     "name": "Canon 7",
+     "name": "Canon 5",
      "claim": "claim:act-constantinople-869-14"
     },
     {
-     "name": "Canon 8",
+     "name": "Canon 6",
      "claim": "claim:act-constantinople-869-15"
     },
     {
-     "name": "Canon 9",
+     "name": "Canon 7",
      "claim": "claim:act-constantinople-869-16"
     },
     {
-     "name": "Canon 10",
+     "name": "Canon 8",
      "claim": "claim:act-constantinople-869-17"
     },
     {
-     "name": "Canon 11",
+     "name": "Canon 9",
      "claim": "claim:act-constantinople-869-18"
     },
     {
-     "name": "Canon 12",
+     "name": "Canon 10",
      "claim": "claim:act-constantinople-869-19"
     },
     {
-     "name": "Canon 13",
+     "name": "Canon 11",
      "claim": "claim:act-constantinople-869-20"
     },
     {
-     "name": "Canon 14",
+     "name": "Canon 12",
      "claim": "claim:act-constantinople-869-21"
     },
     {
-     "name": "Canon 15",
+     "name": "Canon 13",
      "claim": "claim:act-constantinople-869-22"
     },
     {
-     "name": "Canon 16",
+     "name": "Canon 14",
      "claim": "claim:act-constantinople-869-23"
     },
     {
-     "name": "Canon 17",
+     "name": "Canon 15",
      "claim": "claim:act-constantinople-869-24"
     },
     {
-     "name": "Canon 18",
+     "name": "Canon 16",
      "claim": "claim:act-constantinople-869-25"
     },
     {
-     "name": "Canon 19",
+     "name": "Canon 17",
      "claim": "claim:act-constantinople-869-26"
     },
     {
-     "name": "Canon 20",
+     "name": "Canon 18",
      "claim": "claim:act-constantinople-869-27"
     },
     {
-     "name": "Canon 21",
+     "name": "Canon 19",
      "claim": "claim:act-constantinople-869-28"
     },
     {
-     "name": "Canon 22",
+     "name": "Canon 20",
      "claim": "claim:act-constantinople-869-29"
     },
     {
-     "name": "Canon 23",
+     "name": "Canon 21",
      "claim": "claim:act-constantinople-869-30"
     },
     {
-     "name": "Canon 24",
+     "name": "Canon 22",
      "claim": "claim:act-constantinople-869-31"
     },
     {
-     "name": "Canon 25",
+     "name": "Canon 23",
      "claim": "claim:act-constantinople-869-32"
     },
     {
-     "name": "Canon 26",
+     "name": "Canon 24",
      "claim": "claim:act-constantinople-869-33"
     },
     {
-     "name": "Canon 27",
+     "name": "Canon 25",
      "claim": "claim:act-constantinople-869-34"
+    },
+    {
+     "name": "Canon 26",
+     "claim": "claim:act-constantinople-869-35"
+    },
+    {
+     "name": "Canon 27",
+     "claim": "claim:act-constantinople-869-36"
     }
    ],
    "cited": []
@@ -765,38 +774,40 @@
    "claim:act-constantinople-879-1",
    "claim:act-constantinople-879-2",
    "claim:act-constantinople-879-3",
-   "claim:act-constantinople-879-4"
+   "claim:act-constantinople-879-4",
+   "claim:act-constantinople-879-5",
+   "claim:act-constantinople-879-6"
   ],
   "decisions": [
    {
     "name": "St. Photius recognised",
-    "claim": "claim:act-constantinople-879-5"
-   },
-   {
-    "name": "The council of 869 to 870 set aside",
-    "claim": "claim:act-constantinople-879-6"
-   },
-   {
-    "name": "Bulgaria left to the emperor",
     "claim": "claim:act-constantinople-879-7"
    },
    {
-    "name": "Laymen made bishops",
+    "name": "The council of 869 to 870 set aside",
     "claim": "claim:act-constantinople-879-8"
    },
    {
-    "name": "The Second Council of Nicaea counted as the seventh",
+    "name": "Bulgaria left to the emperor",
     "claim": "claim:act-constantinople-879-9"
    },
    {
-    "name": "Metrophanes of Smyrna cut off",
+    "name": "Laymen made bishops",
     "claim": "claim:act-constantinople-879-10"
+   },
+   {
+    "name": "The Second Council of Nicaea counted as the seventh",
+    "claim": "claim:act-constantinople-879-11"
+   },
+   {
+    "name": "Metrophanes of Smyrna cut off",
+    "claim": "claim:act-constantinople-879-12"
    }
   ],
   "definitions": [
    {
     "name": "Nothing to be added to the creed",
-    "claim": "claim:act-constantinople-879-11"
+    "claim": "claim:act-constantinople-879-13"
    }
   ],
   "definitionNote": null,
@@ -804,15 +815,15 @@
    "issued": [
     {
      "name": "Canon 1",
-     "claim": "claim:act-constantinople-879-12"
+     "claim": "claim:act-constantinople-879-14"
     },
     {
      "name": "Canon 2",
-     "claim": "claim:act-constantinople-879-13"
+     "claim": "claim:act-constantinople-879-15"
     },
     {
      "name": "Canon 3",
-     "claim": "claim:act-constantinople-879-14"
+     "claim": "claim:act-constantinople-879-16"
     }
    ],
    "cited": []
@@ -825,42 +836,46 @@
    "claim:act-blachernae-1285-1",
    "claim:act-blachernae-1285-2",
    "claim:act-blachernae-1285-3",
-   "claim:act-blachernae-1285-4"
+   "claim:act-blachernae-1285-4",
+   "claim:act-blachernae-1285-5",
+   "claim:act-blachernae-1285-6",
+   "claim:act-blachernae-1285-7",
+   "claim:act-blachernae-1285-8"
   ],
   "decisions": [
    {
     "name": "Bekkos and his companions cut off",
-    "claim": "claim:act-blachernae-1285-5"
+    "claim": "claim:act-blachernae-1285-9"
    },
    {
     "name": "The union with Rome rejected",
-    "claim": "claim:act-blachernae-1285-6"
+    "claim": "claim:act-blachernae-1285-10"
    }
   ],
   "definitions": [
    {
     "name": "The Father alone is the cause",
-    "claim": "claim:act-blachernae-1285-7"
-   },
-   {
-    "name": "The Spirit shines forth through the Son",
-    "claim": "claim:act-blachernae-1285-8"
-   },
-   {
-    "name": "“Through” does not mean “from”",
-    "claim": "claim:act-blachernae-1285-9"
-   },
-   {
-    "name": "Cause belongs to the person of the Father",
-    "claim": "claim:act-blachernae-1285-10"
-   },
-   {
-    "name": "No argument from creation",
     "claim": "claim:act-blachernae-1285-11"
    },
    {
-    "name": "The words of the saints",
+    "name": "The Spirit shines forth through the Son",
     "claim": "claim:act-blachernae-1285-12"
+   },
+   {
+    "name": "“Through” does not mean “from”",
+    "claim": "claim:act-blachernae-1285-13"
+   },
+   {
+    "name": "Cause belongs to the person of the Father",
+    "claim": "claim:act-blachernae-1285-14"
+   },
+   {
+    "name": "No argument from creation",
+    "claim": "claim:act-blachernae-1285-15"
+   },
+   {
+    "name": "The words of the saints",
+    "claim": "claim:act-blachernae-1285-16"
    }
   ],
   "definitionNote": null,

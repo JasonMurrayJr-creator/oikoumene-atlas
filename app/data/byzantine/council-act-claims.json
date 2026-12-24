@@ -501,11 +501,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:hefele-3",
-    "locator": "pp. 243–249",
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, pp. 116–118",
     "role": "supports",
     "access": "read",
-    "says": "St. Leo of Rome had sent legates with a long letter on the two natures of Christ. They asked for it to be read, and it was not."
+    "says": "Eutyches had complained about his trial at Constantinople in 448, and hearings in April 449 looked into it. They showed that the minutes had left things out to protect St. Flavian, and that he had spoken of the sentence as settled before Eutyches appeared."
    }
   ]
  },
@@ -519,15 +519,66 @@
   "evidence": [
    {
     "source": "source:hefele-3",
-    "locator": "pp. 252–254",
+    "locator": "pp. 243–249",
     "role": "supports",
     "access": "read",
-    "says": "Two years later, at Chalcedon, bishops testified that they had been threatened by soldiers and monks, and had been made to sign blank sheets."
+    "says": "St. Leo of Rome had sent legates with a long letter on the two natures of Christ. They asked for it to be read, and it was not."
    }
   ]
  },
  {
   "id": "claim:act-ephesus-449-4",
+  "entity": "event:ephesus-449",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, pp. 134, 142–143",
+    "role": "supports",
+    "access": "read",
+    "says": "Two years later, at Chalcedon, bishops testified that they had been beaten and made to sign blank sheets. Dioscorus asked who, in that case, had composed the speeches recorded under their names."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ephesus-449-5",
+  "entity": "event:ephesus-449",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, p. 32",
+    "role": "supports",
+    "access": "read",
+    "says": "The translators of the acts of Chalcedon think that most of the bishops at Ephesus went along willingly, and that many later put the whole blame on Dioscorus."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ephesus-449-6",
+  "entity": "event:ephesus-449",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, p. 33",
+    "role": "supports",
+    "access": "read",
+    "says": "A second session met on 22 August with 112 bishops. It was not read out at Chalcedon, and its acts survive only in a Syriac translation of the sixth century."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ephesus-449-7",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -544,7 +595,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-5",
+  "id": "claim:act-ephesus-449-8",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -561,7 +612,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-6",
+  "id": "claim:act-ephesus-449-9",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -578,7 +629,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-7",
+  "id": "claim:act-ephesus-449-10",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -590,12 +641,19 @@
     "locator": "p. 251",
     "role": "supports",
     "access": "read",
-    "says": "St. Flavian of Constantinople and Eusebius of Dorylaeum, who had accused Eutyches, were deposed for adding to the faith of Nicaea. Flavian appealed against it."
+    "says": "St. Flavian of Constantinople and Eusebius of Dorylaeum, who had accused Eutyches, were deposed for adding to the faith of Nicaea."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, pp. 343–344",
+    "role": "supports",
+    "access": "read",
+    "says": "Flavian appealed to St. Leo through his legate, the deacon Hilary, who lodged an objection on the spot."
    }
   ]
  },
  {
-  "id": "claim:act-ephesus-449-8",
+  "id": "claim:act-ephesus-449-11",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -612,7 +670,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-9",
+  "id": "claim:act-ephesus-449-12",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -629,7 +687,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-10",
+  "id": "claim:act-ephesus-449-13",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -646,7 +704,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-11",
+  "id": "claim:act-ephesus-449-14",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -663,7 +721,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-12",
+  "id": "claim:act-ephesus-449-15",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -680,7 +738,24 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-13",
+  "id": "claim:act-ephesus-449-16",
+  "entity": "event:ephesus-449",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 2, pp. 244–245",
+    "role": "supports",
+    "access": "read",
+    "says": "Juvenal of Jerusalem was given authority over Palestine, Phoenicia and Arabia, which had belonged to Antioch. Chalcedon returned Phoenicia and Arabia to Antioch."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ephesus-449-17",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -697,7 +772,7 @@
   ]
  },
  {
-  "id": "claim:act-ephesus-449-14",
+  "id": "claim:act-ephesus-449-18",
   "entity": "event:ephesus-449",
   "attribute": "described",
   "interpretation": null,
@@ -2579,7 +2654,14 @@
     "locator": "p. 157",
     "role": "supports",
     "access": "read",
-    "says": "The Emperor Basil I had removed Photius from the patriarchate and brought back St. Ignatius. This council met in Hagia Sophia, with the legates of Pope Hadrian II presiding, to confirm the change."
+    "says": "The Emperor Basil I had removed Photius from the patriarchate and brought back St. Ignatius. This council met in Hagia Sophia to confirm the change."
+   },
+   {
+    "source": "source:dvornik-1948",
+    "locator": "p. 148",
+    "role": "supports",
+    "access": "read",
+    "says": "The legates of Pope Hadrian II were told to preside. The emperor kept that place for himself and for his deputy, the patrician Baanes."
    }
   ]
  },
@@ -2592,16 +2674,33 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:schroeder-1937",
-    "locator": "pp. 157–158",
+    "source": "source:dvornik-1948",
+    "locator": "pp. 145–146",
     "role": "supports",
     "access": "read",
-    "says": "Only bishops who signed a statement sent from Rome were admitted at first, so the early sessions were very small. At the last there were 102 bishops."
+    "says": "Only bishops who signed a statement sent from Rome were admitted. Twelve sat at the first session, sixty-six at the ninth and 103 at the last, and Dvornik takes the low numbers as a sign of how many still stood by Photius."
    }
   ]
  },
  {
   "id": "claim:act-constantinople-869-3",
+  "entity": "event:constantinople-869",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 148–149",
+    "role": "supports",
+    "access": "read",
+    "says": "The emperor insisted that Photius be heard. The legates answered that Rome had already judged him and that they had come to read out the sentence. Photius kept silent for most of the hearing."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-869-4",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2618,7 +2717,24 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-4",
+  "id": "claim:act-constantinople-869-5",
+  "entity": "event:constantinople-869",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 151–153",
+    "role": "supports",
+    "access": "read",
+    "says": "After the last session the emperor called a meeting on whether Bulgaria belonged to Rome or to Constantinople. The envoys of the eastern patriarchs gave it to Constantinople, over the protest of the legates."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-869-6",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2631,11 +2747,18 @@
     "role": "supports",
     "access": "read",
     "says": "Ten years later the council of 879 to 880 annulled it."
+   },
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 309, 330–331",
+    "role": "supports",
+    "access": "read",
+    "says": "The Roman Church later counted it as the eighth ecumenical council. Dvornik traces this to western canon lawyers of the late eleventh and twelfth centuries, and finds no papal statement of it before then."
    }
   ]
  },
  {
-  "id": "claim:act-constantinople-869-5",
+  "id": "claim:act-constantinople-869-7",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2652,7 +2775,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-6",
+  "id": "claim:act-constantinople-869-8",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2669,7 +2792,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-7",
+  "id": "claim:act-constantinople-869-9",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2686,7 +2809,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-8",
+  "id": "claim:act-constantinople-869-10",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2703,7 +2826,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-9",
+  "id": "claim:act-constantinople-869-11",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2720,7 +2843,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-10",
+  "id": "claim:act-constantinople-869-12",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2737,7 +2860,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-11",
+  "id": "claim:act-constantinople-869-13",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2754,7 +2877,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-12",
+  "id": "claim:act-constantinople-869-14",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2771,7 +2894,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-13",
+  "id": "claim:act-constantinople-869-15",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2788,7 +2911,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-14",
+  "id": "claim:act-constantinople-869-16",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2805,7 +2928,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-15",
+  "id": "claim:act-constantinople-869-17",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2822,7 +2945,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-16",
+  "id": "claim:act-constantinople-869-18",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2839,7 +2962,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-17",
+  "id": "claim:act-constantinople-869-19",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2856,7 +2979,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-18",
+  "id": "claim:act-constantinople-869-20",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2873,7 +2996,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-19",
+  "id": "claim:act-constantinople-869-21",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2890,7 +3013,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-20",
+  "id": "claim:act-constantinople-869-22",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2907,7 +3030,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-21",
+  "id": "claim:act-constantinople-869-23",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2924,7 +3047,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-22",
+  "id": "claim:act-constantinople-869-24",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2941,7 +3064,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-23",
+  "id": "claim:act-constantinople-869-25",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2958,7 +3081,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-24",
+  "id": "claim:act-constantinople-869-26",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2975,7 +3098,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-25",
+  "id": "claim:act-constantinople-869-27",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -2992,7 +3115,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-26",
+  "id": "claim:act-constantinople-869-28",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3009,7 +3132,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-27",
+  "id": "claim:act-constantinople-869-29",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3026,7 +3149,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-28",
+  "id": "claim:act-constantinople-869-30",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3043,7 +3166,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-29",
+  "id": "claim:act-constantinople-869-31",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3060,7 +3183,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-30",
+  "id": "claim:act-constantinople-869-32",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3077,7 +3200,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-31",
+  "id": "claim:act-constantinople-869-33",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3094,7 +3217,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-32",
+  "id": "claim:act-constantinople-869-34",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3111,7 +3234,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-33",
+  "id": "claim:act-constantinople-869-35",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3128,7 +3251,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-869-34",
+  "id": "claim:act-constantinople-869-36",
   "entity": "event:constantinople-869",
   "attribute": "described",
   "interpretation": null,
@@ -3153,11 +3276,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:hefele-leclercq-4-1",
-    "locator": "pp. 585–587",
+    "source": "source:dvornik-1948",
+    "locator": "pp. 167–171",
     "role": "supports",
     "access": "read",
-    "says": "After St. Ignatius died, St. Photius became patriarch again. He presided over this council, and the acts count 383 other bishops at the first session."
+    "says": "St. Photius and St. Ignatius had made peace before Ignatius died on 23 October 877. Photius then became patriarch again."
    }
   ]
  },
@@ -3170,11 +3293,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:hefele-leclercq-4-1",
-    "locator": "pp. 587–594",
+    "source": "source:dvornik-1948",
+    "locator": "pp. 189, 194",
     "role": "supports",
     "access": "read",
-    "says": "Pope John VIII sent three legates with letters. The Greek version read to the council differs from the Latin, and leaves out conditions the pope had set."
+    "says": "St. Photius presided over 383 bishops, because the Emperor Basil was in mourning for his son Constantine."
    }
   ]
  },
@@ -3188,10 +3311,17 @@
   "evidence": [
    {
     "source": "source:hefele-leclercq-4-1",
-    "locator": "pp. 585–606",
+    "locator": "pp. 587–594",
     "role": "supports",
     "access": "read",
-    "says": "This account rests on Hefele and Leclercq, who are hostile to Photius. More recent scholars have defended the council, and their work has not yet been read for this page."
+    "says": "Pope John VIII sent three legates with letters. The Greek version read to the council differs from the Latin, and leaves out conditions the pope had set."
+   },
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 180–186",
+    "role": "supports",
+    "access": "read",
+    "says": "The pope had wanted Photius to ask the council’s pardon. Dvornik argues that the legates agreed to drop this and knew the letters had been changed, and that the passages on the authority of Rome were left in."
    }
   ]
  },
@@ -3204,11 +3334,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:hefele-leclercq-4-1",
-    "locator": "pp. 601–603",
+    "source": "source:dvornik-1948",
+    "locator": "pp. 205–210",
     "role": "supports",
     "access": "read",
-    "says": "The last two sessions are found only in part of the tradition, and some have doubted that they are genuine."
+    "says": "On 13 August 880 Pope John wrote that he accepted what the council had done to restore Photius, and that he did not accept anything his legates might have done against his orders. Dvornik reads the letter as approval of the council."
    }
   ]
  },
@@ -3222,15 +3352,63 @@
   "evidence": [
    {
     "source": "source:hefele-leclercq-4-1",
-    "locator": "pp. 594–601",
+    "locator": "pp. 601–603",
     "role": "supports",
     "access": "read",
-    "says": "The legates declared that Pope John restored Photius, and at the fifth session they signed that they recognised him as patriarch."
+    "says": "The last two sessions are found only in part of the tradition, and some have doubted that they are genuine."
+   },
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 195–196",
+    "role": "supports",
+    "access": "read",
+    "says": "Dvornik defends them. St. Photius himself refers to the sixth session in a letter to the archbishop of Aquileia."
    }
   ]
  },
  {
   "id": "claim:act-constantinople-879-6",
+  "entity": "event:constantinople-879",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-4-1",
+    "locator": "pp. 585–606",
+    "role": "supports",
+    "access": "read",
+    "says": "Historians have judged this council in opposite ways. Hefele and Leclercq are hostile to Photius, while Dvornik defends both him and the council."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-879-7",
+  "entity": "event:constantinople-879",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-4-1",
+    "locator": "pp. 594–601",
+    "role": "supports",
+    "access": "read",
+    "says": "The legates declared that Pope John restored Photius, and at the fifth session they signed that they recognised him as patriarch."
+   },
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 191–192",
+    "role": "supports",
+    "access": "read",
+    "says": "The eastern bishops said twice that Photius would have been their patriarch even without the consent of the other sees."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-879-8",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3247,7 +3425,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-879-7",
+  "id": "claim:act-constantinople-879-9",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3260,11 +3438,18 @@
     "role": "supports",
     "access": "read",
     "says": "The pope asked for Bulgaria to be returned to him. The bishops said that boundaries were for the emperor to settle."
+   },
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 209–210",
+    "role": "supports",
+    "access": "read",
+    "says": "Pope John later thanked the emperor for giving Bulgaria back, and it no longer appears in the lists of dioceses under Constantinople."
    }
   ]
  },
  {
-  "id": "claim:act-constantinople-879-8",
+  "id": "claim:act-constantinople-879-10",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3281,7 +3466,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-879-9",
+  "id": "claim:act-constantinople-879-11",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3298,7 +3483,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-879-10",
+  "id": "claim:act-constantinople-879-12",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3315,24 +3500,31 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-879-11",
+  "id": "claim:act-constantinople-879-13",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
-  "assessment": "uncertain",
+  "assessment": "attested",
   "status": "candidate",
   "evidence": [
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 195–196",
+    "role": "supports",
+    "access": "read",
+    "says": "At the sixth session, before the Emperor Basil, the creed of Nicaea and Constantinople was read, and the bishops forbade any change, addition or omission. The teaching behind the Filioque was not discussed. Rome itself still recited the creed without it."
+   },
    {
     "source": "source:hefele-leclercq-4-1",
     "locator": "pp. 602–603",
     "role": "supports",
     "access": "read",
-    "says": "At the sixth session, before the Emperor Basil, the creed was read without any addition. Clergy who change it are deposed and laypeople excommunicated."
+    "says": "Clergy who change the creed are deposed and laypeople excommunicated."
    }
   ]
  },
  {
-  "id": "claim:act-constantinople-879-12",
+  "id": "claim:act-constantinople-879-14",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3345,11 +3537,18 @@
     "role": "supports",
     "access": "read",
     "says": "Italian clergy and laypeople deposed or excommunicated by Pope John are so for Photius too, and those Photius punishes are so for Rome. The privileges of the see of Rome are not changed."
+   },
+   {
+    "source": "source:dvornik-1948",
+    "locator": "pp. 192–193",
+    "role": "supports",
+    "access": "read",
+    "says": "The pope’s legates proposed this canon."
    }
   ]
  },
  {
-  "id": "claim:act-constantinople-879-13",
+  "id": "claim:act-constantinople-879-15",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3366,7 +3565,7 @@
   ]
  },
  {
-  "id": "claim:act-constantinople-879-14",
+  "id": "claim:act-constantinople-879-16",
   "entity": "event:constantinople-879",
   "attribute": "described",
   "interpretation": null,
@@ -3408,11 +3607,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:pg-142-tomos-1285",
-    "locator": "cols. 237–239",
+    "source": "source:papadakis-1997",
+    "locator": "p. 88",
     "role": "supports",
     "access": "read",
-    "says": "Bekkos had earlier signed a statement giving this up, and the tomos quotes it. He later took it back."
+    "says": "The Emperor Andronikos II sat with the senate, Patriarch Gregory of Cyprus, the bishops and a crowd of monks. Athanasius of Alexandria was so ill that his bed was carried into the hall."
    }
   ]
  },
@@ -3425,11 +3624,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:pg-142-tomos-1285",
-    "locator": "col. 109",
+    "source": "source:papadakis-1997",
+    "locator": "pp. 89–92",
     "role": "supports",
     "access": "read",
-    "says": "Patriarch Gregory of Cyprus wrote the tomos and had it read from the ambo. The Emperor Andronikos II signed first, then the patriarch and the bishops. Some of the clergy refused to sign."
+    "says": "Much of the first session turned on a sentence of St. John of Damascus, which calls the Father the one who sends forth the Spirit through the Son. Bekkos’s side took it to make the Son part of the cause. Gregory answered that a saint’s words have to be read together with the other Fathers."
    }
   ]
  },
@@ -3443,15 +3642,83 @@
   "evidence": [
    {
     "source": "source:pg-142-tomos-1285",
-    "locator": "col. 111",
+    "locator": "cols. 237–239",
     "role": "supports",
     "access": "read",
-    "says": "Gregory’s explanation of a passage in St. John of Damascus was later attacked by some of his own side."
+    "says": "Bekkos had earlier signed a statement giving this up, and the tomos quotes it. He later took it back."
    }
   ]
  },
  {
   "id": "claim:act-blachernae-1285-5",
+  "entity": "event:blachernae-1285",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:papadakis-1997",
+    "locator": "pp. 84, 139–142",
+    "role": "supports",
+    "access": "read",
+    "says": "Gregory wrote the tomos after the debates and had it read in Hagia Sophia in August. The emperor, the patriarch and forty-one metropolitans signed. Many of the lower clergy refused at first, and some signed after the bishops assured them in writing that its teaching was sound."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-blachernae-1285-6",
+  "entity": "event:blachernae-1285",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:papadakis-1997",
+    "locator": "pp. 185–187",
+    "role": "supports",
+    "access": "read",
+    "says": "The dispute over the tomos went on until June 1289, when Gregory resigned for the sake of peace. The bishops first declared him Orthodox in writing, and they did not ask him to take back the tomos."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-blachernae-1285-7",
+  "entity": "event:blachernae-1285",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:papadakis-1997",
+    "locator": "pp. 210–211",
+    "role": "supports",
+    "access": "read",
+    "says": "A commission later decided to remove one sentence, on the passage from St. John of Damascus. All the known manuscripts still have it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-blachernae-1285-8",
+  "entity": "event:blachernae-1285",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:papadakis-1997",
+    "locator": "p. 210",
+    "role": "supports",
+    "access": "read",
+    "says": "Papadakis sees the distinction between God’s essence and his energy at the centre of the tomos. St. Gregory Palamas defended that distinction in the next century."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-blachernae-1285-9",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,
@@ -3468,7 +3735,7 @@
   ]
  },
  {
-  "id": "claim:act-blachernae-1285-6",
+  "id": "claim:act-blachernae-1285-10",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,
@@ -3481,11 +3748,18 @@
     "role": "supports",
     "access": "read",
     "says": "Anyone who tries to bring back the former union, or receives those who have not given up its teaching, is condemned."
+   },
+   {
+    "source": "source:papadakis-1997",
+    "locator": "p. 215",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod says that the union “divided and ravaged the Church” under the name of a harmless accommodation."
    }
   ]
  },
  {
-  "id": "claim:act-blachernae-1285-7",
+  "id": "claim:act-blachernae-1285-11",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,
@@ -3498,11 +3772,18 @@
     "role": "supports",
     "access": "read",
     "says": "The Holy Spirit has his existence from the Father alone, who is the only cause and source in the Trinity."
+   },
+   {
+    "source": "source:papadakis-1997",
+    "locator": "pp. 214–215, 220",
+    "role": "supports",
+    "access": "read",
+    "says": "The creed in the tomos says that the Spirit proceeds from the Father, and does not add the word “alone”. The fifth chapter calls the Father the only cause."
    }
   ]
  },
  {
-  "id": "claim:act-blachernae-1285-8",
+  "id": "claim:act-blachernae-1285-12",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,
@@ -3515,11 +3796,18 @@
     "role": "supports",
     "access": "read",
     "says": "When the Fathers say that the Spirit comes “through the Son”, they mean that he eternally shines forth and is shown through the Son. They do not mean that he receives his existence from the Son."
+   },
+   {
+    "source": "source:papadakis-1997",
+    "locator": "p. 219",
+    "role": "supports",
+    "access": "read",
+    "says": "The tomos compares this to light, which comes from the sun and is seen through its rays."
    }
   ]
  },
  {
-  "id": "claim:act-blachernae-1285-9",
+  "id": "claim:act-blachernae-1285-13",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,
@@ -3536,7 +3824,7 @@
   ]
  },
  {
-  "id": "claim:act-blachernae-1285-10",
+  "id": "claim:act-blachernae-1285-14",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,
@@ -3553,7 +3841,7 @@
   ]
  },
  {
-  "id": "claim:act-blachernae-1285-11",
+  "id": "claim:act-blachernae-1285-15",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,
@@ -3570,7 +3858,7 @@
   ]
  },
  {
-  "id": "claim:act-blachernae-1285-12",
+  "id": "claim:act-blachernae-1285-16",
   "entity": "event:blachernae-1285",
   "attribute": "described",
   "interpretation": null,

@@ -7,7 +7,7 @@
  "host": "C869-004",
  "story": {"study": "byzantine", "events": ["event:constantinople-869"]},
  "lead": "The council that condemned Photius under the legates of Pope Hadrian II, from the 109 signatures in the Latin acts (Mansi XVI). The Orthodox do not receive it; the council of 879–80 set it aside.",
- "presided": "The legates of Pope Hadrian II: Donatus of Ostia, Stephen of Nepi and the deacon Marinus.",
+ "presided": "Not agreed. Schroeder names the legates of Pope Hadrian II, who were Donatus of Ostia, Stephen of Nepi and the deacon Marinus. Dvornik says that the emperor kept the chair for himself and his deputy Baanes.",
  "represented": "102 sees, from 109 signatures.",
  "list": "",
  "basis": "Signatures in the Latin acts of Anastasius the Librarian, Mansi XVI, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). The sees the dataset left unidentified were checked by this atlas against the Mansi XVI text; Ibora is a proposal. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
