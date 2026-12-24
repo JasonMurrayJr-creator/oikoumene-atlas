@@ -2486,9 +2486,9 @@
   },
   {
    "id": "L649-043",
-   "see": "Ferentinum",
+   "see": "Ferentium",
    "bishop": "Bonitus",
-   "province": "Campania",
+   "province": "Tuscia",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2496,8 +2496,8 @@
     "ATT3",
     "SIG"
    ],
-   "longitude": 13.25336,
-   "latitude": 41.69269
+   "longitude": 12.13129,
+   "latitude": 42.48868
   },
   {
    "id": "L649-044",
@@ -2576,7 +2576,7 @@
   },
   {
    "id": "L649-049",
-   "see": "Ferentium",
+   "see": "Ferentum Polymartium",
    "bishop": "Bonitus",
    "province": "Tuscia",
    "diocese": "Italy",
@@ -2586,8 +2586,8 @@
     "ATT3",
     "SIG"
    ],
-   "longitude": 12.13129,
-   "latitude": 42.48868
+   "longitude": 12.24831,
+   "latitude": 42.48815
   },
   {
    "id": "L649-050",
@@ -3221,33 +3221,33 @@
   },
   {
    "id": "L649-092",
-   "see": "Cornus",
+   "see": "Forum Cornelii",
    "bishop": "Boethius",
-   "province": "Sardinia",
-   "diocese": "Sardinia and Corsica",
+   "province": "Flaminia",
+   "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
     "ATT1",
     "ATT3",
     "SIG"
    ],
-   "longitude": 8.50813,
-   "latitude": 40.09336
+   "longitude": 11.70754,
+   "latitude": 44.35399
   },
   {
    "id": "L649-093",
-   "see": "Turris Libisonis",
+   "see": "Thurii",
    "bishop": "Valentinus",
-   "province": "Sardinia",
-   "diocese": "Sardinia and Corsica",
+   "province": "Bruttii",
+   "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
     "ATT1",
     "ATT3",
     "SIG"
    ],
-   "longitude": 8.39566,
-   "latitude": 40.83724
+   "longitude": 16.49426,
+   "latitude": 39.71733
   },
   {
    "id": "L649-094",

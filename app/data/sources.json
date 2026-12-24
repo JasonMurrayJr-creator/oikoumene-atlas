@@ -25,5 +25,6 @@
   {"id": "source:rigo-2021", "kind": "scholarship", "short": "Rigo 2021", "citation": "Antonio Rigo, Gregorio Palamas, Tomo aghioritico: la storia, il testo e la dottrina, Orientalia Lovaniensia Analecta 298 (Leuven: Peeters, 2021)."},
   {"id": "source:palamas-homily-34", "kind": "primary", "short": "Palamas, Homily 34", "citation": "Gregory Palamas, Homily 34, on the Transfiguration, in Saint Gregory Palamas: The Homilies, ed. and trans. Christopher Veniamin (Mount Thabor Publishing, 2009; reprinted 2016)."},
   {"id": "source:pleiades", "kind": "reference", "short": "Pleiades", "citation": "Pleiades: A Gazetteer of Past Places (https://pleiades.stoa.org)."},
-  {"id": "source:congourdeau-2018", "kind": "scholarship", "short": "Congourdeau 2018", "citation": "Marie-Hélène Congourdeau, \"Nicholas Cabasilas of Thessaloniki,\" in Personhood in the Byzantine Christian Tradition, ed. Alexis Torrance and Symeon Paschalidis (Routledge, 2018), pp. 114-127."}
+  {"id": "source:congourdeau-2018", "kind": "scholarship", "short": "Congourdeau 2018", "citation": "Marie-Hélène Congourdeau, \"Nicholas Cabasilas of Thessaloniki,\" in Personhood in the Byzantine Christian Tradition, ed. Alexis Torrance and Symeon Paschalidis (Routledge, 2018), pp. 114-127."},
+  {"id": "source:price-2014", "kind": "translation", "short": "Price 2014", "citation": "Richard Price, The Acts of the Lateran Synod of 649, with contributions by Phil Booth and Catherine Cubitt, Translated Texts for Historians 61 (Liverpool University Press, 2014)."}
 ]

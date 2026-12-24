@@ -8,7 +8,7 @@
  "story": {"study": "maximus", "events": ["event:lateran-649"]},
  "represented": "103 sees, from 110 signatures.",
  "list": "",
- "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns.",
+ "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Four sees follow Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), where the name in Mansi can be read in more than one way. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns.",
  "numbers": [["List number", "list.number"]],
  "facts": [["Region", "see.region"], ["Province (late Roman name)", "see.province"], ["Language", "primary_language"]],
  "regions": {"label": "Region", "field": "see.region"},
