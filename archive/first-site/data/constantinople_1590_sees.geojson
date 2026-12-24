@@ -1,0 +1,3784 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Episcopal Signatories of the Synod of Constantinople (AD 1590)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 93,
+  "total_representatives": 93,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 82,
+   "Tier B - Probable Identification": 9,
+   "Tier C - Unidentified / Regional Placement": 2
+  },
+  "pleiades_verified": 54,
+  "party_counts": {
+   "presided": 1,
+   "patriarchs": 2,
+   "signed": 88,
+   "former": 2
+  },
+  "primary_textual_basis": "Signatures of the synodal deed of May 1590, ed. W. Regel, Analecta Byzantino-Russica (St Petersburg 1891), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against Regel. Pleiades Gazetteer where an ancient place matches; otherwise the dataset coordinates.",
+  "party_method": "The three patriarchs and the former bishops individually; all other hierarchs at group level as signatories.",
+  "unmapped_entries": [
+   {
+    "name": "—",
+    "see_as_written": "“metropolitan”",
+    "list_no": "",
+    "note": "A metropolitan whose see and name are not legible."
+   },
+   {
+    "name": "Ioasaph",
+    "see_as_written": "“Ailous”",
+    "list_no": "",
+    "note": "The see is not identified."
+   },
+   {
+    "name": "—",
+    "see_as_written": "[deleted]",
+    "list_no": "",
+    "note": "Two signatures here are effaced."
+   },
+   {
+    "name": "—",
+    "see_as_written": "[deleted]",
+    "list_no": "",
+    "note": ""
+   },
+   {
+    "name": "—",
+    "see_as_written": "[deleted]",
+    "list_no": "",
+    "note": "Effaced."
+   },
+   {
+    "name": "Michael",
+    "see_as_written": "“…ramsko…”",
+    "list_no": "",
+    "note": "Slavonic: an archbishop Michael; the see (Drama?) is doubtful."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "C1590-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.96539,
+     41.0072
+    ]
+   },
+   "properties": {
+    "id": "C1590-001",
+    "list_number": "—",
+    "name_english": "Jeremias II",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Presided; Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.0072,
+    "longitude": 28.96539,
+    "pleiades_id": "520998",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520998",
+    "barrington_ref": "BAtlas 53 A2 Constantinopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 520998; BAtlas 53 A2 Constantinopolis",
+    "notes": "Ecumenical patriarch; he had consecrated Job in Moscow in January 1589.",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Ecumenical patriarch; he had consecrated Job in Moscow in January 1589."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "C1590-002",
+    "list_number": "—",
+    "name_english": "Joachim",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "The patriarchs of Antioch then resided at Damascus. Patriarch “of the great city of Antioch and all the East”; the patriarchs then resided at Damascus.",
+    "party": "patriarchs",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Patriarch “of the great city of Antioch and all the East”; the patriarchs then resided at Damascus."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "C1590-003",
+    "list_number": "—",
+    "name_english": "Sophronius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Israel & Palestine",
+    "region": "Jerusalem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 811589743",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "patriarchs",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: eastern patriarch who signed the deed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.47436,
+     38.7264
+    ]
+   },
+   "properties": {
+    "id": "C1590-004",
+    "list_number": "—",
+    "name_english": "Euthymius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.7264,
+    "longitude": 35.47436,
+    "pleiades_id": "629035",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629035",
+    "barrington_ref": "BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3424,
+     37.94016
+    ]
+   },
+   "properties": {
+    "id": "C1590-005",
+    "list_number": "—",
+    "name_english": "Sophronius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ephesus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.94016,
+    "longitude": 27.3424,
+    "pleiades_id": "599612",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599612",
+    "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.95297,
+     40.97101
+    ]
+   },
+   "properties": {
+    "id": "C1590-006",
+    "list_number": "—",
+    "name_english": "Gerasimus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.97101,
+    "longitude": 27.95297,
+    "pleiades_id": "511357",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511357",
+    "barrington_ref": "BAtlas 52 B3 Perinthus/Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 511357; BAtlas 52 B3 Perinthus/Heraclea",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.88319,
+     40.38556
+    ]
+   },
+   "properties": {
+    "id": "C1590-007",
+    "list_number": "—",
+    "name_english": "Achilleus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Cyzicus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.38556,
+    "longitude": 27.88319,
+    "pleiades_id": "511218",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511218",
+    "barrington_ref": "BAtlas 52 B4 Cyzicus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 511218; BAtlas 52 B4 Cyzicus",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.91989,
+     40.76519
+    ]
+   },
+   "properties": {
+    "id": "C1590-008",
+    "list_number": "—",
+    "name_english": "Sisinius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nicomedia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.76519,
+    "longitude": 29.91989,
+    "pleiades_id": "511337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511337",
+    "barrington_ref": "BAtlas 52 F3 Nicomedia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 511337; BAtlas 52 F3 Nicomedia",
+    "notes": "Signed twice; counted once.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.85811,
+     39.6688
+    ]
+   },
+   "properties": {
+    "id": "C1590-009",
+    "list_number": "—",
+    "name_english": "Matthew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ioannina",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.6688,
+    "longitude": 20.85811,
+    "pleiades_id": "530900",
+    "pleiades_uri": "https://pleiades.stoa.org/places/530900",
+    "barrington_ref": "BAtlas 54 C2 Ioannina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 530900; BAtlas 54 C2 Ioannina",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.71468,
+     40.42909
+    ]
+   },
+   "properties": {
+    "id": "C1590-010",
+    "list_number": "—",
+    "name_english": "Cyril",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nicaea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.42909,
+    "longitude": 29.71468,
+    "pleiades_id": "511268",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511268",
+    "barrington_ref": "BAtlas 52 F4 Helikore/Nicaea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 511268; BAtlas 52 F4 Helikore/Nicaea",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.629,
+     43.081
+    ]
+   },
+   "properties": {
+    "id": "C1590-011",
+    "list_number": "—",
+    "name_english": "Dionysius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tarnovo",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.081,
+    "longitude": 25.629,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.95289,
+     40.62834
+    ]
+   },
+   "properties": {
+    "id": "C1590-012",
+    "list_number": "—",
+    "name_english": "Metrophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Thessalonica",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.62834,
+    "longitude": 22.95289,
+    "pleiades_id": "491741",
+    "pleiades_uri": "https://pleiades.stoa.org/places/491741",
+    "barrington_ref": "BAtlas 50 C3 Thessalonica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 491741; BAtlas 50 C3 Thessalonica",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.56289,
+     41.67646
+    ]
+   },
+   "properties": {
+    "id": "C1590-013",
+    "list_number": "—",
+    "name_english": "Callistus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Adrianople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.67646,
+    "longitude": 26.56289,
+    "pleiades_id": "501428",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501428",
+    "barrington_ref": "BAtlas 51 H1 Hadrianoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 501428; BAtlas 51 H1 Hadrianoupolis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.517,
+     38.35
+    ]
+   },
+   "properties": {
+    "id": "C1590-014",
+    "list_number": "—",
+    "name_english": "Parthenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Philadelphia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.35,
+    "longitude": 28.517,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.02269,
+     40.9981
+    ]
+   },
+   "properties": {
+    "id": "C1590-015",
+    "list_number": "—",
+    "name_english": "Dorotheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Chalcedon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.9981,
+    "longitude": 29.02269,
+    "pleiades_id": "520988",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520988",
+    "barrington_ref": "BAtlas 53 B3 Chalcedon",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 520988; BAtlas 53 B3 Chalcedon",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.85933,
+     39.94379
+    ]
+   },
+   "properties": {
+    "id": "C1590-016",
+    "list_number": "—",
+    "name_english": "Matthew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ancyra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.94379,
+    "longitude": 32.85933,
+    "pleiades_id": "619103",
+    "pleiades_uri": "https://pleiades.stoa.org/places/619103",
+    "barrington_ref": "BAtlas 63 B1 Ancyra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 619103; BAtlas 63 B1 Ancyra",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.05233,
+     36.68841
+    ]
+   },
+   "properties": {
+    "id": "C1590-017",
+    "list_number": "—",
+    "name_english": "Hierotheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Monemvasia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.68841,
+    "longitude": 23.05233,
+    "pleiades_id": "109466300",
+    "pleiades_uri": "https://pleiades.stoa.org/places/109466300",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 109466300",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.42097,
+     39.63485
+    ]
+   },
+   "properties": {
+    "id": "C1590-018",
+    "list_number": "—",
+    "name_english": "Ioasaph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Larissa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.63485,
+    "longitude": 22.42097,
+    "pleiades_id": "540905",
+    "pleiades_uri": "https://pleiades.stoa.org/places/540905",
+    "barrington_ref": "BAtlas 55 C1 Larissa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 540905; BAtlas 55 C1 Larissa",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.73852,
+     38.24327
+    ]
+   },
+   "properties": {
+    "id": "C1590-019",
+    "list_number": "—",
+    "name_english": "Arsenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Former bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Patras",
+    "see_variants": "List: Old Patras",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.24327,
+    "longitude": 21.73852,
+    "pleiades_id": "570567",
+    "pleiades_uri": "https://pleiades.stoa.org/places/570567",
+    "barrington_ref": "BAtlas 58 B1 Patra(e)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 570567; BAtlas 58 B1 Patra(e)",
+    "notes": "“Formerly of Old Patras”.",
+    "party": "former",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed as former bishop of the see."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.228,
+     36.443
+    ]
+   },
+   "properties": {
+    "id": "C1590-020",
+    "list_number": "—",
+    "name_english": "Callistus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rhodes",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.443,
+    "longitude": 28.228,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.72331,
+     41.00427
+    ]
+   },
+   "properties": {
+    "id": "C1590-021",
+    "list_number": "—",
+    "name_english": "Theophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Trebizond",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.00427,
+    "longitude": 39.72331,
+    "pleiades_id": "857359",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857359",
+    "barrington_ref": "BAtlas 87 E4 Trapezus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 857359; BAtlas 87 E4 Trapezus",
+    "notes": "Trebizond “and Lazica”.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.6,
+     42.0
+    ]
+   },
+   "properties": {
+    "id": "C1590-022",
+    "list_number": "—",
+    "name_english": "Arsenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Of Iberia”, Georgia; placed in the region.",
+    "see": "Iberia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Georgia",
+    "region": "Black Sea north",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Georgia",
+    "latitude": 42.0,
+    "longitude": 43.6,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Of Iberia”, Georgia; placed in the region. The see is not located; the point stands for its region only (regional placement, following the dataset).",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.72395,
+     37.97165
+    ]
+   },
+   "properties": {
+    "id": "C1590-023",
+    "list_number": "—",
+    "name_english": "Nicanor",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Athens",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.97165,
+    "longitude": 23.72395,
+    "pleiades_id": "579885",
+    "pleiades_uri": "https://pleiades.stoa.org/places/579885",
+    "barrington_ref": "BAtlas 59 B3 Athenae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 579885; BAtlas 59 B3 Athenae",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.28464,
+     41.01265
+    ]
+   },
+   "properties": {
+    "id": "C1590-024",
+    "list_number": "—",
+    "name_english": "Nectarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Philippi",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.01265,
+    "longitude": 24.28464,
+    "pleiades_id": "501482",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501482",
+    "barrington_ref": "BAtlas 51 C2 Krenides/Philippi/Col. Augusta Iulia Philippensis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 501482; BAtlas 51 C2 Krenides/Philippi/Col. Augusta Iulia Philippensis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.99009,
+     39.15492
+    ]
+   },
+   "properties": {
+    "id": "C1590-025",
+    "list_number": "—",
+    "name_english": "Macarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Arta",
+    "see_variants": "List: Naupactus and Arta",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.15492,
+    "longitude": 20.99009,
+    "pleiades_id": "530794",
+    "pleiades_uri": "https://pleiades.stoa.org/places/530794",
+    "barrington_ref": "BAtlas 54 C3 Ambracia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 530794; BAtlas 54 C3 Ambracia",
+    "notes": "Naupactus and Arta, seated at Arta.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.72444,
+     42.65958
+    ]
+   },
+   "properties": {
+    "id": "C1590-026",
+    "list_number": "—",
+    "name_english": "Ignatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Mesembria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.65958,
+    "longitude": 27.72444,
+    "pleiades_id": "216882",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216882",
+    "barrington_ref": "BAtlas 22 E6 Mesembria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 216882; BAtlas 22 E6 Mesembria",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.367,
+     37.075
+    ]
+   },
+   "properties": {
+    "id": "C1590-027",
+    "list_number": "—",
+    "name_english": "Theodosius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Lacedaemon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.075,
+    "longitude": 22.367,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Seated at Mystras.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.846,
+     37.262
+    ]
+   },
+   "properties": {
+    "id": "C1590-028",
+    "list_number": "—",
+    "name_english": "Theoleptus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Christianoupolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.262,
+    "longitude": 21.846,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.02012,
+     40.58921
+    ]
+   },
+   "properties": {
+    "id": "C1590-029",
+    "list_number": "—",
+    "name_english": "Cyril",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Neocaesarea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.58921,
+    "longitude": 37.02012,
+    "pleiades_id": "857177",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857177",
+    "barrington_ref": "BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 857177; BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.54245,
+     41.08798
+    ]
+   },
+   "properties": {
+    "id": "C1590-030",
+    "list_number": "—",
+    "name_english": "Ananias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Serres",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.08798,
+    "longitude": 23.54245,
+    "pleiades_id": "501616",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501616",
+    "barrington_ref": "BAtlas 51 B2 Sirra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 501616; BAtlas 51 B2 Sirra",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94448,
+     37.68825
+    ]
+   },
+   "properties": {
+    "id": "C1590-031",
+    "list_number": "—",
+    "name_english": "Symeon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Samos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.68825,
+    "longitude": 26.94448,
+    "pleiades_id": "599925",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599925",
+    "barrington_ref": "BAtlas 61 D2 Samos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 599925; BAtlas 61 D2 Samos",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.50446,
+     41.34428
+    ]
+   },
+   "properties": {
+    "id": "C1590-032",
+    "list_number": "—",
+    "name_english": "Paphnutius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Didymoteicho",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.34428,
+    "longitude": 26.50446,
+    "pleiades_id": "501572",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501572",
+    "barrington_ref": "BAtlas 51 G2 Plotino(u)polis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 501572; BAtlas 51 G2 Plotino(u)polis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.24768,
+     41.0785
+    ]
+   },
+   "properties": {
+    "id": "C1590-033",
+    "list_number": "—",
+    "name_english": "Athanasius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Selymbria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.0785,
+    "longitude": 28.24768,
+    "pleiades_id": "511414",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511414",
+    "barrington_ref": "BAtlas 52 C2 Sely(m)bria/Eudoxiopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 511414; BAtlas 52 C2 Sely(m)bria/Eudoxiopolis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74947,
+     42.14559
+    ]
+   },
+   "properties": {
+    "id": "C1590-034",
+    "list_number": "—",
+    "name_english": "Theophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Philippopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.14559,
+    "longitude": 24.74947,
+    "pleiades_id": "216927",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216927",
+    "barrington_ref": "BAtlas 22 B6 Philippopolis/Trimontium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 216927; BAtlas 22 B6 Philippopolis/Trimontium",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.34289,
+     42.72283
+    ]
+   },
+   "properties": {
+    "id": "C1590-035",
+    "list_number": "—",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Sofia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.72283,
+    "longitude": 23.34289,
+    "pleiades_id": "207439",
+    "pleiades_uri": "https://pleiades.stoa.org/places/207439",
+    "barrington_ref": "BAtlas 21 F7 Serdica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 207439; BAtlas 21 F7 Serdica",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.261,
+     44.117
+    ]
+   },
+   "properties": {
+    "id": "C1590-036",
+    "list_number": "—",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Dristra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 44.117,
+    "longitude": 27.261,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Dristra, modern Silistra.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.80871,
+     37.56812
+    ]
+   },
+   "properties": {
+    "id": "C1590-037",
+    "list_number": "—",
+    "name_english": "Dionysius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nauplion",
+    "see_variants": "List: Nauplion and Argos",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.56812,
+    "longitude": 22.80871,
+    "pleiades_id": "570501",
+    "pleiades_uri": "https://pleiades.stoa.org/places/570501",
+    "barrington_ref": "BAtlas 58 D2 Nauplia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 570501; BAtlas 58 D2 Nauplia",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.188,
+     39.895
+    ]
+   },
+   "properties": {
+    "id": "C1590-038",
+    "list_number": "—",
+    "name_english": "Gabriel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Elasson",
+    "see_variants": "List: Demonikos and Elasson",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.895,
+    "longitude": 22.188,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.087,
+     37.776
+    ]
+   },
+   "properties": {
+    "id": "C1590-039",
+    "list_number": "—",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Seated at Denizli, by the ruins of Laodicea.",
+    "see": "Laodicea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.776,
+    "longitude": 29.087,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Seated at Denizli, by the ruins of Laodicea. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.552,
+     37.764
+    ]
+   },
+   "properties": {
+    "id": "C1590-040",
+    "list_number": "—",
+    "name_english": "Nectarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Pisidia, seated at Isparta (Sparta).",
+    "see": "Pisidia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.764,
+    "longitude": 30.552,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Pisidia, seated at Isparta (Sparta). The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.54705,
+     39.11048
+    ]
+   },
+   "properties": {
+    "id": "C1590-041",
+    "list_number": "—",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Mytilene",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.11048,
+    "longitude": 26.54705,
+    "pleiades_id": "550763",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550763",
+    "barrington_ref": "BAtlas 56 D3 Mytilene",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 550763; BAtlas 56 D3 Mytilene",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.17689,
+     39.36917
+    ]
+   },
+   "properties": {
+    "id": "C1590-042",
+    "list_number": "—",
+    "name_english": "Nectarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Methymna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.36917,
+    "longitude": 26.17689,
+    "pleiades_id": "550738",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550738",
+    "barrington_ref": "BAtlas 56 C3 Methymna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 550738; BAtlas 56 C3 Methymna",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.833,
+     40.653
+    ]
+   },
+   "properties": {
+    "id": "C1590-043",
+    "list_number": "—",
+    "name_english": "Anthimus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Amasea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.653,
+    "longitude": 35.833,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.31765,
+     38.31995
+    ]
+   },
+   "properties": {
+    "id": "C1590-044",
+    "list_number": "—",
+    "name_english": "Laurentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Thebes",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.31995,
+    "longitude": 23.31765,
+    "pleiades_id": "541138",
+    "pleiades_uri": "https://pleiades.stoa.org/places/541138",
+    "barrington_ref": "BAtlas 55 E4 Thebae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 541138; BAtlas 55 E4 Thebae",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.828,
+     41.031
+    ]
+   },
+   "properties": {
+    "id": "C1590-045",
+    "list_number": "—",
+    "name_english": "—",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Zichna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.031,
+    "longitude": 23.828,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Signed without his name. The metropolitan of Zichna signed without his name.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.69427,
+     42.42036
+    ]
+   },
+   "properties": {
+    "id": "C1590-046",
+    "list_number": "—",
+    "name_english": "Euthymius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Sozopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.42036,
+    "longitude": 27.69427,
+    "pleiades_id": "216706",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216706",
+    "barrington_ref": "BAtlas 22 E6 Apollonia Pontica/Sozopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 216706; BAtlas 22 E6 Apollonia Pontica/Sozopolis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.641,
+     42.562
+    ]
+   },
+   "properties": {
+    "id": "C1590-047",
+    "list_number": "—",
+    "name_english": "Theoleptus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Anchialos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.562,
+    "longitude": 27.641,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.91347,
+     43.20616
+    ]
+   },
+   "properties": {
+    "id": "C1590-048",
+    "list_number": "—",
+    "name_english": "Acacius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Varna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.20616,
+    "longitude": 27.91347,
+    "pleiades_id": "216904",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216904",
+    "barrington_ref": "BAtlas 22 E5 Odessus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 216904; BAtlas 22 E5 Odessus",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.14139,
+     38.4172
+    ]
+   },
+   "properties": {
+    "id": "C1590-049",
+    "list_number": "—",
+    "name_english": "Macarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Smyrna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.4172,
+    "longitude": 27.14139,
+    "pleiades_id": "550893",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550893",
+    "barrington_ref": "BAtlas 56 E5 Smyrna/Eurydikeia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 550893; BAtlas 56 E5 Smyrna/Eurydikeia",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.14124,
+     37.63219
+    ]
+   },
+   "properties": {
+    "id": "C1590-050",
+    "list_number": "—",
+    "name_english": "Methodius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Icaria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.63219,
+    "longitude": 26.14124,
+    "pleiades_id": "599667",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599667",
+    "barrington_ref": "BAtlas 61 C2 Ikaros Ins.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 599667; BAtlas 61 C2 Ikaros Ins.",
+    "notes": "“Nikaria”, Icaria.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-051",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.034,
+     39.601
+    ]
+   },
+   "properties": {
+    "id": "C1590-051",
+    "list_number": "—",
+    "name_english": "Methodius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kamachos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.601,
+    "longitude": 39.034,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Kamachos, modern Kemah.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-052",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.136,
+     40.997
+    ]
+   },
+   "properties": {
+    "id": "C1590-052",
+    "list_number": "—",
+    "name_english": "Parthenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Peritheorion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.997,
+    "longitude": 25.136,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-053",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.32436,
+     40.75054
+    ]
+   },
+   "properties": {
+    "id": "C1590-053",
+    "list_number": "—",
+    "name_english": "Cyril",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ganos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.75054,
+    "longitude": 27.32436,
+    "pleiades_id": "511415",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511415",
+    "barrington_ref": "BAtlas 52 A3 Serreion Teichos/Ganos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 511415; BAtlas 52 A3 Serreion Teichos/Ganos",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-054",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.15974,
+     35.59665
+    ]
+   },
+   "properties": {
+    "id": "C1590-054",
+    "list_number": "—",
+    "name_english": "Theodulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Karpathos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 35.59665,
+    "longitude": 27.15974,
+    "pleiades_id": "589841",
+    "pleiades_uri": "https://pleiades.stoa.org/places/589841",
+    "barrington_ref": "BAtlas 60 E4 Karpathos Ins.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 589841; BAtlas 60 E4 Karpathos Ins.",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.39216,
+     36.76836
+    ]
+   },
+   "properties": {
+    "id": "C1590-055",
+    "list_number": "—",
+    "name_english": "Paphnutius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Side",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.76836,
+    "longitude": 31.39216,
+    "pleiades_id": "639105",
+    "pleiades_uri": "https://pleiades.stoa.org/places/639105",
+    "barrington_ref": "BAtlas 65 F4 Side",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 639105; BAtlas 65 F4 Side",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-056",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.382,
+     45.031
+    ]
+   },
+   "properties": {
+    "id": "C1590-056",
+    "list_number": "—",
+    "name_english": "Ioasaph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kaffa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Ukraine",
+    "region": "Black Sea north",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Ukraine",
+    "latitude": 45.031,
+    "longitude": 35.382,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Kaffa, modern Feodosia, in the Crimea.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.517,
+     41.623
+    ]
+   },
+   "properties": {
+    "id": "C1590-057",
+    "list_number": "—",
+    "name_english": "Antony",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Vrysis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.623,
+    "longitude": 27.517,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Vrysis, modern Pınarhisar.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.957,
+     45.271
+    ]
+   },
+   "properties": {
+    "id": "C1590-058",
+    "list_number": "—",
+    "name_english": "Anthimus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Proilavon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Romania",
+    "region": "Danubian principalities",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Romania",
+    "latitude": 45.271,
+    "longitude": 27.957,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Proilavon, modern Brăila.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-059",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.735,
+     41.566
+    ]
+   },
+   "properties": {
+    "id": "C1590-059",
+    "list_number": "—",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nevrokop",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 41.566,
+    "longitude": 23.735,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-060",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.13298,
+     38.37224
+    ]
+   },
+   "properties": {
+    "id": "C1590-060",
+    "list_number": "—",
+    "name_english": "Metrophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Chios",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.37224,
+    "longitude": 26.13298,
+    "pleiades_id": "550496",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550496",
+    "barrington_ref": "BAtlas 56 C5 Chios",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 550496; BAtlas 56 C5 Chios",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-061",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.957,
+     45.271
+    ]
+   },
+   "properties": {
+    "id": "C1590-061",
+    "list_number": "—",
+    "name_english": "Nectarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Former bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Proilavon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Romania",
+    "region": "Danubian principalities",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Romania",
+    "latitude": 45.271,
+    "longitude": 27.957,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Formerly of Proilavon.",
+    "party": "former",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed as former bishop of the see."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-062",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.71312,
+     38.80734
+    ]
+   },
+   "properties": {
+    "id": "C1590-062",
+    "list_number": "—",
+    "name_english": "Neophytus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Leucas",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.80734,
+    "longitude": 20.71312,
+    "pleiades_id": "530974",
+    "pleiades_uri": "https://pleiades.stoa.org/places/530974",
+    "barrington_ref": "BAtlas 54 C4 Leucas",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 530974; BAtlas 54 C4 Leucas",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-063",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.878,
+     43.991
+    ]
+   },
+   "properties": {
+    "id": "C1590-063",
+    "list_number": "—",
+    "name_english": "Anthimus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Vidin",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.991,
+    "longitude": 22.878,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-064",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.517,
+     41.025
+    ]
+   },
+   "properties": {
+    "id": "C1590-064",
+    "list_number": "—",
+    "name_english": "Methodius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rhizaeum",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.025,
+    "longitude": 40.517,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-065",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.093,
+     41.63
+    ]
+   },
+   "properties": {
+    "id": "C1590-065",
+    "list_number": "—",
+    "name_english": "Dorotheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Medeia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.63,
+    "longitude": 28.093,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Medeia, modern Kıyıköy.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-066",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.686,
+     40.773
+    ]
+   },
+   "properties": {
+    "id": "C1590-066",
+    "list_number": "—",
+    "name_english": "Arsenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Ischanion, modern İşhan.",
+    "see": "Ischanion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.773,
+    "longitude": 41.686,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Ischanion, modern İşhan. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-067",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.5,
+     43.2
+    ]
+   },
+   "properties": {
+    "id": "C1590-067",
+    "list_number": "—",
+    "name_english": "Pachomius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Alania, in the northern Caucasus; placed in the region.",
+    "see": "Alania",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Black Sea north",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 43.2,
+    "longitude": 44.5,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Alania, in the northern Caucasus; placed in the region. The see is not located; the point stands for its region only (regional placement, following the dataset).",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-068",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.37759,
+     37.10387
+    ]
+   },
+   "properties": {
+    "id": "C1590-068",
+    "list_number": "—",
+    "name_english": "Ioasaph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Naxos",
+    "see_variants": "List: Paronaxia",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.10387,
+    "longitude": 25.37759,
+    "pleiades_id": "599821",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599821",
+    "barrington_ref": "BAtlas 61 A3 Naxos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 599821; BAtlas 61 A3 Naxos",
+    "notes": "Paros and Naxos.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-069",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.22909,
+     39.90502
+    ]
+   },
+   "properties": {
+    "id": "C1590-069",
+    "list_number": "—",
+    "name_english": "Metrophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Lemnos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.90502,
+    "longitude": 25.22909,
+    "pleiades_id": "550693",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550693",
+    "barrington_ref": "BAtlas 56 A2 Lemnos Ins.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 550693; BAtlas 56 A2 Lemnos Ins.",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-070",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.28991,
+     36.8936
+    ]
+   },
+   "properties": {
+    "id": "C1590-070",
+    "list_number": "—",
+    "name_english": "Dionysius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.8936,
+    "longitude": 27.28991,
+    "pleiades_id": "599728",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599728",
+    "barrington_ref": "BAtlas 61 E4 Kos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 599728; BAtlas 61 E4 Kos",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-071",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.08573,
+     40.7249
+    ]
+   },
+   "properties": {
+    "id": "C1590-071",
+    "list_number": "—",
+    "name_english": "Pachomius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ainos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.7249,
+    "longitude": 26.08573,
+    "pleiades_id": "501337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501337",
+    "barrington_ref": "BAtlas 51 G3 Ainos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 501337; BAtlas 51 G3 Ainos",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-072",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.237,
+     38.869
+    ]
+   },
+   "properties": {
+    "id": "C1590-072",
+    "list_number": "—",
+    "name_english": "Gabriel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Neopatras",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.869,
+    "longitude": 22.237,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“New Patras”, modern Ypati.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-073",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.48,
+     39.95
+    ]
+   },
+   "properties": {
+    "id": "C1590-073",
+    "list_number": "—",
+    "name_english": "Arsenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Pogoniani",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.95,
+    "longitude": 20.48,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-074",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.39793,
+     40.91913
+    ]
+   },
+   "properties": {
+    "id": "C1590-074",
+    "list_number": "—",
+    "name_english": "Euthymius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kerasous",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.91913,
+    "longitude": 38.39793,
+    "pleiades_id": "857185",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857185",
+    "barrington_ref": "BAtlas 87 D4 Kerasous/Pharnakeia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 857185; BAtlas 87 D4 Kerasous/Pharnakeia",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-075",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.80184,
+     39.41555
+    ]
+   },
+   "properties": {
+    "id": "C1590-075",
+    "list_number": "—",
+    "name_english": "Ignatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Phanarion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.41555,
+    "longitude": 21.80184,
+    "pleiades_id": "540841",
+    "pleiades_uri": "https://pleiades.stoa.org/places/540841",
+    "barrington_ref": "BAtlas 55 B2 Ithome/Thamiai",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 540841; BAtlas 55 B2 Ithome/Thamiai",
+    "notes": "The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-076",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.87861,
+     37.90564
+    ]
+   },
+   "properties": {
+    "id": "C1590-076",
+    "list_number": "—",
+    "name_english": "Laurentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Corinth",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.90564,
+    "longitude": 22.87861,
+    "pleiades_id": "570182",
+    "pleiades_uri": "https://pleiades.stoa.org/places/570182",
+    "barrington_ref": "BAtlas 58 D2 Corinthus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 570182; BAtlas 58 D2 Corinthus",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-077",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.467,
+     40.90713
+    ]
+   },
+   "properties": {
+    "id": "C1590-077",
+    "list_number": "—",
+    "name_english": "Dionysius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Chersonesus and Panion”; the reading is doubtful.",
+    "see": "Panion",
+    "see_variants": "List: Chersonesus and Panion",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.90713,
+    "longitude": 27.467,
+    "pleiades_id": "511351",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511351",
+    "barrington_ref": "BAtlas 52 A3 Panion/Theodosiopolis",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 511351; BAtlas 52 A3 Panion/Theodosiopolis",
+    "notes": "“Chersonesus and Panion”; the reading is doubtful. “Bishop of Chersonesus and Panion”, Regel’s reading doubtful; placed at Panion. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-078",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.595,
+     38.463
+    ]
+   },
+   "properties": {
+    "id": "C1590-078",
+    "list_number": "—",
+    "name_english": "Laurentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Euripus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.463,
+    "longitude": 23.595,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Euripus, modern Chalcis.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-079",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.0291,
+     36.2295
+    ]
+   },
+   "properties": {
+    "id": "C1590-079",
+    "list_number": "—",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kythera",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.2295,
+    "longitude": 23.0291,
+    "pleiades_id": "570400",
+    "pleiades_uri": "https://pleiades.stoa.org/places/570400",
+    "barrington_ref": "BAtlas 58 inset Kythera",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 570400; BAtlas 58 inset Kythera",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-080",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.817,
+     43.162
+    ]
+   },
+   "properties": {
+    "id": "C1590-080",
+    "list_number": "—",
+    "name_english": "Spyridon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Preslav",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.162,
+    "longitude": 26.817,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-081",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.024,
+     43.613
+    ]
+   },
+   "properties": {
+    "id": "C1590-081",
+    "list_number": "—",
+    "name_english": "Jeremias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Cherven",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.613,
+    "longitude": 26.024,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-082",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.718,
+     43.137
+    ]
+   },
+   "properties": {
+    "id": "C1590-082",
+    "list_number": "—",
+    "name_english": "Theophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Lovech",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.137,
+    "longitude": 24.718,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-083",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.93951,
+     42.0994
+    ]
+   },
+   "properties": {
+    "id": "C1590-083",
+    "list_number": "—",
+    "name_english": "Antony",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Agathopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bulgaria",
+    "region": "Bulgaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.0994,
+    "longitude": 27.93951,
+    "pleiades_id": "216721",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216721",
+    "barrington_ref": "BAtlas 22 E6 Aulaiouteichos/Agathopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 216721; BAtlas 22 E6 Aulaiouteichos/Agathopolis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-084",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.88668,
+     40.39336
+    ]
+   },
+   "properties": {
+    "id": "C1590-084",
+    "list_number": "—",
+    "name_english": "Macarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ierissos",
+    "see_variants": "List: Ierissos and Mount Athos",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.39336,
+    "longitude": 23.88668,
+    "pleiades_id": "501339",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501339",
+    "barrington_ref": "BAtlas 51 B4 Akanthos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 501339; BAtlas 51 B4 Akanthos",
+    "notes": "The signature is damaged by water.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-085",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.462,
+     41.143
+    ]
+   },
+   "properties": {
+    "id": "C1590-085",
+    "list_number": "—",
+    "name_english": "Theonas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Metrae",
+    "see_variants": "List: Metrae and Athyra",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.143,
+    "longitude": 28.462,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-086",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.508,
+     40.978
+    ]
+   },
+   "properties": {
+    "id": "C1590-086",
+    "list_number": "—",
+    "name_english": "Ignatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rhaedestus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.978,
+    "longitude": 27.508,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-087",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.236,
+     40.666
+    ]
+   },
+   "properties": {
+    "id": "C1590-087",
+    "list_number": "—",
+    "name_english": "Euthymius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Myriophyton",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Turkey",
+    "region": "Constantinople & Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.666,
+    "longitude": 27.236,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-088",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.348,
+     37.503
+    ]
+   },
+   "properties": {
+    "id": "C1590-088",
+    "list_number": "—",
+    "name_english": "Silvester",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Damala",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.503,
+    "longitude": 23.348,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Damala, by ancient Troezen.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-089",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.70444,
+     36.81435
+    ]
+   },
+   "properties": {
+    "id": "C1590-089",
+    "list_number": "—",
+    "name_english": "Arsenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Methone",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.81435,
+    "longitude": 21.70444,
+    "pleiades_id": "570483",
+    "pleiades_uri": "https://pleiades.stoa.org/places/570483",
+    "barrington_ref": "BAtlas 58 B4 Methone/Mothone",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Pleiades 570483; BAtlas 58 B4 Methone/Mothone",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-090",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.573,
+     40.371
+    ]
+   },
+   "properties": {
+    "id": "C1590-090",
+    "list_number": "—",
+    "name_english": "Zosimas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kitros",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.371,
+    "longitude": 22.573,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-091",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.73,
+     40.64
+    ]
+   },
+   "properties": {
+    "id": "C1590-091",
+    "list_number": "—",
+    "name_english": "Acacius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kampania",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.64,
+    "longitude": 22.73,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-092",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.733,
+     38.503
+    ]
+   },
+   "properties": {
+    "id": "C1590-092",
+    "list_number": "—",
+    "name_english": "Sophronius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Daulia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greece",
+    "region": "Greece & the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.503,
+    "longitude": 22.733,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C1590-093",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.255,
+     47.651
+    ]
+   },
+   "properties": {
+    "id": "C1590-093",
+    "list_number": "—",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Slavonic: “…of Moldavia, George”, Gheorghe Movilă, then seated at Suceava.",
+    "see": "Suceava",
+    "see_variants": "List: Moldavia",
+    "province_or_country": "Romania",
+    "region": "Danubian principalities",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Romania",
+    "latitude": 47.651,
+    "longitude": 26.255,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Slavonic: “…of Moldavia, George”, Gheorghe Movilă, then seated at Suceava. A Slavonic signature, “…of Moldavia, George”, read as Gheorghe Movilă, metropolitan of Moldavia, then seated at Suceava; the start is lost. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the deed recognising the patriarchate of Moscow."
+   }
+  }
+ ]
+}

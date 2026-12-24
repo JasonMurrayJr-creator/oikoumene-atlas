@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oikoumene: A Historical Atlas of the Christian World</title>
+  <meta name="description" content="An open atlas of the bishops and sees recorded at the councils and synods of the early Church, from Carthage (256) to Constantinople (1590). 4,370 places on 36 maps, each with a confidence tier." />
+  <meta property="og:title" content="Oikoumene: A Historical Atlas of the Christian World" />
+  <meta property="og:description" content="Every name on a council list was a place. 4,370 places on 36 maps of councils and synods, AD 256 to 1590." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/" />
+  <meta name="theme-color" content="#ebe4d5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/lenis.css" />
+  <style>
+    :root {
+      --paper: #ebe4d5;
+      --paper-2: #e3dac7;
+      --land: #d8cbb0;
+      --ink: #1c1915;
+      --ink-2: #4a443b;
+      --ink-3: #7a7264;
+      --rule: rgba(28, 25, 21, 0.14);
+      --night: #1a1713;
+      --night-2: #26221c;
+      --on-night: #ebe4d5;
+      --on-night-2: #b3a995;
+      --rubric: #9a2f22;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+      --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+      --pad: clamp(20px, 4vw, 64px);
+      --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .18 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; overflow-x: clip; }
+    html { background: var(--paper); -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: var(--sans);
+      color: var(--ink);
+      background: var(--paper) var(--grain);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; }
+    em.s { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+    .mono { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 999px; text-decoration: none; }
+    .skip:focus { top: 12px; }
+    :focus-visible { outline: 2px solid var(--rubric); outline-offset: 3px; border-radius: 6px; }
+
+    /* ---------- nav ---------- */
+    .nav {
+      position: fixed; inset: 0 0 auto 0; z-index: 50;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 18px var(--pad);
+      color: #ebe4d5; mix-blend-mode: difference;
+      pointer-events: none;
+    }
+    .nav a { pointer-events: auto; text-decoration: none; }
+    .brand { display: inline-flex; align-items: baseline; gap: 10px; font-weight: 600; font-size: 17px; letter-spacing: -0.02em; }
+    .brand .mono { font-size: 10px; opacity: 0.8; }
+    .nav-links { display: flex; gap: clamp(14px, 2.4vw, 32px); }
+    .nav-links a { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .nav-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    /* ---------- pills ---------- */
+    .pill {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 13px 22px; border-radius: 999px;
+      font-size: 14.5px; font-weight: 500; letter-spacing: -0.005em;
+      text-decoration: none; white-space: nowrap;
+      transition: transform 0.5s var(--ease), background-color 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease);
+    }
+    .pill .arr { display: inline-block; transition: transform 0.5s var(--ease); }
+    .pill:hover .arr { transform: translateX(4px); }
+    .pill--ink { background: var(--ink); color: var(--paper); }
+    .pill--ink:hover { background: var(--rubric); }
+    .pill--line { border: 1px solid var(--ink); color: var(--ink); }
+    .pill--line:hover { background: var(--ink); color: var(--paper); }
+    .pill--small { padding: 9px 16px; font-size: 13px; }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative; min-height: 100svh;
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 72px);
+      align-items: center;
+      padding: 110px var(--pad) 72px;
+    }
+    .eyebrow { color: var(--rubric); margin: 0 0 22px; display: flex; align-items: center; gap: 12px; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; flex: none; }
+    .hero h1 {
+      margin: 0; font-weight: 600; letter-spacing: -0.045em; line-height: 0.94;
+      font-size: clamp(46px, 7.2vw, 122px);
+      text-wrap: balance;
+    }
+    .hero h1 em.s { font-size: 1.08em; letter-spacing: -0.02em; color: var(--rubric); }
+    .lede { max-width: 34em; margin: 30px 0 0; font-size: clamp(16px, 1.35vw, 19px); color: var(--ink-2); text-wrap: pretty; }
+    .lede strong { color: var(--ink); font-weight: 600; }
+    .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .byline { margin-top: 44px; color: var(--ink-3); }
+
+    .roll {
+      position: relative; align-self: stretch; max-height: min(78svh, 760px); min-height: 420px;
+      border-left: 1px solid var(--rule); padding-left: clamp(18px, 2.4vw, 36px);
+      display: flex; flex-direction: column;
+    }
+    .roll-head { display: flex; justify-content: space-between; gap: 12px; color: var(--ink-3); padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+    .roll-win {
+      position: relative; flex: 1; overflow: hidden;
+      -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 80%, transparent 100%);
+              mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 80%, transparent 100%);
+    }
+    .roll-track { list-style: none; margin: 0; padding: 0; }
+    .js .roll-track { animation: roll 90s linear infinite; }
+    .roll-win:hover .roll-track { animation-play-state: paused; }
+    @keyframes roll { to { transform: translateY(-50%); } }
+    .roll-track li {
+      display: grid; grid-template-columns: 3.4em minmax(0, 1fr) auto; gap: 14px; align-items: baseline;
+      padding: 11px 0; border-bottom: 1px solid var(--rule);
+    }
+    .roll-track .y { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; color: var(--rubric); }
+    .roll-track .n { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .roll-track .n i { font-family: var(--serif); font-size: 1.12em; color: var(--ink-3); padding: 0 0.22em; }
+    .roll-track .c { font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: 0.04em; white-space: nowrap; }
+    .scroll-cue { position: absolute; left: var(--pad); bottom: 26px; color: var(--ink-3); display: flex; align-items: center; gap: 10px; }
+    .scroll-cue span.l { width: 1px; height: 30px; background: var(--ink-3); transform-origin: top; animation: cue 2.4s var(--ease) infinite; }
+    @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform: scaleY(1); transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+    /* ---------- the journey (pinned stage) ---------- */
+    .stage { position: relative; height: 1000svh; }
+    .no-js .stage { display: none; }
+    .stage__pin { position: sticky; top: 0; height: 100svh; overflow: hidden; background: var(--paper) var(--grain); }
+    .map { position: absolute; inset: 0; }
+    .map svg, .map canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .map canvas { pointer-events: none; }
+    .labels { position: absolute; inset: 0; pointer-events: none; }
+    .sea {
+      position: absolute; left: 0; top: 0;
+      font-family: var(--serif); font-style: italic; font-size: clamp(15px, 1.25vw, 20px);
+      letter-spacing: 0.16em; color: var(--ink-3); opacity: 0.6; white-space: nowrap;
+    }
+    .seat { position: absolute; left: 0; top: 0; width: 0; height: 0; transition: opacity 0.4s var(--ease); }
+    .seat .ring {
+      position: absolute; left: -7px; top: -7px; width: 14px; height: 14px; border-radius: 50%;
+      border: 1.5px solid var(--rubric); background: rgba(235, 228, 213, 0.55);
+    }
+    .seat .ring::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: var(--rubric); }
+    .seat .nm {
+      position: absolute; left: 14px; top: -16px; white-space: nowrap;
+      font-family: var(--serif); font-style: italic; font-size: clamp(20px, 1.9vw, 30px); line-height: 1; color: var(--rubric);
+      text-shadow: 0 0 6px var(--paper), 0 0 2px var(--paper), 0 0 1px var(--paper);
+      opacity: 0; transform: translateY(6px); transition: opacity 0.6s var(--ease), transform 0.8s var(--ease);
+    }
+    .seat .nm small { display: block; margin-top: 5px; font-family: var(--mono); font-style: normal; font-size: 10px; letter-spacing: 0.14em; color: var(--ink-2); }
+    .seat.is-on .nm { opacity: 1; transform: none; }
+    .seat.nm-left .nm { left: auto; right: 14px; text-align: right; }
+
+    .readout { position: absolute; top: clamp(70px, 9svh, 96px); right: var(--pad); text-align: right; pointer-events: none; }
+    .readout .yr { display: flex; align-items: baseline; justify-content: flex-end; gap: 10px; }
+    .readout .yr .mono { color: var(--rubric); }
+    .readout .num {
+      font-weight: 600; font-size: clamp(56px, 8.4vw, 132px); letter-spacing: -0.05em; line-height: 0.85;
+      font-variant-numeric: tabular-nums;
+    }
+    .readout .cnt { margin-top: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+    .cards {
+      position: absolute; left: var(--pad); top: 50%; transform: translateY(-46%);
+      width: min(400px, 34vw); display: grid;
+    }
+    .card {
+      grid-area: 1 / 1; align-self: center;
+      background: rgba(239, 233, 220, 0.9);
+      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+      border: 1px solid var(--rule); border-radius: 28px;
+      padding: clamp(22px, 2.2vw, 32px);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) inset, 0 30px 60px -40px rgba(28, 25, 21, 0.45);
+      opacity: 0; visibility: hidden; transform: translateY(18px);
+      transition: opacity 0.6s var(--ease), transform 0.9s var(--ease), visibility 0s linear 0.6s;
+    }
+    .card.is-on { opacity: 1; visibility: visible; transform: none; transition: opacity 0.7s var(--ease) 0.1s, transform 1s var(--ease) 0.1s, visibility 0s; }
+    .card .mono { color: var(--rubric); }
+    .card h3 { margin: 12px 0 12px; font-weight: 600; font-size: clamp(26px, 2.5vw, 38px); letter-spacing: -0.035em; line-height: 1.02; }
+    .card p { margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+    .card .facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0 20px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--ink); }
+    .card .facts span { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+    .card .facts b { font-family: var(--sans); font-size: 15px; letter-spacing: -0.01em; font-weight: 600; margin-right: 6px; text-transform: none; }
+    .card .gap { height: 20px; }
+
+    .rail { position: absolute; left: var(--pad); right: var(--pad); bottom: 28px; height: 30px; pointer-events: none; }
+    .rail .track { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--rule); }
+    .rail .fill { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--ink); transform-origin: left; transform: scaleX(0); }
+    .rail .tick { position: absolute; top: -4px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--ink-3); transition: color 0.4s var(--ease); }
+    .rail .tick::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--paper); border: 1px solid currentColor; transition: background-color 0.4s var(--ease); }
+    .rail .tick.is-past { color: var(--ink); }
+    .rail .tick.is-past::before { background: var(--ink); }
+    .rail .tick.is-now { color: var(--rubric); }
+    .rail .tick.is-now::before { background: var(--rubric); }
+    .rail .tick .mono { font-size: 10px; letter-spacing: 0.12em; white-space: nowrap; }
+    .rail .tick .nm-l { display: none; }
+    .rail .tick.is-now .nm-l { display: inline; }
+
+    /* ---------- sections ---------- */
+    .sec { position: relative; padding: clamp(96px, 14svh, 168px) var(--pad); }
+    .sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 56px; align-items: end; margin-bottom: clamp(48px, 7svh, 88px); }
+    .sec-head h2 { margin: 0; font-weight: 600; font-size: clamp(40px, 6vw, 96px); letter-spacing: -0.045em; line-height: 0.95; }
+    .sec-head p { margin: 0; color: var(--ink-2); max-width: 34em; font-size: clamp(15.5px, 1.2vw, 18px); }
+
+    .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+    .tier { padding: 28px 28px 32px 0; border-right: 1px solid var(--rule); }
+    .tier + .tier { padding-left: 28px; }
+    .tier:last-child { border-right: 0; }
+    .tier .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 30px; }
+    .tier .glyph { width: 34px; height: 34px; }
+    .tier .big { font-weight: 600; font-size: clamp(56px, 7vw, 112px); letter-spacing: -0.05em; line-height: 0.85; font-variant-numeric: tabular-nums; }
+    .tier h3 { margin: 16px 0 8px; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; }
+    .tier p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 26em; }
+    .tier .bar { margin-top: 22px; height: 3px; background: var(--rule); border-radius: 999px; overflow: hidden; }
+    .tier .bar i { display: block; height: 100%; background: var(--ink); transform-origin: left; transform: scaleX(var(--w)); }
+    .js .tier .bar i { transform: scaleX(0); transition: transform 1.4s var(--ease) 0.2s; }
+    .js .tier.is-in .bar i { transform: scaleX(var(--w)); }
+    .note {
+      margin-top: clamp(40px, 6svh, 64px); display: flex; gap: 18px; align-items: flex-start;
+      padding: 22px 26px; border-radius: 28px; background: var(--paper-2); max-width: 760px;
+    }
+    .note .mono { color: var(--rubric); flex: none; padding-top: 3px; }
+    .note p { margin: 0; color: var(--ink-2); font-size: 15px; }
+
+    /* council index */
+    .index { border-top: 1px solid var(--ink); }
+    .row {
+      display: grid; grid-template-columns: minmax(150px, 0.6fr) minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 48px);
+      align-items: center; padding: clamp(28px, 4svh, 44px) 0; border-bottom: 1px solid var(--rule);
+    }
+    .row .yr { font-weight: 600; font-size: clamp(64px, 8.6vw, 148px); letter-spacing: -0.06em; line-height: 0.8; font-variant-numeric: tabular-nums; transition: color 0.5s var(--ease); }
+    .row .yr sup { font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: 0.14em; vertical-align: top; margin-left: 8px; color: var(--ink-3); }
+    .row:hover .yr { color: var(--rubric); }
+    .row h3 { margin: 8px 0 10px; font-size: clamp(24px, 2.4vw, 36px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; }
+    .row h3 a { text-decoration: none; }
+    .row .where { color: var(--rubric); }
+    .row p { margin: 0; color: var(--ink-2); max-width: 36em; font-size: 15.5px; }
+    .row .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 20px; }
+    .row .dl { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); text-underline-offset: 4px; }
+    .row .dl:hover { color: var(--rubric); }
+    .mini { width: 100%; aspect-ratio: 16 / 10; display: block; border-radius: 18px; background: var(--paper-2); }
+    /* collections */
+    .jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 clamp(40px, 6svh, 72px); }
+    .jump a { display: inline-flex; align-items: baseline; gap: 10px; padding: 10px 16px; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; font-size: 14px; color: var(--ink); transition: border-color 0.3s var(--ease), color 0.3s var(--ease); }
+    .jump a:hover { border-color: var(--ink); color: var(--rubric); }
+    .jump .mono { font-size: 10.5px; color: var(--ink-3); letter-spacing: 0.1em; }
+    .jump .mono b { color: var(--rubric); font-weight: 400; }
+    .coll { scroll-margin-top: 80px; }
+    .coll + .coll { margin-top: clamp(72px, 11svh, 132px); }
+    .coll-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px clamp(18px, 3vw, 40px); align-items: baseline; padding-bottom: 22px; }
+    .coll-num { font-family: var(--serif); font-style: italic; font-size: clamp(34px, 4vw, 58px); line-height: 1; color: var(--rubric); min-width: 1.4em; }
+    .coll-head h3 { margin: 0; font-size: clamp(28px, 3.4vw, 50px); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+    .coll-head p { margin: 12px 0 0; color: var(--ink-2); max-width: 40em; font-size: 15.5px; }
+    .coll-count { color: var(--ink-3); font-size: 11px; white-space: nowrap; }
+    .recv { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 6px; margin-top: 14px; }
+    .recv .lbl { font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); margin-right: 4px; }
+    .tag { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; line-height: 1.4; border: 1px solid var(--rule); color: var(--ink-2); background: rgba(255, 255, 255, 0.18); white-space: nowrap; }
+    .tag--eo { border-color: rgba(154, 47, 34, 0.45); color: var(--rubric); }
+    .tag--cath { border-color: rgba(28, 25, 21, 0.4); color: var(--ink); }
+    .tag--oo { border-color: rgba(122, 82, 20, 0.45); color: #7a5214; }
+    .tag--coe { border-color: rgba(31, 84, 99, 0.45); color: #1f5463; }
+    .tag sup { font-size: 0.8em; margin-left: 1px; }
+    .fn { margin: 18px 0 0; color: var(--ink-3); font-size: 13.5px; max-width: 52em; }
+    .soon { border: 1px dashed rgba(28, 25, 21, 0.38); border-radius: 22px; padding: clamp(22px, 3vw, 34px); display: grid; gap: 10px; }
+    .soon .mono { color: var(--rubric); font-size: 10.5px; letter-spacing: 0.16em; }
+    .soon h4 { margin: 0; font-size: clamp(20px, 2vw, 26px); font-weight: 600; letter-spacing: -0.03em; }
+    .soon p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 38em; }
+    .soon p i { font-family: var(--serif); font-size: 1.06em; }
+    .soons { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; border-top: 1px solid var(--ink); padding-top: 26px; }
+    .soons--one { grid-template-columns: minmax(0, 1fr); }
+    .index + .soons { border-top: 0; }
+    .grp + .grp { margin-top: clamp(44px, 7svh, 80px); }
+    .grp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 6px 0 14px; }
+    .grp-head h4 { margin: 0; font-size: clamp(20px, 2vw, 28px); font-weight: 600; letter-spacing: -0.03em; }
+    .grp-head h4 .mono { display: block; margin-bottom: 6px; font-size: 10.5px; font-weight: 400; letter-spacing: 0.16em; color: var(--rubric); }
+    .grp-head > .mono { color: var(--ink-3); font-size: 11px; white-space: nowrap; }
+    .grp .soons { border-top: 0; padding-top: 18px; }
+    .row .yr.yr--long { font-size: clamp(54px, 6.6vw, 116px); }
+    .recv .rnote { font-family: var(--serif); font-style: italic; font-size: 14.5px; color: var(--ink-2); margin-left: 4px; }
+    .mini-wrap { position: relative; display: block; }
+    .mini-wrap .mono { position: absolute; right: 14px; bottom: 12px; font-size: 10px; color: var(--ink-3); }
+
+
+    /* ---------- beyond the councils (roadmap) ---------- */
+    .beyond { padding-top: 0; }
+    .road { position: relative; --rx: clamp(46px, 5.4vw, 84px); }
+    .road::before { content: ""; position: absolute; left: 10px; top: 18px; bottom: 30px; border-left: 1px dashed rgba(28, 25, 21, 0.38); }
+    .stop { position: relative; padding-left: var(--rx); }
+    .stop + .stop { margin-top: clamp(56px, 8svh, 96px); }
+    .stop .node { position: absolute; left: 2px; top: 6px; width: 15px; height: 15px; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--paper); }
+    .stop--live .node { background: var(--rubric); border-color: var(--rubric); box-shadow: 0 0 0 6px rgba(154, 47, 34, 0.14); }
+    .stop--graph .node { border-color: var(--rubric); box-shadow: 0 0 0 4px var(--paper), 0 0 0 5.5px var(--rubric); }
+    .stop-lbl { display: block; color: var(--rubric); margin: 0 0 14px; }
+    .stop h3 { margin: 0; font-size: clamp(28px, 3.4vw, 50px); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+    .stop > p, .stop-text > p { margin: 14px 0 0; color: var(--ink-2); max-width: 40em; font-size: clamp(15.5px, 1.2vw, 18px); }
+    .found { margin-top: 26px; border-radius: 28px; background: var(--paper-2); padding: clamp(22px, 3vw, 36px); }
+    .found > p { margin: 0; color: var(--ink-2); max-width: 46em; font-size: 15.5px; }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 26px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
+    .stats li { padding: 20px 20px 4px 0; border-right: 1px solid var(--rule); }
+    .stats li + li { padding-left: 20px; }
+    .stats li:last-child { border-right: 0; }
+    .stats b { display: block; font-weight: 600; font-size: clamp(40px, 4.6vw, 72px); letter-spacing: -0.05em; line-height: 0.9; font-variant-numeric: tabular-nums; }
+    .stats span { display: block; margin-top: 10px; color: var(--ink-2); font-size: 14px; line-height: 1.45; max-width: 18em; }
+    .found .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .strands { list-style: none; margin: 30px 0 0; padding: 0; border-top: 1px solid var(--ink); }
+    .strand { position: relative; display: grid; grid-template-columns: 3.4em minmax(0, 1.05fr) minmax(0, 1fr); gap: 10px clamp(20px, 3vw, 48px); padding: clamp(24px, 3.4svh, 36px) 0; border-bottom: 1px solid var(--rule); }
+    .strand::before { content: ""; position: absolute; left: calc(5px - var(--rx)); top: clamp(31px, 3.4svh + 7px, 43px); width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--ink-3); background: var(--paper); }
+    .strand .num { font-family: var(--serif); font-style: italic; font-size: clamp(26px, 2.6vw, 38px); line-height: 1; color: var(--rubric); }
+    .strand h4 { margin: 2px 0 10px; font-size: clamp(21px, 2vw, 28px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+    .strand .what { margin: 0; color: var(--ink-2); font-size: 15.5px; max-width: 32em; }
+    .strand .base { margin: 0; padding-left: 18px; border-left: 1px solid var(--rule); color: var(--ink-2); font-size: 14.5px; line-height: 1.55; }
+    .strand .base .mono { display: block; margin-bottom: 8px; color: var(--ink-3); font-size: 10.5px; }
+    .strand .base i { font-family: var(--serif); font-size: 1.06em; }
+    .graph { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 24px clamp(28px, 4vw, 64px); align-items: center; }
+    .graph-svg { width: 100%; max-width: 460px; height: auto; display: block; justify-self: end; }
+    .graph-svg text { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; fill: var(--ink-2); }
+    .graph .base { margin: 22px 0 0; padding: 18px 22px; border-radius: 22px; border: 1px dashed rgba(28, 25, 21, 0.38); color: var(--ink-2); font-size: 14.5px; max-width: 40em; }
+    .graph .base .mono { display: block; margin-bottom: 8px; color: var(--rubric); font-size: 10.5px; }
+    .stop > p.coda { margin: clamp(64px, 10svh, 120px) 0 0; color: var(--ink); font-weight: 600; font-size: clamp(34px, 5.6vw, 92px); letter-spacing: -0.045em; line-height: 0.98; text-wrap: balance; max-width: 14em; }
+    .coda em.s { color: var(--rubric); font-size: 1.06em; letter-spacing: -0.02em; }
+
+    /* reveals */
+    .js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease), transform 1.2s var(--ease); }
+    .js [data-reveal].is-in { opacity: 1; transform: none; }
+    .js [data-reveal][data-d="1"] { transition-delay: 0.08s; }
+    .js [data-reveal][data-d="2"] { transition-delay: 0.16s; }
+
+    /* ---------- data, citation, close (night) ---------- */
+    .night { background: var(--night); color: var(--on-night); }
+    .night .sec-head p { color: var(--on-night-2); }
+    .night .eyebrow { color: #d9806f; }
+    .dls { display: flex; flex-wrap: wrap; gap: 10px; }
+    .dls a { border: 1px solid rgba(235, 228, 213, 0.28); color: var(--on-night); }
+    .dls a:hover { background: var(--on-night); color: var(--night); border-color: var(--on-night); }
+    .dls a .mono { font-size: 10.5px; opacity: 0.7; }
+    .cite {
+      margin-top: clamp(48px, 7svh, 80px); border-radius: 28px; background: var(--night-2);
+      padding: clamp(22px, 3vw, 40px); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px 32px; align-items: end;
+    }
+    .cite .mono { color: var(--on-night-2); }
+    .cite blockquote { margin: 14px 0 0; font-size: clamp(17px, 1.6vw, 23px); line-height: 1.5; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+    .cite blockquote i { font-family: var(--serif); font-size: 1.12em; }
+    .cite blockquote a { color: #e9b8ac; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .copy { cursor: pointer; font: inherit; font-size: 13px; background: var(--on-night); color: var(--night); border: 0; justify-self: start; }
+    .copy:hover { background: #fff8ea; }
+    .close { padding: clamp(80px, 12svh, 140px) var(--pad) 36px; overflow: hidden; }
+    .wm-box { width: 100%; }
+    .wordmark { display: inline-block; white-space: nowrap; line-height: 0.8; letter-spacing: -0.06em; font-weight: 600; font-size: 18vw; }
+    .wordmark .dot { color: #c2543f; }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 32px; margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(235, 228, 213, 0.18); color: var(--on-night-2); }
+    .foot a { text-decoration: none; }
+    .foot a:hover { color: var(--on-night); }
+    .foot nav { display: flex; flex-wrap: wrap; gap: 12px 26px; }
+
+    /* ---------- tablet & phone ---------- */
+    @media (max-width: 1020px) {
+      .row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .row .yr { grid-column: 1 / -1; }
+    }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: minmax(0, 1fr); padding-top: 104px; align-content: start; }
+      .roll { border-left: 0; border-top: 1px solid var(--rule); padding: 18px 0 0; min-height: 0; height: 300px; }
+      .scroll-cue { display: none; }
+      .sec-head { grid-template-columns: minmax(0, 1fr); }
+      .tiers { grid-template-columns: minmax(0, 1fr); }
+      .tier, .tier + .tier { padding: 26px 0 30px; border-right: 0; border-bottom: 1px solid var(--rule); }
+      .tier .top { margin-bottom: 18px; }
+      .row { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+      .soons { grid-template-columns: minmax(0, 1fr); }
+      .coll-head { grid-template-columns: auto minmax(0, 1fr); }
+      .coll-count { grid-column: 2; }
+      .cite { grid-template-columns: minmax(0, 1fr); }
+      .nav-links .opt { display: none; }
+      .brand .mono { display: none; }
+      .stats { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .stats li, .stats li + li { padding: 18px 14px 14px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
+      .stats li:nth-child(2n) { padding-left: 14px; border-left: 1px solid var(--rule); }
+      .strand { grid-template-columns: 2.4em minmax(0, 1fr); }
+      .strand .base { grid-column: 2; margin-top: 6px; }
+      .graph { grid-template-columns: minmax(0, 1fr); }
+      .graph-svg { justify-self: start; max-width: 420px; }
+
+      .cards { left: 12px; right: 12px; width: auto; top: auto; bottom: 70px; transform: none; }
+      .card { align-self: end; border-radius: 22px; padding: 18px 20px 20px; }
+      .card h3 { font-size: 25px; margin: 8px 0 8px; }
+      .card p { font-size: 14px; }
+      .card .facts { margin: 12px 0 14px; padding-top: 12px; }
+      .card .gap { height: 14px; }
+      .readout { top: 62px; left: var(--pad); right: auto; text-align: left; }
+      .readout .yr { justify-content: flex-start; }
+      .readout .num { font-size: 58px; }
+      .readout .cnt { margin-top: 6px; }
+      .rail { bottom: 18px; left: 22px; right: 22px; }
+      .rail .tick .nm-l, .rail .tick.is-now .nm-l { display: none; }
+      .sea { font-size: 13px; letter-spacing: 0.1em; }
+      .seat .nm { font-size: 20px; top: -13px; }
+    }
+    @media (max-width: 420px) {
+      .road { --rx: 34px; }
+      .strand { grid-template-columns: minmax(0, 1fr); }
+      .strand .num { font-size: 24px; }
+      .strand .base { grid-column: 1; }
+      .card p { font-size: 13.5px; }
+      .roll-track .c { display: none; }
+      .roll-track li { grid-template-columns: 3.4em minmax(0, 1fr); }
+    }
+    @media (max-height: 640px) and (max-width: 860px) {
+      .card p { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js .roll-track { animation: none; }
+      .scroll-cue span.l { animation: none; }
+      .js [data-reveal] { opacity: 1; transform: none; transition: none; }
+      .js .tier .bar i { transform: scaleX(var(--w)); transition: none; }
+      .card, .card.is-on, .seat .nm { transition: none; }
+      .pill, .pill .arr { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#maps">Skip to the maps</a>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Oikoumene, back to the top">Oikoumene <span class="mono">A Historical Atlas of the Christian World</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a class="opt" href="#journey">Journey</a>
+      <a href="#maps">Maps</a>
+      <a class="opt" href="#beyond">Roadmap</a>
+      <a class="opt" href="#data">Data</a>
+      <a href="#cite">Cite</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow mono">Councils and synods · AD 256 to 1590</p>
+        <h1 id="hero-title">Every name on a council list was a <em class="s">place.</em></h1>
+        <p class="lede">The councils of the early Church survive as lists of signatures. <strong>Oikoumene</strong> begins by reading those lists as geography: <strong>4,370 places on 36 maps of councils and synods</strong>, from Carthage in 256 to Constantinople in 1590, each one placed on the map with its level of certainty in plain view.</p>
+        <div class="ctas">
+          <a class="pill pill--ink" href="#journey">Begin at Nicaea <span class="arr" aria-hidden="true">&darr;</span></a>
+          <a class="pill pill--line" href="#maps">Go to the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </div>
+        <p class="byline mono">Jason Murray · University of Notre Dame</p>
+      </div>
+
+      <aside class="roll" aria-label="A sample of entries from the subscription lists">
+        <div class="roll-head mono"><span>From the lists</span><span>Bishop · see · position</span></div>
+        <div class="roll-win">
+          <ul class="roll-track" id="roll"></ul>
+        </div>
+      </aside>
+      <div class="scroll-cue mono" aria-hidden="true"><span class="l"></span>Scroll</div>
+    </section>
+
+    <!-- ================= JOURNEY (pinned) ================= -->
+    <section class="stage" id="journey" aria-labelledby="journey-title">
+      <div class="stage__pin">
+        <h2 class="sr" id="journey-title">The journey from Nicaea to Nicaea II</h2>
+        <div class="map" aria-hidden="true">
+          <svg id="map-svg" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                <line x1="0" y1="0" x2="0" y2="7" stroke="#1c1915" stroke-opacity="0.07" stroke-width="1.1" />
+              </pattern>
+              <linearGradient id="fadeL" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+              <linearGradient id="fadeR" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+              <linearGradient id="fadeT" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+              <linearGradient id="fadeB" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#ebe4d5" /><stop offset="1" stop-color="#ebe4d5" stop-opacity="0" /></linearGradient>
+            </defs>
+            <g id="cam"></g>
+          </svg>
+          <canvas id="dots"></canvas>
+          <div class="labels" id="labels"></div>
+        </div>
+
+        <div class="readout" aria-hidden="true">
+          <div class="yr"><span class="mono">AD</span><span class="num" id="yr">325</span></div>
+          <div class="cnt mono" id="cnt">0 sees</div>
+        </div>
+
+        <div class="cards" id="cards" aria-live="polite"></div>
+
+        <div class="rail" id="rail" aria-hidden="true"><div class="track"></div><div class="fill" id="rail-fill"></div></div>
+      </div>
+    </section>
+
+    <!-- ================= TIERS ================= -->
+    <section class="sec" id="read" aria-labelledby="read-title">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>How to read a point</p>
+          <h2 id="read-title" data-reveal>Three degrees of <em class="s">certainty</em></h2>
+        </div>
+        <p data-reveal data-d="1">Ancient sees do not always map cleanly onto modern ground. Rather than hide the doubt, every point carries a confidence tier, and the maps draw each tier differently so you can see at a glance how firm a placement is.</p>
+      </div>
+      <div class="tiers">
+        <article class="tier" data-reveal style="--w: 0.729">
+          <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="8" fill="#1c1915" /></svg><span class="mono">Tier A</span></div>
+          <div class="big">1,289</div>
+          <h3>Firmly localized</h3>
+          <p>A known site, securely identified with its ancient see.</p>
+          <div class="bar"><i></i></div>
+        </article>
+        <article class="tier" data-reveal data-d="1" style="--w: 0.135">
+          <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="8" fill="#1c1915" fill-opacity="0.5" /></svg><span class="mono">Tier B</span></div>
+          <div class="big">239</div>
+          <h3>Regional placement</h3>
+          <p>Placed within its region or micro-district rather than at an exact site.</p>
+          <div class="bar"><i></i></div>
+        </article>
+        <article class="tier" data-reveal data-d="2" style="--w: 0.136">
+          <div class="top"><svg class="glyph" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="7" fill="none" stroke="#1c1915" stroke-width="1.6" /></svg><span class="mono">Tier C</span></div>
+          <div class="big">241</div>
+          <h3>Uncertain or disputed</h3>
+          <p>Approximate, contested, or resting on a disputed identification.</p>
+          <div class="bar"><i></i></div>
+        </article>
+      </div>
+      <div class="note" data-reveal>
+        <span class="mono">Layer</span>
+        <p>On every council map after Nicaea except the Synod of Dadisho&#x02BF;, a party layer shows where each bishop stood, drawn from current scholarship. It stays off until you switch it on, so the geography comes first.</p>
+      </div>
+    </section>
+
+    <!-- ================= MAPS INDEX ================= -->
+    <section class="sec" id="maps" aria-labelledby="maps-title" style="padding-top: 0">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>36 maps in four collections</p>
+          <h2 id="maps-title" data-reveal>Open a <em class="s">council</em></h2>
+        </div>
+        <p data-reveal data-d="1">The councils are gathered by the churches whose history they belong to. Each map lets you filter by province and role, inspect any bishop and his see, and download the full dataset behind it.</p>
+      </div>
+      <nav class="jump" id="jump" aria-label="Collections" data-reveal></nav>
+      <div id="colls"></div>
+    </section>
+
+    <!-- ================= BEYOND THE COUNCILS (roadmap) ================= -->
+    <section class="sec beyond" id="beyond" aria-labelledby="beyond-title">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>Research roadmap</p>
+          <h2 id="beyond-title" data-reveal>Beyond the <em class="s">Councils</em></h2>
+        </div>
+        <p data-reveal data-d="1">Oikoumene is expanding into a comprehensive historical research environment for the study of Christianity. Its next stage will connect the people, places, institutions, texts, movements, and controversies that shaped the Christian world across centuries.</p>
+      </div>
+
+      <div class="road">
+        <!-- the foundation that is live now -->
+        <div class="stop stop--live" data-reveal>
+          <span class="node" aria-hidden="true"></span>
+          <span class="stop-lbl mono">The foundation · Live now</span>
+          <h3>The atlas of councils and <em class="s">synods</em></h3>
+          <div class="found">
+            <p>Each part of the roadmap starts from the council atlas as it stands: the same places, the same documentation of sources, and the same rule that every placement shows how certain it is.</p>
+            <ul class="stats">
+              <li><b>36</b><span>maps of councils and synods, AD 256 to 1590</span></li>
+              <li><b>4,370</b><span>entries, each with a stable identifier and a confidence tier</span></li>
+              <li><b>1,171</b><span>distinct ancient places identified in Pleiades, 726 of them on more than one map</span></li>
+              <li><b>2</b><span>councils, Ephesus (431) and Chalcedon (451), played back through their acts</span></li>
+            </ul>
+            <div class="links">
+              <a class="pill pill--line pill--small" href="#maps">Open the maps <span class="arr" aria-hidden="true">&rarr;</span></a>
+              <a class="pill pill--line pill--small" href="#data">Download the data <span class="arr" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- coming soon -->
+        <div class="stop" data-reveal>
+          <span class="node" aria-hidden="true"></span>
+          <span class="stop-lbl mono">Next</span>
+          <h3>Coming <em class="s">Soon</em></h3>
+          <p>Each entry below names the part of the present atlas it will build on.</p>
+          <ol class="strands">
+            <li class="strand">
+              <span class="num" aria-hidden="true">01</span>
+              <div><h4>Ecclesiastical Prosopography</h4><p class="what">The lives, careers, and relationships of Christianity's historical figures.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The names already on the maps: 4,369 of the 4,370 entries record a named person and the see they answered for. The Ephesus and Chalcedon playbacks already map attendance at each session, as far as the acts record it.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">02</span>
+              <div><h4>Ecclesiastical Geography</h4><p class="what">The development of patriarchates, dioceses, jurisdictions, and ecclesiastical boundaries.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The placed sees: coordinates for every entry, Pleiades and Barrington Atlas references where they exist, and the Roman province and civil diocese of every see at the seven ecumenical councils.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">03</span>
+              <div><h4>Monastic Networks</h4><p class="what">Monasteries, religious orders, spiritual lineages, and institutional relationships.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The abbots and monks the lists already record, from the abbot of Canterbury at Paris in 614 to the monks who stood for the eastern patriarchs at Nicaea II, placed with the same tiers of certainty.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">04</span>
+              <div><h4>The Expansion of Christianity</h4><p class="what">Missionary movements, Christianization, and the geographical spread of Christian communities.</p></div>
+              <p class="base"><span class="mono">Builds on</span>Thirty-six dated lists, from the bishops of York, London and Lincoln at Arles in 314 to the synods of the Church in Sasanian Persia. Each list is a dated witness to where the Church had bishops.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">05</span>
+              <div><h4>Theological Networks</h4><p class="what">Councils, controversies, theological traditions, and intellectual relationships.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The party layers that show where bishops stood, such as the Catholic and Donatist roll calls of Carthage (411) and the rival assemblies of Ephesus (431), and the tags showing which churches receive each council.</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">06</span>
+              <div><h4>Manuscripts and Documentary Networks</h4><p class="what">The texts, documents, and transmission histories through which Christian traditions developed.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The source line on every map, which names the text its list is read from and, on most maps, how far it has been checked, from Chabot's <i>Synodicon orientale</i> to the Diessen manuscript behind the list of Paris (614).</p>
+            </li>
+            <li class="strand">
+              <span class="num" aria-hidden="true">07</span>
+              <div><h4>The Historical Time Machine</h4><p class="what">Explore the changing geography and institutional landscape of Christianity across time.</p></div>
+              <p class="base"><span class="mono">Builds on</span>The journey at the top of this page, which already moves through the seven ecumenical councils from 325 to 787 on one map, and the dated lists behind all 36 maps.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- the knowledge graph -->
+        <div class="stop stop--graph" data-reveal>
+          <span class="node" aria-hidden="true"></span>
+          <span class="stop-lbl mono">Where the strands meet</span>
+          <div class="graph">
+            <div class="stop-text">
+              <h3>The Oikoumene Knowledge <em class="s">Graph</em></h3>
+              <p>Ultimately, these resources will form a unified historical network, connecting individuals, institutions, geographical locations, historical events, and documentary sources into a single research environment.</p>
+              <p class="base"><span class="mono">Already in place</span>Every entry on every map has its own identifier and is published as open GeoJSON, and its Pleiades and Barrington Atlas references tie each place to the wider scholarly record.</p>
+            </div>
+            <svg class="graph-svg" viewBox="0 0 470 336" role="img" aria-label="Individuals, institutions, geographical locations, historical events and documentary sources, each linked to the others">
+              <g transform="translate(15 0)">
+                <g fill="none" stroke="rgba(28,25,21,0.28)" stroke-width="1" stroke-dasharray="3 4">
+                  <path d="M220 62L338 148M220 62L293 287M220 62L147 287M220 62L102 148M338 148L293 287M338 148L147 287M338 148L102 148M293 287L147 287M293 287L102 148M147 287L102 148" />
+                </g>
+                <g stroke="rgba(154,47,34,0.55)" stroke-width="1"><path d="M220 186L220 71M220 186L329 151M220 186L286 280M220 186L154 280M220 186L111 151" /></g>
+                <g fill="#ebe4d5" stroke="#1c1915" stroke-width="1.4">
+                  <circle cx="220" cy="62" r="9" /><circle cx="338" cy="148" r="9" /><circle cx="293" cy="287" r="9" /><circle cx="147" cy="287" r="9" /><circle cx="102" cy="148" r="9" />
+                </g>
+                <circle cx="220" cy="186" r="6" fill="#9a2f22" />
+                <text x="220" y="40" text-anchor="middle">Individuals</text>
+                <text x="354" y="152" text-anchor="start">Institutions</text>
+                <text x="86" y="145" text-anchor="end">Geographical</text>
+                <text x="86" y="160" text-anchor="end">locations</text>
+                <text x="293" y="311" text-anchor="middle">Historical</text>
+                <text x="293" y="326" text-anchor="middle">events</text>
+                <text x="147" y="311" text-anchor="middle">Documentary</text>
+                <text x="147" y="326" text-anchor="middle">sources</text>
+              </g>
+            </svg>
+          </div>
+          <p class="coda">One connected history of the <em class="s">Christian world.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DATA & CITE ================= -->
+    <div class="night">
+      <section class="sec" id="data" aria-labelledby="data-title">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow mono" data-reveal>Open data</p>
+            <h2 id="data-title" data-reveal>Take the <em class="s">data</em> with you</h2>
+          </div>
+          <p data-reveal data-d="1">Every map ships with its data as GeoJSON: one point per see, with the bishop, the province, the sources, Pleiades and Barrington Atlas references where they exist, and the confidence tier.</p>
+        </div>
+        <div class="dls" id="dls" data-reveal></div>
+
+        <div class="cite" id="cite" data-reveal>
+          <div>
+            <span class="mono">How to cite</span>
+            <blockquote id="cite-text">Murray, Jason. <i>Oikoumene: A Historical Atlas of the Christian World</i>. University of Notre Dame, 2026. <a href="https://jasonmurrayjr-creator.github.io/oikoumene-atlas/">https://jasonmurrayjr-creator.github.io/oikoumene-atlas/</a>.</blockquote>
+          </div>
+          <button class="pill copy" type="button" id="copy">Copy citation</button>
+        </div>
+      </section>
+
+      <footer class="close">
+        <div class="wm-box"><span class="wordmark" id="wordmark">Oikoumene<span class="dot">.</span></span></div>
+        <div class="foot mono">
+          <span>Jason Murray · University of Notre Dame · 2026</span>
+          <nav aria-label="Footer">
+            <a href="#maps">The maps</a>
+            <a href="https://github.com/JasonMurrayjr-Creator/oikoumene-atlas" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+            <a href="#top">Back to top</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs><path id="land-shape" fill-rule="evenodd" /><path id="land-shape-2" fill-rule="evenodd" /></defs>
+  </svg>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-data-2.js"></script>
+  <script src="assets/lenis.min.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    var doc = document.documentElement;
+    doc.classList.remove("no-js");
+    doc.classList.add("js");
+    var A = window.ATLAS;
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var SVGNS = "http://www.w3.org/2000/svg";
+    var PAPER = "#ebe4d5", INK = "28,25,21", RUBRIC = "154,47,34";
+
+    /* ---------------- content ---------------- */
+    var COUNCILS = [
+      { year: 325, title: ["First Council of ", "Nicaea"], where: "Nicaea, Bithynia", seat: "Nicaea",
+        href: "nicaea-325.html", geo: "data/nicaea_325_sees.geojson", n: 206, unit: "sees", tierA: 151,
+        text: "Episcopal subscriptions across the Roman oikoumene and eastern frontier, with civil dioceses, doctrinal factions, and contested sees.",
+        region: [-7, 46, 26, 47] },
+      { year: 381, title: ["First Council of ", "Constantinople"], where: "Constantinople, Thrace", seat: "Constantinople",
+        href: "constantinople-381.html", geo: "data/constantinople_381_sees.geojson", n: 147, unit: "sees", tierA: 96,
+        text: "The eastern bishops who confirmed the Nicene faith under Theodosius, from the Syriac subscription list of AD 501, with presiding bishops, proxies, and the Macedonian withdrawal.",
+        region: [23, 41.5, 28, 45] },
+      { year: 424, title: ["Synod of Mar ", "Dadisho\u02BF"], where: "Markabta of the Arabs, Beth Aramaye", seat: "Markabta",
+        href: "dadisho-424.html", geo: "data/synod_of_dadisho_424_sees.geojson", n: 50, unit: "sites", tierA: 25,
+        text: "Ecclesiastical geography of the Church of the East in Sasanian Persia, mapping loyalist and rebel bishops from the <i>Synodicon Orientale</i>.",
+        region: [38.5, 63, 23.5, 41] },
+      { year: 431, title: ["Council of ", "Ephesus"], where: "Ephesus, Asia", seat: "Ephesus",
+        href: "ephesus-431.html", geo: "data/ephesus_431_sees.geojson", n: 269, unit: "sees", tierA: 212,
+        text: "Both rival assemblies of 431, from the lists in Price and Graumann's translation: Cyril's council, John of Antioch's synod, the Roman legates, and the bishops who changed sides.",
+        region: [10, 41, 27, 45.5] },
+      { year: 451, title: ["Council of ", "Chalcedon"], where: "Chalcedon, Bithynia", seat: "Chalcedon",
+        href: "chalcedon-451.html", geo: "data/chalcedon_451_sees.geojson", n: 475, unit: "sees", tierA: 321,
+        text: "The bishops at Chalcedon from Price and Gaddis's translation of the Acts: signatories, proxies, the absent named by their metropolitans, and where each stood on Ephesus II (449).",
+        region: [10, 42, 27, 46] },
+      { year: 553, title: ["Second Council of ", "Constantinople"], where: "Constantinople, Thrace", seat: "Constantinople",
+        href: "constantinople-553.html", geo: "data/constantinople_553_sees.geojson", n: 168, unit: "sees", tierA: 134,
+        text: "The bishops who condemned the Three Chapters under Justinian, from the subscriptions to session VIII, with the sees of Illyricum and Africa that took part while Pope Vigilius stayed away.",
+        region: [5, 42, 25.5, 45] },
+      { year: 681, title: ["Third Council of ", "Constantinople"], where: "Constantinople, Thrace", seat: "Constantinople",
+        href: "constantinople-681.html", geo: "data/constantinople_681_sees.geojson", n: 166, unit: "sees", tierA: 141,
+        text: "The signatories of the two-wills definition of 680&ndash;81, with Pope Agatho&#x2019;s legates, the Roman synod&#x2019;s bishops, and Macarius of Antioch, deposed as a monothelete.",
+        region: [9, 41, 30.5, 46] },
+      { year: 787, title: ["Second Council of ", "Nicaea"], where: "Nicaea, Bithynia", seat: "Nicaea",
+        href: "nicaea-787.html", geo: "data/nicaea_787_sees.geojson", n: 309, unit: "sees", tierA: 223,
+        text: "The bishops who restored the veneration of icons, from the subscriptions to session VII, with Pope Hadrian&#x2019;s legates, the monks who stood for the eastern patriarchs, and the former iconoclasts received back.",
+        region: [9, 41, 31, 45.5] }
+    ];
+    /* the scroll journey follows the seven ecumenical councils; every map stays in the index */
+    var ALLC = COUNCILS, ALLS = A.sees, ALLT = A.seats;
+    COUNCILS = []; A.sees = []; A.seats = [];
+    ALLC.forEach(function (c, i) { if (c.year !== 424) { COUNCILS.push(c); A.sees.push(ALLS[i]); A.seats.push(ALLT[i]); } });
+    var FULL = [-8, 48, 22.5, 48.5];
+    var LATER = [
+      { key: "constantinople-879.html", year: 879, title: ["Council of ", "Constantinople"], where: "Constantinople \u00b7 879\u2013880",
+        href: "constantinople-879.html", geo: "data/constantinople_879_sees.geojson", n: 309, unit: "sees",
+        text: "The council that restored Photius to the patriarchal throne with the agreement of Pope John VIII&#x2019;s legates, from the attendance list of the first session (Mansi XVII). 75 of the 384 names are not yet identified.",
+        region: [12, 41, 31, 46.5], recv: ["eo"], note: "many Orthodox count it as the eighth ecumenical council" },
+      { key: "constantinople-1351.html", year: 1351, title: ["Palamite Councils of ", "Constantinople"], where: "Constantinople \u00b7 1341 and 1351",
+        href: "constantinople-1351.html", geo: "data/constantinople_1341_1351_sees.geojson", n: 45, unit: "entries",
+        text: "The bishops who signed the Tomes upholding the teaching of St Gregory Palamas, read from the Greek text in Migne (PG 151), with those who voted, signed later, or were condemned. The 1341 list is partial.",
+        region: [19.5, 41, 36, 45.8], recv: ["eo"] },
+      { key: "lateran-1215.html", year: 1215, title: ["Fourth Council of the ", "Lateran"], where: "Rome \u00b7 November 1215",
+        href: "lateran-1215.html", geo: "data/lateran_1215_sees.geojson", n: 404, unit: "sees",
+        text: "Innocent III&#x2019;s council, from the attendance list of the prelates edited by J. Werner (1906): the curia, the bishops of the Latin West, and the Latin East with the Maronite patriarch.",
+        region: [-11, 37, 30.5, 59.5], recv: ["cath"] },
+      { key: "florence-1439.html", year: 1439, title: ["Council of ", "Ferrara-Florence"], where: "Florence \u00b7 1438\u20131445",
+        href: "florence-1439.html", geo: "data/florence_1439_sees.geojson", n: 86, unit: "bishops",
+        text: "The bishops who signed the decree of union <i>Laetentur caeli</i> on 6 July 1439 (Mansi XXXI), Latin and Greek, with St Mark of Ephesus and the others who refused.",
+        region: [-10, 35, 30, 55], recv: ["cath"], note: "rejected by the Orthodox at Constantinople in 1484" },
+      { key: "quinisext-692.html", year: 692, title: ["Quinisext Council ", "in Trullo"], where: "Constantinople \u00b7 691\u2013692",
+        href: "quinisext-692.html", geo: "data/quinisext_692_sees.geojson", n: 218, unit: "sees",
+        text: "The council that issued the canons of the fifth and sixth councils, from the signatures in H. Ohme&#x2019;s edition (1990), with the patriarchs, the proxies and the places left blank for Rome and the West.",
+        region: [18, 44.5, 30, 45.6], recv: ["eo"], note: "its canons are counted with the sixth ecumenical council" },
+      { key: "constantinople-869.html", year: 869, title: ["Council of ", "Constantinople"], where: "Constantinople \u00b7 869\u2013870",
+        href: "constantinople-869.html", geo: "data/constantinople_869_sees.geojson", n: 102, unit: "sees",
+        text: "The council that condemned Photius under the legates of Pope Hadrian II, from the 109 signatures in the Latin acts (Mansi XVI). The Orthodox do not receive it; the council of 879&ndash;80 set it aside.",
+        region: [11.5, 41.5, 31, 45.6], recv: ["cath"], note: "counted as the eighth ecumenical council by the Catholic Church" },
+      { key: "constantinople-1590.html", year: 1590, title: ["Synod of ", "Constantinople"], where: "Constantinople \u00b7 May 1590",
+        href: "constantinople-1590.html", geo: "data/constantinople_1590_sees.geojson", n: 93, unit: "sees",
+        text: "The synod that confirmed the patriarchate of Moscow, from the signatures of the patriarchs and bishops of the Ottoman lands edited by W. Regel (1891).",
+        region: [18.5, 45, 30.5, 47.8], recv: ["eo"] },
+      { key: "ephesus-449.html", year: 449, title: ["Second Council ", "of Ephesus"], where: "Ephesus \u00b7 August 449",
+        href: "ephesus-449.html", geo: "data/ephesus_449_sees.geojson", n: 152, unit: "sees",
+        text: "The council that restored Eutyches and deposed Flavian, from the attendance list and the 140 signatures read back at Chalcedon, with the bishops condemned at its second session.",
+        region: [12, 42, 26.5, 46.5], recv: ["oo"], note: "annulled at Chalcedon in 451; Pope Leo called it a robber council", rlbl: "Upheld by" },
+      { key: "isaac-410.html", year: 410, title: ["Synod of ", "Mar Isaac"], where: "Seleucia-Ctesiphon \u00b7 410",
+        href: "isaac-410.html", geo: "data/synod_of_isaac_410_sees.geojson", n: 26, unit: "bishops",
+        text: "The synod that received Nicaea and organised the Church in Persia, from the signatures in Chabot&rsquo;s edition and the sees named in canon XXI.",
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "acacius-486.html", year: 486, title: ["Synod of ", "Acacius"], where: "Seleucia-Ctesiphon \u00b7 486",
+        href: "acacius-486.html", geo: "data/synod_of_acacius_486_sees.geojson", n: 25, unit: "bishops",
+        text: "The synod of Acacius, from the 25 signatures in Chabot&rsquo;s edition.",
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "babai-497.html", year: 497, title: ["Synod of ", "Babai"], where: "Seleucia-Ctesiphon \u00b7 497",
+        href: "babai-497.html", geo: "data/synod_of_babai_497_sees.geojson", n: 37, unit: "bishops",
+        text: "The synod of Babai, from the 39 signatures in Chabot&rsquo;s edition, checked against the lists of those present.",
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "joseph-554.html", year: 554, title: ["Synod of ", "Joseph"], where: "Seleucia-Ctesiphon \u00b7 554",
+        href: "joseph-554.html", geo: "data/synod_of_joseph_554_sees.geojson", n: 36, unit: "bishops",
+        text: "The synod of Joseph, from the list of its members in Chabot&rsquo;s edition: the bishops present, those who adhered by letter, and those who adhered later.",
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "ezekiel-576.html", year: 576, title: ["Synod of ", "Ezekiel"], where: "Seleucia-Ctesiphon \u00b7 576",
+        href: "ezekiel-576.html", geo: "data/synod_of_ezekiel_576_sees.geojson", n: 30, unit: "bishops",
+        text: "The synod of Ezekiel, from the bishops named at its opening in Chabot&rsquo;s edition.",
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "ishoyahb-585.html", year: 585, title: ["Synod of ", "Isho\u02bfyahb I"], where: "Seleucia-Ctesiphon \u00b7 585",
+        href: "ishoyahb-585.html", geo: "data/synod_of_ishoyahb_585_sees.geojson", n: 32, unit: "bishops",
+        text: "The synod of Isho\u02bfyahb I, from the 33 signatures in Chabot&rsquo;s edition.",
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "gregory-605.html", year: 605, title: ["Synod of ", "Gregory I"], where: "Seleucia-Ctesiphon \u00b7 605",
+        href: "gregory-605.html", geo: "data/synod_of_gregory_605_sees.geojson", n: 29, unit: "bishops",
+        text: "The synod of Gregory I, from the 30 seals and signatures in Chabot&rsquo;s edition.",
+        region: [39, 64.5, 23.5, 40], recv: ["coe"], rlbl: "Synod of" },
+      { key: "ancyra-314.html", year: 314, title: ["Council ", "of Ancyra"], where: "Ancyra \u00b7 314",
+        href: "ancyra-314.html", geo: "data/ancyra_314_sees.geojson", n: 13, unit: "sees",
+        text: "A council of bishops of Asia Minor and Syria after the persecution, from the 13 names of the oldest list of its members.",
+        region: [26, 39, 34.6, 42.6], recv: ["eo", "cath"], rlbl: "Canons received by" },
+      { key: "serdica-343.html", year: 343, title: ["Council ", "of Serdica"], where: "Serdica and Philippopolis \u00b7 343",
+        href: "serdica-343.html", geo: "data/serdica_343_sees.geojson", n: 97, unit: "sees",
+        text: "The council that split in two over Athanasius, with the western bishops at Serdica and the eastern bishops at Philippopolis, each side mapped from its own list.",
+        region: [-10, 40, 28.5, 50], recv: ["eo", "cath"], note: "the eastern bishops met apart at Philippopolis", rlbl: "Canons received by" },
+      { key: "arles-314.html", year: 314, title: ["Council ", "of Arles"], where: "Arles \u00b7 August 314",
+        href: "arles-314.html", geo: "data/arles_314_sees.geojson", n: 39, unit: "churches",
+        text: "The western council Constantine called against the Donatists, from the list of churches and the clergy each one sent, with three bishops from Britain.",
+        region: [-9, 19, 35, 56.5], recv: ["cath"], rlbl: "Canons received by" },
+      { key: "carthage-256.html", year: 256, title: ["Council ", "of Carthage"], where: "Carthage \u00b7 1 September 256",
+        href: "carthage-256.html", geo: "data/carthage_256_sees.geojson", n: 60, unit: "sees",
+        text: "Cyprian's council on the baptism of heretics, from the opinions of its 87 bishops, each given in turn.",
+        region: [4.5, 15, 31.8, 37.8], recv: ["eo"], note: "named in canon 2 of the Quinisext council; Rome rejected its ruling on rebaptism", rlbl: "Received by" },
+      { key: "lateran-649.html", year: 649, title: ["Lateran ", "Synod"], where: "Rome \u00b7 October 649",
+        href: "lateran-649.html", geo: "data/lateran_649_sees.geojson", n: 103, unit: "sees",
+        text: "Pope Martin's synod against Monothelitism, from the 110 subscriptions in its acts, with Stephen of Dor among the Italian bishops.",
+        region: [6, 36.5, 30.5, 47.5], recv: ["eo", "cath"], note: "confirmed by the sixth ecumenical council (680&ndash;81)", rlbl: "Its teaching received by" },
+      { key: "carthage-411.html", year: 411, title: ["Conference ", "of Carthage"], where: "Carthage \u00b7 June 411",
+        href: "carthage-411.html", geo: "data/carthage_411_sees.geojson", n: 219, unit: "bishops",
+        text: "The great meeting of the Catholic and Donatist bishops of Africa, from both roll calls in its acts, with the sees where each church had a bishop.",
+        region: [-1, 15.4, 31.6, 37.7], recv: ["eo", "cath"], note: "an imperial conference rather than a council; the Donatists rejected the verdict", rlbl: "Its outcome accepted by" },
+      { key: "carthage-484.html", year: 484, title: ["Bishops at ", "Carthage, 484"], where: "Carthage \u00b7 February 484",
+        href: "carthage-484.html", geo: "data/carthage_484_sees.geojson", n: 143, unit: "bishops",
+        text: "The Catholic bishops whom the Vandal king Huneric summoned to Carthage, from the list of their sees, with what became of them.",
+        region: [-1.6, 15.4, 31.6, 41.4], recv: ["eo", "cath"], note: "a hearing called by the Arian Vandal king, not a council", rlbl: "Its bishops honoured as confessors by" },
+      { key: "orleans-511.html", year: 511, title: ["Council of ", "Orl\u00e9ans, 511"], where: "Orl\u00e9ans \u00b7 July 511",
+        href: "orleans-511.html", geo: "data/orleans_511_sees.geojson", n: 32, unit: "sees",
+        text: "The first council of the Frankish kingdom, called by Clovis, from the 32 bishops of the one series of subscriptions that names their cities.",
+        region: [-5, 8, 42.2, 51], recv: ["cath"], rlbl: "Canons received by" },
+      { key: "epaone-517.html", year: 517, title: ["Council of ", "Epaone"], where: "Epaone \u00b7 September 517",
+        href: "epaone-517.html", geo: "data/epaone_517_sees.geojson", n: 25, unit: "sees",
+        text: "The council of the Burgundian kingdom under Avitus of Vienne, from its 24 bishops and the presbyter who signed for Avenches.",
+        region: [3, 10, 43.2, 48.2], recv: ["cath"], rlbl: "Canons received by" },
+      { key: "orleans-549.html", year: 549, title: ["Fifth Council ", "of Orl\u00e9ans"], where: "Orl\u00e9ans \u00b7 October 549",
+        href: "orleans-549.html", geo: "data/orleans_549_sees.geojson", n: 70, unit: "sees",
+        text: "The bishops of all the Frankish kingdoms under Childebert I, from 50 subscriptions and the 21 clerics who signed for absent bishops.",
+        region: [-2.5, 8.5, 42.6, 51.2], recv: ["cath"], rlbl: "Canons received by" },
+      { key: "paris-614.html", year: 614, title: ["Council ", "of Paris, 614"], where: "Paris \u00b7 October 614",
+        href: "paris-614.html", geo: "data/paris_614_sees.geojson", n: 73, unit: "sees",
+        text: "Chlothar II's council of the reunited Frankish kingdom, from its 79 bishops, with Justus of Rochester and an abbot of Canterbury.",
+        region: [-5, 11, 42.2, 52], recv: ["cath"], rlbl: "Canons received by" },
+      { key: "clichy-627.html", year: 627, title: ["Council ", "of Clichy"], where: "Clichy \u00b7 September 626 or 627",
+        href: "clichy-627.html", geo: "data/clichy_627_sees.geojson", n: 42, unit: "sees",
+        text: "Chlothar II's council at his estate near Paris, from the 40 bishops, abbot and deacon in its list.",
+        region: [-2.5, 8.5, 43, 51.2], recv: ["cath"], rlbl: "Canons received by" },
+      { key: "blachernae-1285.html", year: 1285, title: ["Second Synod ", "of Blachernae"], where: "Constantinople \u00b7 1285",
+        href: "blachernae-1285.html", geo: "data/blachernae_1285_sees.geojson", n: 40, unit: "sees",
+        text: "The synod that answered John Bekkos on the procession of the Holy Spirit, from the signatures to Gregory of Cyprus&#x2019;s tomos edited by V. Laurent (1927).",
+        region: [20, 42, 34, 46.4], recv: ["eo"] }
+    ];
+    var CH = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };
+    var RECV = { 325: ["eo", "cath", "oo", "coe"], 381: ["eo", "cath", "oo", "coe*"], 424: ["coe"], 431: ["eo", "cath", "oo"],
+      451: ["eo", "cath"], 553: ["eo", "cath"], 681: ["eo", "cath"], 787: ["eo", "cath"] };
+    var COLLS = [
+      { id: "ecumenical", num: "I", title: "Ecumenical Councils", short: "Ecumenical",
+        text: "The seven councils received as ecumenical by the Eastern Orthodox and Catholic churches, from Nicaea in 325 to Nicaea II in 787. The tags show which other churches receive each one.",
+        years: [325, 381, 431, 451, 553, 681, 787],
+        fn: "* The Church of the East formally received Nicaea, with its creed and canons, at the synod of Seleucia-Ctesiphon in 410. It is usually counted as receiving the first two councils, and is tagged that way here." },
+      { id: "latin-byzantine", num: "II", title: "Latin and Byzantine Councils", short: "Latin &amp; Byzantine",
+        text: "Local councils of the early Church, and the councils of the Byzantine and Orthodox East and of the Latin West. The lists come from published editions, most as transcribed in the open dataset of I. Lazaridis. Each map says which edition it follows and how far this atlas has checked it.",
+        years: [],
+        groups: [
+          { h: "Local councils of the early Church", items: ["carthage-256.html", "ancyra-314.html", "arles-314.html", "serdica-343.html", "carthage-411.html", "carthage-484.html", "orleans-511.html", "epaone-517.html", "orleans-549.html", "paris-614.html", "clichy-627.html", "lateran-649.html"],
+            soon: { h: "More early councils", p: "Neocaesarea, Gangra and Antioch (341) are not mapped, because their lists give the bishops&rsquo; names without their sees." } },
+          { h: "Byzantine and Eastern Orthodox councils", items: ["quinisext-692.html", "constantinople-879.html", "blachernae-1285.html", "constantinople-1351.html", "constantinople-1590.html"],
+            soon: { h: "More Orthodox councils", p: "Blachernae (1285), the Palamite synod of 1347, Constantinople (1484), Jassy (1642), Jerusalem (1672) and Constantinople (1872), as their lists of those present are checked. Constantinople 843 is held back because no list of its members survives." } },
+          { h: "Latin councils", items: ["constantinople-869.html", "lateran-1215.html", "florence-1439.html"],
+            soon: { h: "More Latin councils", p: "Carthage (411 and 418), Orange (529), the Lateran synod of 649, and the general councils from Lyons I to Vatican II, as their lists of those present are checked. Frankfurt (794) is held back because no list of its members survives." } }
+        ],
+        fn: "The union councils of Lyons II (1274) and Ferrara-Florence (1438&ndash;45) are received by the Catholic Church and appear under Latin councils only. The Orthodox rejected both: Lyons in the synods held at Constantinople in 1283&ndash;85, and Florence at the Synod of Constantinople in 1484." },
+      { id: "oriental", num: "III", title: "Oriental Orthodox Councils", short: "Oriental Orthodox",
+        text: "Councils of the Syriac, Coptic, Armenian and Ethiopian churches, which receive Nicaea, Constantinople and Ephesus but not Chalcedon.",
+        years: [],
+        groups: [
+          { h: "Councils of the non-Chalcedonian churches", items: ["ephesus-449.html"],
+            soon: { h: "More Oriental Orthodox councils", p: "Further synods of the Syriac, Coptic and Armenian churches, such as the Armenian synods of Dvin, as editions of their lists of those present are found." } }
+        ] },
+      { id: "east", num: "IV", title: "Synods of the Church of the East", short: "Church of the East",
+        text: "The synods of the Church in Sasanian Persia, recorded in the <i>Synodicon Orientale</i>. The lists of bishops follow the edition and French translation of J.-B. Chabot (1902).",
+        years: [],
+        groups: [
+          { h: "Synods of the catholicoi, 410&ndash;605", items: ["isaac-410.html", 424, "acacius-486.html", "babai-497.html", "joseph-554.html", "ezekiel-576.html", "ishoyahb-585.html", "gregory-605.html"],
+            soon: { h: "More synods of the Church of the East", p: "The synod of 596 under Sabrisho&#x02BF; is not mapped, because its acts keep no list of the bishops. Later synods follow as their lists are read." } }
+        ] }
+    ];
+    var TOTAL = COUNCILS.reduce(function (a, c) { return a + c.n; }, 0), NC = COUNCILS.length;
+    var SEAS = [
+      ["Mare Internum", 17.5, 34.6], ["Pontus Euxinus", 34.5, 43.3], ["Aegaeum", 25.0, 38.9]
+    ];
+
+    /* timeline, as fractions of the stage's scroll */
+    var ARR = COUNCILS.map(function (c, i) { return 0.055 + i * (0.82 - 0.055) / (NC - 1); });
+    var LEG = 0.068, BLOOM = 0.054, FIN0 = 0.875, FIN1 = 0.935;
+
+    /* ---------------- helpers ---------------- */
+    function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+    function win(p, a, b) { return clamp((p - a) / (b - a), 0, 1); }
+    function smooth(t) { return t * t * (3 - 2 * t); }
+    function outCubic(t) { return 1 - Math.pow(1 - t, 3); }
+    function mix(a, b, t) { return a + (b - a) * t; }
+    function proj(lon, lat) {
+      var P = A.proj;
+      return [(lon - P.lon0) * P.c * P.s, (P.lat1 - lat) * P.s];
+    }
+    function el(tag, attrs, parent, ns) {
+      var e = ns ? document.createElementNS(SVGNS, tag) : document.createElement(tag);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (parent) parent.appendChild(e);
+      return e;
+    }
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+    document.getElementById("land-shape").setAttribute("d", A.land);
+
+    /* ---------------- hero roll ---------------- */
+    (function () {
+      var ul = document.getElementById("roll");
+      var lists = {};
+      A.list.forEach(function (r) { (lists[r[0]] = lists[r[0]] || []).push(r); });
+      var years = Object.keys(lists), rows = [], more = true, i = 0;
+      while (more) {
+        more = false;
+        years.forEach(function (y) { if (lists[y][i]) { rows.push(lists[y][i]); more = true; } });
+        i++;
+      }
+      function fmt(v, pos, neg) { return Math.abs(v).toFixed(2) + "\u00B0" + (v >= 0 ? pos : neg); }
+      var html = rows.map(function (r) {
+        return '<li><span class="y">' + r[0] + '</span><span class="n">' + esc(r[1]) + "<i>of</i>" + esc(r[2]) +
+          '</span><span class="c">' + fmt(r[3], "N", "S") + " " + fmt(r[4], "E", "W") + "</span></li>";
+      }).join("");
+      ul.innerHTML = html + html.replace(/<li>/g, '<li aria-hidden="true">');
+    })();
+
+    /* ---------------- stage: the map ---------------- */
+    var cam = document.getElementById("cam");
+    var grat = el("g", { fill: "none", stroke: "rgba(" + INK + ",0.1)" }, cam, true);
+    var gd = "";
+    for (var lon = -10; lon <= 65; lon += 5) { var a1 = proj(lon, 50), b1 = proj(lon, 19); gd += "M" + a1[0].toFixed(1) + "," + a1[1].toFixed(1) + "L" + b1[0].toFixed(1) + "," + b1[1].toFixed(1); }
+    for (var lat = 20; lat <= 50; lat += 5) { var a2 = proj(-12, lat), b2 = proj(66, lat); gd += "M" + a2[0].toFixed(1) + "," + a2[1].toFixed(1) + "L" + b2[0].toFixed(1) + "," + b2[1].toFixed(1); }
+    el("path", { d: gd, "stroke-width": "0.7", "vector-effect": "non-scaling-stroke", "stroke-dasharray": "2 5" }, grat, true);
+    el("use", { href: "#land-shape", fill: "#d8cbb0" }, cam, true);
+    el("use", { href: "#land-shape", fill: "url(#hatch)" }, cam, true);
+    el("use", { href: "#land-shape", fill: "none", stroke: "rgba(" + INK + ",0.5)", "stroke-width": "0.8", "stroke-linejoin": "round", "vector-effect": "non-scaling-stroke" }, cam, true);
+    el("path", { d: A.lakes, fill: PAPER, stroke: "rgba(" + INK + ",0.35)", "stroke-width": "0.6", "vector-effect": "non-scaling-stroke" }, cam, true);
+    el("path", { d: A.rivers, fill: "none", stroke: "rgba(" + INK + ",0.22)", "stroke-width": "0.7", "stroke-linecap": "round", "vector-effect": "non-scaling-stroke" }, cam, true);
+    // feather the edges of the plate into the paper
+    (function () {
+      var tl = proj(-12, 50), br = proj(66, 19), FE = 150, M = 2000;
+      var g = el("g", {}, cam, true);
+      var W0 = br[0] - tl[0] + 2 * M, H0 = br[1] - tl[1] + 2 * M;
+      el("rect", { x: tl[0] - M, y: tl[1] - M, width: M, height: H0, fill: PAPER }, g, true);
+      el("rect", { x: br[0], y: tl[1] - M, width: M, height: H0, fill: PAPER }, g, true);
+      el("rect", { x: tl[0] - M, y: tl[1] - M, width: W0, height: M, fill: PAPER }, g, true);
+      el("rect", { x: tl[0] - M, y: br[1], width: W0, height: M, fill: PAPER }, g, true);
+      el("rect", { x: tl[0] - 0.5, y: tl[1] - M, width: FE, height: H0, fill: "url(#fadeL)" }, g, true);
+      el("rect", { x: br[0] - FE + 0.5, y: tl[1] - M, width: FE, height: H0, fill: "url(#fadeR)" }, g, true);
+      el("rect", { x: tl[0] - M, y: tl[1] - 0.5, width: W0, height: FE, fill: "url(#fadeT)" }, g, true);
+      el("rect", { x: tl[0] - M, y: br[1] - FE + 0.5, width: W0, height: FE, fill: "url(#fadeB)" }, g, true);
+    })();
+    // the route, one leg per journey, bowed like a sailing line
+    var legs = [], ghosts = [];
+    for (var k = 1; k < A.seats.length; k++) {
+      var p0 = A.seats[k - 1], p1 = A.seats[k];
+      var dx = p1[0] - p0[0], dy = p1[1] - p0[1], len = Math.hypot(dx, dy);
+      var bend = Math.min(0.32, 14 / Math.max(len, 1) + 0.16);
+      var mx = (p0[0] + p1[0]) / 2, my = (p0[1] + p1[1]) / 2;
+      var cx = mx + dy * bend, cy = my - dx * bend;
+      if (cy > my) { cx = mx - dy * bend; cy = my + dx * bend; }
+      var d = "M" + p0[0] + "," + p0[1] + "Q" + cx.toFixed(1) + "," + cy.toFixed(1) + " " + p1[0] + "," + p1[1];
+      ghosts.push(el("path", { d: d, fill: "none", stroke: "rgba(" + RUBRIC + ",0.28)", "stroke-linecap": "round" }, cam, true));
+      legs.push(el("path", { d: d, fill: "none", stroke: "rgb(" + RUBRIC + ")", "stroke-linecap": "round", "pathLength": "1", "stroke-dasharray": "1 1", "stroke-dashoffset": "1" }, cam, true));
+    }
+
+    /* labels layer */
+    var labels = document.getElementById("labels");
+    var seaEls = SEAS.map(function (s) {
+      var e = el("div", { class: "sea" }, labels); e.textContent = s[0]; var p = proj(s[1], s[2]); e._x = p[0]; e._y = p[1]; return e;
+    });
+    var seatEls = COUNCILS.map(function (c, i) {
+      var e = el("div", { class: "seat" }, labels);
+      e.innerHTML = '<span class="ring"></span><span class="nm">' + esc(c.seat) + "<small>AD " + c.year + "</small></span>";
+      e._x = A.seats[i][0]; e._y = A.seats[i][1];
+      return e;
+    });
+
+    /* cards */
+    var cardsBox = document.getElementById("cards");
+    var CARDS = [
+      { eb: "462 years · 7 councils", h: 'Follow the <em class="s">summons</em>', p: "Scroll to travel from Nicaea in 325 to Nicaea again in 787. At each stop, the sees on that council's list appear on the map, spreading out from the place where the bishops met.", facts: [] }
+    ];
+    COUNCILS.forEach(function (c) {
+      CARDS.push({ eb: "AD " + c.year + " · " + c.where, h: esc(c.title[0]) + '<em class="s">' + esc(c.title[1]) + "</em>", p: c.text,
+        facts: [[c.n, c.unit], [c.tierA, "Tier A"]], href: c.href, link: "Open the map" });
+    });
+    CARDS.push({ eb: "AD 325 to 787", h: TOTAL.toLocaleString("en-US") + ' places, one <em class="s">oikoumene</em>', p: "Read together, the seven lists show how the map of the church shifted over 462 years. On each council's map, every point opens to its bishop, its province, its sources and how sure the placement is.", facts: [], href: "#maps", link: "Choose a map" });
+    var cardEls = CARDS.map(function (c) {
+      var e = el("article", { class: "card" }, cardsBox);
+      var f = c.facts.length ? '<div class="facts">' + c.facts.map(function (x) { return "<span><b>" + x[0] + "</b>" + x[1] + "</span>"; }).join("") + "</div>" : '<div class="gap"></div>';
+      e.innerHTML = '<span class="mono">' + esc(c.eb) + "</span><h3>" + c.h + "</h3><p>" + c.p + "</p>" + f +
+        (c.href ? '<a class="pill pill--ink pill--small" href="' + c.href + '">' + c.link + ' <span class="arr" aria-hidden="true">&rarr;</span></a>' : "");
+      return e;
+    });
+
+    /* rail */
+    var rail = document.getElementById("rail"), railFill = document.getElementById("rail-fill");
+    var ticks = COUNCILS.map(function (c, i) {
+      var t = el("div", { class: "tick" }, rail);
+      t.style.left = (ARR[i] * 100) + "%";
+      t.innerHTML = '<span class="mono">' + c.year + '<span class="nm-l"> ' + esc(c.seat) + "</span></span>";
+      return t;
+    });
+
+    /* ---------------- camera ---------------- */
+    var stage = document.getElementById("journey");
+    var pin = stage.querySelector(".stage__pin");
+    var canvas = document.getElementById("dots"), ctx = canvas.getContext("2d");
+    var yrEl = document.getElementById("yr"), cntEl = document.getElementById("cnt");
+    var VW = 0, VH = 0, DPR = 1, FREE = null, KEYS = null;
+    var last = -1, capNow = -1, tickNow = "";
+
+    function camFor(region) {
+      var a = proj(region[0], region[3]), b = proj(region[1], region[2]);
+      var rw = b[0] - a[0], rh = b[1] - a[1];
+      var fw = FREE[2] - FREE[0], fh = FREE[3] - FREE[1];
+      return { cx: (a[0] + b[0]) / 2, cy: (a[1] + b[1]) / 2, s: Math.min(fw / rw, fh / rh) };
+    }
+    function layout() {
+      VW = pin.clientWidth; VH = pin.clientHeight;
+      DPR = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(VW * DPR); canvas.height = Math.round(VH * DPR);
+      if (VW <= 860) {
+        var tallest = 0;
+        cardEls.forEach(function (c) { tallest = Math.max(tallest, c.offsetHeight); });
+        FREE = [12, 150, VW - 12, Math.max(300, VH - 70 - tallest - 10)];
+      } else {
+        var cr = cardsBox.getBoundingClientRect(), pr = pin.getBoundingClientRect();
+        FREE = [cr.right - pr.left + 28, 110, VW - 28, VH - 70];
+      }
+      var cams = COUNCILS.map(function (c) { return camFor(c.region); });
+      var full = camFor(FULL);
+      if (reduced.matches) KEYS = [[0, full], [1, full]];
+      else {
+        KEYS = [[0, full], [0.02, full], [ARR[0] + 0.01, cams[0]]];
+        for (var i = 1; i < NC; i++) { KEYS.push([ARR[i] - LEG, cams[i - 1]]); KEYS.push([ARR[i] + 0.01, cams[i]]); }
+        KEYS.push([FIN0, cams[NC - 1]]); KEYS.push([FIN1, full]); KEYS.push([1, full]);
+      }
+      last = -1;
+    }
+    function camAt(p) {
+      for (var i = 1; i < KEYS.length; i++) {
+        if (p <= KEYS[i][0]) {
+          var a = KEYS[i - 1], b = KEYS[i], t = smooth(win(p, a[0], b[0]));
+          return { cx: mix(a[1].cx, b[1].cx, t), cy: mix(a[1].cy, b[1].cy, t), s: Math.exp(mix(Math.log(a[1].s), Math.log(b[1].s), t)) };
+        }
+      }
+      return KEYS[KEYS.length - 1][1];
+    }
+
+    /* ---------------- render ---------------- */
+    function capIndex(p) {
+      if (p >= FIN0 + 0.025) return NC + 1;
+      var idx = 0;
+      for (var i = 0; i < NC; i++) if (p >= (i === 0 ? 0.033 : ARR[i] - LEG * 0.45)) idx = i + 1;
+      return idx;
+    }
+    function render(p) {
+      var rm = reduced.matches;
+      var c = camAt(p), s = c.s;
+      var tx = (FREE[0] + FREE[2]) / 2 - c.cx * s, ty = (FREE[1] + FREE[3]) / 2 - c.cy * s;
+      cam.setAttribute("transform", "translate(" + tx.toFixed(2) + " " + ty.toFixed(2) + ") scale(" + s.toFixed(5) + ")");
+
+      var gw = (1.2 / s).toFixed(3), lw = (2 / s).toFixed(3), gda = (0.1 / s).toFixed(3) + " " + (7 / s).toFixed(3);
+      for (var i = 0; i < legs.length; i++) {
+        ghosts[i].setAttribute("stroke-width", gw); ghosts[i].setAttribute("stroke-dasharray", gda);
+        legs[i].setAttribute("stroke-width", lw);
+        var lt = rm ? (p >= ARR[i + 1] - LEG * 0.5 ? 1 : 0) : outCubic(win(p, ARR[i + 1] - LEG, ARR[i + 1]));
+        legs[i].setAttribute("stroke-dashoffset", (1 - lt).toFixed(4));
+      }
+
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      ctx.clearRect(0, 0, VW, VH);
+      var r0 = clamp(0.9 + s * 1.0, 1.5, 3.3);
+      var finT = smooth(win(p, FIN0, FIN1));
+      for (var k = 0; k < NC; k++) {
+        var bt = win(p, ARR[k], ARR[k] + BLOOM);
+        if (bt <= 0) continue;
+        var fade = k < NC - 1 ? smooth(win(p, ARR[k + 1] - LEG, ARR[k + 1] - LEG * 0.3)) : 0;
+        var level = mix(mix(1, 0.15, fade), 0.62, finT);
+        var arr = A.sees[k];
+        for (var j = 0; j < arr.length; j += 4) {
+          var lp = rm ? 1 : clamp((bt - arr[j + 3] * 0.72) / 0.28, 0, 1);
+          if (lp <= 0) continue;
+          var X = tx + arr[j] * s, Y = ty + arr[j + 1] * s;
+          if (X < -10 || Y < -10 || X > VW + 10 || Y > VH + 10) continue;
+          var e = outCubic(lp), rr = r0 * (1 + (1 - e) * 1.8), tier = arr[j + 2], alpha = e * level;
+          ctx.beginPath(); ctx.arc(X, Y, rr, 0, 6.2832);
+          if (tier === 2) { ctx.lineWidth = 1.1; ctx.strokeStyle = "rgba(" + INK + "," + (alpha * 0.85).toFixed(3) + ")"; ctx.stroke(); }
+          else { ctx.fillStyle = "rgba(" + INK + "," + (alpha * (tier === 0 ? 0.9 : 0.5)).toFixed(3) + ")"; ctx.fill(); }
+        }
+        // the summons going out from the place of meeting
+        if (!rm && bt < 1) {
+          var sx = tx + A.seats[k][0] * s, sy = ty + A.seats[k][1] * s, maxR = Math.max(VW, VH) * 0.9;
+          for (var w2 = 0; w2 < 2; w2++) {
+            var q = clamp(bt * 1.15 - w2 * 0.18, 0, 1);
+            if (q <= 0 || q >= 1) continue;
+            ctx.beginPath(); ctx.arc(sx, sy, 6 + outCubic(q) * maxR, 0, 6.2832);
+            ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(" + RUBRIC + "," + (Math.pow(1 - q, 1.6) * 0.5).toFixed(3) + ")"; ctx.stroke();
+          }
+        }
+      }
+
+      for (var m = 0; m < seaEls.length; m++) {
+        var se = seaEls[m], X2 = tx + se._x * s, Y2 = ty + se._y * s;
+        se.style.transform = "translate(" + X2.toFixed(1) + "px," + Y2.toFixed(1) + "px) translate(-50%,-50%)";
+        se.style.visibility = (X2 < -200 || X2 > VW + 200 || Y2 < -60 || Y2 > VH + 60) ? "hidden" : "visible";
+      }
+      var ci = capIndex(p);
+      for (var n = 0; n < seatEls.length; n++) {
+        var st = seatEls[n];
+        var vis = p >= ARR[n] - (n === 0 ? 0.03 : 0.004);
+        for (var n2 = n + 1; n2 < seatEls.length; n2++) if (COUNCILS[n2].seat === COUNCILS[n].seat && p >= ARR[n2] - 0.004) vis = false;
+        st.style.transform = "translate(" + (tx + st._x * s).toFixed(1) + "px," + (ty + st._y * s).toFixed(1) + "px)";
+        st.style.opacity = vis ? (ci === n + 1 ? 1 : 0.5) : 0;
+        st.classList.toggle("is-on", ci === n + 1 && vis);
+      }
+
+      var yr = 325;
+      for (var y = 1; y < NC; y++) yr = mix(yr, COUNCILS[y].year, smooth(win(p, ARR[y] - LEG, ARR[y])));
+      yrEl.textContent = Math.round(yr);
+      if (finT > 0) cntEl.textContent = Math.round(mix(COUNCILS[NC - 1].n, TOTAL, finT)).toLocaleString("en-US") + " places, seven councils";
+      else {
+        var kk = clamp(ci - 1, 0, NC - 1), b2 = win(p, ARR[kk], ARR[kk] + BLOOM);
+        cntEl.textContent = Math.round(COUNCILS[kk].n * (rm ? (b2 > 0 ? 1 : 0) : b2)) + " " + COUNCILS[kk].unit;
+      }
+
+      if (ci !== capNow) {
+        capNow = ci;
+        cardEls.forEach(function (e, idx) { e.classList.toggle("is-on", idx === ci); });
+      }
+      railFill.style.transform = "scaleX(" + p.toFixed(4) + ")";
+      var tk = "";
+      for (var t2 = 0; t2 < NC; t2++) tk += (ci === t2 + 1 ? "n" : p >= ARR[t2] ? "p" : "f");
+      if (tk !== tickNow) {
+        tickNow = tk;
+        ticks.forEach(function (t, idx) { t.classList.toggle("is-now", tk[idx] === "n"); t.classList.toggle("is-past", tk[idx] === "p"); });
+      }
+    }
+    function progress() {
+      var r = stage.getBoundingClientRect();
+      var span = r.height - window.innerHeight;
+      return span > 0 ? clamp(-r.top / span, 0, 1) : 0;
+    }
+
+    /* ---------------- council index & mini maps ---------------- */
+    (function () {
+      var dls = document.getElementById("dls"), wrap = document.getElementById("colls"), jump = document.getElementById("jump");
+      var boxOf = {};
+      var LATERBY = {}; LATER.forEach(function (c) { LATERBY[c.key] = c; });
+      var laterBox = [];
+      COLLS.forEach(function (g) {
+        var n = g.years.length;
+        if (g.groups) g.groups.forEach(function (gr) { n += gr.items.length; });
+        var j = el("a", { href: "#" + g.id }, jump);
+        j.innerHTML = '<span class="mono"><b>' + g.num + "</b></span>" + g.short + ' <span class="mono">' + (n ? n + (n === 1 ? " map" : " maps") : "forthcoming") + "</span>";
+        var sec = el("section", { class: "coll", id: g.id, "aria-labelledby": g.id + "-t" }, wrap);
+        var head = el("header", { class: "coll-head", "data-reveal": "" }, sec);
+        head.innerHTML = '<span class="coll-num" aria-hidden="true">' + g.num + "</span>" +
+          '<div><h3 id="' + g.id + '-t">' + g.title + "</h3><p>" + g.text + "</p></div>" +
+          '<span class="coll-count mono">' + (n ? n + (n === 1 ? " map" : " maps") : "Forthcoming") + "</span>";
+        if (g.years.length) { var box = el("div", { class: "index" }, sec); g.years.forEach(function (y) { boxOf[y] = box; }); }
+        if (g.groups) g.groups.forEach(function (gr) {
+          var gw = el("div", { class: "grp" }, sec);
+          var gh = el("div", { class: "grp-head", "data-reveal": "" }, gw);
+          gh.innerHTML = "<h4>" + gr.h + "</h4>" + '<span class="mono">' + gr.items.length + (gr.items.length === 1 ? " map" : " maps") + "</span>";
+          var ib = el("div", { class: "index" }, gw);
+          gr.items.forEach(function (k) { laterBox.push([typeof k === "number" ? k : LATERBY[k], ib]); });
+          if (gr.soon) {
+            var sw2 = el("div", { class: "soons soons--one", "data-reveal": "" }, gw);
+            var d2 = el("div", { class: "soon" }, sw2);
+            d2.innerHTML = '<span class="mono">Forthcoming</span><h4>' + gr.soon.h + "</h4><p>" + gr.soon.p + "</p>";
+          }
+        });
+        if (g.soon) {
+          var sw = el("div", { class: "soons" + (g.soon.length === 1 ? " soons--one" : ""), "data-reveal": "" }, sec);
+          g.soon.forEach(function (s) {
+            var d = el("div", { class: "soon" }, sw);
+            d.innerHTML = '<span class="mono">Forthcoming</span><h4>' + s.h + "</h4><p>" + s.p + "</p>";
+          });
+        }
+        if (g.fn) { var f = el("p", { class: "fn", "data-reveal": "" }, sec); f.innerHTML = g.fn; }
+      });
+      function tags(y, list, note, rlbl) {
+        var t = list || RECV[y] || [];
+        var lbl = rlbl || (y === 424 ? "Synod of" : "Received by");
+        return '<div class="recv"><span class="lbl">' + lbl + "</span>" + t.map(function (k) {
+          var star = k.slice(-1) === "*", key = star ? k.slice(0, -1) : k;
+          return '<span class="tag tag--' + key + '">' + CH[key] + (star ? "<sup>*</sup>" : "") + "</span>";
+        }).join("") + (note ? '<span class="rnote">' + note + "</span>" : "") + "</div>";
+      }
+      var order = [];
+      COLLS.forEach(function (g) { g.years.forEach(function (y) { ALLC.forEach(function (c, i) { if (c.year === y) order.push(i); }); }); });
+      function drawRow(box, c, arr, st, P, landId, tagHtml) {
+        var row = el("article", { class: "row", "data-reveal": "" }, box);
+        var a = P(c.region[0], c.region[3]), b = P(c.region[1], c.region[2]);
+        var vw = b[0] - a[0], vh = b[1] - a[1], ar = 16 / 10;
+        if (vw / vh < ar) vw = vh * ar; else vh = vw / ar;
+        var vx = (a[0] + b[0]) / 2 - vw / 2, vy = (a[1] + b[1]) / 2 - vh / 2;
+        var rad = vw / 190, dots = "";
+        for (var j = 0; j < arr.length; j += 4) {
+          var t = arr[j + 2];
+          dots += t === 2
+            ? '<circle cx="' + arr[j] + '" cy="' + arr[j + 1] + '" r="' + (rad * 0.9).toFixed(2) + '" fill="none" stroke="#1c1915" stroke-opacity=".75" stroke-width="' + (rad * 0.4).toFixed(2) + '"/>'
+            : '<circle cx="' + arr[j] + '" cy="' + arr[j + 1] + '" r="' + rad.toFixed(2) + '" fill="#1c1915" fill-opacity="' + (t === 0 ? 0.85 : 0.45) + '"/>';
+        }
+        var mini = '<svg class="mini" viewBox="' + vx.toFixed(1) + " " + vy.toFixed(1) + " " + vw.toFixed(1) + " " + vh.toFixed(1) + '" aria-hidden="true">' +
+          '<use href="#' + landId + '" fill="#d8cbb0" stroke="rgba(28,25,21,.35)" stroke-width="' + (vw / 900).toFixed(2) + '"/>' + dots +
+          '<circle cx="' + st[0] + '" cy="' + st[1] + '" r="' + (rad * 3).toFixed(2) + '" fill="none" stroke="#9a2f22" stroke-width="' + (rad * 0.7).toFixed(2) + '"/>' +
+          '<circle cx="' + st[0] + '" cy="' + st[1] + '" r="' + (rad * 1.2).toFixed(2) + '" fill="#9a2f22"/></svg>';
+        row.innerHTML =
+          '<div class="yr' + (c.year > 999 ? " yr--long" : "") + '">' + c.year + "<sup>AD</sup></div>" +
+          '<div><span class="mono where">' + esc(c.where) + "</span>" +
+          '<h3><a href="' + c.href + '">' + esc(c.title[0] + c.title[1]) + "</a></h3>" +
+          "<p>" + c.text + "</p>" + tagHtml +
+          '<div class="acts"><a class="pill pill--ink pill--small" href="' + c.href + '">Open the map <span class="arr" aria-hidden="true">&rarr;</span></a>' +
+          '<a class="dl" href="' + c.geo + '" download>GeoJSON · ' + c.n + " " + c.unit + "</a></div></div>" +
+          '<a class="mini-wrap" href="' + c.href + '" tabindex="-1" aria-hidden="true">' + mini + '<span class="mono">' + c.n + " " + c.unit + "</span></a>";
+      }
+      order.forEach(function (i) {
+        var c = ALLC[i];
+        drawRow(boxOf[c.year], c, ALLS[i], ALLT[i], proj, "land-shape", tags(c.year));
+      });
+      var A2 = window.ATLAS2;
+      if (A2) {
+        document.getElementById("land-shape-2").setAttribute("d", A2.land);
+        var P2 = function (lon, lat) { var q = A2.proj; return [(lon - q.lon0) * q.c * q.s, (q.lat1 - lat) * q.s]; };
+        laterBox.forEach(function (pr) {
+          var c = pr[0];
+          if (typeof c === "number") { ALLC.forEach(function (c0, i) { if (c0.year === c) drawRow(pr[1], c0, ALLS[i], ALLT[i], proj, "land-shape", tags(c0.year)); }); return; }
+          drawRow(pr[1], c, A2.sees[c.key], A2.seats[c.key], P2, "land-shape-2", tags(c.year, c.recv, c.note, c.rlbl));
+        });
+      }
+      ALLC.concat(LATER).forEach(function (c) {
+        var dl = el("a", { class: "pill pill--small", href: c.geo, download: "" }, dls);
+        dl.innerHTML = esc(c.title[1]) + ' <span class="mono">' + c.year + " · GeoJSON</span>";
+      });
+    })();
+
+    /* ---------------- reveals ---------------- */
+    (function () {
+      var items = document.querySelectorAll("[data-reveal]");
+      if (!("IntersectionObserver" in window) || reduced.matches) { items.forEach(function (e) { e.classList.add("is-in"); }); return; }
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+      }, { rootMargin: "0px 0px -10% 0px" });
+      items.forEach(function (e) { io.observe(e); });
+    })();
+
+    /* ---------------- wordmark fit ---------------- */
+    (function () {
+      var wm = document.getElementById("wordmark"), box = wm.parentElement;
+      function fit() {
+        wm.style.fontSize = "100px";
+        var natural = wm.offsetWidth;
+        if (natural > 0) wm.style.fontSize = (100 * box.clientWidth / natural) * 0.995 + "px";
+      }
+      fit();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      if ("ResizeObserver" in window) new ResizeObserver(fit).observe(box);
+    })();
+
+    /* ---------------- copy citation ---------------- */
+    document.getElementById("copy").addEventListener("click", function () {
+      var btn = this, txt = document.getElementById("cite-text").textContent.replace(/\s+/g, " ").trim();
+      function done(ok) { btn.textContent = ok ? "Copied" : "Select the text to copy"; setTimeout(function () { btn.textContent = "Copy citation"; }, 2200); }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(function () { done(true); }, function () { done(false); });
+      else done(false);
+    });
+
+    /* ---------------- one loop ---------------- */
+    var lenis = null;
+    function startLenis() {
+      if (lenis || reduced.matches || typeof window.Lenis !== "function") return;
+      lenis = new window.Lenis({ lerp: 0.09, smoothWheel: true, anchors: true });
+    }
+    startLenis();
+    if (reduced.addEventListener) reduced.addEventListener("change", function () {
+      if (reduced.matches && lenis) { lenis.destroy(); lenis = null; } else startLenis();
+      dirty = true;
+    });
+    var dirty = true;
+    window.addEventListener("resize", function () { dirty = true; });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { dirty = true; });
+
+    function frame(t) {
+      if (lenis) lenis.raf(t);
+      if (dirty) { layout(); dirty = false; }
+      var r = stage.getBoundingClientRect();
+      if (r.bottom > -50 && r.top < window.innerHeight + 50) {
+        var p = progress();
+        if (Math.abs(p - last) > 0.00005) { last = p; render(p); }
+      }
+      requestAnimationFrame(frame);
+    }
+    layout(); dirty = false;
+    render(progress());
+    requestAnimationFrame(frame);
+  })();
+  </script>
+</body>
+</html>

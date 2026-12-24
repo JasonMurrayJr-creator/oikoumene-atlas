@@ -15,7 +15,7 @@ const same = (what, live, next) => {
 };
 
 const old = await context.newPage();
-await old.goto(new URL("../../constantinople-1351.html", import.meta.url).href, { waitUntil: "domcontentloaded" });
+await old.goto(new URL("../../archive/first-site/constantinople-1351.html", import.meta.url).href, { waitUntil: "domcontentloaded" });
 /* The live page keeps its own copy of the records, so the listed corrections are applied to it here first. */
 const corrections = JSON.parse(readFileSync(new URL("../data/attestations/corrections.json", import.meta.url), "utf8"));
 await old.evaluate((rows) => {

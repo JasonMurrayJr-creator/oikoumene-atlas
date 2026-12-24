@@ -1,0 +1,1830 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Episcopal Sees Represented at the Palamite Councils of Constantinople (AD 1341 and 1351)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 45,
+  "total_representatives": 45,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 36,
+   "Tier B - Probable Identification": 5,
+   "Tier C - Unidentified / Regional Placement": 4
+  },
+  "pleiades_verified": 37,
+  "party_counts": {
+   "presided": 1,
+   "signed": 23,
+   "palamas": 1,
+   "vote": 3,
+   "present": 7,
+   "opponent": 2,
+   "signed1341": 8
+  },
+  "primary_textual_basis": "Signatures of the Tome of 1351 (PG 151, 761-763) and of the copy of the Tome of 1341 (PG 151, 691), read by this atlas from the Migne text. Not yet checked against the critical edition (H. Hunger and O. Kresten, Das Register des Patriarchats von Konstantinopel). The 1341 list is partial: only the signatures in the copy are given. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
+  "party_method": "From the Tome of 1351 and its notes: presiding patriarch, St Gregory Palamas, signatories, bishops recorded as taking part by vote or signing later, bishops recorded as present, signatories of 1341, and the two bishops condemned as opponents (PG 151, 731A).",
+  "unmapped_entries": [],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "PAL-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9654,
+     41.0072
+    ]
+   },
+   "properties": {
+    "id": "PAL-001",
+    "list_number": "1",
+    "name_english": "Kallistos I",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Presided; Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Capital",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Istanbul",
+    "modern_country": "Turkey",
+    "latitude": 41.0072,
+    "longitude": 28.9654,
+    "pleiades_id": "520998",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520998",
+    "barrington_ref": "BAtlas 53 A2 Constantinopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 520998; BAtlas 53 A2 Constantinopolis",
+    "notes": "Patriarch of Constantinople. The emperors John VI Kantakouzenos and John V Palaiologos signed above him in red ink; Matthew Kantakouzenos added an imperial signature in February 1354 (PG 151, 763).",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: patriarch of Constantinople, who signed first among the clergy after the two emperors."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.95297,
+     40.97101
+    ]
+   },
+   "properties": {
+    "id": "PAL-002",
+    "list_number": "2",
+    "name_english": "Philotheos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea in Thrace",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Marmara Ereğlisi",
+    "modern_country": "Turkey",
+    "latitude": 40.97101,
+    "longitude": 27.95297,
+    "pleiades_id": "511357",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511357",
+    "barrington_ref": "BAtlas 52 B3 Perinthus/Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511357; BAtlas 52 B3 Perinthus/Heraclea",
+    "notes": "Signs as first in rank of the metropolitans and exarch of all Thrace and Macedonia. He was Philotheos Kokkinos, later patriarch.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Philotheos Kokkinos, a disciple of Palamas and later his biographer, who as patriarch issued the Tome of 1368 recognising him as a saint."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.95289,
+     40.62834
+    ]
+   },
+   "properties": {
+    "id": "PAL-003",
+    "list_number": "3",
+    "name_english": "Gregory [Palamas]",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Thessalonica",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Macedonia",
+    "region": "Macedonia & Greece",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Thessaloniki",
+    "modern_country": "Greece",
+    "latitude": 40.62834,
+    "longitude": 22.95289,
+    "pleiades_id": "491741",
+    "pleiades_uri": "https://pleiades.stoa.org/places/491741",
+    "barrington_ref": "BAtlas 50 C3 Thessalonica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 491741; BAtlas 50 C3 Thessalonica",
+    "notes": "Signs as metropolitan of Thessalonica and exarch of all Thessaly. This is St Gregory Palamas.",
+    "party": "palamas",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Gregory Palamas himself, whose teaching the Tome confirmed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.88319,
+     40.38556
+    ]
+   },
+   "properties": {
+    "id": "PAL-004",
+    "list_number": "4",
+    "name_english": "(name lost in the PG text)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Cyzicus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Hellespont",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Erdek",
+    "modern_country": "Turkey",
+    "latitude": 40.38556,
+    "longitude": 27.88319,
+    "pleiades_id": "511218",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511218",
+    "barrington_ref": "BAtlas 52 B4 Cyzicus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511218; BAtlas 52 B4 Cyzicus",
+    "notes": "The line breaks off in the PG text after the title, so the name is missing.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.52,
+     38.35
+    ]
+   },
+   "properties": {
+    "id": "PAL-005",
+    "list_number": "5",
+    "name_english": "Makarios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Philadelphia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Alaşehir",
+    "modern_country": "Turkey",
+    "latitude": 38.35,
+    "longitude": 28.52,
+    "pleiades_id": "550822",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550822",
+    "barrington_ref": "BAtlas 56 H5 Philadelpheia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 550822; BAtlas 56 H5 Philadelpheia",
+    "notes": "Also signs as one of the general judges of the Romans.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.02269,
+     40.9981
+    ]
+   },
+   "properties": {
+    "id": "PAL-006",
+    "list_number": "6",
+    "name_english": "Iakobos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Chalcedon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bithynia",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Kadıköy, Istanbul",
+    "modern_country": "Turkey",
+    "latitude": 40.9981,
+    "longitude": 29.02269,
+    "pleiades_id": "520988",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520988",
+    "barrington_ref": "BAtlas 53 B3 Chalcedon",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 520988; BAtlas 53 B3 Chalcedon",
+    "notes": "Exarch of all Bithynia.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.393,
+     41.523
+    ]
+   },
+   "properties": {
+    "id": "PAL-007",
+    "list_number": "7",
+    "name_english": "Metrophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Melenikon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Macedonia",
+    "region": "Macedonia & Greece",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Melnik",
+    "modern_country": "Bulgaria",
+    "latitude": 41.523,
+    "longitude": 23.393,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "Also one of the general judges of the Romans. Placed at the medieval town of Melnik; no Pleiades entry.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.83,
+     40.65
+    ]
+   },
+   "properties": {
+    "id": "PAL-008",
+    "list_number": "8",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Amaseia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Helenopontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Amasya",
+    "modern_country": "Turkey",
+    "latitude": 40.65,
+    "longitude": 35.83,
+    "pleiades_id": "857018",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857018",
+    "barrington_ref": "BAtlas 87 A4 Amaseia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 857018; BAtlas 87 A4 Amaseia",
+    "notes": "The signature gives the title without a name.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.42,
+     41.28
+    ]
+   },
+   "properties": {
+    "id": "PAL-009",
+    "list_number": "9",
+    "name_english": "Methodios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Pontoheraclea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Paphlagonia",
+    "region": "Black Sea",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Karadeniz Ereğli",
+    "modern_country": "Turkey",
+    "latitude": 41.28,
+    "longitude": 31.42,
+    "pleiades_id": "844944",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844944",
+    "barrington_ref": "BAtlas 86 B2 Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 844944; BAtlas 86 B2 Heraclea",
+    "notes": "Heraclea on the Black Sea.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3,
+     40.4
+    ]
+   },
+   "properties": {
+    "id": "PAL-010",
+    "list_number": "10",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Pegai and Parion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Hellespont",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Karabiga",
+    "modern_country": "Turkey",
+    "latitude": 40.4,
+    "longitude": 27.3,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "The joint metropolis of Pegai and Parion is placed at Pegai (Karabiga); Parion lies about 20 km to the west. No Pleiades entry for Pegai.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.20149,
+     40.52213
+    ]
+   },
+   "properties": {
+    "id": "PAL-011",
+    "list_number": "11",
+    "name_english": "Dionysios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory; held the place of Tyana",
+    "contested_or_dual_claim": "",
+    "see": "Berrhoia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Macedonia",
+    "region": "Macedonia & Greece",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Veria",
+    "modern_country": "Greece",
+    "latitude": 40.52213,
+    "longitude": 22.20149,
+    "pleiades_id": "491546",
+    "pleiades_uri": "https://pleiades.stoa.org/places/491546",
+    "barrington_ref": "BAtlas 50 B3 Ber(r)oia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 491546; BAtlas 50 B3 Ber(r)oia",
+    "notes": "He signs as holding the place of the metropolitan of Tyana, a see then under Turkish rule.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.72331,
+     41.00427
+    ]
+   },
+   "properties": {
+    "id": "PAL-012",
+    "list_number": "12",
+    "name_english": "Nephon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Trebizond",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pontus",
+    "region": "Black Sea",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Trabzon",
+    "modern_country": "Turkey",
+    "latitude": 41.00427,
+    "longitude": 39.72331,
+    "pleiades_id": "857359",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857359",
+    "barrington_ref": "BAtlas 87 E4 Trapezus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 857359; BAtlas 87 E4 Trapezus",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.84,
+     40.93
+    ]
+   },
+   "properties": {
+    "id": "PAL-013",
+    "list_number": "13",
+    "name_english": "Germanos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Traianoupolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Rhodope",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "near Loutra, Evros",
+    "modern_country": "Greece",
+    "latitude": 40.93,
+    "longitude": 25.84,
+    "pleiades_id": "501649",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501649",
+    "barrington_ref": "BAtlas 51 G3 Traianoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501649; BAtlas 51 G3 Traianoupolis",
+    "notes": "Exarch of all Rhodope.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.24768,
+     41.0785
+    ]
+   },
+   "properties": {
+    "id": "PAL-014",
+    "list_number": "14",
+    "name_english": "Isaias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory; held the place of Kotyaion",
+    "contested_or_dual_claim": "",
+    "see": "Selymbria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Silivri",
+    "modern_country": "Turkey",
+    "latitude": 41.0785,
+    "longitude": 28.24768,
+    "pleiades_id": "511414",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511414",
+    "barrington_ref": "BAtlas 52 C2 Sely(m)bria/Eudoxiopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511414; BAtlas 52 C2 Sely(m)bria/Eudoxiopolis",
+    "notes": "He signs as holding the place of the metropolitan of Kotyaion (Kütahya).",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.62194,
+     38.45714
+    ]
+   },
+   "properties": {
+    "id": "PAL-015",
+    "list_number": "15",
+    "name_english": "Gabriel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory; held the place of Euchaita",
+    "contested_or_dual_claim": "",
+    "see": "Euripos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Euboea",
+    "region": "Macedonia & Greece",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Chalkida",
+    "modern_country": "Greece",
+    "latitude": 38.45714,
+    "longitude": 23.62194,
+    "pleiades_id": "540703",
+    "pleiades_uri": "https://pleiades.stoa.org/places/540703",
+    "barrington_ref": "BAtlas 55 F4 Chalcis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 540703; BAtlas 55 F4 Chalcis",
+    "notes": "He signs as holding the place of the metropolitan of Euchaita. Euripos is the medieval name of Chalcis on Euboea. The PG text reads Εὕπρω, an OCR or printing slip for Εὐρίπου.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.38565,
+     41.74697
+    ]
+   },
+   "properties": {
+    "id": "PAL-016",
+    "list_number": "16",
+    "name_english": "Kallinikos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Amastris",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Paphlagonia",
+    "region": "Black Sea",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Amasra",
+    "modern_country": "Turkey",
+    "latitude": 41.74697,
+    "longitude": 32.38565,
+    "pleiades_id": "844856",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844856",
+    "barrington_ref": "BAtlas 86 C2 Amastris/Sesamos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 844856; BAtlas 86 C2 Amastris/Sesamos",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.97,
+     44.84
+    ]
+   },
+   "properties": {
+    "id": "PAL-017",
+    "list_number": "17",
+    "name_english": "Eusebios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Sougdaia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Crimea",
+    "region": "Black Sea",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Sudak",
+    "modern_country": "Ukraine (Crimea)",
+    "latitude": 44.84,
+    "longitude": 34.97,
+    "pleiades_id": "226521",
+    "pleiades_uri": "https://pleiades.stoa.org/places/226521",
+    "barrington_ref": "BAtlas 23 H4 Athenaion/Skythotauron Limen",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 226521; BAtlas 23 H4 Athenaion/Skythotauron Limen",
+    "notes": "Placed at Sudak in Crimea; the Pleiades entry is the ancient harbour at the same site.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.08573,
+     40.7249
+    ]
+   },
+   "properties": {
+    "id": "PAL-018",
+    "list_number": "18",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ainos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Rhodope",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Enez",
+    "modern_country": "Turkey",
+    "latitude": 40.7249,
+    "longitude": 26.08573,
+    "pleiades_id": "501337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501337",
+    "barrington_ref": "BAtlas 51 G3 Ainos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501337; BAtlas 51 G3 Ainos",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.52,
+     41.62
+    ]
+   },
+   "properties": {
+    "id": "PAL-019",
+    "list_number": "19",
+    "name_english": "Theodoretos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Brysis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Pınarhisar",
+    "modern_country": "Turkey",
+    "latitude": 41.62,
+    "longitude": 27.52,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "Placed at Pınarhisar; no Pleiades entry.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.35607,
+     40.18475
+    ]
+   },
+   "properties": {
+    "id": "PAL-020",
+    "list_number": "20",
+    "name_english": "Iakobos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Madytos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thracian Chersonese",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Eceabat",
+    "modern_country": "Turkey",
+    "latitude": 40.18475,
+    "longitude": 26.35607,
+    "pleiades_id": "501503",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501503",
+    "barrington_ref": "BAtlas 51 G4 Madytos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501503; BAtlas 51 G4 Madytos",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.76529,
+     41.5727
+    ]
+   },
+   "properties": {
+    "id": "PAL-021",
+    "list_number": "21",
+    "name_english": "Neophytos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Bizye",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Vize",
+    "modern_country": "Turkey",
+    "latitude": 41.5727,
+    "longitude": 27.76529,
+    "pleiades_id": "511190",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511190",
+    "barrington_ref": "BAtlas 52 B1 Bizye",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511190; BAtlas 52 B1 Bizye",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.68078,
+     40.4139
+    ]
+   },
+   "properties": {
+    "id": "PAL-022",
+    "list_number": "22",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kallioupolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thracian Chersonese",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Gelibolu",
+    "modern_country": "Turkey",
+    "latitude": 40.4139,
+    "longitude": 26.68078,
+    "pleiades_id": "501450",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501450",
+    "barrington_ref": "BAtlas 51 H4 Kallipo(u)lis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501450; BAtlas 51 H4 Kallipo(u)lis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.74,
+     40.53
+    ]
+   },
+   "properties": {
+    "id": "PAL-023",
+    "list_number": "23",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Hexamilion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thracian Chersonese",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Bolayır",
+    "modern_country": "Turkey",
+    "latitude": 40.53,
+    "longitude": 26.74,
+    "pleiades_id": "501458",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501458",
+    "barrington_ref": "BAtlas 51 H3 Kardia/Lysimacheia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501458; BAtlas 51 H3 Kardia/Lysimacheia",
+    "notes": "The signature gives the title without a name. Hexamilion lay at the neck of the Gallipoli peninsula, at or near ancient Lysimacheia, whose Pleiades entry is used.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.69427,
+     42.42036
+    ]
+   },
+   "properties": {
+    "id": "PAL-024",
+    "list_number": "24",
+    "name_english": "Theodosios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Sozopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace (Black Sea coast)",
+    "region": "Black Sea",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Sozopol",
+    "modern_country": "Bulgaria",
+    "latitude": 42.42036,
+    "longitude": 27.69427,
+    "pleiades_id": "216706",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216706",
+    "barrington_ref": "BAtlas 22 E6 Apollonia Pontica/Sozopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 216706; BAtlas 22 E6 Apollonia Pontica/Sozopolis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.56,
+     41.68
+    ]
+   },
+   "properties": {
+    "id": "PAL-025",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Gave his vote; did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Adrianople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Edirne",
+    "modern_country": "Turkey",
+    "latitude": 41.68,
+    "longitude": 26.56,
+    "pleiades_id": "501428",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501428",
+    "barrington_ref": "BAtlas 51 H1 Hadrianoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501428; BAtlas 51 H1 Hadrianoupolis",
+    "notes": "Named among those who took part by their vote (PG 151, 763).",
+    "party": "vote",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: the Tome records that he took part through his vote (διὰ γνωμῶν) without signing."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.72382,
+     37.7085
+    ]
+   },
+   "properties": {
+    "id": "PAL-026",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Gave his vote; did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Stauroupolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Caria",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Geyre",
+    "modern_country": "Turkey",
+    "latitude": 37.7085,
+    "longitude": 28.72382,
+    "pleiades_id": "638753",
+    "pleiades_uri": "https://pleiades.stoa.org/places/638753",
+    "barrington_ref": "BAtlas 65 A2 Aphrodisias/Ninoe",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 638753; BAtlas 65 A2 Aphrodisias/Ninoe",
+    "notes": "Named among those who took part by their vote (PG 151, 763). Stauroupolis is the Byzantine name of Aphrodisias in Caria.",
+    "party": "vote",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: the Tome records that he took part through his vote (διὰ γνωμῶν) without signing."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5,
+     41.35
+    ]
+   },
+   "properties": {
+    "id": "PAL-027",
+    "list_number": "25",
+    "name_english": "Theoleptos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Gave his vote; signed later",
+    "contested_or_dual_claim": "",
+    "see": "Didymoteichon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Didymoteicho",
+    "modern_country": "Greece",
+    "latitude": 41.35,
+    "longitude": 26.5,
+    "pleiades_id": "501572",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501572",
+    "barrington_ref": "BAtlas 51 G2 Plotino(u)polis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501572; BAtlas 51 G2 Plotino(u)polis",
+    "notes": "Named among those who took part by their vote; his signature is one of two added afterwards because they had been overlooked (PG 151, 763). Pleiades files Didymoteichon under ancient Plotinopolis, at the same site.",
+    "party": "vote",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: took part by his vote and signed the Tome afterwards."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.125,
+     41.556
+    ]
+   },
+   "properties": {
+    "id": "PAL-028",
+    "list_number": "26",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed later",
+    "contested_or_dual_claim": "",
+    "see": "Lititza",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace (Rhodope)",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "near Ivaylovgrad",
+    "modern_country": "Bulgaria",
+    "latitude": 41.556,
+    "longitude": 26.125,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "His signature is the second of two added afterwards; he signs \"confirming\". Λιτίτζα is taken as the fortress of Lyutitsa in the eastern Rhodopes; no Pleiades entry.",
+    "party": "signed",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome afterwards, confirming it."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.467,
+     40.90713
+    ]
+   },
+   "properties": {
+    "id": "PAL-029",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present (bishop); did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Panion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Barbaros",
+    "modern_country": "Turkey",
+    "latitude": 40.90713,
+    "longitude": 27.467,
+    "pleiades_id": "511351",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511351",
+    "barrington_ref": "BAtlas 52 A3 Panion/Theodosiopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511351; BAtlas 52 A3 Panion/Theodosiopolis",
+    "notes": "Recorded as present among the bishops under Heraclea.",
+    "party": "present",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.7,
+     40.97
+    ]
+   },
+   "properties": {
+    "id": "PAL-030",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present (bishop); did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Kariopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.97,
+    "longitude": 27.7,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "Recorded as present among the bishops under Heraclea. A suffragan of Heraclea whose site is not located; the point stands for the region near Heraclea only.",
+    "party": "present",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.69,
+     41.27
+    ]
+   },
+   "properties": {
+    "id": "PAL-031",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present (bishop); did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Pamphylon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.27,
+    "longitude": 26.69,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "Recorded as present among the bishops under Heraclea. A suffragan of Heraclea in inland Thrace whose site is uncertain; the point is approximate.",
+    "party": "present",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.58,
+     41.02
+    ]
+   },
+   "properties": {
+    "id": "PAL-032",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present (bishop); did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Athyra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Büyükçekmece",
+    "modern_country": "Turkey",
+    "latitude": 41.02,
+    "longitude": 28.58,
+    "pleiades_id": "511172",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511172",
+    "barrington_ref": "BAtlas 52 D2 Athyras",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511172; BAtlas 52 D2 Athyras",
+    "notes": "Recorded as present among the bishops under Heraclea.",
+    "party": "present",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.6,
+     40.7
+    ]
+   },
+   "properties": {
+    "id": "PAL-033",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present (bishop); did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Kampania",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Macedonia",
+    "region": "Macedonia & Greece",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.7,
+    "longitude": 22.6,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "Recorded as present as the bishop under Thessalonica. A suffragan of Thessalonica in the plain west of the city; the site is not located and the point stands for the region only.",
+    "party": "present",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.54613,
+     38.53396
+    ]
+   },
+   "properties": {
+    "id": "PAL-034",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present (bishop); did not sign",
+    "contested_or_dual_claim": "Reading uncertain: the PG text of this line is unclear.",
+    "see": "Synada (reading uncertain)",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Phrygia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Şuhut",
+    "modern_country": "Turkey",
+    "latitude": 38.53396,
+    "longitude": 30.54613,
+    "pleiades_id": "609538",
+    "pleiades_uri": "https://pleiades.stoa.org/places/609538",
+    "barrington_ref": "BAtlas 62 E4 Synnada",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 609538; BAtlas 62 E4 Synnada",
+    "notes": "Recorded as present; the reading is uncertain in the PG text. The PG text names a bishop of Συνάδων under a metropolitan whose name the OCR gives as Sardis. The reading and the see are uncertain; the point is ancient Synnada and should be checked against the edition.",
+    "party": "present",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.254,
+     40.914
+    ]
+   },
+   "properties": {
+    "id": "PAL-035",
+    "list_number": "—",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present (bishop); did not sign",
+    "contested_or_dual_claim": "Reading uncertain: the metropolis above this see is unclear in the PG text.",
+    "see": "Eleutheroupolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Macedonia",
+    "region": "Macedonia & Greece",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Eleftheroupoli",
+    "modern_country": "Greece",
+    "latitude": 40.914,
+    "longitude": 24.254,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+    "notes": "Recorded as present; the metropolitan above him is unclear in the PG text. Placed at modern Eleftheroupoli near Kavala; the reading of the metropolis above it in the PG text is uncertain.",
+    "party": "present",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3424,
+     37.94016
+    ]
+   },
+   "properties": {
+    "id": "PAL-036",
+    "list_number": "—",
+    "name_english": "Matthew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Deposed; condemned in the Tome of 1351",
+    "contested_or_dual_claim": "Deposed as an opponent of Palamas",
+    "see": "Ephesus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Selçuk",
+    "modern_country": "Turkey",
+    "latitude": 37.94016,
+    "longitude": 27.3424,
+    "pleiades_id": "599612",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599612",
+    "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, PG 151, 731A; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "notes": "Matthew of Ephesus led the bishops opposed to Palamas. He did not take part and is not among the signatures.",
+    "party": "opponent",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: condemned for following Barlaam and Akindynos; the Tome of 1351 recalls a Tome read for his deposition (PG 151, 731A)."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.32436,
+     40.75054
+    ]
+   },
+   "properties": {
+    "id": "PAL-037",
+    "list_number": "—",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Deposed; condemned in the Tome of 1351",
+    "contested_or_dual_claim": "Deposed as an opponent of Palamas",
+    "see": "Ganos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Gaziköy",
+    "modern_country": "Turkey",
+    "latitude": 40.75054,
+    "longitude": 27.32436,
+    "pleiades_id": "511415",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511415",
+    "barrington_ref": "BAtlas 52 A3 Serreion Teichos/Ganos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1351, PG 151, 731A; Pleiades 511415; BAtlas 52 A3 Serreion Teichos/Ganos",
+    "notes": "Joseph of Ganos sided with Matthew of Ephesus. He did not take part and is not among the signatures.",
+    "party": "opponent",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: condemned for following Barlaam and Akindynos; the Tome of 1351 recalls a Tome read for his deposition (PG 151, 731A)."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9654,
+     41.0072
+    ]
+   },
+   "properties": {
+    "id": "PAL-038",
+    "list_number": "1341",
+    "name_english": "John XIV Kalekas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Signed the Tome of 1341",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Capital",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Istanbul",
+    "modern_country": "Turkey",
+    "latitude": 41.0072,
+    "longitude": 28.9654,
+    "pleiades_id": "520998",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520998",
+    "barrington_ref": "BAtlas 53 A2 Constantinopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 520998; BAtlas 53 A2 Constantinopolis",
+    "notes": "Patriarch of Constantinople. The synod of June 1341 met under the emperor Andronikos III; the Tome is dated August, ninth indiction. Kalekas later turned against Palamas and was deposed in 1347.",
+    "party": "signed1341",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the Tome of 1341 as patriarch; he later turned against Palamas and was deposed in 1347."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.88319,
+     40.38556
+    ]
+   },
+   "properties": {
+    "id": "PAL-039",
+    "list_number": "1341",
+    "name_english": "Athanasios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the Tome of 1341 later, with a statement",
+    "contested_or_dual_claim": "",
+    "see": "Cyzicus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Hellespont",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Erdek",
+    "modern_country": "Turkey",
+    "latitude": 40.38556,
+    "longitude": 27.88319,
+    "pleiades_id": "511218",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511218",
+    "barrington_ref": "BAtlas 52 B4 Cyzicus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511218; BAtlas 52 B4 Cyzicus",
+    "notes": "He wrote on the back that he had not been called to the hearing or to the drafting of the Tome, and that he signed later in support of Palamas after reading his writings (PG 151, 691).",
+    "party": "signed1341",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed separately, declaring Palamas's writings in agreement with the saints."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.04032,
+     38.48831
+    ]
+   },
+   "properties": {
+    "id": "PAL-040",
+    "list_number": "1341",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the Tome of 1341",
+    "contested_or_dual_claim": "",
+    "see": "Sardis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Sart",
+    "modern_country": "Turkey",
+    "latitude": 38.48831,
+    "longitude": 28.04032,
+    "pleiades_id": "550867",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550867",
+    "barrington_ref": "BAtlas 56 G5 Sardis/Hyde?",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 550867; BAtlas 56 G5 Sardis/Hyde?",
+    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "party": "signed1341",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.44736,
+     41.31634
+    ]
+   },
+   "properties": {
+    "id": "PAL-041",
+    "list_number": "1341",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the Tome of 1341",
+    "contested_or_dual_claim": "",
+    "see": "Dyrrachion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Epirus",
+    "region": "Danube & Adriatic",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Durrës",
+    "modern_country": "Albania",
+    "latitude": 41.31634,
+    "longitude": 19.44736,
+    "pleiades_id": "481818",
+    "pleiades_uri": "https://pleiades.stoa.org/places/481818",
+    "barrington_ref": "BAtlas 49 B2 Dyrr(h)achium/Epidamnos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 481818; BAtlas 49 B2 Dyrr(h)achium/Epidamnos",
+    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "party": "signed1341",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.42467,
+     37.08178
+    ]
+   },
+   "properties": {
+    "id": "PAL-042",
+    "list_number": "1341",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the Tome of 1341",
+    "contested_or_dual_claim": "",
+    "see": "Lakedaimonia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Peloponnese",
+    "region": "Macedonia & Greece",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Sparta",
+    "modern_country": "Greece",
+    "latitude": 37.08178,
+    "longitude": 22.42467,
+    "pleiades_id": "570685",
+    "pleiades_uri": "https://pleiades.stoa.org/places/570685",
+    "barrington_ref": "BAtlas 58 C3 Sparta",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 570685; BAtlas 58 C3 Sparta",
+    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "party": "signed1341",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.35607,
+     40.18475
+    ]
+   },
+   "properties": {
+    "id": "PAL-043",
+    "list_number": "1341",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the Tome of 1341",
+    "contested_or_dual_claim": "",
+    "see": "Madytos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thracian Chersonese",
+    "region": "Constantinople & Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Eceabat",
+    "modern_country": "Turkey",
+    "latitude": 40.18475,
+    "longitude": 26.35607,
+    "pleiades_id": "501503",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501503",
+    "barrington_ref": "BAtlas 51 G4 Madytos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501503; BAtlas 51 G4 Madytos",
+    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "party": "signed1341",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.17689,
+     39.36917
+    ]
+   },
+   "properties": {
+    "id": "PAL-044",
+    "list_number": "1341",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the Tome of 1341",
+    "contested_or_dual_claim": "",
+    "see": "Methymna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lesbos",
+    "region": "Aegean Islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Molyvos",
+    "modern_country": "Greece",
+    "latitude": 39.36917,
+    "longitude": 26.17689,
+    "pleiades_id": "550738",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550738",
+    "barrington_ref": "BAtlas 56 C3 Methymna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 550738; BAtlas 56 C3 Methymna",
+    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "party": "signed1341",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "PAL-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.8759,
+     43.99322
+    ]
+   },
+   "properties": {
+    "id": "PAL-045",
+    "list_number": "1341",
+    "name_english": "(no name given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the Tome of 1341",
+    "contested_or_dual_claim": "",
+    "see": "Vidin",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Danube",
+    "region": "Danube & Adriatic",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "Vidin",
+    "modern_country": "Bulgaria",
+    "latitude": 43.99322,
+    "longitude": 22.8759,
+    "pleiades_id": "206975",
+    "pleiades_uri": "https://pleiades.stoa.org/places/206975",
+    "barrington_ref": "BAtlas 21 E5 Bononia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 206975; BAtlas 21 E5 Bononia",
+    "notes": "The copy records his signature among those \"found\" on the original, without his name. Vidin (ancient Bononia), then the seat of a Bulgarian ruler.",
+    "party": "signed1341",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+   }
+  }
+ ]
+}

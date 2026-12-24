@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Council of Orléans (AD 511) · Oikoumene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style id="synodikon-theme">
+    :root {
+      --background: #f8f6f1;
+      --foreground: #1e2329;
+      --card: #ffffff;
+      --content: #f1ede4;
+      --border: #dcd6c8;
+      --primary: #7c2d2d;
+      --primary-foreground: #ffffff;
+      --secondary: #ebe5d8;
+      --secondary-foreground: #2c323b;
+      --muted-foreground: #5c6470;
+      --accent: #efe9dc;
+      --link: #7c2d2d;
+      --placeholder: #8c929c;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--background);
+      color: var(--foreground);
+    }
+    .font-serif-display {
+      font-family: var(--font-serif);
+    }
+    .site-nav {
+      background-color: #f3efe6;
+      border-bottom: 1px solid var(--border);
+      color: var(--foreground);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 1.25;
+      z-index: 30;
+    }
+    .site-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 16px;
+      min-height: 41px;
+    }
+    .site-nav-brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--foreground);
+      min-width: 0;
+    }
+    .site-nav-brand:hover .site-nav-title {
+      color: var(--primary);
+    }
+    .site-nav-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+      transition: color 0.15s ease;
+    }
+    .site-nav-subtitle {
+      font-size: 11px;
+      color: var(--muted-foreground);
+      white-space: nowrap;
+    }
+    .site-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .site-nav-link {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: var(--muted-foreground);
+      font-weight: 500;
+      font-size: 12.5px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .site-nav-link:hover {
+      background-color: var(--accent);
+      color: var(--foreground);
+    }
+    .site-nav-link[aria-current="page"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+    }
+    @media (max-width: 639px) {
+      .site-nav-subtitle { display: none; }
+      .site-nav-inner { padding: 7px 12px; }
+      .site-nav-link { padding: 4px 8px; font-size: 12px; }
+    }
+    .site-nav-sep { flex: 0 0 auto; width: 1px; height: 18px; background: var(--border); margin: 0 6px; }
+    .site-nav-group { display: contents; }
+    .recv-line { margin-top: 3px; font-size: 11px; color: var(--muted-foreground); display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+    .recv-line .recv-note { font-style: italic; }
+    .recv-line .recv-tag { display: inline-block; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; line-height: 17px; color: var(--foreground); white-space: nowrap; }
+    @media (max-width: 639px) { .site-nav-sep { margin: 0 2px; } .recv-line { font-size: 10.5px; } }
+  </style>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0; overflow-x: hidden; }
+    .map-viewport {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: grab;
+    }
+    .map-viewport:active { cursor: grabbing; }
+    .see-marker { cursor: pointer; transition: opacity 0.15s ease; }
+    .see-marker:hover { filter: brightness(1.15); }
+    .pill-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .thin-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .thin-scroll::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 3px;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/mobile-maps.css?v=3c7f6ba" />
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased">
+  <div class="min-h-screen flex flex-col">
+  <nav class="site-nav" aria-label="Oikoumene site navigation">
+    <div class="site-nav-inner">
+      <a href="index.html" class="site-nav-brand">
+        <span class="site-nav-title">Oikoumene</span>
+        <span class="site-nav-subtitle">A Historical Atlas of the Christian World</span>
+      </a>
+      <div class="site-nav-links">
+        <a href="index.html" class="site-nav-link">Home</a>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Ecumenical councils">
+          <a href="nicaea-325.html" class="site-nav-link">Nicaea (325)</a>
+          <a href="constantinople-381.html" class="site-nav-link">Constantinople (381)</a>
+          <a href="ephesus-431.html" class="site-nav-link">Ephesus (431)</a>
+          <a href="chalcedon-451.html" class="site-nav-link">Chalcedon (451)</a>
+          <a href="constantinople-553.html" class="site-nav-link">Constantinople II (553)</a>
+          <a href="constantinople-681.html" class="site-nav-link">Constantinople III (681)</a>
+          <a href="nicaea-787.html" class="site-nav-link">Nicaea II (787)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Local councils of the early Church">
+          <a href="carthage-256.html" class="site-nav-link">Carthage (256)</a>
+          <a href="ancyra-314.html" class="site-nav-link">Ancyra (314)</a>
+          <a href="arles-314.html" class="site-nav-link">Arles (314)</a>
+          <a href="serdica-343.html" class="site-nav-link">Serdica (343)</a>
+          <a href="carthage-411.html" class="site-nav-link">Carthage (411)</a>
+          <a href="carthage-484.html" class="site-nav-link">Carthage (484)</a>
+          <a href="orleans-511.html" class="site-nav-link" aria-current="page">Orléans (511)</a>
+          <a href="epaone-517.html" class="site-nav-link">Epaone (517)</a>
+          <a href="orleans-549.html" class="site-nav-link">Orléans (549)</a>
+          <a href="paris-614.html" class="site-nav-link">Paris (614)</a>
+          <a href="clichy-627.html" class="site-nav-link">Clichy (626/27)</a>
+          <a href="lateran-649.html" class="site-nav-link">Lateran (649)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Byzantine and Eastern Orthodox councils">
+          <a href="quinisext-692.html" class="site-nav-link">Trullo (692)</a>
+          <a href="constantinople-879.html" class="site-nav-link">Constantinople (879&ndash;80)</a>
+          <a href="blachernae-1285.html" class="site-nav-link">Blachernae (1285)</a>
+          <a href="constantinople-1351.html" class="site-nav-link">Constantinople (1341, 1351)</a>
+          <a href="constantinople-1590.html" class="site-nav-link">Constantinople (1590)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Latin councils">
+          <a href="constantinople-869.html" class="site-nav-link">Constantinople IV (869&ndash;70)</a>
+          <a href="lateran-1215.html" class="site-nav-link">Lateran IV (1215)</a>
+          <a href="florence-1439.html" class="site-nav-link">Florence (1439)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Oriental Orthodox councils">
+          <a href="ephesus-449.html" class="site-nav-link">Ephesus II (449)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Synods of the Church of the East">
+          <a href="isaac-410.html" class="site-nav-link">Isaac (410)</a>
+          <a href="dadisho-424.html" class="site-nav-link">Dadisho&#x02BF; (424)</a>
+          <a href="acacius-486.html" class="site-nav-link">Acacius (486)</a>
+          <a href="babai-497.html" class="site-nav-link">Babai (497)</a>
+          <a href="joseph-554.html" class="site-nav-link">Joseph (554)</a>
+          <a href="ezekiel-576.html" class="site-nav-link">Ezekiel (576)</a>
+          <a href="ishoyahb-585.html" class="site-nav-link">Ishoʿyahb I (585)</a>
+          <a href="gregory-605.html" class="site-nav-link">Gregory I (605)</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <script data-nav-scroll>(function(){var l=document.querySelector(".site-nav-links"),c=l&&l.querySelector("[aria-current]");if(c&&l.scrollWidth>l.clientWidth){l.scrollLeft=Math.max(0,c.offsetLeft-l.offsetLeft-(l.clientWidth-c.offsetWidth)/2);}})();</script>
+    <!-- Top Header -->
+    <header class="border-b border-[var(--border)] bg-[var(--card)] px-3 sm:px-5 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-bold tracking-tight text-[var(--foreground)] leading-snug">
+            Council of Orléans (AD 511) — Interactive Episcopal Atlas
+          </h1>
+          <p class="text-xs text-[var(--muted-foreground)]">
+            32 Sees mapped / 32 bishops · The series of subscriptions that names each city, in Maassen, MGH Concilia 1, read name by name · Pleiades &amp; Barrington Atlas (WGS 84)
+          </p>
+          <p class="recv-line" data-recv><span>Canons received by the</span><span class="recv-tag">Catholic</span></p>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <span id="visible-counter" class="px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium tabular-nums">
+            Showing 32 / 32 sees
+          </span>
+          <button id="toggle-controls-btn" class="sm:hidden px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs font-medium">
+            Filters
+          </button>
+        </div>
+      </div>
+
+      <!-- Controls Bar (collapsible on mobile) -->
+      <div id="controls-bar" class="hidden sm:flex flex-wrap items-center gap-2 pt-2.5 mt-2.5 border-t border-[var(--border)] text-xs">
+        <!-- Color Mode -->
+        <div class="flex items-center gap-1.5">
+          <span class="text-[var(--muted-foreground)] font-medium">Color:</span>
+          <select id="color-mode" class="rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2 py-1 text-xs">
+            <option value="diocese">Region (late Roman provinces)</option>
+            <option value="faction">Role at the Council</option>
+            <option value="tier">Confidence Tier (A / B / C)</option>
+            <option value="contested">Contested &amp; Dual Claims</option>
+          </select>
+        </div>
+
+        <!-- Diocese Filter -->
+        <div class="flex items-center gap-1.5">
+          <span class="text-[var(--muted-foreground)] font-medium">Region:</span>
+          <select id="diocese-filter" class="rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2 py-1 text-xs">
+            <option value="ALL">All Regions (32)</option>
+          </select>
+        </div>
+
+        <!-- Quick Focus Chips -->
+        <div class="flex items-center gap-1 overflow-x-auto whitespace-nowrap py-0.5">
+          <button data-quick="all" class="quick-btn pill-active px-2 py-1 rounded border border-[var(--border)] text-xs">All</button>
+          <button data-quick="aquit" class="quick-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs">Lands taken from the Visigoths in 507 (12)</button>
+          <button data-quick="metro" class="quick-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs">Metropolitan cities (5)</button>
+          <button data-quick="contested" class="quick-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs">Identification uncertain (4)</button>
+        </div>
+
+        <!-- Search -->
+        <div class="relative flex-1 min-w-[190px] max-w-[300px] ml-auto">
+          <input id="search-input" type="text" placeholder="Search bishop, see, variant, modern city..."
+            class="w-full rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] px-2.5 py-1 text-xs focus:outline-none focus:ring-1 focus:ring-[var(--primary)]" />
+          <div id="search-results" class="hidden absolute right-0 left-0 top-full mt-1 z-30 max-h-64 overflow-y-auto rounded-md border border-[var(--border)] bg-[var(--card)] shadow-lg thin-scroll"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace: Map + Side Inspector -->
+    <div class="flex-1 flex flex-col lg:flex-row min-h-0">
+      <!-- Map Column -->
+      <div class="flex-1 flex flex-col min-w-0 relative">
+        <!-- Region Presets & Layer Toggles Strip -->
+        <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 border-b border-[var(--border)] bg-[var(--content)] text-xs">
+          <div class="flex items-center gap-1 overflow-x-auto whitespace-nowrap">
+            <span class="text-[var(--muted-foreground)] font-medium mr-1">View:</span>
+            <button data-preset="full" class="preset-btn px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs">Whole kingdom</button>
+            <button data-preset="north" class="preset-btn px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs">Northern Gaul</button>
+            <button data-preset="aquit" class="preset-btn px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs">Aquitaine &amp; the south-west</button>
+            <button data-preset="rhone" class="preset-btn px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs">Burgundy, Provence &amp; the Alps</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 text-xs text-[var(--muted-foreground)]">
+            <label class="hidden">
+              <input id="lyr-roads" type="checkbox" checked class="accent-[var(--primary)]" /> Cursus Publicus
+            </label>
+            <label class="hidden">
+              <input id="lyr-limes" type="checkbox" checked class="accent-[var(--primary)]" /> Roman Limes
+            </label>
+            <label class="inline-flex items-center gap-1 cursor-pointer">
+              <input id="lyr-labels" type="checkbox" checked class="accent-[var(--primary)]" /> City Labels
+            </label>
+            <label class="inline-flex items-center gap-1 cursor-pointer">
+              <input id="lyr-halos" type="checkbox" checked class="accent-[var(--primary)]" /> Rings: a cleric named in place of a bishop
+            </label>
+            <label class="inline-flex items-center gap-1 cursor-pointer" title="Colour the sees by theological party or alignment, with the basis for each assignment in the panel">
+              <input id="lyr-party" type="checkbox" class="accent-[var(--primary)]" /> Theological Parties
+            </label>
+          </div>
+        </div>
+
+        <!-- SVG Map Viewport -->
+        <div id="map-wrap" class="map-viewport relative flex-1 min-h-[420px] lg:min-h-[600px] overflow-hidden">
+          <svg id="map-svg" class="w-full h-full block" preserveAspectRatio="xMidYMid meet"></svg>
+
+          <!-- Floating Zoom Controls -->
+          <div class="absolute top-3 left-3 flex flex-col gap-1 z-10">
+            <button id="zoom-in" title="Zoom In" class="w-8 h-8 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-bold text-sm shadow hover:bg-[var(--secondary)]">+</button>
+            <button id="zoom-out" title="Zoom Out" class="w-8 h-8 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-bold text-sm shadow hover:bg-[var(--secondary)]">−</button>
+            <button id="zoom-reset" title="Reset View" class="w-8 h-8 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs font-semibold shadow hover:bg-[var(--secondary)]">1:1</button>
+          </div>
+
+          <!-- Floating Dynamic Legend -->
+          <div id="floating-legend" class="absolute bottom-3 left-3 z-10 max-w-[270px] rounded-md border border-[var(--border)] bg-[var(--card)] p-2.5 shadow text-xs">
+            <div id="legend-title" class="font-bold text-[var(--foreground)] mb-1.5">Region (late Roman provinces)</div>
+            <div id="legend-items" class="space-y-1"></div>
+            <div class="mt-2 pt-1.5 border-t border-[var(--border)] text-[var(--muted-foreground)] flex flex-wrap gap-x-3 gap-y-0.5">
+              <span>● Tier A (28)</span>
+              <span>■ Tier B (4)</span>
+              <span>◇ Tier C (0)</span>
+              <span>★ Orléans</span>
+            </div>
+          </div>
+
+          <!-- Floating Hover Tooltip -->
+          <div id="tooltip" class="hidden pointer-events-none fixed z-40 max-w-[280px] rounded-md border border-[var(--border)] bg-[var(--card)] px-2.5 py-2 shadow-lg text-xs"></div>
+        </div>
+      </div>
+
+      <!-- Right Inspector / Detail Panel -->
+      <aside id="inspector" class="w-full lg:w-[370px] xl:w-[400px] border-t lg:border-t-0 lg:border-l border-[var(--border)] bg-[var(--card)] flex flex-col max-h-[48vh] lg:max-h-none lg:h-[calc(100vh-130px)] overflow-y-auto thin-scroll p-4 text-xs space-y-3">
+        <!-- Populated dynamically -->
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const EMBEDDED_PAYLOAD = {"basemap":{"land":[[[[9.68,40.82],[9.81,40.5],[9.64,40.27],[9.7,40.0],[8.4,40.0],[8.47,40.13],[8.47,40.29],[8.35,40.5],[8.19,40.65],[8.22,40.91],[8.36,40.85],[8.57,40.85],[8.82,40.95],[9.23,41.26],[9.62,41.02],[9.55,40.93],[9.68,40.82]]],[[[9.45,42.66],[9.53,42.55],[9.55,42.13],[9.4,41.93],[9.37,41.68],[9.19,41.38],[8.81,41.59],[8.89,41.7],[8.72,41.76],[8.74,41.93],[8.62,41.93],[8.7,42.1],[8.59,42.16],[8.57,42.22],[8.68,42.28],[8.57,42.36],[8.71,42.55],[8.81,42.61],[9.04,42.66],[9.14,42.73],[9.31,42.71],[9.36,43.02],[9.46,42.98],[9.45,42.66]]],[[[-0.2,54.0],[0.12,53.61],[-0.27,53.74],[-0.66,53.72],[-0.29,53.69],[0.13,53.47],[0.27,53.34],[0.36,53.16],[0.05,52.91],[0.28,52.81],[0.38,52.83],[0.56,52.97],[1.06,52.96],[1.38,52.89],[1.66,52.75],[1.72,52.68],[1.75,52.47],[1.56,52.09],[1.32,51.96],[1.23,51.97],[1.27,51.85],[1.19,51.8],[0.96,51.81],[0.75,51.73],[0.9,51.69],[0.93,51.65],[0.89,51.57],[0.42,51.47],[0.53,51.48],[0.69,51.39],[0.89,51.36],[1.41,51.36],[1.37,51.16],[1.04,51.05],[0.96,50.93],[0.77,50.93],[0.21,50.76],[-0.2,50.81],[-0.79,50.77],[-1.42,50.9],[-1.33,50.82],[-1.6,50.73],[-2.03,50.73],[-1.96,50.63],[-2.04,50.6],[-2.35,50.64],[-2.43,50.6],[-2.78,50.71],[-3.0,50.72],[-3.4,50.63],[-3.58,50.32],[-3.68,50.24],[-3.79,50.23],[-4.19,50.39],[-4.73,50.29],[-5.01,50.16],[-5.12,50.04],[-5.23,50.02],[-5.43,50.1],[-5.62,50.05],[-5.66,50.08],[-5.66,50.13],[-5.57,50.2],[-5.34,50.25],[-4.89,50.53],[-4.58,50.78],[-4.52,50.98],[-4.3,51.03],[-4.19,51.19],[-3.84,51.23],[-3.14,51.21],[-2.43,51.74],[-2.74,51.58],[-2.98,51.54],[-3.29,51.39],[-3.56,51.41],[-3.89,51.59],[-4.23,51.57],[-4.09,51.66],[-4.39,51.74],[-4.6,51.74],[-4.9,51.63],[-5.12,51.71],[-5.2,51.86],[-5.26,51.88],[-5.18,51.95],[-4.22,52.28],[-3.98,52.54],[-4.08,52.61],[-4.04,52.7],[-4.12,52.82],[-4.1,52.92],[-4.68,52.81],[-4.64,52.89],[-4.41,53.01],[-4.27,53.14],[-3.81,53.3],[-3.33,53.35],[-3.1,53.26],[-3.17,53.39],[-3.06,53.43],[-2.92,53.31],[-2.75,53.31],[-2.91,53.35],[-3.06,53.51],[-3.06,53.59],[-2.93,53.73],[-3.03,53.77],[-3.03,53.91],[-2.88,54.0],[-0.2,54.0]]],[[[-6.35,53.99],[-6.14,53.58],[-6.15,53.37],[-6.03,52.93],[-6.17,52.74],[-6.22,52.54],[-6.46,52.35],[-6.33,52.25],[-6.56,52.19],[-6.78,52.21],[-6.89,52.16],[-6.97,52.25],[-7.0,52.17],[-7.53,52.1],[-7.62,51.99],[-7.87,51.94],[-8.0,51.85],[-8.0,54.0],[-6.35,53.99]]],[[[13.89,40.7],[13.87,40.76],[13.96,40.74],[13.96,40.72],[13.89,40.7]]],[[[6.19,53.48],[6.16,53.48],[6.33,53.51],[6.19,53.48]]],[[[5.73,53.44],[5.65,53.47],[5.93,53.46],[5.73,53.44]]],[[[4.92,53.23],[5.03,53.31],[5.11,53.31],[4.92,53.23]]],[[[5.33,53.39],[5.19,53.39],[5.58,53.44],[5.33,53.39]]],[[[-2.55,49.43],[-2.64,49.45],[-2.65,49.47],[-2.52,49.51],[-2.55,49.43]]],[[[-2.01,49.18],[-2.24,49.18],[-2.22,49.27],[-2.02,49.23],[-2.01,49.18]]],[[[-4.15,53.3],[-4.05,53.31],[-4.37,53.13],[-4.55,53.26],[-4.57,53.39],[-4.32,53.42],[-4.15,53.3]]],[[[-1.21,45.82],[-1.37,45.97],[-1.39,46.05],[-1.18,45.9],[-1.21,45.82]]],[[[-1.07,50.69],[-1.2,50.6],[-1.31,50.59],[-1.56,50.67],[-1.31,50.77],[-1.07,50.69]]],[[[4.79,53.0],[4.71,53.04],[4.89,53.18],[4.89,53.07],[4.79,53.0]]],[[[10.4,42.86],[10.42,42.71],[10.34,42.76],[10.13,42.74],[10.11,42.79],[10.4,42.86]]],[[[8.25,40.99],[8.21,41.0],[8.32,41.12],[8.34,41.1],[8.25,40.99]]],[[[3.85,40.04],[4.06,40.08],[4.25,40.0],[3.84,40.0],[3.85,40.04]]],[[[3.95,51.74],[4.08,51.65],[3.95,51.63],[3.82,51.69],[3.73,51.68],[3.7,51.73],[3.95,51.74]]],[[[6.64,53.58],[6.67,53.61],[6.8,53.63],[6.73,53.58],[6.64,53.58]]],[[[13.97,44.84],[13.86,44.84],[13.63,45.11],[13.52,45.48],[13.78,45.63],[13.63,45.77],[13.47,45.71],[13.21,45.77],[13.03,45.64],[12.43,45.47],[12.54,45.54],[12.49,45.55],[12.27,45.45],[12.23,45.24],[12.39,45.04],[12.52,44.97],[12.46,44.85],[12.38,44.8],[12.28,44.83],[12.25,44.72],[12.4,44.22],[12.69,43.99],[13.56,43.57],[13.8,43.18],[14.0,42.71],[14.0,40.94],[13.73,41.24],[13.25,41.29],[13.09,41.24],[12.85,41.41],[12.63,41.47],[12.08,41.94],[11.81,42.08],[11.64,42.29],[11.3,42.42],[11.1,42.42],[11.18,42.46],[11.17,42.54],[10.8,42.8],[10.71,42.94],[10.51,42.97],[10.52,43.2],[10.32,43.51],[10.19,43.95],[9.73,44.1],[9.29,44.32],[8.77,44.42],[8.55,44.35],[8.0,43.88],[7.26,43.7],[6.72,43.37],[6.57,43.2],[6.12,43.07],[5.81,43.1],[5.67,43.18],[5.41,43.23],[5.32,43.34],[5.07,43.37],[5.06,43.44],[4.71,43.37],[4.22,43.48],[4.05,43.59],[3.91,43.56],[3.26,43.19],[3.05,42.92],[3.09,42.59],[3.31,42.29],[3.17,42.26],[3.15,42.16],[3.24,42.08],[3.25,41.94],[3.0,41.77],[2.31,41.47],[2.08,41.29],[1.03,41.06],[0.71,40.82],[0.89,40.72],[0.86,40.69],[0.6,40.61],[0.03,40.0],[-8.0,40.0],[-8.0,43.69],[-7.7,43.76],[-7.5,43.74],[-7.26,43.59],[-7.06,43.55],[-6.08,43.59],[-5.85,43.65],[-5.67,43.58],[-4.52,43.42],[-3.6,43.52],[-3.05,43.37],[-2.88,43.45],[-2.34,43.33],[-1.99,43.35],[-1.63,43.44],[-1.48,43.56],[-1.25,44.56],[-1.17,44.66],[-1.08,44.69],[-1.15,44.76],[-1.25,44.67],[-1.19,45.16],[-1.08,45.53],[-0.83,45.38],[-0.69,45.09],[-0.55,45.0],[-0.64,45.09],[-0.79,45.47],[-1.2,45.71],[-1.21,45.77],[-1.03,45.74],[-1.1,45.93],[-1.15,46.31],[-1.39,46.35],[-1.79,46.51],[-2.09,46.87],[-2.02,47.04],[-2.2,47.16],[-2.15,47.22],[-2.03,47.27],[-1.74,47.22],[-1.98,47.31],[-2.35,47.28],[-2.5,47.31],[-2.53,47.38],[-2.43,47.47],[-2.55,47.53],[-2.77,47.51],[-2.8,47.54],[-2.73,47.6],[-2.79,47.63],[-2.96,47.6],[-3.16,47.69],[-3.44,47.71],[-3.9,47.84],[-4.31,47.82],[-4.43,47.97],[-4.68,48.04],[-4.33,48.17],[-4.58,48.29],[-4.24,48.3],[-4.39,48.37],[-4.72,48.36],[-4.76,48.45],[-4.72,48.54],[-4.53,48.62],[-4.06,48.71],[-3.71,48.71],[-3.47,48.81],[-3.23,48.84],[-3.0,48.79],[-2.69,48.54],[-2.45,48.65],[-2.08,48.65],[-2.0,48.58],[-1.91,48.7],[-1.82,48.63],[-1.38,48.65],[-1.48,48.7],[-1.57,48.81],[-1.58,49.2],[-1.81,49.49],[-1.87,49.6],[-1.86,49.68],[-1.26,49.68],[-1.23,49.49],[-1.14,49.39],[-0.16,49.3],[0.42,49.45],[0.44,49.47],[0.13,49.51],[0.11,49.56],[0.19,49.7],[0.62,49.86],[1.25,50.0],[1.41,50.09],[1.59,50.25],[1.55,50.29],[1.58,50.74],[1.67,50.89],[1.77,50.94],[2.45,51.07],[3.43,51.39],[3.88,51.35],[4.23,51.39],[4.01,51.44],[3.82,51.41],[3.59,51.45],[3.45,51.54],[3.74,51.6],[4.14,51.46],[4.27,51.47],[4.0,51.6],[4.18,51.61],[3.95,51.81],[4.08,51.99],[4.48,52.31],[4.77,52.94],[4.89,52.91],[5.06,52.96],[5.36,53.1],[5.53,53.27],[5.87,53.38],[6.82,53.44],[6.97,53.33],[7.2,53.28],[7.05,53.38],[7.11,53.56],[7.21,53.65],[7.63,53.7],[8.01,53.69],[8.17,53.54],[8.11,53.47],[8.2,53.43],[8.33,53.61],[8.49,53.51],[8.5,53.39],[8.53,53.78],[8.62,53.88],[8.9,53.84],[9.21,53.86],[9.59,53.6],[9.78,53.55],[9.63,53.6],[9.31,53.86],[8.98,53.93],[8.9,54.0],[11.15,54.0],[11.4,53.94],[11.52,54.0],[13.83,54.0],[13.87,53.85],[14.0,53.78],[14.0,44.88],[13.97,44.84]]],[[[13.93,53.88],[13.92,54.0],[14.0,54.0],[14.0,53.87],[13.93,53.88]]]],"lakes":[[[[5.87,52.49],[5.5,52.25],[5.04,52.34],[5.07,52.62],[5.24,52.67],[5.25,52.73],[5.07,52.92],[5.38,53.06],[5.42,52.87],[5.66,52.85],[5.62,52.66],[5.84,52.61],[5.87,52.49]],[[5.83,52.5],[5.8,52.56],[5.66,52.59],[5.17,52.38],[5.5,52.3],[5.83,52.5]]]],"rivers":[[[9.13,47.67],[8.88,47.66]],[[9.18,47.67],[9.55,47.51]],[[6.13,46.2],[6.23,46.33],[6.43,46.43],[6.87,46.4]],[[-2.73,40.53],[-2.58,40.72]],[[8.22,48.05],[8.49,47.93],[8.7,47.94],[8.98,48.05],[9.42,48.12],[9.59,48.24],[10.39,48.52],[10.71,48.68],[11.68,48.79],[11.77,48.87],[12.02,48.96],[12.03,49.03],[12.36,48.99],[12.51,48.92]],[[14.0,48.4],[13.2,48.64],[12.91,48.84],[12.51,48.93]],[[13.82,47.09],[14.0,47.11]],[[-2.84,41.93],[-2.44,41.8],[-2.36,41.61],[-2.5,41.52],[-2.93,41.51],[-3.41,41.63],[-3.94,41.69],[-4.0,41.65],[-4.37,41.64],[-5.31,41.46],[-5.52,41.53],[-5.89,41.47],[-6.18,41.55],[-6.88,41.06],[-7.24,41.19],[-8.0,41.13]],[[-4.19,43.01],[-4.1,43.0],[-3.96,42.83],[-3.76,42.82],[-3.63,42.9],[-3.45,42.81],[-3.01,42.76],[-2.64,42.52],[-2.4,42.51],[-1.99,42.39],[-1.41,41.98],[-0.75,41.62],[-0.3,41.31],[-0.1,41.28],[0.04,41.31],[0.17,41.41],[0.26,41.4],[0.36,41.33],[0.36,41.26],[0.53,41.25],[0.63,41.16],[0.65,41.08],[0.54,40.98],[0.52,40.9],[0.55,40.8],[0.65,40.74],[0.89,40.72]],[[14.0,50.95],[13.44,51.19],[13.23,51.38],[13.18,51.47]],[[13.19,51.47],[12.93,51.62],[12.84,51.71],[12.83,51.79],[12.74,51.84],[12.15,51.87],[11.69,52.07],[11.69,52.21],[11.98,52.44],[12.01,52.77],[11.92,52.92],[11.72,53.01],[11.11,53.15],[10.68,53.37],[10.08,53.44]],[[10.08,53.44],[9.82,53.54],[9.78,53.55],[10.05,53.52],[10.08,53.44]],[[1.81,42.63],[1.82,42.69],[1.62,42.86],[1.59,43.15],[1.45,43.42]],[[5.33,51.96],[5.16,51.99],[4.43,51.9],[4.08,51.99]],[[6.04,51.87],[5.92,51.96],[5.33,51.96]],[[7.11,44.71],[7.42,44.69],[7.5,44.79],[7.62,44.85],[7.73,45.13],[7.98,45.22],[8.36,45.2],[8.64,45.05],[9.22,45.14],[9.82,45.08],[9.96,45.13],[10.05,45.06],[10.56,44.93],[10.67,45.03],[10.87,45.07],[11.19,45.06],[11.57,44.91],[12.08,45.02],[12.52,44.97]],[[8.75,46.68],[9.42,46.83]],[[9.41,46.83],[9.53,46.96],[9.48,47.17],[9.63,47.47],[9.55,47.51]],[[9.13,47.67],[9.18,47.67]],[[8.88,47.66],[8.7,47.69],[8.48,47.58],[8.2,47.61],[7.93,47.56],[7.57,47.61],[7.53,47.67],[7.61,48.0],[7.58,48.06],[7.84,48.64],[8.23,48.97]],[[8.23,48.97],[8.5,49.4],[8.38,49.61],[8.44,49.77],[8.36,49.91],[8.24,50.02],[7.96,49.99],[7.8,50.04],[7.61,50.22],[7.61,50.37],[7.26,50.56],[7.03,50.8],[6.94,51.04],[6.76,51.19],[6.69,51.3],[6.69,51.52],[6.59,51.59],[6.6,51.64],[6.08,51.87],[5.62,51.89],[5.25,51.81],[4.99,51.82]],[[4.62,43.71],[4.44,43.65],[4.37,43.53],[4.41,43.45]],[[6.13,46.2],[5.9,46.12],[5.81,46.01],[5.75,45.74],[5.68,45.68],[5.35,45.85],[5.19,45.8],[4.95,45.81],[4.82,45.71],[4.85,45.56],[4.78,45.44],[4.79,45.29],[4.86,44.91],[4.78,44.76],[4.67,44.35],[4.71,44.13],[4.84,44.01],[4.69,43.91],[4.62,43.72],[4.79,43.4]],[[8.25,46.48],[7.96,46.33],[7.65,46.33],[7.09,46.15],[6.87,46.4]],[[4.71,47.58],[4.58,47.74],[4.57,47.89],[4.41,48.08],[4.21,48.19],[3.86,48.52],[3.76,48.55],[3.04,48.39],[2.82,48.41],[2.5,48.58],[2.4,48.7],[2.4,48.81],[2.25,48.91],[1.98,49.0],[1.72,48.99],[1.67,49.05],[1.5,49.08],[1.35,49.21],[1.24,49.22],[1.19,49.31],[1.09,49.31],[0.78,49.47],[0.44,49.47]],[[-2.73,40.53],[-2.96,40.28],[-3.23,40.09],[-3.72,40.0]],[[-1.91,40.6],[-2.14,40.8],[-2.58,40.72]],[[-2.02,51.69],[-1.82,51.65],[-1.28,51.76],[-1.07,51.48],[-1.0,51.46],[-0.76,51.56],[-0.43,51.39],[-0.24,51.48],[-0.05,51.5],[0.42,51.47]],[[4.99,51.82],[4.58,51.72],[3.98,51.85]],[[1.45,43.42],[1.36,43.69],[1.08,44.03],[0.32,44.3],[0.26,44.42],[0.0,44.56],[-0.34,44.64],[-0.56,44.83],[-0.55,45.0]],[[3.08,46.99],[2.92,47.29],[2.88,47.5],[2.79,47.59],[2.36,47.8],[1.97,47.89],[1.77,47.87],[1.16,47.47],[0.43,47.34],[0.08,47.22],[-0.22,47.36],[-0.42,47.4],[-1.06,47.37],[-1.56,47.22],[-1.74,47.22]],[[3.08,46.99],[3.25,46.95],[3.33,46.85],[3.49,46.83],[3.72,46.64],[3.75,46.56],[3.98,46.46],[4.04,46.24],[4.1,46.17],[4.1,46.06],[4.03,45.98],[4.21,45.74],[4.26,45.48],[4.08,45.24],[3.95,45.2],[3.9,44.97],[3.93,44.87],[4.17,44.77],[4.2,44.82]]]},"sees":[["O511-001","1","","Tetradius","—",1,"Metropolitan","Subscribed",0,"","Bourges","Bitorex","Aquitania I","Aquitaine and the south-west","West","Latin","","France",47.08254,2.39787,"138207","BAtlas 14 H1 Avaricum/Biturigae","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 1; Pleiades 138207; BAtlas 14 H1 Avaricum/Biturigae","The see as written: Bitorex.","metro","Documented","Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."],["O511-002","2","","Eufrasius","—",1,"Bishop","Subscribed",0,"","Clermont-Ferrand","Aruernus","Aquitania I","Aquitaine and the south-west","West","Latin","","France",45.77869,3.08589,"138202","BAtlas 14 I3 Augustonemetum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 2; Pleiades 138202; BAtlas 14 I3 Augustonemetum","The see as written: Aruernus.","bishop","Documented","Documented: his subscription stands in the list."],["O511-003","3","","Quintianus","—",1,"Bishop","Subscribed",0,"","Rodez","Rutenus","Aquitania I","Aquitaine and the south-west","West","Latin","","France",44.35114,2.57285,"138579","BAtlas 14 H4 Segodunum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 3; Pleiades 138579; BAtlas 14 H4 Segodunum","The see as written: Rutenus.","bishop","Documented","Documented: his subscription stands in the list."],["O511-004","4","","Boetius","—",1,"Bishop","Subscribed",0,"","Cahors","Cadurchus","Aquitania I","Aquitaine and the south-west","West","Latin","","France",44.44631,1.44171,"138329","BAtlas 14 G4 Divona","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 4; Pleiades 138329; BAtlas 14 G4 Divona","The see as written: Cadurchus.","bishop","Documented","Documented: his subscription stands in the list."],["O511-005","5","","Cyprianus","—",1,"Metropolitan","Subscribed",0,"","Bordeaux","Burdegala","Aquitania II","Aquitaine and the south-west","West","Latin","","France",44.8372,-0.57653,"138248","BAtlas 14 E4 Burdigala","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 5; Pleiades 138248; BAtlas 14 E4 Burdigala","The see as written: Burdegala. Other copies put his name first, with the date of the council.","metro","Documented","Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."],["O511-006","6","","Nicetius","—",1,"Bishop","Subscribed",0,"","Auch","Auscis","Novempopulana","Aquitaine and the south-west","West","Latin","","France",43.64636,0.58505,"246379","BAtlas 25 F2 Elimberrum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 6; Pleiades 246379; BAtlas 25 F2 Elimberrum","The see as written: Auscis.","bishop","Documented","Documented: his subscription stands in the list."],["O511-007","7","","Leontius","—",1,"Metropolitan","Subscribed",0,"","Eauze","Elusa","Novempopulana","Aquitaine and the south-west","West","Latin","","France",43.8616,0.10253,"246380","BAtlas 25 F2 Elusa","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 7; Pleiades 246380; BAtlas 25 F2 Elusa","The see as written: Elusa.","metro","Documented","Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."],["O511-008","8","","Sextilius","—",1,"Bishop","Subscribed",0,"","Bazas","Uasinsi","Novempopulana","Aquitaine and the south-west","West","Latin","","France",44.43151,-0.21338,"138313","BAtlas 14 E4 Cossium","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 8; Pleiades 138313; BAtlas 14 E4 Cossium","The see as written: Uasinsi.","bishop","Documented","Documented: his subscription stands in the list."],["O511-009","9","","Petrus","—",1,"Bishop","Subscribed",0,"","Saintes","Sanctonus","Aquitania II","Aquitaine and the south-west","West","Latin","","France",45.74417,-0.63339,"138458","BAtlas 14 E3 Mediolanum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 9; Pleiades 138458; BAtlas 14 E3 Mediolanum","The see as written: Sanctonus.","bishop","Documented","Documented: his subscription stands in the list."],["O511-010","10","","Chronopius","—",1,"Bishop","Subscribed",0,"","Périgueux","Petrogorg","Aquitania II","Aquitaine and the south-west","West","Latin","","France",45.18404,0.7217,"138650","BAtlas 14 F3 Vesunna","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 10; Pleiades 138650; BAtlas 14 F3 Vesunna","The see as written: Petrogorg.","bishop","Documented","Documented: his subscription stands in the list."],["O511-011","11","","Lupicinus","—",1,"Bishop","Subscribed",0,"","Angoulême","Ecolosina","Aquitania II","Aquitaine and the south-west","West","Latin","","France",45.6486,0.15626,"138392","BAtlas 14 F3 Iculisma/*Ecolisna","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 11; Pleiades 138392; BAtlas 14 F3 Iculisma/*Ecolisna","The see as written: Ecolosina.","bishop","Documented","Documented: his subscription stands in the list."],["O511-012","12","","Adelfius","—",1,"Bishop","Subscribed",0,"Identification: This series reads Pectauos (Poitiers); two other manuscripts write de Rasiate, that is Ratiatum (Rezé), a town of the Poitiers diocese. Placed at Poitiers.","Poitiers","Pectauos","Aquitania II","Aquitaine and the south-west","West","Latin","","France",46.58365,0.34599,"138422","BAtlas 14 F2 Limonum","B","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 12; Pleiades 138422; BAtlas 14 F2 Limonum","The see as written: Pectauos. This series reads Pectauos (Poitiers); two other manuscripts write de Rasiate, that is Ratiatum (Rezé), a town of the Poitiers diocese. Placed at Poitiers.","bishop","Documented","Documented: his subscription stands in the list."],["O511-013","13","","Camillianus","—",1,"Bishop","Subscribed",0,"","Troyes","Tricassis","Lugdunensis IV","The Lyonnais and the Loire","West","Latin","","France",48.29747,4.07481,"108775","BAtlas 11 E4 Augustobona","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 13; Pleiades 108775; BAtlas 11 E4 Augustobona","The see as written: Tricassis.","bishop","Documented","Documented: his subscription stands in the list."],["O511-014","14","","Theodosius","—",1,"Bishop","Subscribed",0,"","Auxerre","Altisodrins","Lugdunensis IV","The Lyonnais and the Loire","West","Latin","","France",47.79785,3.57354,"138206","BAtlas 14 I1 Autessiodurum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 14; Pleiades 138206; BAtlas 14 I1 Autessiodurum","The see as written: Altisodrins.","bishop","Documented","Documented: his subscription stands in the list."],["O511-015","15","","Suffronius","—",1,"Bishop","Subscribed",0,"Identification: The see of the Viromandui, later moved to Noyon (one manuscript already writes Noiomanginsae); placed at their Roman town, Augusta Viromanduorum (Saint-Quentin).","Vermand","Uiromandis","Belgica II","Belgica and the Rhine","West","Latin","","France",49.84795,3.28918,"108774","BAtlas 11 D3 Augusta Viromanduorum","B","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 15; Pleiades 108774; BAtlas 11 D3 Augusta Viromanduorum","The see as written: Uiromandis. The see of the Viromandui, later moved to Noyon (one manuscript already writes Noiomanginsae); placed at their Roman town, Augusta Viromanduorum (Saint-Quentin).","bishop","Documented","Documented: his subscription stands in the list."],["O511-016","16","","Lupus","—",1,"Bishop","Subscribed",0,"","Soissons","Sessionis","Belgica II","Belgica and the Rhine","West","Latin","","France",49.38084,3.32585,"108772","BAtlas 11 D3 Augusta Suessionum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 16; Pleiades 108772; BAtlas 11 D3 Augusta Suessionum","The see as written: Sessionis.","bishop","Documented","Documented: his subscription stands in the list."],["O511-017","17","","Edibius","—",1,"Bishop","Subscribed",0,"","Amiens","Ambianis","Belgica II","Belgica and the Rhine","West","Latin","","France",49.89361,2.29795,"109321","BAtlas 11 C3 Samarobriva Ambianorum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 17; Pleiades 109321; BAtlas 11 C3 Samarobriva Ambianorum","The see as written: Ambianis.","bishop","Documented","Documented: his subscription stands in the list."],["O511-018","18","","Libanius","—",1,"Bishop","Subscribed",0,"","Senlis","Siluanectis","Belgica II","Belgica and the Rhine","West","Latin","","France",49.20514,2.58598,"108776","BAtlas 11 C3 Augustomagus","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 18; Pleiades 108776; BAtlas 11 C3 Augustomagus","The see as written: Siluanectis. This series writes his name Lauanianus.","bishop","Documented","Documented: his subscription stands in the list."],["O511-019","19","","Heraclius","—",1,"Bishop","Subscribed",0,"","Paris","Parisius","Lugdunensis IV","The Lyonnais and the Loire","West","Latin","","France",48.85441,2.34617,"109126","BAtlas 11 C4 Lutetia","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 19; Pleiades 109126; BAtlas 11 C4 Lutetia","The see as written: Parisius.","bishop","Documented","Documented: his subscription stands in the list."],["O511-020","20","","Eusebius","—",1,"Bishop","Subscribed",0,"","Orléans","Aurilianis","Lugdunensis IV","The Lyonnais and the Loire","West","Latin","","France",47.90073,1.90687,"138281","BAtlas 14 G1 Cenabum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 20; Pleiades 138281; BAtlas 14 G1 Cenabum","The see as written: Aurilianis. Bishop of the city where the council met.","bishop","Documented","Documented: his subscription stands in the list."],["O511-021","21","","Aventinus","—",1,"Bishop","Subscribed",0,"","Chartres","Cartonas","Lugdunensis IV","The Lyonnais and the Loire","West","Latin","","France",48.44566,1.48562,"108778","BAtlas 11 B4 Autricum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 21; Pleiades 108778; BAtlas 11 B4 Autricum","The see as written: Cartonas. One manuscript writes de Duno, Châteaudun, a town of the Chartres diocese.","bishop","Documented","Documented: his subscription stands in the list."],["O511-022","22","","Gildaredus","—",1,"Metropolitan","Subscribed",0,"","Rouen","Rotomagins","Lugdunensis II","The Lyonnais and the Loire","West","Latin","","France",49.44084,1.09645,"109287","BAtlas 11 B3 Rotomagus","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 22; Pleiades 109287; BAtlas 11 B3 Rotomagus","The see as written: Rotomagins.","metro","Documented","Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."],["O511-023","23","","Maurusio","—",1,"Bishop","Subscribed",0,"","Évreux","Ebroicas","Lugdunensis II","The Lyonnais and the Loire","West","Latin","","France",49.02434,1.15101,"109153","BAtlas 11 B3 Mediolanum Aulercorum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 23; Pleiades 109153; BAtlas 11 B3 Mediolanum Aulercorum","The see as written: Ebroicas.","bishop","Documented","Documented: his subscription stands in the list."],["O511-024","24","","Litharedus","—",1,"Bishop","Subscribed",0,"Identification: The list names the see from Exmes (Oxoma); its bishops later lived at Sées, where it is placed.","Sées","Uxoma","Lugdunensis II","The Lyonnais and the Loire","West","Latin","","France",48.60609,0.17271,"69538","BAtlas 7 G3 Noiodounon/Nu Dionnum","B","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 24; Pleiades 69538; BAtlas 7 G3 Noiodounon/Nu Dionnum","The see as written: Uxoma. The list names the see from Exmes (Oxoma); its bishops later lived at Sées, where it is placed.","bishop","Documented","Documented: his subscription stands in the list."],["O511-025","25","","Nepus","—",1,"Bishop","Subscribed",0,"","Avranches","Abrincatas","Lugdunensis II","The Lyonnais and the Loire","West","Latin","","France",48.68453,-1.3564,"69518","BAtlas 7 E3 Ingena/Abrincas","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 25; Pleiades 69518; BAtlas 7 E3 Ingena/Abrincas","The see as written: Abrincatas.","bishop","Documented","Documented: his subscription stands in the list."],["O511-026","26","","Leontianus","—",1,"Bishop","Subscribed",0,"Identification: This series writes Briouere (Saint-Lô); two other manuscripts write de Constantia, Coutances. The two names stand for one see, whose bishops lived at either town.","Saint-Lô","Briouere","Lugdunensis II","The Lyonnais and the Loire","West","Latin","","France",49.11525,-1.09013,"69565","BAtlas 7 E2 St-Lô","B","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 26; Pleiades 69565; BAtlas 7 E2 St-Lô","The see as written: Briouere. This series writes Briouere (Saint-Lô); two other manuscripts write de Constantia, Coutances. The two names stand for one see, whose bishops lived at either town.","bishop","Documented","Documented: his subscription stands in the list."],["O511-027","27","","Licinius","—",1,"Metropolitan","Subscribed",0,"","Tours","Toronus","Lugdunensis III","The Lyonnais and the Loire","West","Latin","","France",47.39253,0.69147,"138255","BAtlas 14 F1 Caesarodunum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 27; Pleiades 138255; BAtlas 14 F1 Caesarodunum","The see as written: Toronus.","metro","Documented","Documented: bishop of a city that was the metropolis of its Roman province in the Notitia Galliarum."],["O511-028","28","","Principius","—",1,"Bishop","Subscribed",0,"","Le Mans","Cinomannis","Lugdunensis III","The Lyonnais and the Loire","West","Latin","","France",48.00716,0.19849,"109236","BAtlas 11 A4 Ouindinon/Subdinnum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 28; Pleiades 109236; BAtlas 11 A4 Ouindinon/Subdinnum","The see as written: Cinomannis.","bishop","Documented","Documented: his subscription stands in the list."],["O511-029","29","","Eustochius","—",1,"Bishop","Subscribed",0,"","Angers","Andecauos","Lugdunensis III","The Lyonnais and the Loire","West","Latin","","France",47.46917,-0.54908,"138400","BAtlas 14 E1 Iuliomagus","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 29; Pleiades 138400; BAtlas 14 E1 Iuliomagus","The see as written: Andecauos.","bishop","Documented","Documented: his subscription stands in the list."],["O511-030","30","","Epiphanius","—",1,"Bishop","Subscribed",0,"","Nantes","Namnetum","Lugdunensis III","The Lyonnais and the Loire","West","Latin","","France",47.21745,-1.55377,"138298","BAtlas 14 D1 Civitas Namnetum/Kondeouinkon?","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 30; Pleiades 138298; BAtlas 14 D1 Civitas Namnetum/Kondeouinkon?","The see as written: Namnetum.","bishop","Documented","Documented: his subscription stands in the list."],["O511-031","31","","Melanius","—",1,"Bishop","Subscribed",0,"","Rennes","Rethonas","Lugdunensis III","The Lyonnais and the Loire","West","Latin","","France",48.11121,-1.68189,"69491","BAtlas 7 E3 Condate Redonum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 31; Pleiades 69491; BAtlas 7 E3 Condate Redonum","The see as written: Rethonas.","bishop","Documented","Documented: his subscription stands in the list."],["O511-032","32","","Modestus","—",1,"Bishop","Subscribed",0,"","Vannes","Uinetus","Lugdunensis III","The Lyonnais and the Loire","West","Latin","","France",47.6548,-2.75957,"138323","BAtlas 14 C1 Darioritum","A","F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 13-14 (series of the codices R2HAB), no. 32; Pleiades 138323; BAtlas 14 C1 Darioritum","The see as written: Uinetus.","bishop","Documented","Documented: his subscription stands in the list."]]};
+
+    // --- CONSTANTS & PALETTES ---
+    const DIOCESE_COLORS = {"Aquitaine and the south-west": "#7459a3", "The Lyonnais and the Loire": "#c86419", "Belgica and the Rhine": "#2b825b"};
+
+    const FACTION_COLORS = {"Metropolitan": "#9333ea", "Clergy": "#0d9488", "Bishop": "#2b6cb0"};
+
+    const PARTY_COLORS = {"metro": "#7c3aed", "bishop": "#2563eb", "deputy": "#0d9488", "cleric": "#ca8a04", "": "#9ca3af"};
+    const PARTY_LABELS = {"metro": "Bishop of a provincial metropolis", "bishop": "Bishop", "deputy": "Cleric signing for his bishop", "cleric": "Abbot or deacon named for a city", "": "Not assigned"};
+
+    const TIER_COLORS = {
+      "A": "#15803d",
+      "B": "#d97706",
+      "C": "#dc2626",
+    };
+
+    const CONTESTED_COLORS = {"Ident": "#ea580c", "None": "#64748b"};
+
+    const CURSUS_ROADS = [];
+
+    const LIMES_SEGMENTS = [];
+
+    const GEO_LABELS = [
+      [-4.4, 45.6, "ATLANTIC OCEAN", true],
+      [5.4, 42.5, "MEDITERRANEAN SEA", true],
+      [-1.6, 50.0, "THE CHANNEL", true],
+      [2.2, 46.5, "FRANKISH KINGDOM", false],
+      [5.5, 46.6, "BURGUNDIAN KINGDOM", false],
+      [2.9, 43.35, "VISIGOTHIC SEPTIMANIA", false],
+      [6.3, 43.85, "OSTROGOTHIC PROVENCE", false],
+    ];
+
+    // Coordinate projection into base SVG space [0..1400, 0..760]
+    const COS_LAT = Math.cos(47 * Math.PI / 180);
+    const BASE_LON0 = -6, BASE_LON1 = 12, BASE_LAT0 = 41, BASE_LAT1 = 53;
+    const BASE_W = 1400;
+    const SCALE = BASE_W / ((BASE_LON1 - BASE_LON0) * COS_LAT);
+    const BASE_H = (BASE_LAT1 - BASE_LAT0) * SCALE;
+
+    function proj(lon, lat) {
+      return [
+        (lon - BASE_LON0) * COS_LAT * SCALE,
+        (BASE_LAT1 - lat) * SCALE
+      ];
+    }
+
+    // Presets in [lonMin, lonMax, latMin, latMax]
+    const PRESETS = {
+      full: [-5, 11, 42.2, 52],
+      north: [-2.6, 8.2, 47.4, 51.9],
+      aquit: [-2.2, 4.2, 42.6, 47.4],
+      rhone: [3.6, 10.2, 43, 47.8],
+    };
+
+    // Unpack sees array into objects
+    const SEES = (EMBEDDED_PAYLOAD ? EMBEDDED_PAYLOAD.sees : []).map(r => {
+      const [px, py] = proj(r[19], r[18]);
+      return {
+        id: r[0], ghc: r[1], honig: r[2],
+        bishop_en: r[3], bishop_orig: r[4], delegates: r[5],
+        rank: r[6], status: r[7], eusebian: !!r[8], contested: r[9],
+        see: r[10], variants: r[11], prov: r[12], diocese: r[13],
+        region: r[14], lang: r[15], locality: r[16], country: r[17],
+        lat: r[18], lon: r[19], pid: r[20], batlas: r[21],
+        tier: r[22], sources: r[23], notes: r[24],
+        party: r[25] || "", partyCert: r[26] || "", partyNote: r[27] || "",
+        px, py
+      };
+    });
+    const BASEMAP = EMBEDDED_PAYLOAD ? EMBEDDED_PAYLOAD.basemap : { land: [], lakes: [], rivers: [] };
+
+    // State
+    let state = {
+      colorMode: "diocese",
+      diocese: "ALL",
+      quick: "all",
+      selectedId: "O511-020",
+      showRoads: false,
+      showLimes: false,
+      showLabels: true,
+      showHalos: true,
+      showParty: false,
+      vb: { x: 0, y: 0, w: BASE_W, h: BASE_H },
+    };
+
+    const svgEl = document.getElementById("map-svg");
+    const tooltipEl = document.getElementById("tooltip");
+    const inspectorEl = document.getElementById("inspector");
+
+    function isDarkMode() {
+      if (document.documentElement.classList.contains("dark")) return true;
+      if (document.documentElement.classList.contains("light")) return false;
+      const bg = getComputedStyle(document.body).backgroundColor || "";
+      const m = bg.match(/[\d.]+/g);
+      if (m && m.length >= 3) {
+        if (m.length >= 4 && parseFloat(m[3]) === 0) return false;
+        const lum = 0.299 * +m[0] + 0.587 * +m[1] + 0.114 * +m[2];
+        return lum < 128;
+      }
+      return false;
+    }
+
+    function mapPalette() {
+      const dark = isDarkMode();
+      return dark ? {
+        ocean: "#111b27",
+        grid: "#1f3042",
+        coastHalo: "#192a3d",
+        land: "#222933",
+        landStroke: "#414d5e",
+        river: "#3b6588",
+        lake: "#152536",
+        limes: "#e05263",
+        roads: "#d99243",
+        seaLabel: "#5680a3",
+        regionLabel: "#7d8da1",
+        text: "#e7edf5",
+        nicaeaText: "#fbbf24",
+        textHalo: "#141a22",
+        tierCFill: "#1a2029",
+      } : {
+        ocean: "#d4e2ea",
+        grid: "#b6cad6",
+        coastHalo: "#bad0de",
+        land: "#f2ead9",
+        landStroke: "#a4967d",
+        river: "#7ca4ba",
+        lake: "#cbe0eb",
+        limes: "#8b2635",
+        roads: "#a66321",
+        seaLabel: "#4e748c",
+        regionLabel: "#6b5f50",
+        text: "#221b15",
+        nicaeaText: "#8b1818",
+        textHalo: "#f6f1e6",
+        tierCFill: "#fdf9f0",
+      };
+    }
+
+    function ringPath(ring) {
+      let d = "";
+      for (let i = 0; i < ring.length; i++) {
+        const [x, y] = proj(ring[i][0], ring[i][1]);
+        d += (i === 0 ? "M" : "L") + x.toFixed(1) + "," + y.toFixed(1);
+      }
+      return d + "Z";
+    }
+
+    function linePath(line) {
+      let d = "";
+      for (let i = 0; i < line.length; i++) {
+        const [x, y] = proj(line[i][0], line[i][1]);
+        d += (i === 0 ? "M" : "L") + x.toFixed(1) + "," + y.toFixed(1);
+      }
+      return d;
+    }
+
+    function contestedCategory(s) {
+      if (!s.contested) return "None";
+      if (s.contested.startsWith("Identification")) return "Ident";
+      return "None";
+    }
+
+    function seeColor(s) {
+      if (state.showParty) return PARTY_COLORS[s.party] || PARTY_COLORS[""];
+      if (state.colorMode === "diocese") return DIOCESE_COLORS[s.diocese] || "#555";
+      if (state.colorMode === "tier") return TIER_COLORS[s.tier] || "#555";
+      if (state.colorMode === "faction") {
+        if (s.party === "metro") return FACTION_COLORS["Metropolitan"];
+        if (s.party === "deputy" || s.party === "cleric") return FACTION_COLORS["Clergy"];
+        return FACTION_COLORS["Bishop"];
+      }
+      if (state.colorMode === "contested") return CONTESTED_COLORS[contestedCategory(s)];
+      return "#333";
+    }
+
+    function matchesFilters(s) {
+      if (state.diocese !== "ALL" && s.diocese !== state.diocese) return false;
+      if (state.quick === "aquit" && !((s.province === "Aquitania I" || s.province === "Aquitania II" || s.province === "Novempopulana"))) return false;
+      if (state.quick === "metro" && !(s.party === "metro")) return false;
+      if (state.quick === "contested" && !(s.contested)) return false;
+      return true;
+    }
+
+    function shortLabel(s) {
+      if (s.id === "O511-020") return "ORLÉANS (511)";
+      if (s.id === "O511-001") return "Bourges";
+      if (s.id === "O511-005") return "Bordeaux";
+      if (s.id === "O511-027") return "Tours";
+      if (s.id === "O511-022") return "Rouen";
+      if (s.id === "O511-019") return "Paris";
+      return s.see.replace(/\s*\[.*?\]/g, "").replace(/\s*\(.*?\)/g, "").trim();
+    }
+
+    function seePriority(s) {
+      if (s.id === "O511-020") return 100;
+      if (s.party === "metro") return 80;
+      if (s.eusebian) return 50;
+      return 25;
+    }
+
+    function zoomFactor() {
+      return BASE_W / state.vb.w;
+    }
+
+    function applyViewBox() {
+      svgEl.setAttribute("viewBox", `${state.vb.x.toFixed(2)} ${state.vb.y.toFixed(2)} ${state.vb.w.toFixed(2)} ${state.vb.h.toFixed(2)}`);
+      renderDynamicOverlays();
+    }
+
+    function fitBounds(lon0, lon1, lat0, lat1) {
+      const [x1, y1] = proj(lon0, lat1);
+      const [x2, y2] = proj(lon1, lat0);
+      const rect = svgEl.getBoundingClientRect();
+      const aspect = rect.width > 0 && rect.height > 0 ? rect.width / rect.height : BASE_W / BASE_H;
+      let w = x2 - x1, h = y2 - y1;
+      const cx = (x1 + x2) / 2, cy = (y1 + y2) / 2;
+      if (w / h > aspect) { h = w / aspect; } else { w = h * aspect; }
+      state.vb = { x: cx - w / 2, y: cy - h / 2, w, h };
+      applyViewBox();
+    }
+
+    // Build static SVG layers once (or on theme change)
+    function renderMapBase() {
+      const pal = mapPalette();
+      let html = `<rect x="-600" y="-600" width="${BASE_W+1200}" height="${BASE_H+1200}" fill="${pal.ocean}"/>`;
+
+      // Graticule every 5 degrees
+      html += `<g id="g-grid" stroke="${pal.grid}" stroke-width="0.65" stroke-dasharray="3,4" opacity="0.8">`;
+      for (let lon = -10; lon <= 50; lon += 5) {
+        const [x1, y1] = proj(lon, 20), [x2, y2] = proj(lon, 52);
+        html += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/>`;
+      }
+      for (let lat = 25; lat <= 50; lat += 5) {
+        const [x1, y1] = proj(-12, lat), [x2, y2] = proj(52, lat);
+        html += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/>`;
+      }
+      html += `</g>`;
+
+      // Land
+      const landD = BASEMAP.land.map(poly => poly.map(ringPath).join(" ")).join(" ");
+      html += `<path d="${landD}" fill="none" stroke="${pal.coastHalo}" stroke-width="4" stroke-linejoin="round"/>`;
+      html += `<path d="${landD}" fill="${pal.land}" stroke="${pal.landStroke}" stroke-width="0.8" stroke-linejoin="round" fill-rule="evenodd"/>`;
+
+      // Rivers
+      html += `<g fill="none" stroke="${pal.river}" stroke-width="0.8" stroke-linecap="round" opacity="0.85">`;
+      for (const rv of BASEMAP.rivers) html += `<path d="${linePath(rv)}"/>`;
+      html += `</g>`;
+
+      // Lakes
+      if (BASEMAP.lakes.length) {
+        const lakeD = BASEMAP.lakes.map(poly => poly.map(ringPath).join(" ")).join(" ");
+        html += `<path d="${lakeD}" fill="${pal.lake}" stroke="${pal.river}" stroke-width="0.6" fill-rule="evenodd"/>`;
+      }
+
+      // Limes
+      html += `<g id="g-limes" fill="none" stroke="${pal.limes}" stroke-width="1.5" stroke-dasharray="6,3.5" opacity="${state.showLimes ? 0.72 : 0}">`;
+      for (const seg of LIMES_SEGMENTS) html += `<path d="${linePath(seg)}"/>`;
+      html += `</g>`;
+
+      // Roads
+      html += `<g id="g-roads" fill="none" stroke="${pal.roads}" stroke-width="1.25" opacity="${state.showRoads ? 0.65 : 0}" stroke-linecap="round" stroke-linejoin="round">`;
+      for (const seg of CURSUS_ROADS) html += `<path d="${linePath(seg)}"/>`;
+      html += `</g>`;
+
+      // Geo Region Labels
+      html += `<g id="g-geolabels" pointer-events="none">`;
+      for (const [lon, lat, txt, isSea] of GEO_LABELS) {
+        const [x, y] = proj(lon, lat);
+        html += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-family="Georgia, serif" font-size="${isSea ? 10.5 : 8.8}" font-style="${isSea ? 'italic' : 'normal'}" font-weight="700" fill="${isSea ? pal.seaLabel : pal.regionLabel}" opacity="${isSea ? 0.72 : 0.52}" letter-spacing="${isSea ? 3.5 : 1.6}">${txt}</text>`;
+      }
+      html += `</g>`;
+
+      // Dynamic Containers
+      html += `<g id="g-markers"></g><g id="g-labels"></g>`;
+      svgEl.innerHTML = html;
+      renderDynamicOverlays();
+    }
+
+    function starPoints(cx, cy, ro, ri) {
+      let pts = [];
+      for (let i = 0; i < 10; i++) {
+        const a = (-90 + i * 36) * Math.PI / 180;
+        const r = i % 2 === 0 ? ro : ri;
+        pts.push(`${(cx + r * Math.cos(a)).toFixed(2)},${(cy + r * Math.sin(a)).toFixed(2)}`);
+      }
+      return pts.join(" ");
+    }
+
+    function renderDynamicOverlays() {
+      const gMarkers = document.getElementById("g-markers");
+      const gLabels = document.getElementById("g-labels");
+      if (!gMarkers || !gLabels) return;
+
+      const gLimes = document.getElementById("g-limes");
+      const gRoads = document.getElementById("g-roads");
+      if (gLimes) gLimes.setAttribute("opacity", state.showLimes ? "0.72" : "0");
+      if (gRoads) gRoads.setAttribute("opacity", state.showRoads ? "0.65" : "0");
+
+      const pal = mapPalette();
+      const z = zoomFactor();
+      // Keep markers crisp across zoom levels (gentle sublinear scaling)
+      const inv = 1 / Math.pow(z, 0.72);
+
+      const visible = SEES.filter(matchesFilters);
+      document.getElementById("visible-counter").textContent = `Showing ${visible.length} / ${SEES.length} sees`;
+
+      const sorted = [...visible].sort((a, b) => seePriority(a) - seePriority(b));
+      let mHtml = "";
+
+      for (const s of sorted) {
+        const col = seeColor(s);
+        const isSel = s.id === state.selectedId;
+        const isNicaea = s.id === "O511-020";
+        const isMajor = s.party === "metro";
+        const isRefused = false;
+        const isMel = false;
+
+        let r = isMajor ? 5.2 : (s.rank === "Provincial Metropolitan" ? 4.2 : (s.rank === "Chorepiscopus" ? 3.1 : 3.5));
+        r *= inv;
+
+        mHtml += `<g class="see-marker" data-id="${s.id}">`;
+        // Generous invisible click/tap target
+        mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${Math.max(r + 5*inv, 8.5*inv).toFixed(2)}" fill="transparent"/>`;
+
+        if (isSel) {
+          mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 5.5*inv).toFixed(2)}" fill="none" stroke="var(--primary)" stroke-width="${(2.2*inv).toFixed(2)}" opacity="0.95"/>`;
+        }
+
+        if (isNicaea) {
+          mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(11*inv).toFixed(2)}" fill="#eab308" opacity="0.28"/>`;
+          mHtml += `<polygon points="${starPoints(s.px, s.py, 8.2*inv, 3.4*inv)}" fill="#eab308" stroke="#7f1d1d" stroke-width="${(1.1*inv).toFixed(2)}"/>`;
+          mHtml += `</g>`;
+          continue;
+        }
+
+        if (state.showHalos) {
+          if (isMel) {
+            mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 2.8*inv).toFixed(2)}" fill="none" stroke="#7c3aed" stroke-width="${(1.3*inv).toFixed(2)}" stroke-dasharray="${(2.2*inv).toFixed(1)},${(1.5*inv).toFixed(1)}"/>`;
+          }
+          if (isRefused) {
+            mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 3.4*inv).toFixed(2)}" fill="#dc2626" fill-opacity="0.22" stroke="#dc2626" stroke-width="${(1.5*inv).toFixed(2)}"/>`;
+          } else if (s.eusebian) {
+            mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 2.6*inv).toFixed(2)}" fill="none" stroke="#d97706" stroke-width="${(1.5*inv).toFixed(2)}"/>`;
+          }
+        }
+
+        const sw = (0.9 * inv).toFixed(2);
+        if (s.tier === "A") {
+          mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${r.toFixed(2)}" fill="${col}" stroke="#ffffff" stroke-width="${sw}"/>`;
+        } else if (s.tier === "B") {
+          const d = r * 1.7;
+          mHtml += `<rect x="${(s.px - d/2).toFixed(2)}" y="${(s.py - d/2).toFixed(2)}" width="${d.toFixed(2)}" height="${d.toFixed(2)}" rx="${(0.9*inv).toFixed(2)}" fill="${col}" stroke="#ffffff" stroke-width="${sw}"/>`;
+        } else {
+          const d = r * 1.35;
+          mHtml += `<polygon points="${s.px.toFixed(1)},${(s.py-d).toFixed(1)} ${(s.px+d).toFixed(1)},${s.py.toFixed(1)} ${s.px.toFixed(1)},${(s.py+d).toFixed(1)} ${(s.px-d).toFixed(1)},${s.py.toFixed(1)}" fill="${pal.tierCFill}" stroke="${col}" stroke-width="${(1.4*inv).toFixed(2)}"/>`;
+        }
+
+        if (isRefused) {
+          const k = r * 0.65;
+          mHtml += `<line x1="${(s.px-k).toFixed(1)}" y1="${(s.py-k).toFixed(1)}" x2="${(s.px+k).toFixed(1)}" y2="${(s.py+k).toFixed(1)}" stroke="#ffffff" stroke-width="${(1.2*inv).toFixed(2)}"/>`;
+          mHtml += `<line x1="${(s.px+k).toFixed(1)}" y1="${(s.py-k).toFixed(1)}" x2="${(s.px-k).toFixed(1)}" y2="${(s.py+k).toFixed(1)}" stroke="#ffffff" stroke-width="${(1.2*inv).toFixed(2)}"/>`;
+        }
+
+        mHtml += `</g>`;
+      }
+      gMarkers.innerHTML = mHtml;
+
+      // Zoom-responsive collision-free city labels
+      if (!state.showLabels) {
+        gLabels.innerHTML = "";
+        return;
+      }
+
+      const vb = state.vb;
+      const inView = visible.filter(s => s.px >= vb.x - 20 && s.px <= vb.x + vb.w + 20 && s.py >= vb.y - 20 && s.py <= vb.y + vb.h + 20);
+      inView.sort((a, b) => (b.id === state.selectedId ? 999 : seePriority(b)) - (a.id === state.selectedId ? 999 : seePriority(a)));
+
+      const minPriority = z < 1.5 ? 55 : (z < 2.6 ? 25 : 0);
+      const fs = 10.5 / Math.pow(z, 0.85);
+      const placed = [];
+      let lHtml = "";
+
+      for (const s of inView) {
+        if (s.id !== state.selectedId && seePriority(s) < minPriority) continue;
+        if (s.rank === "Chorepiscopus" && z < 3.5 && s.id !== state.selectedId) continue;
+
+        const txt = shortLabel(s);
+        const isBold = s.id === "O511-020" || s.id === state.selectedId || seePriority(s) >= 82;
+        const w = txt.length * fs * 0.56 + 4 * inv;
+        const h = fs * 1.15;
+        const ox = s.px + 6 * inv, oy = s.py - 4 * inv;
+        const box = [ox - 1, oy - h, ox + w, oy + 2];
+
+        let hit = false;
+        for (const b of placed) {
+          if (!(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3])) { hit = true; break; }
+        }
+        if (hit && s.id !== state.selectedId && s.id !== "O511-020") continue;
+        placed.push(box);
+
+        lHtml += `<text class="see-marker" data-id="${s.id}" x="${ox.toFixed(1)}" y="${oy.toFixed(1)}" font-family="Georgia, serif" font-size="${fs.toFixed(2)}" font-weight="${isBold ? '700' : '600'}" fill="${s.id === 'O511-020' ? pal.nicaeaText : pal.text}" stroke="${pal.textHalo}" stroke-width="${(2.6*inv).toFixed(2)}" paint-order="stroke" stroke-linejoin="round">${txt}</text>`;
+      }
+      gLabels.innerHTML = lHtml;
+    }
+
+    function renderLegend() {
+      const titleEl = document.getElementById("legend-title");
+      const itemsEl = document.getElementById("legend-items");
+      let rows = [];
+      if (state.colorMode === "diocese") {
+        titleEl.textContent = "Region (late Roman provinces)";
+        rows = [
+          ["#c86419", "The Lyonnais and the Loire (16)"],
+          ["#7459a3", "Aquitaine and the south-west (12)"],
+          ["#2b825b", "Belgica and the Rhine (4)"],
+        ];
+      } else if (state.colorMode === "faction") {
+        titleEl.textContent = "Role at the Council";
+        rows = [
+          ["#9333ea", "Bishop of a provincial metropolis (5)"],
+          ["#2b6cb0", "Bishop (27)"],
+        ];
+      } else if (state.colorMode === "tier") {
+        titleEl.textContent = "Localization Confidence Tiers";
+        rows = [
+          ["#15803d", "Tier A · Firmly Localized (28 · 87.5%)"],
+          ["#d97706", "Tier B · Probable Identification (4 · 12.5%)"],
+          ["#dc2626", "Tier C · Unidentified / Regional (0 · 0.0%)"],
+        ];
+      } else {
+        titleEl.textContent = "Contested & Dual Claims (4)";
+        rows = [
+          ["#ea580c", "Identification of the see uncertain (4)"],
+          ["#64748b", "Uncontested in Sources (28)"],
+        ];
+      }
+      if (state.showParty) {
+        titleEl.textContent = "Who signed";
+        rows = [
+          ["#7c3aed", "Bishop of a provincial metropolis (5)"],
+          ["#2563eb", "Bishop (27)"],
+          ["#0d9488", "Cleric signing for his bishop (0)"],
+          ["#ca8a04", "Abbot or deacon named for a city (0)"],
+        ];
+      }
+      itemsEl.innerHTML = rows.map(([c, l]) =>
+        `<div class="flex items-center gap-2"><span class="inline-block w-2.5 h-2.5 rounded-full shrink-0" style="background:${c}"></span><span class="text-[var(--foreground)]">${l}</span></div>`
+      ).join("") + (state.showParty ? `<div class="pt-1 text-[var(--muted-foreground)] leading-snug">${"Clovis called the bishops of his kingdom to Orléans in July 511, four years after his victory over the Visigoths at Vouillé, and they sent him their 31 canons on sanctuary, ordination and church property for his approval. It was the first council of the Frankish kingdom. The manuscripts give the subscriptions in different orders, and not all name the cities; this map follows the one series that names a city for every bishop, and notes where other copies differ. Purple marks bishops of the metropolitan cities of the Roman provinces. Nearly half the bishops came from Aquitaine, which Clovis had just taken from the Visigoths. He died that November."}</div>` : "");
+    }
+
+    function esc(str) {
+      return String(str || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    }
+
+    function renderInspector(seeId, nearbyList = []) {
+      const s = SEES.find(x => x.id === seeId);
+      if (!s) return;
+      const tierBadge = s.tier === "A"
+        ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30"
+        : (s.tier === "B" ? "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" : "bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30");
+      const tierFull = s.tier === "A" ? "Tier A — Firmly Localized" : (s.tier === "B" ? "Tier B — Probable Identification" : "Tier C — Unidentified / Regional");
+
+      const nearbyHtml = nearbyList.length > 1 ? `
+        <div class="p-2 rounded-md bg-[var(--background)] border border-[var(--border)]">
+          <div class="text-xs font-semibold text-[var(--muted-foreground)] mb-1.5">Nearby sees at this click (${nearbyList.length}):</div>
+          <div class="flex flex-wrap gap-1">
+            ${nearbyList.map(n => `
+              <button data-nearby="${n.id}" class="px-2 py-0.5 rounded border text-xs ${n.id === s.id ? 'pill-active font-semibold' : 'border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-[var(--foreground)]'}">
+                ${esc(shortLabel(n))}
+              </button>
+            `).join("")}
+          </div>
+        </div>
+      ` : "";
+
+      inspectorEl.innerHTML = `
+        ${nearbyHtml}
+        <div class="flex items-start justify-between gap-2 pb-2.5 border-b border-[var(--border)]">
+          <div>
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">${esc(s.id)} · List no. ${esc(s.ghc)}</div>
+            <h2 class="text-base font-bold text-[var(--foreground)] mt-0.5">${esc(s.see)}</h2>
+            <div class="text-xs text-[var(--muted-foreground)]">${[s.locality, s.country].filter(Boolean).map(esc).join(", ")}</div>
+          </div>
+          <button id="fly-to-btn" class="shrink-0 px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium">
+            Zoom Here
+          </button>
+        </div>
+
+        <div class="p-2.5 rounded-md bg-[var(--background)] border border-[var(--border)] space-y-1">
+          <div class="text-xs text-[var(--muted-foreground)] uppercase tracking-wide font-semibold">Representative</div>
+          <div class="text-sm font-bold text-[var(--foreground)]">${esc(s.bishop_en)}</div>
+          <div class="text-xs italic text-[var(--muted-foreground)]">${esc(s.bishop_orig)}</div>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">${esc(s.rank)}</span>
+            <span class="px-2 py-0.5 rounded border border-[var(--border)] ${s.eusebian ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30' : 'bg-[var(--card)] text-[var(--foreground)]'}">${esc(s.status)}</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Region (late Roman provinces)</div>
+            <div class="font-semibold text-[var(--foreground)] mt-0.5">${esc(s.diocese)}</div>
+          </div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Roman province (Notitia Galliarum)</div>
+            <div class="font-semibold text-[var(--foreground)] mt-0.5">${esc(s.prov)}</div>
+          </div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">WGS 84 Coordinates</div>
+            <div class="font-mono text-[var(--foreground)] mt-0.5">${s.lat.toFixed(4)}°N, ${s.lon.toFixed(4)}°${s.lon >= 0 ? 'E' : 'W'}</div>
+          </div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Primary Language</div>
+            <div class="font-semibold text-[var(--foreground)] mt-0.5">${esc(s.lang)}</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2 py-0.5 rounded border text-xs font-medium ${tierBadge}">${tierFull}</span>
+          ${s.eusebian ? '<span class="px-2 py-0.5 rounded border border-amber-500/40 bg-amber-500/15 text-amber-700 dark:text-amber-300 font-medium">Clergy for a see (0)</span>' : ''}
+        </div>
+
+        ${s.contested ? `
+          <div class="p-2.5 rounded-md border border-purple-500/30 bg-purple-500/10 text-[var(--foreground)]">
+            <div class="font-bold text-purple-700 dark:text-purple-300 mb-0.5">Contested / Dual Claim</div>
+            <div>${esc(s.contested)}</div>
+          </div>
+        ` : ''}
+
+        <div class="p-2.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">
+          <div class="font-bold mb-0.5 flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-full" style="background:${PARTY_COLORS[s.party] || PARTY_COLORS[""]}"></span>Theological Party: ${esc(PARTY_LABELS[s.party] || "Not assigned")}</div>
+          ${s.party ? `<div class="text-[var(--muted-foreground)]"><strong>${esc(s.partyCert)}.</strong> ${esc(s.partyNote.replace(/^(Documented|Group-level|Probable): (.)/, (m, a, b) => b.toUpperCase()))}</div>` : `<div class="text-[var(--muted-foreground)]">No individual alignment is recorded in the sources used for this map, so none is assigned.</div>`}
+        </div>
+
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--foreground)]">Gazetteer Verification</div>
+          <div class="text-[var(--muted-foreground)]">
+            <strong>Pleiades:</strong> ${s.pid ? `<a href="https://pleiades.stoa.org/places/${esc(s.pid)}" target="_blank" rel="noopener" class="text-[var(--link)] underline">pleiades.stoa.org/places/${esc(s.pid)}</a>` : 'No entry used'}<br/>
+            <strong>Barrington Atlas:</strong> ${esc(s.batlas || 'No entry used')}
+          </div>
+        </div>
+
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--foreground)]">Recension Variants</div>
+          <div class="text-[var(--muted-foreground)] leading-relaxed">${esc(s.variants)}</div>
+        </div>
+
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--foreground)]">Historical &amp; Geographical Notes</div>
+          <div class="text-[var(--foreground)] leading-relaxed">${esc(s.notes)}</div>
+        </div>
+
+        <div class="pt-2 border-t border-[var(--border)] text-[var(--muted-foreground)]">
+          <strong>Sources:</strong> ${esc(s.sources)}.
+        </div>
+      `;
+
+      inspectorEl.scrollTop = 0;
+
+      document.getElementById("fly-to-btn").addEventListener("click", () => {
+        fitBounds(s.lon - 3.2, s.lon + 3.2, s.lat - 2.2, s.lat + 2.2);
+      });
+
+      inspectorEl.querySelectorAll("[data-nearby]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedId = btn.dataset.nearby;
+          renderInspector(state.selectedId, nearbyList);
+          renderDynamicOverlays();
+        });
+      });
+    }
+
+    // Convert client (mouse/touch) coordinates accurately into SVG viewBox coordinates
+    function clientToSvg(clientX, clientY) {
+      const pt = svgEl.createSVGPoint();
+      pt.x = clientX;
+      pt.y = clientY;
+      const ctm = svgEl.getScreenCTM();
+      if (ctm) {
+        const res = pt.matrixTransform(ctm.inverse());
+        return { x: res.x, y: res.y };
+      }
+      const rect = svgEl.getBoundingClientRect();
+      return {
+        x: state.vb.x + ((clientX - rect.left) / rect.width) * state.vb.w,
+        y: state.vb.y + ((clientY - rect.top) / rect.height) * state.vb.h,
+      };
+    }
+
+    function findNearbySees(clientX, clientY, radiusPx = 18) {
+      const svgPt = clientToSvg(clientX, clientY);
+      const rect = svgEl.getBoundingClientRect();
+      const svgPerPx = state.vb.w / Math.max(1, rect.width);
+      const maxDistSvg = radiusPx * svgPerPx;
+      const visible = SEES.filter(matchesFilters);
+      const hits = [];
+      for (const s of visible) {
+        const d = Math.hypot(s.px - svgPt.x, s.py - svgPt.y);
+        if (d <= maxDistSvg) hits.push({ s, d });
+      }
+      hits.sort((a, b) => a.d - b.d);
+      return hits.map(h => h.s);
+    }
+
+    function selectSeeFromMap(seeId, nearbyList = []) {
+      state.selectedId = seeId;
+      renderInspector(seeId, nearbyList);
+      renderDynamicOverlays();
+      tooltipEl.classList.add("hidden");
+    }
+
+    // --- INTERACTION: PAN, ZOOM, HOVER, CLICK ---
+    let dragging = false, captured = false, dragStart = null, vbStart = null, moved = false, downMarkerId = null;
+
+    svgEl.addEventListener("pointerdown", e => {
+      if (e.button !== 0) return;
+      dragging = true;
+      captured = false;
+      moved = false;
+      dragStart = { x: e.clientX, y: e.clientY };
+      vbStart = { ...state.vb };
+      const mk = e.target.closest(".see-marker");
+      downMarkerId = mk ? mk.dataset.id : null;
+    });
+
+    svgEl.addEventListener("pointermove", e => {
+      if (dragging) {
+        const dx = e.clientX - dragStart.x;
+        const dy = e.clientY - dragStart.y;
+        if (!moved && Math.hypot(dx, dy) > 4) {
+          moved = true;
+          if (!captured) {
+            try { svgEl.setPointerCapture(e.pointerId); captured = true; } catch (_) {}
+          }
+        }
+        if (moved) {
+          const rect = svgEl.getBoundingClientRect();
+          state.vb.x = vbStart.x - (dx / rect.width) * vbStart.w;
+          state.vb.y = vbStart.y - (dy / rect.height) * vbStart.h;
+          applyViewBox();
+          tooltipEl.classList.add("hidden");
+        }
+        return;
+      }
+      const mk = e.target.closest(".see-marker");
+      const hoverSee = mk ? SEES.find(x => x.id === mk.dataset.id) : (findNearbySees(e.clientX, e.clientY, 12)[0] || null);
+      if (hoverSee) {
+        const s = hoverSee;
+        tooltipEl.innerHTML = `
+          <div class="font-bold text-[var(--foreground)]">${esc(s.see)}</div>
+          <div class="text-[var(--foreground)]">${esc(s.bishop_en)} · <span class="text-[var(--muted-foreground)]">${esc(s.rank)}</span></div>
+          <div class="text-[var(--muted-foreground)]">${esc(s.prov)} (${esc(s.diocese)}) · Tier ${s.tier}</div>
+          ${state.showParty && s.party ? `<div class="font-semibold mt-0.5" style="color:${PARTY_COLORS[s.party]}">${esc(PARTY_LABELS[s.party])}</div>` : ''}
+          ${s.eusebian ? '<div class="text-amber-600 dark:text-amber-400 font-semibold mt-0.5">A cleric, abbot or deacon named in place of a bishop</div>' : ''}
+          ${s.contested ? `<div class="text-purple-600 dark:text-purple-400 mt-0.5">${esc(s.contested.slice(0,80))}${s.contested.length>80?'…':''}</div>` : ''}
+          <div class="text-[var(--muted-foreground)] italic mt-1">Click to read full notes →</div>
+        `;
+        tooltipEl.style.left = Math.min(window.innerWidth - 290, e.clientX + 14) + "px";
+        tooltipEl.style.top = Math.min(window.innerHeight - 125, e.clientY + 14) + "px";
+        tooltipEl.classList.remove("hidden");
+      } else {
+        tooltipEl.classList.add("hidden");
+      }
+    });
+
+    svgEl.addEventListener("pointerup", e => {
+      if (!dragging) return;
+      dragging = false;
+      if (captured) {
+        try { svgEl.releasePointerCapture(e.pointerId); } catch (_) {}
+        captured = false;
+      }
+      if (!moved) {
+        const nearby = findNearbySees(e.clientX, e.clientY, 18);
+        const directMk = e.target.closest ? e.target.closest(".see-marker") : null;
+        const chosenId = downMarkerId || (directMk ? directMk.dataset.id : null) || (nearby[0] ? nearby[0].id : null);
+        if (chosenId) {
+          // Ensure chosenId is included in nearby switcher if cluster exists
+          let list = nearby;
+          if (list.length > 1 && !list.some(x => x.id === chosenId)) {
+            const c = SEES.find(x => x.id === chosenId);
+            if (c) list = [c, ...list];
+          }
+          selectSeeFromMap(chosenId, list);
+        }
+      }
+      downMarkerId = null;
+    });
+
+    svgEl.addEventListener("pointercancel", () => {
+      dragging = false;
+      captured = false;
+      downMarkerId = null;
+    });
+
+    svgEl.addEventListener("pointerleave", () => tooltipEl.classList.add("hidden"));
+
+    svgEl.addEventListener("wheel", e => {
+      e.preventDefault();
+      const rect = svgEl.getBoundingClientRect();
+      const mx = (e.clientX - rect.left) / rect.width;
+      const my = (e.clientY - rect.top) / rect.height;
+      const factor = e.deltaY > 0 ? 1.22 : 1 / 1.22;
+      const newW = Math.max(80, Math.min(BASE_W * 1.4, state.vb.w * factor));
+      const newH = state.vb.h * (newW / state.vb.w);
+      state.vb.x += (state.vb.w - newW) * mx;
+      state.vb.y += (state.vb.h - newH) * my;
+      state.vb.w = newW;
+      state.vb.h = newH;
+      applyViewBox();
+    }, { passive: false });
+
+    function zoomAtCenter(factor) {
+      const newW = Math.max(80, Math.min(BASE_W * 1.4, state.vb.w * factor));
+      const newH = state.vb.h * (newW / state.vb.w);
+      state.vb.x += (state.vb.w - newW) * 0.5;
+      state.vb.y += (state.vb.h - newH) * 0.5;
+      state.vb.w = newW;
+      state.vb.h = newH;
+      applyViewBox();
+    }
+
+    document.getElementById("zoom-in").addEventListener("click", () => zoomAtCenter(0.72));
+    document.getElementById("zoom-out").addEventListener("click", () => zoomAtCenter(1.38));
+    document.getElementById("zoom-reset").addEventListener("click", () => fitBounds(...PRESETS.full));
+
+    // Presets
+    document.querySelectorAll(".preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => fitBounds(...PRESETS[btn.dataset.preset]));
+    });
+
+    // Diocese dropdown population
+    const dioCounts = {};
+    for (const s of SEES) dioCounts[s.diocese] = (dioCounts[s.diocese] || 0) + 1;
+    const dioSel = document.getElementById("diocese-filter");
+    Object.entries(dioCounts).sort((a, b) => b[1] - a[1]).forEach(([d, c]) => {
+      const opt = document.createElement("option");
+      opt.value = d;
+      opt.textContent = `${d} (${c})`;
+      dioSel.appendChild(opt);
+    });
+
+    dioSel.addEventListener("change", e => {
+      state.diocese = e.target.value;
+      renderDynamicOverlays();
+    });
+
+    document.getElementById("color-mode").addEventListener("change", e => {
+      state.colorMode = e.target.value;
+      renderLegend();
+      renderDynamicOverlays();
+    });
+
+    document.querySelectorAll(".quick-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.quick = btn.dataset.quick;
+        document.querySelectorAll(".quick-btn").forEach(b => b.classList.remove("pill-active"));
+        btn.classList.add("pill-active");
+        renderDynamicOverlays();
+      });
+    });
+
+    document.getElementById("lyr-roads").addEventListener("change", e => { state.showRoads = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-limes").addEventListener("change", e => { state.showLimes = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-labels").addEventListener("change", e => { state.showLabels = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-halos").addEventListener("change", e => { state.showHalos = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-party").addEventListener("change", e => { state.showParty = e.target.checked; renderLegend(); renderDynamicOverlays(); renderInspector(state.selectedId); });
+
+    document.getElementById("toggle-controls-btn").addEventListener("click", () => {
+      document.getElementById("controls-bar").classList.toggle("hidden");
+    });
+
+    // Live Search
+    const searchInput = document.getElementById("search-input");
+    const searchRes = document.getElementById("search-results");
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.trim().toLowerCase();
+      if (!q) { searchRes.classList.add("hidden"); return; }
+      const hits = SEES.filter(s =>
+        s.see.toLowerCase().includes(q) ||
+        s.bishop_en.toLowerCase().includes(q) ||
+        s.bishop_orig.toLowerCase().includes(q) ||
+        s.locality.toLowerCase().includes(q) ||
+        s.prov.toLowerCase().includes(q) ||
+        s.variants.toLowerCase().includes(q) ||
+        s.pid === q
+      ).slice(0, 14);
+      if (!hits.length) {
+        searchRes.innerHTML = `<div class="p-2 text-[var(--muted-foreground)]">No matching sees</div>`;
+      } else {
+        searchRes.innerHTML = hits.map(s => `
+          <button data-hit="${s.id}" class="w-full text-left px-2.5 py-1.5 hover:bg-[var(--secondary)] border-b border-[var(--border)] last:border-b-0">
+            <div class="font-semibold text-[var(--foreground)]">${esc(s.see)} <span class="font-normal text-[var(--muted-foreground)]">(${esc(s.prov)})</span></div>
+            <div class="text-[var(--muted-foreground)]">${esc(s.bishop_en)} · ${esc(s.locality)}</div>
+          </button>
+        `).join("");
+      }
+      searchRes.classList.remove("hidden");
+    });
+
+    searchRes.addEventListener("click", e => {
+      const b = e.target.closest("[data-hit]");
+      if (!b) return;
+      const s = SEES.find(x => x.id === b.dataset.hit);
+      if (s) {
+        state.selectedId = s.id;
+        state.diocese = "ALL"; dioSel.value = "ALL";
+        state.quick = "all";
+        document.querySelectorAll(".quick-btn").forEach(q => q.classList.toggle("pill-active", q.dataset.quick === "all"));
+        renderInspector(s.id);
+        fitBounds(s.lon - 3.5, s.lon + 3.5, s.lat - 2.4, s.lat + 2.4);
+      }
+      searchRes.classList.add("hidden");
+      searchInput.value = "";
+    });
+
+    document.addEventListener("click", e => {
+      if (!e.target.closest("#search-input") && !e.target.closest("#search-results")) {
+        searchRes.classList.add("hidden");
+      }
+    });
+
+    // Live theme sync
+    window.addEventListener("themechange", () => renderMapBase());
+    window.addEventListener("resize", () => applyViewBox());
+
+    // Boot
+    renderLegend();
+    renderMapBase();
+    renderInspector("O511-020");
+    setTimeout(() => fitBounds(...PRESETS.full), 30);
+  </script>
+  <script src="assets/mobile-maps.js"></script>
+</body>
+</html>

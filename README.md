@@ -6,45 +6,25 @@ An open, citable digital humanities atlas of the Christian world. Its first part
 - **Live site:** https://jasonmurrayjr-creator.github.io/oikoumene-atlas/
 - **Repository:** https://github.com/JasonMurrayjr-Creator/oikoumene-atlas
 
-## Folder Structure
+## How the Repository Is Laid Out
 
-```text
-oikoumene-atlas/
-├── index.html                           # Scroll homepage: the journey from Nicaea (325) to Nicaea II (787), the map index, data and citation
-├── nicaea-325.html                      # First Council of Nicaea (AD 325), 206 sees (self-contained)
-├── constantinople-381.html              # First Council of Constantinople (AD 381), 147 sees (self-contained)
-├── dadisho-424.html                     # Synod of Mar Dadishoʿ (AD 424), 50 sites (self-contained)
-├── ephesus-431.html                     # Council of Ephesus (AD 431), both assemblies, 269 sees (self-contained)
-├── chalcedon-451.html                   # Council of Chalcedon (AD 451), 475 sees (self-contained)
-├── constantinople-553.html              # Second Council of Constantinople (AD 553), 164 sees (self-contained)
-├── constantinople-681.html              # Third Council of Constantinople (AD 680-681), 166 sees (self-contained)
-├── nicaea-787.html                      # Second Council of Nicaea (AD 787), 292 sees (self-contained)
-├── assets/
-│   ├── atlas-data.js                    # Coastline and see positions for the homepage journey, generated from data/
-│   ├── mobile-maps.css / mobile-maps.js # Phone layout for the map pages (same data, compact controls)
-│   ├── lenis.min.js                     # Lenis 1.3.11 smooth scrolling (MIT licence)
-│   └── lenis.css
-├── data/
-│   ├── nicaea_325_sees.geojson          # Open GeoJSON dataset for Nicaea (206 features)
-│   ├── constantinople_381_sees.geojson  # Open GeoJSON dataset for Constantinople I (147 features)
-│   ├── synod_of_dadisho_424_sees.geojson # Open GeoJSON dataset for Dadishoʿ (50 features)
-│   ├── ephesus_431_sees.geojson         # Open GeoJSON dataset for Ephesus (269 features)
-│   ├── chalcedon_451_sees.geojson       # Open GeoJSON dataset for Chalcedon (475 features)
-│   ├── constantinople_553_sees.geojson  # Open GeoJSON dataset for Constantinople II (164 features)
-│   ├── constantinople_681_sees.geojson  # Open GeoJSON dataset for Constantinople III (166 features)
-│   └── nicaea_787_sees.geojson          # Open GeoJSON dataset for Nicaea II (292 features)
-└── README.md                            # Project overview
-```
-
-Each map page is self-contained (its basemap and dataset are embedded in the page). The homepage reads its map from `assets/atlas-data.js`, so keep the `assets/` folder next to `index.html`. Fonts load from Google Fonts; without them the pages fall back to system fonts.
-
-## The Homepage
-
-The homepage is a scroll-driven journey. As you scroll, a pinned map travels through the eight assemblies in order (325, 381, 424, 431, 451, 553, 680-681, 787): the route draws itself from one meeting place to the next, the year counts forward, and each council's sees appear on the map, spreading outward from where the bishops met, drawn by confidence tier. It ends on all eight lists together, then leads into the map index, the GeoJSON downloads and the citation. Visitors who have reduced motion switched on get a still map with no camera movement.
+| Folder | What it holds |
+|---|---|
+| `app/` | The source of the site: the home page, the map of the saints and the council pages. `app/README.md` explains how it works and how to add to it |
+| `built/` and the `.html` files at the top | What visitors load. The rebuilt pages are written here from `app/`; do not edit them by hand |
+| `data/` | Every council's list as open GeoJSON, one file each |
+| `archive/first-site/` | The first version of the site, whole and unchanged: https://jasonmurrayjr-creator.github.io/oikoumene-atlas/archive/first-site/ |
 
 ## Publishing Updates
 
-The site is served by GitHub Pages from the `main` branch of `oikoumene-atlas`, folder `/ (root)`. To update it in the browser, open the repository, choose **Add file → Upload files**, drag in the changed files and folders (keeping `assets/` and `data/` as folders), and commit to `main`. Pages redeploys within a minute or two.
+GitHub Pages serves the `main` branch, folder `/ (root)`. After a change in `app/`, run these in that folder and commit the result to `main`:
+
+```text
+npm ci
+npm test
+npm run build
+node scripts/publish.mjs
+```
 
 ## Theological Parties Layer
 

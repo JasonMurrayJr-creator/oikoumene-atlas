@@ -1,0 +1,1639 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Episcopal Signatories of the Second Synod of Blachernae (AD 1285)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 40,
+  "total_representatives": 40,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 34,
+   "Tier B - Probable Identification": 6,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 38,
+  "party_counts": {
+   "presided": 1,
+   "deposed": 4,
+   "signed": 35
+  },
+  "primary_textual_basis": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, the signatures of the tomos from the Ambrosian, Vatican and Athos copies, read name by name by this atlas. Pleiades Gazetteer and Barrington Atlas; where a see has no Pleiades entry, the modern town. Sees that cannot be placed are listed and not placed.",
+  "party_method": "Gregory II individually; bishops whom Laurent records as later turning against Gregory or deposed by him individually; all others as signatories.",
+  "unmapped_entries": [
+   {
+    "name": "Theodore",
+    "see_as_written": "Θεοσωστουπόλεως Βιτζίνης",
+    "list_no": "35",
+    "note": "Vicina, on the lower Danube. Where the town stood is still debated (Isaccea, Măcin and other sites have been proposed), so it is listed and not placed. Elected in 1283, he was gone by about 1304 (Laurent)."
+   },
+   {
+    "name": "Sabbas",
+    "see_as_written": "(see not written)",
+    "list_no": "38",
+    "note": "Both copies leave a gap where the see should be."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "B1285-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.96539,
+     41.0072
+    ]
+   },
+   "properties": {
+    "id": "B1285-001",
+    "list_number": "—",
+    "name_english": "Gregory II of Cyprus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Presided; Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "Κωνσταντινουπόλεως",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.0072,
+    "longitude": 28.96539,
+    "pleiades_id": "520998",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520998",
+    "barrington_ref": "BAtlas 53 A2 Constantinopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, head of the list; Pleiades 520998; BAtlas 53 A2 Constantinopolis",
+    "notes": "The see as written: Κωνσταντινουπόλεως. Signed after the emperor Andronikos II, whose signature heads the list in red ink. He wrote the tomos.",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: the patriarch who wrote the tomos and signed it after the emperor."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3424,
+     37.94016
+    ]
+   },
+   "properties": {
+    "id": "B1285-002",
+    "list_number": "1",
+    "name_english": "John Chilas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ephesus",
+    "see_variants": "Ἐφεσίων",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.94016,
+    "longitude": 27.3424,
+    "pleiades_id": "599612",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599612",
+    "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 1; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "notes": "The see as written: Ἐφεσίων. A former pupil of Gregory, made bishop of Ephesus after Gregory became patriarch. He later led the opposition to Gregory and was afterwards deposed himself after complaints from his own clergy (Laurent).",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Laurent records that he later turned against Gregory or was deposed by him, by 1289."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.95297,
+     40.97101
+    ]
+   },
+   "properties": {
+    "id": "B1285-003",
+    "list_number": "2",
+    "name_english": "Gerasimos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea (Perinthus)",
+    "see_variants": "Ἡρακλείας",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.97101,
+    "longitude": 27.95297,
+    "pleiades_id": "511357",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511357",
+    "barrington_ref": "BAtlas 52 B3 Perinthus/Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 2; Pleiades 511357; BAtlas 52 B3 Perinthus/Heraclea",
+    "notes": "The see as written: Ἡρακλείας. Laurent identifies him with Germanos, son of Akakios: a monk consecrated in 1283 and deposed in 1289.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Laurent records that he later turned against Gregory or was deposed by him, by 1289."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.88319,
+     40.38556
+    ]
+   },
+   "properties": {
+    "id": "B1285-004",
+    "list_number": "3",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Cyzicus",
+    "see_variants": "Κυζίκου",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.38556,
+    "longitude": 27.88319,
+    "pleiades_id": "511218",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511218",
+    "barrington_ref": "BAtlas 52 B4 Cyzicus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 3; Pleiades 511218; BAtlas 52 B4 Cyzicus",
+    "notes": "The see as written: Κυζίκου. A companion of John Chilas at Ostreidion; deposed in 1289 on the same charges (Laurent).",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Laurent records that he later turned against Gregory or was deposed by him, by 1289."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.04029,
+     38.48831
+    ]
+   },
+   "properties": {
+    "id": "B1285-005",
+    "list_number": "4",
+    "name_english": "Gerasimos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: He signs as metropolitan of Kerkyra (Corfu, then under Angevin rule) and proedros of Sardis, exarch of Lydia; placed at Sardis, the see he administered. The Milan copy reads Kerkyron and Asias and leaves out his name.",
+    "see": "Sardis",
+    "see_variants": "Κερκύρας, πρόεδρος Σάρδεων",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.48831,
+    "longitude": 28.04029,
+    "pleiades_id": "550867",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550867",
+    "barrington_ref": "BAtlas 56 G5 Sardis/Hyde?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 4; Pleiades 550867; BAtlas 56 G5 Sardis/Hyde?",
+    "notes": "The see as written: Κερκύρας, πρόεδρος Σάρδεων. He signs as metropolitan of Kerkyra (Corfu, then under Angevin rule) and proedros of Sardis, exarch of Lydia; placed at Sardis, the see he administered. The Milan copy reads Kerkyron and Asias and leaves out his name.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.91989,
+     40.76519
+    ]
+   },
+   "properties": {
+    "id": "B1285-006",
+    "list_number": "5",
+    "name_english": "Name lost",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nicomedia",
+    "see_variants": "Νικομηδείας",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.76519,
+    "longitude": 29.91989,
+    "pleiades_id": "511337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511337",
+    "barrington_ref": "BAtlas 52 F3 Nicomedia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 5; Pleiades 511337; BAtlas 52 F3 Nicomedia",
+    "notes": "The see as written: Νικομηδείας. Both copies leave a gap for the name. Laurent suggests Karakalos, who held Nicomedia in 1289.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.71468,
+     40.42909
+    ]
+   },
+   "properties": {
+    "id": "B1285-007",
+    "list_number": "6",
+    "name_english": "Constantine",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nicaea",
+    "see_variants": "Νικαίας",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.42909,
+    "longitude": 29.71468,
+    "pleiades_id": "511268",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511268",
+    "barrington_ref": "BAtlas 52 F4 Helikore/Nicaea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 6; Pleiades 511268; BAtlas 52 F4 Helikore/Nicaea",
+    "notes": "The see as written: Νικαίας.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.95289,
+     40.62834
+    ]
+   },
+   "properties": {
+    "id": "B1285-008",
+    "list_number": "7",
+    "name_english": "Ignatios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Thessalonica",
+    "see_variants": "Θεσσαλονίκης",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.62834,
+    "longitude": 22.95289,
+    "pleiades_id": "491741",
+    "pleiades_uri": "https://pleiades.stoa.org/places/491741",
+    "barrington_ref": "BAtlas 50 C3 Thessalonica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 7; Pleiades 491741; BAtlas 50 C3 Thessalonica",
+    "notes": "The see as written: Θεσσαλονίκης. A monk imprisoned under Michael VIII for opposing the union, promoted when it was broken off; he had resigned by 1299 (Laurent).",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.05233,
+     36.68841
+    ]
+   },
+   "properties": {
+    "id": "B1285-009",
+    "list_number": "8",
+    "name_english": "Nicholas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Monemvasia",
+    "see_variants": "Μονεμβασίας",
+    "province_or_country": "Peloponnese and the islands",
+    "region": "Peloponnese and the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.68841,
+    "longitude": 23.05233,
+    "pleiades_id": "109466300",
+    "pleiades_uri": "https://pleiades.stoa.org/places/109466300",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 8; Pleiades 109466300",
+    "notes": "The see as written: Μονεμβασίας. Monemvasia already signs in thirteenth place, with the rank and title of Side, before Andronikos II granted these officially in 1293 (Laurent).",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.61342,
+     40.60134
+    ]
+   },
+   "properties": {
+    "id": "B1285-010",
+    "list_number": "9",
+    "name_english": "Phokas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Gangra",
+    "see_variants": "Γαγγρῶν",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.60134,
+    "longitude": 33.61342,
+    "pleiades_id": "844926",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844926",
+    "barrington_ref": "BAtlas 86 D3 Gangra/Germanicopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 9; Pleiades 844926; BAtlas 86 D3 Gangra/Germanicopolis",
+    "notes": "The see as written: Γαγγρῶν.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.41741,
+     41.28326
+    ]
+   },
+   "properties": {
+    "id": "B1285-011",
+    "list_number": "10",
+    "name_english": "Maximos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea Pontica",
+    "see_variants": "Ποντοηρακλείας",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.28326,
+    "longitude": 31.41741,
+    "pleiades_id": "844944",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844944",
+    "barrington_ref": "BAtlas 86 B2 Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 10; Pleiades 844944; BAtlas 86 B2 Heraclea",
+    "notes": "The see as written: Ποντοηρακλείας.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.57222,
+     37.82315
+    ]
+   },
+   "properties": {
+    "id": "B1285-012",
+    "list_number": "11",
+    "name_english": "Makarios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tyana",
+    "see_variants": "Τυάνων",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.82315,
+    "longitude": 34.57222,
+    "pleiades_id": "648801",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648801",
+    "barrington_ref": "BAtlas 66 F1 Tyana/Col. Aurelia Antoniniana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 11; Pleiades 648801; BAtlas 66 F1 Tyana/Col. Aurelia Antoniniana",
+    "notes": "The see as written: Τυάνων.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.94694,
+     35.06211
+    ]
+   },
+   "properties": {
+    "id": "B1285-013",
+    "list_number": "12",
+    "name_english": "Nikephoros Moschopoulos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Crete (Gortyna)",
+    "see_variants": "Κρήτης",
+    "province_or_country": "Peloponnese and the islands",
+    "region": "Peloponnese and the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 35.06211,
+    "longitude": 24.94694,
+    "pleiades_id": "589796",
+    "pleiades_uri": "https://pleiades.stoa.org/places/589796",
+    "barrington_ref": "BAtlas 60 C2 Gortyn(a)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 12; Pleiades 589796; BAtlas 60 C2 Gortyn(a)",
+    "notes": "The see as written: Κρήτης. He held the title of Crete, then under Venice, from 1283 to 1328, and later administered Lacedaemon; a known collector of manuscripts. Placed at Gortyna, the old metropolis of the island.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.18987,
+     38.30537
+    ]
+   },
+   "properties": {
+    "id": "B1285-014",
+    "list_number": "13",
+    "name_english": "Sabbas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Antioch of Pisidia",
+    "see_variants": "Ἀντιοχείας τῆς Πισιδίας",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.30537,
+    "longitude": 31.18987,
+    "pleiades_id": "609307",
+    "pleiades_uri": "https://pleiades.stoa.org/places/609307",
+    "barrington_ref": "BAtlas 62 F5 Antiochia/Col. Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 13; Pleiades 609307; BAtlas 62 F5 Antiochia/Col. Caesarea",
+    "notes": "The see as written: Ἀντιοχείας τῆς Πισιδίας.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74947,
+     42.14559
+    ]
+   },
+   "properties": {
+    "id": "B1285-015",
+    "list_number": "14",
+    "name_english": "Gerasimos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Philippopolis",
+    "see_variants": "Φιλιππουπόλεως",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.14559,
+    "longitude": 24.74947,
+    "pleiades_id": "216927",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216927",
+    "barrington_ref": "BAtlas 22 B6 Philippopolis/Trimontium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 14; Pleiades 216927; BAtlas 22 B6 Philippopolis/Trimontium",
+    "notes": "The see as written: Φιλιππουπόλεως. Still in his see in 1299 (Laurent).",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.54705,
+     39.11048
+    ]
+   },
+   "properties": {
+    "id": "B1285-016",
+    "list_number": "15",
+    "name_english": "Demetrios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Mytilene",
+    "see_variants": "Μιτυλήνης",
+    "province_or_country": "Peloponnese and the islands",
+    "region": "Peloponnese and the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.11048,
+    "longitude": 26.54705,
+    "pleiades_id": "550763",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550763",
+    "barrington_ref": "BAtlas 56 D3 Mytilene",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 15; Pleiades 550763; BAtlas 56 D3 Mytilene",
+    "notes": "The see as written: Μιτυλήνης.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.03556,
+     39.60278
+    ]
+   },
+   "properties": {
+    "id": "B1285-017",
+    "list_number": "16",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kamachos (Kemah)",
+    "see_variants": "Καμάχου",
+    "province_or_country": "Armenia and the east",
+    "region": "Armenia and the east",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.60278,
+    "longitude": 39.03556,
+    "pleiades_id": "874322",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874322",
+    "barrington_ref": "BAtlas 89 B1 Ani",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 16; Pleiades 874322; BAtlas 89 B1 Ani",
+    "notes": "The see as written: Καμάχου. Kamachos (Kemah) on the upper Euphrates, ancient Ani in Daranalis.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.08573,
+     40.7249
+    ]
+   },
+   "properties": {
+    "id": "B1285-018",
+    "list_number": "17",
+    "name_english": "Michael",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ainos",
+    "see_variants": "Αἴνου",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.7249,
+    "longitude": 26.08573,
+    "pleiades_id": "501337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501337",
+    "barrington_ref": "BAtlas 51 G3 Ainos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 17; Pleiades 501337; BAtlas 51 G3 Ainos",
+    "notes": "The see as written: Αἴνου.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.39205,
+     40.92451
+    ]
+   },
+   "properties": {
+    "id": "B1285-019",
+    "list_number": "18",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: The joint see of Rhousion and Kypsela in Thrace; placed at Kypsela. The Milan copy reads Rhodiou.",
+    "see": "Rhousion and Kypsela",
+    "see_variants": "Ῥωσίου καὶ Κυψέλλων",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.92451,
+    "longitude": 26.39205,
+    "pleiades_id": "501489",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501489",
+    "barrington_ref": "BAtlas 51 G3 Kypsela",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 18; Pleiades 501489; BAtlas 51 G3 Kypsela",
+    "notes": "The see as written: Ῥωσίου καὶ Κυψέλλων. The joint see of Rhousion and Kypsela in Thrace; placed at Kypsela. The Milan copy reads Rhodiou.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.06382,
+     40.1829
+    ]
+   },
+   "properties": {
+    "id": "B1285-020",
+    "list_number": "19",
+    "name_english": "Neophytos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Prousa",
+    "see_variants": "Θεουπόλεως Προύσης",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.1829,
+    "longitude": 29.06382,
+    "pleiades_id": "511384",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511384",
+    "barrington_ref": "BAtlas 52 E4 Prusa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 19; Pleiades 511384; BAtlas 52 E4 Prusa",
+    "notes": "The see as written: Θεουπόλεως Προύσης. Pachymeres says Gregory deposed him, before 1289, for signing a sentence of excommunication against Gregory drawn up by Germanos of Heraclea (Laurent).",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Laurent records that he later turned against Gregory or was deposed by him, by 1289."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3,
+     40.4
+    ]
+   },
+   "properties": {
+    "id": "B1285-021",
+    "list_number": "20",
+    "name_english": "Ignatios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: The joint see of Pegai and Parion on the Hellespont; placed at Pegai (Karabiga), which has no Pleiades entry.",
+    "see": "Pegai and Parion",
+    "see_variants": "Πηγῶν καὶ Παρίου",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.4,
+    "longitude": 27.3,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 20; coordinates of the modern town",
+    "notes": "The see as written: Πηγῶν καὶ Παρίου. The joint see of Pegai and Parion on the Hellespont; placed at Pegai (Karabiga), which has no Pleiades entry.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.50446,
+     41.34428
+    ]
+   },
+   "properties": {
+    "id": "B1285-022",
+    "list_number": "21",
+    "name_english": "Makarios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Didymoteichon",
+    "see_variants": "Διδυμοτείχου",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.34428,
+    "longitude": 26.50446,
+    "pleiades_id": "501572",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501572",
+    "barrington_ref": "BAtlas 51 G2 Plotino(u)polis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 21; Pleiades 501572; BAtlas 51 G2 Plotino(u)polis",
+    "notes": "The see as written: Διδυμοτείχου. Placed at Plotinopolis, the ancient city at Didymoteichon.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.41131,
+     40.19422
+    ]
+   },
+   "properties": {
+    "id": "B1285-023",
+    "list_number": "22",
+    "name_english": "Klemes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Abydos",
+    "see_variants": "Ἀβύδου",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.19422,
+    "longitude": 26.41131,
+    "pleiades_id": "501325",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501325",
+    "barrington_ref": "BAtlas 51 G4 Abydos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 22; Pleiades 501325; BAtlas 51 G4 Abydos",
+    "notes": "The see as written: Ἀβύδου.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.55568,
+     40.59169
+    ]
+   },
+   "properties": {
+    "id": "B1285-024",
+    "list_number": "23",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Prokonnesos",
+    "see_variants": "Προικονήσου",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.59169,
+    "longitude": 27.55568,
+    "pleiades_id": "511378",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511378",
+    "barrington_ref": "BAtlas 52 B3 Proconnesus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 23; Pleiades 511378; BAtlas 52 B3 Proconnesus",
+    "notes": "The see as written: Προικονήσου. The Milan copy calls him archbishop.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.10736,
+     40.92694
+    ]
+   },
+   "properties": {
+    "id": "B1285-025",
+    "list_number": "24",
+    "name_english": "Manuel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Apros",
+    "see_variants": "Ἄπρω",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.92694,
+    "longitude": 27.10736,
+    "pleiades_id": "511153",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511153",
+    "barrington_ref": "BAtlas 52 A3 Aproi/Col. Claudia Aprensis/Nova Theodosiopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 24; Pleiades 511153; BAtlas 52 A3 Aproi/Col. Claudia Aprensis/Nova Theodosiopolis",
+    "notes": "The see as written: Ἄπρω.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.07578,
+     41.11618
+    ]
+   },
+   "properties": {
+    "id": "B1285-026",
+    "list_number": "25",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Anastasioupolis (Peritheorion)",
+    "see_variants": "Ἀναστασιουπόλεως, πρόεδρος Τραϊανουπόλεως",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.11618,
+    "longitude": 25.07578,
+    "pleiades_id": "501348",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501348",
+    "barrington_ref": "BAtlas 51 E2 Anastasioupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 25; Pleiades 501348; BAtlas 51 E2 Anastasioupolis",
+    "notes": "The see as written: Ἀναστασιουπόλεως, πρόεδρος Τραϊανουπόλεως. He also administered Traianoupolis as proedros.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.18068,
+     38.18132
+    ]
+   },
+   "properties": {
+    "id": "B1285-027",
+    "list_number": "26",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Mokissos",
+    "see_variants": "Μωκισσοῦ",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.18132,
+    "longitude": 34.18068,
+    "pleiades_id": "619174",
+    "pleiades_uri": "https://pleiades.stoa.org/places/619174",
+    "barrington_ref": "BAtlas 63 E4 Iustinianoupolis/Mokissos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 26; Pleiades 619174; BAtlas 63 E4 Iustinianoupolis/Mokissos",
+    "notes": "The see as written: Μωκισσοῦ.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.39,
+     41.52
+    ]
+   },
+   "properties": {
+    "id": "B1285-028",
+    "list_number": "27",
+    "name_english": "Name unclear",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Melenikon (Melnik)",
+    "see_variants": "Μελενίκου",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 41.52,
+    "longitude": 23.39,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 27; coordinates of the modern town",
+    "notes": "The see as written: Μελενίκου. The name is not legible in the text read for this map. Placed at Melnik, which has no Pleiades entry.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.42467,
+     37.08178
+    ]
+   },
+   "properties": {
+    "id": "B1285-029",
+    "list_number": "28",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Lacedaemon",
+    "see_variants": "Λακεδαιμονίας",
+    "province_or_country": "Peloponnese and the islands",
+    "region": "Peloponnese and the islands",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.08178,
+    "longitude": 22.42467,
+    "pleiades_id": "570685",
+    "pleiades_uri": "https://pleiades.stoa.org/places/570685",
+    "barrington_ref": "BAtlas 58 C3 Sparta",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 28; Pleiades 570685; BAtlas 58 C3 Sparta",
+    "notes": "The see as written: Λακεδαιμονίας. No longer in office by 1312 (Laurent).",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.72444,
+     42.65958
+    ]
+   },
+   "properties": {
+    "id": "B1285-030",
+    "list_number": "29",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Mesembria",
+    "see_variants": "Μεσημβρίας",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.65958,
+    "longitude": 27.72444,
+    "pleiades_id": "216882",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216882",
+    "barrington_ref": "BAtlas 22 E6 Mesembria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 29; Pleiades 216882; BAtlas 22 E6 Mesembria",
+    "notes": "The see as written: Μεσημβρίας. The Vatican and Athos copies leave out this signature.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.51143,
+     40.87375
+    ]
+   },
+   "properties": {
+    "id": "B1285-031",
+    "list_number": "30",
+    "name_english": "Thomas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Maroneia",
+    "see_variants": "Μαρωνείας",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.87375,
+    "longitude": 25.51143,
+    "pleiades_id": "501507",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501507",
+    "barrington_ref": "BAtlas 51 F3 Maroneia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 30; Pleiades 501507; BAtlas 51 F3 Maroneia",
+    "notes": "The see as written: Μαρωνείας.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.51662,
+     38.35037
+    ]
+   },
+   "properties": {
+    "id": "B1285-032",
+    "list_number": "31",
+    "name_english": "Theoleptos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Philadelphia",
+    "see_variants": "Φιλαδελφείας",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.35037,
+    "longitude": 28.51662,
+    "pleiades_id": "550822",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550822",
+    "barrington_ref": "BAtlas 56 H5 Philadelpheia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 31; Pleiades 550822; BAtlas 56 H5 Philadelpheia",
+    "notes": "The see as written: Φιλαδελφείας. The ascetic writer, born at Nicaea about 1250, imprisoned under Michael VIII for opposing the union and made bishop once it ended; he held the see until after 1305 (Laurent).",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.36115,
+     38.38222
+    ]
+   },
+   "properties": {
+    "id": "B1285-033",
+    "list_number": "32",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Melitene",
+    "see_variants": "Μελιτινῆς",
+    "province_or_country": "Armenia and the east",
+    "region": "Armenia and the east",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.38222,
+    "longitude": 38.36115,
+    "pleiades_id": "629040",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629040",
+    "barrington_ref": "BAtlas 64 G4 Melitene",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 32; Pleiades 629040; BAtlas 64 G4 Melitene",
+    "notes": "The see as written: Μελιτινῆς.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.14139,
+     38.4172
+    ]
+   },
+   "properties": {
+    "id": "B1285-034",
+    "list_number": "33",
+    "name_english": "Thomas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Smyrna",
+    "see_variants": "Σμύρνης",
+    "province_or_country": "Asia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.4172,
+    "longitude": 27.14139,
+    "pleiades_id": "550893",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550893",
+    "barrington_ref": "BAtlas 56 E5 Smyrna/Eurydikeia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 33; Pleiades 550893; BAtlas 56 E5 Smyrna/Eurydikeia",
+    "notes": "The see as written: Σμύρνης.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.33331,
+     43.16159
+    ]
+   },
+   "properties": {
+    "id": "B1285-035",
+    "list_number": "34",
+    "name_english": "Niketas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: The metropolis of Alania joined with Soteroupolis on the east coast of the Black Sea; placed at Soteroupolis, usually identified with Pityous (Pitsunda).",
+    "see": "Alania and Soteroupolis (Pitsunda)",
+    "see_variants": "Ἀλανίας καὶ Σωτηριουπόλεως",
+    "province_or_country": "The Black Sea north",
+    "region": "The Black Sea north",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Georgia (Abkhazia)",
+    "latitude": 43.16159,
+    "longitude": 40.33331,
+    "pleiades_id": "857283",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857283",
+    "barrington_ref": "BAtlas 87 F1 Pityous",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 34; Pleiades 857283; BAtlas 87 F1 Pityous",
+    "notes": "The see as written: Ἀλανίας καὶ Σωτηριουπόλεως. The metropolis of Alania joined with Soteroupolis on the east coast of the Black Sea; placed at Soteroupolis, usually identified with Pityous (Pitsunda).",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.7141,
+     45.21906
+    ]
+   },
+   "properties": {
+    "id": "B1285-036",
+    "list_number": "36",
+    "name_english": "Basil",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Zichia, on the north-east coast of the Black Sea; placed at Matracha on the Taman peninsula (ancient Hermonassa), the usual seat of the see.",
+    "see": "Zichia (Matracha)",
+    "see_variants": "Ζικχίας",
+    "province_or_country": "The Black Sea north",
+    "region": "The Black Sea north",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 45.21906,
+    "longitude": 36.7141,
+    "pleiades_id": "854687",
+    "pleiades_uri": "https://pleiades.stoa.org/places/854687",
+    "barrington_ref": "BAtlas 87 L2 Hermonassa",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 36; Pleiades 854687; BAtlas 87 L2 Hermonassa",
+    "notes": "The see as written: Ζικχίας. Zichia, on the north-east coast of the Black Sea; placed at Matracha on the Taman peninsula (ancient Hermonassa), the usual seat of the see.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.35607,
+     40.18475
+    ]
+   },
+   "properties": {
+    "id": "B1285-037",
+    "list_number": "37",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Madytos",
+    "see_variants": "Μαδύτων",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.18475,
+    "longitude": 26.35607,
+    "pleiades_id": "501503",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501503",
+    "barrington_ref": "BAtlas 51 G4 Madytos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 37; Pleiades 501503; BAtlas 51 G4 Madytos",
+    "notes": "The see as written: Μαδύτων.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.57577,
+     41.33938
+    ]
+   },
+   "properties": {
+    "id": "B1285-038",
+    "list_number": "39",
+    "name_english": "Constantine",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Derkos",
+    "see_variants": "Δέρκω",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.33938,
+    "longitude": 28.57577,
+    "pleiades_id": "511232",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511232",
+    "barrington_ref": "BAtlas 52 D2 Delkos/Phileatine L.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 39; Pleiades 511232; BAtlas 52 D2 Delkos/Phileatine L.",
+    "notes": "The see as written: Δέρκω.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.20149,
+     40.52213
+    ]
+   },
+   "properties": {
+    "id": "B1285-039",
+    "list_number": "40",
+    "name_english": "Antonios Malakes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Placed at Berroia in Macedonia (Veria). A manuscript copied at his expense in 1286-87 gives his full name, but the list does not say which Berroia.",
+    "see": "Berroia (Veria)",
+    "see_variants": "Βερροίας",
+    "province_or_country": "Thrace and Macedonia",
+    "region": "Thrace and Macedonia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.52213,
+    "longitude": 22.20149,
+    "pleiades_id": "491546",
+    "pleiades_uri": "https://pleiades.stoa.org/places/491546",
+    "barrington_ref": "BAtlas 50 B3 Ber(r)oia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 40; Pleiades 491546; BAtlas 50 B3 Ber(r)oia",
+    "notes": "The see as written: Βερροίας. Placed at Berroia in Macedonia (Veria). A manuscript copied at his expense in 1286-87 gives his full name, but the list does not say which Berroia.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "B1285-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.5,
+     39.75
+    ]
+   },
+   "properties": {
+    "id": "B1285-040",
+    "list_number": "41",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Keltzene (Erzincan)",
+    "see_variants": "Κελτζηνῆς",
+    "province_or_country": "Armenia and the east",
+    "region": "Armenia and the east",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.75,
+    "longitude": 39.5,
+    "pleiades_id": "874467",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874467",
+    "barrington_ref": "BAtlas 89 B1 Eriza",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 41; Pleiades 874467; BAtlas 89 B1 Eriza",
+    "notes": "The see as written: Κελτζηνῆς. Keltzene on the upper Euphrates, near Erzincan.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the list."
+   }
+  }
+ ]
+}

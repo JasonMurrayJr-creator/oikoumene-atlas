@@ -1,13 +1,13 @@
 /* Builds data/site/councils.json, points.json and sides.json for the home page and the strip of councils.
-   The words come from the present home page (../index.html), the points from the converted council files.
+   The words come from the present home page (archive/first-site/index.html), the points from the converted council files.
    Run "node scripts/make_home_data.mjs" again after a council file or its corrections change. */
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 
 const at = (path) => new URL(path, import.meta.url);
 const read = (path) => readFileSync(at(path), "utf8");
 const window = {};
-new Function("window", read("../../assets/atlas-data.js") + read("../../assets/atlas-data-2.js"))(window);
-const page = read("../../index.html");
+new Function("window", read("../../archive/first-site/assets/atlas-data.js") + read("../../archive/first-site/assets/atlas-data-2.js"))(window);
+const page = read("../../archive/first-site/index.html");
 const script = page.slice(page.indexOf("var COUNCILS = ["), page.indexOf("var TOTAL"));
 const { ALLC, LATER, RECV, COLLS } = new Function("A", `${script}; return { ALLC, LATER, RECV, COLLS };`)({ ...window.ATLAS });
 

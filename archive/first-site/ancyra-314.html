@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Council of Ancyra (AD 314) · Oikoumene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style id="synodikon-theme">
+    :root {
+      --background: #f8f6f1;
+      --foreground: #1e2329;
+      --card: #ffffff;
+      --content: #f1ede4;
+      --border: #dcd6c8;
+      --primary: #7c2d2d;
+      --primary-foreground: #ffffff;
+      --secondary: #ebe5d8;
+      --secondary-foreground: #2c323b;
+      --muted-foreground: #5c6470;
+      --accent: #efe9dc;
+      --link: #7c2d2d;
+      --placeholder: #8c929c;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--background);
+      color: var(--foreground);
+    }
+    .font-serif-display {
+      font-family: var(--font-serif);
+    }
+    .site-nav {
+      background-color: #f3efe6;
+      border-bottom: 1px solid var(--border);
+      color: var(--foreground);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 1.25;
+      z-index: 30;
+    }
+    .site-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 16px;
+      min-height: 41px;
+    }
+    .site-nav-brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--foreground);
+      min-width: 0;
+    }
+    .site-nav-brand:hover .site-nav-title {
+      color: var(--primary);
+    }
+    .site-nav-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+      transition: color 0.15s ease;
+    }
+    .site-nav-subtitle {
+      font-size: 11px;
+      color: var(--muted-foreground);
+      white-space: nowrap;
+    }
+    .site-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .site-nav-link {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: var(--muted-foreground);
+      font-weight: 500;
+      font-size: 12.5px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .site-nav-link:hover {
+      background-color: var(--accent);
+      color: var(--foreground);
+    }
+    .site-nav-link[aria-current="page"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+    }
+    @media (max-width: 639px) {
+      .site-nav-subtitle { display: none; }
+      .site-nav-inner { padding: 7px 12px; }
+      .site-nav-link { padding: 4px 8px; font-size: 12px; }
+    }
+    .site-nav-sep { flex: 0 0 auto; width: 1px; height: 18px; background: var(--border); margin: 0 6px; }
+    .site-nav-group { display: contents; }
+    .recv-line { margin-top: 3px; font-size: 11px; color: var(--muted-foreground); display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+    .recv-line .recv-note { font-style: italic; }
+    .recv-line .recv-tag { display: inline-block; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; line-height: 17px; color: var(--foreground); white-space: nowrap; }
+    @media (max-width: 639px) { .site-nav-sep { margin: 0 2px; } .recv-line { font-size: 10.5px; } }
+  </style>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0; overflow-x: hidden; }
+    .map-viewport {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: grab;
+    }
+    .map-viewport:active { cursor: grabbing; }
+    .see-marker { cursor: pointer; transition: opacity 0.15s ease; }
+    .see-marker:hover { filter: brightness(1.15); }
+    .pill-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .thin-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .thin-scroll::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 3px;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/mobile-maps.css?v=3c7f6ba" />
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased">
+  <div class="min-h-screen flex flex-col">
+  <nav class="site-nav" aria-label="Oikoumene site navigation">
+    <div class="site-nav-inner">
+      <a href="index.html" class="site-nav-brand">
+        <span class="site-nav-title">Oikoumene</span>
+        <span class="site-nav-subtitle">A Historical Atlas of the Christian World</span>
+      </a>
+      <div class="site-nav-links">
+        <a href="index.html" class="site-nav-link">Home</a>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Ecumenical councils">
+          <a href="nicaea-325.html" class="site-nav-link">Nicaea (325)</a>
+          <a href="constantinople-381.html" class="site-nav-link">Constantinople (381)</a>
+          <a href="ephesus-431.html" class="site-nav-link">Ephesus (431)</a>
+          <a href="chalcedon-451.html" class="site-nav-link">Chalcedon (451)</a>
+          <a href="constantinople-553.html" class="site-nav-link">Constantinople II (553)</a>
+          <a href="constantinople-681.html" class="site-nav-link">Constantinople III (681)</a>
+          <a href="nicaea-787.html" class="site-nav-link">Nicaea II (787)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Local councils of the early Church">
+          <a href="carthage-256.html" class="site-nav-link">Carthage (256)</a>
+          <a href="ancyra-314.html" class="site-nav-link" aria-current="page">Ancyra (314)</a>
+          <a href="arles-314.html" class="site-nav-link">Arles (314)</a>
+          <a href="serdica-343.html" class="site-nav-link">Serdica (343)</a>
+          <a href="carthage-411.html" class="site-nav-link">Carthage (411)</a>
+          <a href="carthage-484.html" class="site-nav-link">Carthage (484)</a>
+          <a href="orleans-511.html" class="site-nav-link">Orléans (511)</a>
+          <a href="epaone-517.html" class="site-nav-link">Epaone (517)</a>
+          <a href="orleans-549.html" class="site-nav-link">Orléans (549)</a>
+          <a href="paris-614.html" class="site-nav-link">Paris (614)</a>
+          <a href="clichy-627.html" class="site-nav-link">Clichy (626/27)</a>
+          <a href="lateran-649.html" class="site-nav-link">Lateran (649)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Byzantine and Eastern Orthodox councils">
+          <a href="quinisext-692.html" class="site-nav-link">Trullo (692)</a>
+          <a href="constantinople-879.html" class="site-nav-link">Constantinople (879&ndash;80)</a>
+          <a href="blachernae-1285.html" class="site-nav-link">Blachernae (1285)</a>
+          <a href="constantinople-1351.html" class="site-nav-link">Constantinople (1341, 1351)</a>
+          <a href="constantinople-1590.html" class="site-nav-link">Constantinople (1590)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Latin councils">
+          <a href="constantinople-869.html" class="site-nav-link">Constantinople IV (869&ndash;70)</a>
+          <a href="lateran-1215.html" class="site-nav-link">Lateran IV (1215)</a>
+          <a href="florence-1439.html" class="site-nav-link">Florence (1439)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Oriental Orthodox councils">
+          <a href="ephesus-449.html" class="site-nav-link">Ephesus II (449)</a>
+        </div>
+        <span class="site-nav-sep" aria-hidden="true"></span>
+        <div class="site-nav-group" role="group" aria-label="Synods of the Church of the East">
+          <a href="isaac-410.html" class="site-nav-link">Isaac (410)</a>
+          <a href="dadisho-424.html" class="site-nav-link">Dadisho&#x02BF; (424)</a>
+          <a href="acacius-486.html" class="site-nav-link">Acacius (486)</a>
+          <a href="babai-497.html" class="site-nav-link">Babai (497)</a>
+          <a href="joseph-554.html" class="site-nav-link">Joseph (554)</a>
+          <a href="ezekiel-576.html" class="site-nav-link">Ezekiel (576)</a>
+          <a href="ishoyahb-585.html" class="site-nav-link">Ishoʿyahb I (585)</a>
+          <a href="gregory-605.html" class="site-nav-link">Gregory I (605)</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <script data-nav-scroll>(function(){var l=document.querySelector(".site-nav-links"),c=l&&l.querySelector("[aria-current]");if(c&&l.scrollWidth>l.clientWidth){l.scrollLeft=Math.max(0,c.offsetLeft-l.offsetLeft-(l.clientWidth-c.offsetWidth)/2);}})();</script>
+    <!-- Top Header -->
+    <header class="border-b border-[var(--border)] bg-[var(--card)] px-3 sm:px-5 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-bold tracking-tight text-[var(--foreground)] leading-snug">
+            Council of Ancyra (AD 314) — Interactive Episcopal Atlas
+          </h1>
+          <p class="text-xs text-[var(--muted-foreground)]">
+            13 Sees mapped / 13 subscriptions · The list of bishops in the Prisca, ed. C. H. Turner (1907), read name by name · Pleiades &amp; Barrington Atlas (WGS 84)
+          </p>
+          <p class="recv-line" data-recv><span>Canons received by the</span><span class="recv-tag">Eastern Orthodox</span><span class="recv-tag">Catholic</span></p>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <span id="visible-counter" class="px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium tabular-nums">
+            Showing 13 / 13 sees
+          </span>
+          <button id="toggle-controls-btn" class="sm:hidden px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs font-medium">
+            Filters
+          </button>
+        </div>
+      </div>
+
+      <!-- Controls Bar (collapsible on mobile) -->
+      <div id="controls-bar" class="hidden sm:flex flex-wrap items-center gap-2 pt-2.5 mt-2.5 border-t border-[var(--border)] text-xs">
+        <!-- Color Mode -->
+        <div class="flex items-center gap-1.5">
+          <span class="text-[var(--muted-foreground)] font-medium">Color:</span>
+          <select id="color-mode" class="rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2 py-1 text-xs">
+            <option value="diocese">Region</option>
+            <option value="faction">Role at the Council</option>
+            <option value="tier">Confidence Tier (A / B / C)</option>
+            <option value="contested">Contested &amp; Dual Claims</option>
+          </select>
+        </div>
+
+        <!-- Diocese Filter -->
+        <div class="flex items-center gap-1.5">
+          <span class="text-[var(--muted-foreground)] font-medium">Region:</span>
+          <select id="diocese-filter" class="rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2 py-1 text-xs">
+            <option value="ALL">All Regions (13)</option>
+          </select>
+        </div>
+
+        <!-- Quick Focus Chips -->
+        <div class="flex items-center gap-1 overflow-x-auto whitespace-nowrap py-0.5">
+          <button data-quick="all" class="quick-btn pill-active px-2 py-1 rounded border border-[var(--border)] text-xs">All</button>
+          <button data-quick="contested" class="quick-btn px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-xs">Identification uncertain (1)</button>
+        </div>
+
+        <!-- Search -->
+        <div class="relative flex-1 min-w-[190px] max-w-[300px] ml-auto">
+          <input id="search-input" type="text" placeholder="Search bishop, see, variant, modern city..."
+            class="w-full rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] px-2.5 py-1 text-xs focus:outline-none focus:ring-1 focus:ring-[var(--primary)]" />
+          <div id="search-results" class="hidden absolute right-0 left-0 top-full mt-1 z-30 max-h-64 overflow-y-auto rounded-md border border-[var(--border)] bg-[var(--card)] shadow-lg thin-scroll"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace: Map + Side Inspector -->
+    <div class="flex-1 flex flex-col lg:flex-row min-h-0">
+      <!-- Map Column -->
+      <div class="flex-1 flex flex-col min-w-0 relative">
+        <!-- Region Presets & Layer Toggles Strip -->
+        <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 border-b border-[var(--border)] bg-[var(--content)] text-xs">
+          <div class="flex items-center gap-1 overflow-x-auto whitespace-nowrap">
+            <span class="text-[var(--muted-foreground)] font-medium mr-1">View:</span>
+            <button data-preset="full" class="preset-btn px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs">Whole council</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 text-xs text-[var(--muted-foreground)]">
+            <label class="hidden">
+              <input id="lyr-roads" type="checkbox" checked class="accent-[var(--primary)]" /> Cursus Publicus
+            </label>
+            <label class="hidden">
+              <input id="lyr-limes" type="checkbox" checked class="accent-[var(--primary)]" /> Roman Limes
+            </label>
+            <label class="inline-flex items-center gap-1 cursor-pointer">
+              <input id="lyr-labels" type="checkbox" checked class="accent-[var(--primary)]" /> City Labels
+            </label>
+            <label class="inline-flex items-center gap-1 cursor-pointer">
+              <input id="lyr-halos" type="checkbox" checked class="accent-[var(--primary)]" /> Special Rings
+            </label>
+            <label class="inline-flex items-center gap-1 cursor-pointer" title="Colour the sees by theological party or alignment, with the basis for each assignment in the panel">
+              <input id="lyr-party" type="checkbox" class="accent-[var(--primary)]" /> Theological Parties
+            </label>
+          </div>
+        </div>
+
+        <!-- SVG Map Viewport -->
+        <div id="map-wrap" class="map-viewport relative flex-1 min-h-[420px] lg:min-h-[600px] overflow-hidden">
+          <svg id="map-svg" class="w-full h-full block" preserveAspectRatio="xMidYMid meet"></svg>
+
+          <!-- Floating Zoom Controls -->
+          <div class="absolute top-3 left-3 flex flex-col gap-1 z-10">
+            <button id="zoom-in" title="Zoom In" class="w-8 h-8 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-bold text-sm shadow hover:bg-[var(--secondary)]">+</button>
+            <button id="zoom-out" title="Zoom Out" class="w-8 h-8 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-bold text-sm shadow hover:bg-[var(--secondary)]">−</button>
+            <button id="zoom-reset" title="Reset View" class="w-8 h-8 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs font-semibold shadow hover:bg-[var(--secondary)]">1:1</button>
+          </div>
+
+          <!-- Floating Dynamic Legend -->
+          <div id="floating-legend" class="absolute bottom-3 left-3 z-10 max-w-[270px] rounded-md border border-[var(--border)] bg-[var(--card)] p-2.5 shadow text-xs">
+            <div id="legend-title" class="font-bold text-[var(--foreground)] mb-1.5">Regions</div>
+            <div id="legend-items" class="space-y-1"></div>
+            <div class="mt-2 pt-1.5 border-t border-[var(--border)] text-[var(--muted-foreground)] flex flex-wrap gap-x-3 gap-y-0.5">
+              <span>● Tier A (12)</span>
+              <span>■ Tier B (1)</span>
+              <span>◇ Tier C (0)</span>
+              <span>★ Ancyra</span>
+            </div>
+          </div>
+
+          <!-- Floating Hover Tooltip -->
+          <div id="tooltip" class="hidden pointer-events-none fixed z-40 max-w-[280px] rounded-md border border-[var(--border)] bg-[var(--card)] px-2.5 py-2 shadow-lg text-xs"></div>
+        </div>
+      </div>
+
+      <!-- Right Inspector / Detail Panel -->
+      <aside id="inspector" class="w-full lg:w-[370px] xl:w-[400px] border-t lg:border-t-0 lg:border-l border-[var(--border)] bg-[var(--card)] flex flex-col max-h-[48vh] lg:max-h-none lg:h-[calc(100vh-130px)] overflow-y-auto thin-scroll p-4 text-xs space-y-3">
+        <!-- Populated dynamically -->
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const EMBEDDED_PAYLOAD = {"basemap":{"land":[[[[23.92,35.53],[24.17,35.6],[24.2,35.54],[24.11,35.5],[24.26,35.47],[24.27,35.39],[24.35,35.36],[24.72,35.42],[25.48,35.31],[25.73,35.35],[25.75,35.14],[25.79,35.12],[26.03,35.22],[26.17,35.22],[26.32,35.32],[26.24,35.04],[26.17,35.02],[24.8,34.93],[24.75,34.95],[24.71,35.09],[23.88,35.25],[23.64,35.24],[23.56,35.3],[23.57,35.53],[23.61,35.57],[23.67,35.51],[23.74,35.66],[23.79,35.56],[23.92,35.53]]],[[[23.47,38.85],[23.88,38.69],[24.1,38.67],[24.2,38.54],[24.28,38.22],[24.36,38.16],[24.56,38.15],[24.58,38.02],[24.5,37.97],[24.36,38.02],[24.21,38.12],[24.04,38.39],[23.65,38.44],[23.62,38.55],[23.25,38.8],[23.03,38.87],[22.94,38.84],[22.87,38.87],[23.31,39.03],[23.47,38.85]]],[[[33.94,35.29],[33.91,35.2],[34.05,34.99],[33.7,34.97],[33.41,34.75],[33.06,34.67],[33.01,34.57],[32.94,34.58],[32.87,34.66],[32.69,34.65],[32.45,34.73],[32.32,34.95],[32.3,35.08],[32.39,35.05],[32.65,35.18],[32.88,35.18],[32.94,35.39],[33.61,35.35],[34.56,35.66],[33.94,35.29]]],[[[47.97,45.47],[47.92,45.56],[47.95,45.65],[47.99,45.55],[47.97,45.47]]],[[[32.15,46.15],[31.56,46.26],[31.51,46.37],[31.64,46.27],[32.15,46.15]]],[[[27.77,35.91],[27.72,35.96],[27.76,36.07],[27.72,36.17],[27.91,36.35],[28.23,36.43],[28.07,36.13],[28.09,36.07],[27.97,36.05],[27.77,35.91]]],[[[27.14,35.41],[27.07,35.6],[27.16,35.79],[27.22,35.82],[27.16,35.63],[27.23,35.48],[27.14,35.41]]],[[[27.84,36.54],[27.79,36.61],[27.86,36.64],[27.87,36.58],[27.84,36.54]]],[[[26.92,36.95],[26.94,37.02],[26.89,37.09],[27.04,37.0],[26.92,36.95]]],[[[26.92,36.73],[27.21,36.9],[27.35,36.87],[27.15,36.78],[26.92,36.73]]],[[[25.46,36.93],[25.36,37.07],[25.56,37.19],[25.58,37.04],[25.46,36.93]]],[[[25.2,36.99],[25.11,37.03],[25.15,37.11],[25.28,37.14],[25.28,37.07],[25.2,36.99]]],[[[25.44,36.34],[25.37,36.36],[25.41,36.47],[25.48,36.39],[25.44,36.34]]],[[[25.36,36.66],[25.26,36.76],[25.3,36.79],[25.41,36.72],[25.36,36.66]]],[[[26.74,37.81],[27.04,37.77],[27.06,37.71],[26.84,37.64],[26.58,37.72],[26.74,37.81]]],[[[25.98,37.53],[26.09,37.63],[26.35,37.67],[26.2,37.57],[25.98,37.53]]],[[[25.77,36.78],[26.0,36.94],[26.06,36.9],[25.86,36.79],[25.77,36.78]]],[[[26.46,36.59],[26.33,36.51],[26.27,36.6],[26.34,36.58],[26.37,36.64],[26.46,36.59]]],[[[24.29,37.53],[24.32,37.68],[24.38,37.68],[24.4,37.65],[24.29,37.53]]],[[[24.38,37.31],[24.37,37.42],[24.43,37.48],[24.48,37.41],[24.38,37.31]]],[[[24.54,36.76],[24.53,36.68],[24.33,36.66],[24.36,36.74],[24.43,36.71],[24.54,36.76]]],[[[24.94,37.39],[24.9,37.41],[24.91,37.51],[24.94,37.49],[24.94,37.39]]],[[[24.96,37.69],[24.71,37.9],[24.7,37.96],[24.79,37.99],[24.86,37.91],[24.96,37.9],[24.99,37.76],[24.96,37.69]]],[[[25.22,37.54],[25.16,37.55],[25.0,37.68],[25.23,37.63],[25.26,37.6],[25.22,37.54]]],[[[24.7,36.92],[24.67,37.0],[24.72,37.02],[24.76,36.95],[24.7,36.92]]],[[[26.0,38.16],[25.87,38.27],[25.99,38.35],[25.85,38.51],[25.85,38.57],[26.01,38.6],[26.16,38.54],[26.16,38.3],[26.0,38.16]]],[[[26.39,39.27],[26.58,39.11],[26.58,39.03],[26.49,39.07],[26.55,38.99],[26.39,38.97],[26.16,39.03],[26.11,39.08],[26.27,39.2],[26.18,39.19],[26.07,39.1],[25.84,39.2],[25.91,39.29],[26.09,39.3],[26.16,39.33],[26.17,39.37],[26.35,39.38],[26.41,39.33],[26.39,39.27]]],[[[23.78,39.11],[23.67,39.1],[23.59,39.21],[23.78,39.11]]],[[[23.84,39.15],[23.89,39.23],[23.97,39.27],[23.94,39.2],[23.84,39.15]]],[[[24.57,38.78],[24.57,38.83],[24.46,38.89],[24.49,38.98],[24.67,38.81],[24.57,38.78]]],[[[25.57,40.4],[25.45,40.48],[25.57,40.52],[25.69,40.43],[25.57,40.4]]],[[[25.45,40.03],[25.36,39.81],[25.26,39.82],[25.25,39.89],[25.19,39.83],[25.06,39.85],[25.06,40.0],[25.23,40.01],[25.29,39.96],[25.45,40.03]]],[[[24.65,40.58],[24.52,40.65],[24.52,40.69],[24.62,40.79],[24.72,40.79],[24.79,40.7],[24.77,40.62],[24.65,40.58]]],[[[25.74,40.11],[25.67,40.14],[25.74,40.2],[25.92,40.24],[25.98,40.18],[25.97,40.14],[25.74,40.11]]],[[[20.62,38.27],[20.79,38.14],[20.76,38.07],[20.52,38.11],[20.45,38.23],[20.35,38.18],[20.41,38.34],[20.52,38.33],[20.56,38.47],[20.62,38.27]]],[[[20.99,37.71],[20.91,37.73],[20.82,37.66],[20.62,37.86],[20.69,37.93],[20.99,37.71]]],[[[20.71,38.64],[20.55,38.58],[20.56,38.66],[20.63,38.82],[20.69,38.84],[20.71,38.64]]],[[[20.71,38.32],[20.65,38.41],[20.62,38.48],[20.7,38.45],[20.76,38.33],[20.71,38.32]]],[[[20.1,39.38],[19.88,39.46],[19.65,39.77],[19.84,39.82],[19.93,39.77],[19.85,39.67],[19.96,39.47],[20.08,39.43],[20.1,39.38]]],[[[23.55,37.93],[23.44,37.91],[23.42,37.93],[23.52,37.99],[23.55,37.93]]],[[[23.04,36.15],[22.91,36.22],[22.95,36.38],[23.1,36.25],[23.04,36.15]]],[[[25.31,37.41],[25.35,37.51],[25.46,37.47],[25.4,37.42],[25.31,37.41]]],[[[24.49,37.11],[24.42,37.13],[24.48,37.21],[24.54,37.17],[24.49,37.11]]],[[[48.0,42.43],[48.0,29.61],[47.72,29.39],[48.0,29.38],[48.0,28.0],[35.21,28.0],[35.08,28.09],[34.72,28.13],[34.62,28.06],[34.62,28.15],[34.78,28.51],[34.97,29.56],[34.74,29.27],[34.62,28.76],[34.45,28.36],[34.39,28.0],[33.82,28.0],[33.25,28.57],[33.13,28.98],[32.72,29.52],[32.57,29.97],[32.47,29.93],[32.49,29.85],[32.36,29.63],[32.6,29.32],[32.66,28.93],[33.2,28.21],[33.45,28.0],[18.0,28.0],[18.0,30.84],[18.19,30.78],[18.67,30.42],[18.94,30.29],[19.29,30.29],[19.59,30.41],[20.01,30.8],[20.15,31.08],[20.1,31.3],[19.96,31.56],[19.93,31.82],[20.03,32.11],[20.37,32.43],[20.62,32.58],[21.06,32.78],[21.42,32.8],[21.64,32.94],[22.19,32.92],[23.09,32.62],[23.11,32.33],[23.29,32.21],[23.8,32.16],[24.13,32.01],[24.88,31.98],[25.02,31.88],[25.23,31.53],[25.38,31.51],[25.89,31.62],[26.77,31.47],[27.25,31.38],[27.54,31.21],[27.83,31.2],[27.97,31.1],[28.51,31.05],[29.07,30.83],[29.43,30.93],[29.93,31.23],[30.22,31.26],[30.4,31.46],[30.92,31.57],[30.56,31.42],[31.0,31.46],[31.08,31.6],[31.52,31.46],[31.89,31.54],[32.14,31.34],[31.89,31.48],[31.77,31.29],[32.01,31.22],[32.1,31.09],[32.21,31.12],[32.28,31.2],[32.22,31.29],[32.25,31.29],[32.6,31.07],[33.13,31.17],[33.19,31.08],[33.9,31.18],[34.18,31.3],[34.48,31.59],[34.68,31.9],[35.11,33.08],[35.61,34.03],[35.65,34.25],[35.8,34.44],[35.98,34.55],[35.89,34.95],[35.94,35.22],[35.9,35.42],[35.76,35.57],[35.84,35.85],[35.96,36.0],[35.81,36.31],[36.19,36.66],[36.18,36.81],[36.05,36.91],[35.66,36.72],[35.54,36.6],[35.39,36.58],[34.7,36.82],[34.3,36.6],[33.95,36.3],[33.69,36.18],[32.93,36.1],[32.79,36.04],[32.38,36.18],[32.02,36.54],[31.24,36.82],[30.64,36.87],[30.58,36.8],[30.56,36.53],[30.45,36.27],[30.39,36.24],[30.23,36.31],[29.69,36.16],[29.22,36.32],[29.14,36.4],[29.04,36.69],[28.97,36.72],[28.82,36.68],[28.48,36.8],[28.3,36.81],[28.2,36.69],[28.02,36.63],[28.08,36.75],[27.8,36.74],[27.66,36.67],[27.45,36.71],[27.63,36.79],[28.01,36.83],[28.24,37.03],[27.35,37.02],[27.26,36.98],[27.25,37.08],[27.3,37.13],[27.54,37.16],[27.52,37.25],[27.22,37.39],[27.15,37.6],[27.07,37.66],[27.22,37.73],[27.23,37.98],[26.88,38.05],[26.68,38.2],[26.58,38.15],[26.29,38.28],[26.34,38.37],[26.42,38.37],[26.38,38.62],[26.44,38.64],[26.59,38.56],[26.6,38.42],[26.67,38.34],[26.73,38.42],[26.86,38.37],[27.14,38.45],[26.91,38.48],[26.76,38.71],[26.91,38.78],[27.01,38.89],[26.81,38.96],[26.85,39.12],[26.68,39.29],[26.9,39.55],[26.11,39.47],[26.1,39.52],[26.15,39.66],[26.18,39.99],[26.31,40.02],[26.74,40.4],[27.01,40.4],[27.12,40.45],[27.28,40.46],[27.33,40.38],[27.48,40.32],[27.73,40.33],[27.85,40.38],[27.73,40.48],[27.87,40.51],[27.99,40.49],[27.93,40.38],[27.96,40.37],[29.01,40.39],[29.06,40.42],[28.79,40.53],[28.96,40.63],[29.85,40.76],[29.36,40.81],[29.11,40.94],[29.05,41.01],[29.15,41.22],[29.92,41.15],[30.34,41.2],[30.81,41.08],[31.25,41.11],[31.35,41.16],[31.46,41.32],[32.09,41.59],[32.31,41.73],[33.38,42.02],[34.75,41.96],[35.01,42.06],[35.15,42.03],[35.12,41.89],[35.3,41.73],[35.56,41.63],[35.92,41.71],[36.05,41.68],[36.18,41.43],[36.41,41.27],[36.51,41.26],[36.65,41.35],[36.78,41.36],[36.99,41.28],[37.07,41.18],[37.77,41.08],[37.91,41.0],[38.38,40.92],[39.43,41.11],[39.81,40.98],[40.27,40.96],[41.41,41.42],[41.7,41.71],[41.76,41.82],[41.76,41.97],[41.49,42.66],[41.42,42.74],[41.13,42.83],[41.06,42.93],[40.84,43.06],[40.46,43.15],[39.87,43.47],[39.33,43.9],[38.72,44.29],[38.18,44.42],[37.85,44.7],[37.7,44.66],[37.5,44.7],[37.35,44.79],[37.2,44.97],[36.63,45.15],[36.62,45.19],[36.94,45.29],[36.72,45.37],[36.87,45.43],[37.21,45.27],[37.65,45.38],[37.67,45.49],[37.61,45.5],[37.61,45.56],[37.84,45.8],[37.93,46.0],[38.01,46.05],[38.07,46.02],[38.08,45.93],[38.18,46.09],[38.49,46.09],[38.08,46.39],[37.91,46.41],[37.77,46.64],[37.97,46.62],[38.23,46.7],[38.5,46.66],[38.44,46.81],[39.27,47.04],[39.29,47.11],[39.2,47.27],[39.02,47.27],[38.93,47.18],[38.67,47.14],[38.55,47.15],[38.76,47.26],[38.58,47.24],[38.18,47.08],[37.54,47.07],[37.34,46.92],[37.05,46.88],[36.79,46.71],[36.56,46.76],[36.28,46.66],[35.83,46.62],[35.4,46.38],[35.2,46.17],[35.01,46.11],[35.28,46.28],[35.29,46.37],[35.23,46.44],[35.06,46.27],[34.85,46.19],[34.86,45.99],[35.02,45.7],[35.26,45.45],[35.46,45.32],[35.83,45.4],[36.01,45.37],[36.17,45.45],[36.58,45.39],[36.45,45.23],[36.39,45.07],[35.87,45.01],[35.68,45.1],[35.47,45.1],[35.36,44.98],[35.15,44.9],[35.09,44.8],[34.72,44.81],[34.47,44.72],[34.28,44.54],[33.91,44.39],[33.66,44.43],[33.45,44.55],[33.61,44.91],[33.56,45.1],[33.39,45.19],[33.19,45.19],[32.92,45.35],[32.61,45.33],[32.51,45.4],[33.14,45.75],[33.28,45.77],[33.66,45.95],[33.59,46.1],[33.43,46.06],[33.2,46.18],[32.48,46.08],[32.04,46.26],[31.83,46.28],[31.78,46.32],[31.99,46.36],[32.01,46.43],[31.71,46.47],[31.55,46.55],[32.36,46.47],[32.58,46.62],[32.35,46.56],[32.04,46.64],[31.94,46.78],[31.94,46.98],[31.76,47.21],[31.91,46.93],[31.87,46.65],[31.53,46.66],[31.56,46.78],[31.4,46.63],[30.8,46.55],[30.66,46.27],[30.22,45.87],[29.82,45.73],[29.63,45.72],[29.6,45.6],[29.67,45.54],[29.73,45.34],[29.56,44.84],[29.05,44.76],[29.08,44.8],[29.05,44.93],[29.1,44.98],[28.93,44.97],[28.89,44.92],[28.93,44.81],[28.81,44.57],[28.89,44.57],[28.65,44.3],[28.66,43.98],[28.56,43.5],[28.47,43.39],[28.32,43.43],[28.13,43.4],[27.93,43.19],[27.89,42.75],[27.75,42.71],[27.48,42.47],[27.71,42.35],[27.98,42.05],[27.99,41.85],[28.2,41.55],[29.06,41.23],[28.96,41.01],[28.78,40.97],[28.17,41.08],[27.93,40.99],[27.5,40.97],[27.43,40.84],[27.26,40.69],[26.77,40.5],[26.33,40.12],[26.2,40.08],[26.25,40.31],[26.45,40.45],[26.72,40.54],[26.79,40.63],[26.11,40.61],[26.01,40.77],[25.86,40.84],[25.25,40.93],[25.1,40.99],[24.79,40.86],[24.48,40.95],[24.08,40.72],[23.76,40.75],[23.74,40.68],[23.88,40.54],[23.83,40.48],[23.87,40.42],[24.03,40.41],[24.21,40.33],[24.34,40.15],[24.16,40.28],[23.91,40.36],[23.73,40.33],[23.72,40.29],[23.97,40.11],[24.0,40.02],[23.95,39.97],[23.84,40.02],[23.66,40.22],[23.43,40.26],[23.39,40.22],[23.43,40.12],[23.67,39.96],[23.63,39.92],[23.4,39.99],[23.31,40.22],[22.9,40.4],[22.85,40.49],[22.92,40.59],[22.63,40.5],[22.59,40.04],[22.84,39.8],[22.98,39.56],[23.23,39.36],[23.33,39.17],[23.15,39.1],[23.12,39.13],[23.16,39.26],[22.99,39.33],[22.92,39.31],[22.84,39.26],[22.89,39.17],[22.97,39.03],[23.07,39.04],[22.8,38.9],[22.57,38.87],[23.25,38.66],[23.37,38.53],[23.57,38.49],[23.68,38.35],[23.97,38.27],[24.02,38.14],[24.06,37.77],[24.06,37.71],[23.97,37.68],[23.54,38.03],[23.05,37.9],[23.15,37.8],[23.2,37.62],[23.4,37.58],[23.49,37.46],[23.16,37.33],[23.02,37.48],[22.77,37.59],[22.73,37.54],[23.06,36.85],[23.04,36.64],[23.16,36.45],[22.98,36.53],[22.78,36.79],[22.72,36.79],[22.61,36.78],[22.49,36.57],[22.49,36.45],[22.37,36.51],[22.38,36.7],[22.08,37.03],[21.96,36.99],[21.89,36.74],[21.74,36.86],[21.58,37.08],[21.58,37.2],[21.69,37.31],[21.68,37.39],[21.57,37.54],[21.33,37.67],[21.29,37.77],[21.12,37.89],[21.31,38.03],[21.4,38.2],[21.66,38.18],[21.82,38.33],[22.56,38.11],[22.85,37.97],[22.92,37.96],[22.89,38.05],[23.12,38.07],[23.18,38.13],[23.09,38.2],[22.83,38.23],[22.42,38.44],[22.32,38.36],[21.97,38.41],[21.47,38.32],[21.33,38.49],[21.3,38.37],[21.18,38.35],[21.11,38.38],[20.99,38.65],[20.87,38.78],[20.78,38.81],[20.77,38.87],[20.78,38.93],[20.89,38.94],[21.11,38.9],[21.15,38.92],[21.12,39.03],[20.78,39.01],[20.47,39.26],[20.3,39.33],[20.19,39.55],[20.0,39.71],[19.96,39.87],[19.85,40.04],[19.48,40.21],[19.32,40.41],[19.46,40.41],[19.34,40.66],[19.46,40.93],[19.48,41.24],[19.44,41.42],[19.58,41.64],[19.58,41.79],[19.19,41.95],[19.12,42.06],[18.89,42.25],[18.63,42.38],[18.65,42.44],[18.52,42.43],[18.0,42.71],[18.0,48.0],[48.0,48.0],[48.0,45.71],[47.83,45.66],[47.7,45.69],[47.63,45.58],[47.46,45.68],[47.53,45.53],[47.41,45.42],[47.35,45.22],[47.08,44.82],[47.0,44.88],[46.96,44.78],[46.76,44.66],[46.71,44.5],[46.75,44.42],[47.02,44.34],[47.31,44.1],[47.46,43.56],[47.56,43.83],[47.65,43.88],[47.51,43.51],[47.51,43.22],[47.46,43.04],[47.63,42.9],[47.71,42.81],[47.73,42.68],[48.0,42.43]]],[[[18.0,40.61],[18.33,40.37],[18.46,40.22],[18.49,40.1],[18.34,39.82],[18.08,39.94],[18.0,40.06],[18.0,40.61]]]],"lakes":[[[[43.26,33.73],[43.11,33.92],[43.07,34.11],[43.07,34.26],[43.12,34.33],[43.49,33.89],[43.48,33.73],[43.42,33.71],[43.26,33.73]]],[[[43.86,32.61],[43.74,32.53],[43.48,32.64],[43.42,32.81],[43.51,33.06],[43.55,33.08],[43.72,32.81],[43.88,32.69],[43.86,32.61]]],[[[45.75,37.7],[45.75,37.58],[45.86,37.43],[45.83,37.34],[45.66,37.29],[45.54,37.13],[45.45,37.15],[45.36,37.23],[45.23,37.76],[45.09,37.89],[45.08,37.99],[45.19,38.11],[45.17,38.14],[45.02,38.14],[45.03,38.19],[45.11,38.26],[45.36,38.26],[45.46,38.17],[45.49,38.07],[45.44,37.81],[45.48,37.75],[45.75,37.7]]],[[[33.46,38.85],[33.67,38.71],[33.62,38.58],[33.53,38.52],[33.24,38.67],[33.16,38.77],[33.29,38.97],[33.31,39.13],[33.42,39.06],[33.46,38.85]]],[[[42.92,38.39],[42.88,38.48],[42.35,38.5],[42.36,38.55],[42.53,38.75],[43.08,38.81],[43.16,38.85],[43.08,38.92],[43.15,38.95],[43.44,38.99],[43.61,38.95],[43.29,38.81],[43.21,38.72],[43.19,38.6],[43.32,38.49],[43.15,38.34],[42.92,38.39]]],[[[44.97,40.54],[45.01,40.61],[45.37,40.48],[45.6,40.32],[45.65,40.19],[45.54,40.16],[45.28,40.16],[45.18,40.39],[44.97,40.54]]],[[[47.61,30.69],[47.1,30.74],[46.82,30.73],[46.71,30.87],[46.86,30.92],[47.29,30.77],[47.5,30.81],[47.61,30.69]]],[[[35.44,45.28],[35.06,45.38],[35.08,45.5],[35.0,45.63],[34.64,45.84],[34.5,45.79],[34.61,45.94],[34.39,45.89],[34.36,46.0],[34.19,46.03],[34.16,45.94],[34.07,46.06],[33.92,46.04],[33.7,46.21],[33.85,46.23],[34.11,46.14],[34.17,46.27],[34.3,46.18],[34.54,46.16],[34.55,46.11],[34.47,46.1],[34.43,46.02],[34.48,45.98],[34.59,46.02],[34.67,46.17],[34.72,46.16],[34.75,46.11],[34.71,46.05],[34.79,46.02],[34.84,45.84],[35.18,45.47],[35.44,45.28]]],[[[35.27,47.45],[34.96,47.41],[34.59,47.52],[34.19,47.42],[34.17,47.32],[34.1,47.32],[33.9,47.16],[33.69,46.86],[33.54,46.83],[33.63,47.03],[33.96,47.33],[33.94,47.54],[34.21,47.54],[34.27,47.59],[34.38,47.56],[34.49,47.59],[35.0,47.59],[35.09,47.68],[35.09,47.82],[35.13,47.84],[35.3,47.49],[35.27,47.45]]]],"rivers":[[[38.56,35.86],[38.25,35.95],[38.08,36.07],[38.18,36.34]],[[30.48,46.1],[30.27,46.32]],[[33.54,46.83],[33.86,47.15],[34.0,47.41],[34.15,47.49],[34.45,47.54],[35.09,47.53],[35.15,47.66],[35.11,47.84]],[[42.11,47.6],[42.83,47.84],[42.95,48.0]],[[38.77,38.81],[38.81,38.87],[38.74,39.08]],[[35.42,31.33],[35.56,31.77]],[[35.6,32.9],[35.58,32.72]],[[32.56,30.18],[32.36,30.42]],[[38.56,35.86],[38.92,35.91],[39.23,35.88],[39.83,35.68],[40.0,35.47],[40.38,35.23],[40.47,35.02],[40.93,34.58],[40.95,34.46],[40.99,34.43]],[[38.03,36.84],[38.06,36.74],[38.27,36.56],[38.18,36.34]],[[27.27,44.14],[27.77,44.36],[27.93,44.49],[27.88,44.74]],[[29.71,45.26],[29.57,45.37],[29.4,45.42],[29.22,45.4],[28.89,45.29],[28.78,45.31],[28.76,45.23],[28.88,45.18]],[[28.88,45.18],[29.2,45.08],[29.35,44.97],[29.61,44.92]],[[28.88,45.18],[29.68,45.15]],[[31.16,30.15],[31.08,30.32],[31.25,30.62],[31.24,30.93],[31.42,31.13],[31.67,31.28],[31.84,31.53]],[[18.0,47.77],[19.0,47.82],[19.1,47.78],[19.12,47.71],[19.06,47.48],[18.96,47.36],[18.88,47.15],[18.98,46.74],[18.87,46.59],[18.92,46.27],[18.73,46.01],[18.95,45.66],[18.92,45.6],[19.06,45.52],[19.0,45.4],[19.27,45.28],[19.7,45.23],[19.86,45.27],[20.25,45.15],[20.31,45.1],[20.35,44.91],[20.64,44.83],[20.73,44.69],[21.36,44.83],[21.64,44.71],[21.91,44.67],[22.09,44.54],[22.5,44.71],[22.64,44.65],[22.73,44.57],[22.55,44.54],[22.49,44.44],[22.69,44.25],[23.03,44.08],[22.87,43.95],[22.87,43.86],[22.92,43.83],[23.22,43.87],[24.23,43.76],[24.43,43.79],[25.16,43.69],[25.5,43.67],[25.69,43.71],[26.22,44.01],[26.49,44.08],[27.09,44.17],[27.41,44.14],[28.02,44.34],[28.08,44.48],[27.99,44.66],[27.83,44.8],[28.01,45.36],[28.21,45.45],[28.45,45.29],[28.76,45.23]],[[39.64,38.42],[40.02,38.35],[40.18,38.18],[40.17,38.11],[40.23,38.09],[40.25,37.9],[40.43,37.83],[41.8,37.71],[41.84,37.48],[42.23,37.32],[42.38,37.06]],[[30.48,46.1],[30.49,46.09]],[[28.72,48.0],[28.93,47.9],[29.01,47.8],[28.99,47.68],[29.1,47.45],[29.14,47.14],[29.31,47.12],[29.36,47.03],[29.31,46.97],[29.42,46.95],[29.54,46.8],[29.64,46.81],[29.67,46.69],[29.77,46.6],[30.13,46.42],[30.22,46.43],[30.27,46.32]],[[32.58,46.62],[33.07,46.76],[33.54,46.83]],[[35.11,47.84],[35.12,48.0]],[[42.11,47.6],[42.01,47.56],[41.41,47.6],[41.18,47.55],[41.01,47.57],[40.97,47.61],[40.59,47.49],[40.28,47.28],[40.11,47.22],[39.29,47.11]],[[18.0,45.77],[18.28,45.77],[18.71,45.57],[18.95,45.56]],[[45.46,31.31],[45.54,31.23],[46.12,31.09],[46.48,30.9],[47.44,31.0],[47.47,30.97]],[[40.99,34.43],[41.18,34.39],[41.28,34.44],[41.5,34.44],[41.83,34.51],[41.99,34.45],[42.12,34.3],[42.37,34.33],[42.33,34.23],[42.38,34.11],[42.51,34.0],[42.56,33.87],[42.73,33.87],[42.72,33.75],[42.88,33.58],[43.03,33.5],[43.11,33.53],[43.65,33.38],[43.87,33.2],[44.03,33.16],[44.12,33.05],[44.25,32.83],[44.26,32.5],[44.45,31.98],[44.48,31.76],[44.55,31.65],[44.77,31.48],[45.47,31.31]],[[18.92,46.27],[18.89,45.87],[18.84,45.84]],[[38.77,38.81],[38.45,38.71],[38.37,38.55],[39.08,38.34],[39.15,38.19],[39.25,38.15],[39.24,38.1],[38.98,37.89],[38.92,37.75],[38.84,37.71],[38.81,37.64],[38.44,37.49],[37.92,37.38],[37.85,37.29],[37.86,37.12],[37.99,37.0],[38.03,36.84]],[[41.46,40.18],[41.33,40.02],[40.98,39.94],[40.4,39.94],[40.17,39.89],[40.24,39.69],[40.12,39.57],[39.41,39.68],[38.49,39.45],[38.43,39.34],[38.72,39.14],[38.74,39.08]],[[45.81,32.5],[45.9,32.43],[45.99,32.22],[45.99,31.92],[46.09,31.77],[46.15,31.46],[46.41,31.11],[46.37,30.96]],[[31.24,30.12],[31.64,30.48],[32.3,30.59]],[[35.42,31.32],[35.4,31.23]],[[35.58,32.72],[35.53,31.98],[35.56,31.77]],[[35.86,33.6],[35.7,33.43],[35.62,33.24],[35.6,32.9]],[[30.86,28.0],[30.74,28.23],[30.9,28.79],[31.22,29.28],[31.29,29.78],[31.24,30.12]],[[31.24,30.12],[31.05,30.19],[30.85,30.35],[30.75,31.01],[30.57,31.17],[30.4,31.46]],[[47.47,30.97],[47.7,30.75],[47.79,30.56],[48.0,30.47]],[[19.06,47.48],[19.09,47.39],[18.97,47.28],[18.94,47.03]],[[32.56,30.18],[32.57,29.97]],[[32.36,30.42],[32.3,30.59],[32.32,31.26]],[[42.38,37.06],[42.56,36.83],[42.9,36.69],[42.77,36.54],[43.17,36.33],[43.26,36.21],[43.35,35.95],[43.31,35.72],[43.26,35.66],[43.26,35.47],[43.57,35.01],[43.54,34.96],[43.78,34.45],[43.85,34.19],[43.96,34.1],[44.4,33.97],[44.42,33.74],[44.31,33.53],[44.4,33.29],[44.67,33.02],[45.03,32.89],[45.08,32.8],[45.22,32.78],[45.38,32.6],[45.81,32.5],[46.14,32.63],[46.69,32.44],[46.74,32.32],[46.71,32.15],[46.83,32.08],[46.94,31.92],[47.14,31.83],[47.22,31.63],[47.36,31.46],[47.43,31.29],[47.44,31.0]],[[20.18,46.26],[20.07,46.14],[20.14,45.78],[20.07,45.63],[20.22,45.43],[20.31,45.19],[20.28,45.13]],[[21.17,48.0],[21.06,47.83],[20.4,47.38],[20.43,47.27],[20.31,47.24],[20.17,47.12],[20.22,47.04],[20.07,46.87],[20.19,46.65],[20.16,46.5],[20.22,46.28],[20.18,46.26]],[[24.19,48.0],[24.17,47.95],[24.0,47.94],[23.65,48.0]],[[47.84,46.73],[48.0,46.7]],[[46.15,48.0],[46.19,47.92],[46.5,47.76],[46.87,47.44],[47.01,47.4],[47.08,47.32],[47.09,47.21],[47.46,47.03],[47.58,46.94],[47.61,46.85],[47.69,46.85],[47.8,46.77],[48.0,46.51]],[[48.0,46.5],[48.0,46.37],[47.56,45.79],[47.65,45.66]]]},"sees":[["A314-001","1","","Vitalis","—",1,"Bishop","Signatory",0,"","Antioch","Antiochia; Theoupolis; Antakya","Syria","Syria and the East","East","Greek","","Turkey",36.21589,36.17684,"658381","BAtlas 67 C4 Antiochia/Theoupolis","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 1; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis","His name stands first in the list.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-002","2","","Marcellus","—",1,"Bishop","Signatory",0,"","Ancyra","Ankara","Galatia","Asia Minor","East","Greek","","Turkey",39.94379,32.85933,"619103","BAtlas 63 B1 Ancyra","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 2; Pleiades 619103; BAtlas 63 B1 Ancyra","Bishop of the city where the council met.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-003","3","","Agricolaus","—",1,"Bishop","Signatory",0,"Identification: the list names only Caesarea; Caesarea in Cappadocia is the usual reading.","Caesarea","Mazaca; Kayseri","Cappadocia","Asia Minor","East","Greek","","Turkey",38.7264,35.47436,"629035","BAtlas 64 A3 Mazaka/Eusebeia/Caesarea","B","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 3; Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea","Agricolaus is placed at Caesarea in Cappadocia, where Leontius was bishop by 325; the list does not name the province.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-004","4","","Lupus","—",1,"Bishop","Signatory",0,"","Tarsus","","Cilicia","Asia Minor","East","Greek","","Turkey",36.91404,34.89647,"648789","BAtlas 66 F3 Tarsus/Antiochia ad Cydnum","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 4; Pleiades 648789; BAtlas 66 F3 Tarsus/Antiochia ad Cydnum","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-005","5","","Basilius","—",1,"Bishop","Signatory",0,"","Amaseia","Amasya","Diospontus","Asia Minor","East","Greek","","Turkey",40.66681,35.82794,"857018","BAtlas 87 A4 Amaseia","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 5; Pleiades 857018; BAtlas 87 A4 Amaseia","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-006","6","","Philadelphus","—",1,"Bishop","Signatory",0,"","Iuliopolis","Gordioukome","Galatia","Asia Minor","East","Greek","","Turkey",40.10706,31.645,"844935","BAtlas 86 B3 Gordioukome/Iuliopolis","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 6; Pleiades 844935; BAtlas 86 B3 Gordioukome/Iuliopolis","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-007","7","","Eustolus","—",1,"Bishop","Signatory",0,"","Nicomedia","İzmit","Bithynia","Asia Minor","East","Greek","","Turkey",40.76519,29.91989,"511337","BAtlas 52 F3 Nicomedia","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 7; Pleiades 511337; BAtlas 52 F3 Nicomedia","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-008","8","","Heraclius","—",1,"Bishop","Signatory",0,"","Zela","Zile","Diospontus","Asia Minor","East","Greek","","Turkey",40.30388,35.89019,"857382","BAtlas 87 A4 Zela","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 8; Pleiades 857382; BAtlas 87 A4 Zela","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-009","9","","Petrus","—",1,"Bishop","Signatory",0,"","Iconium","Konya","Pisidia","Asia Minor","East","Greek","","Turkey",37.87246,32.4923,"648647","BAtlas 66 B1 Iconium/Claudiconium","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 9; Pleiades 648647; BAtlas 66 B1 Iconium/Claudiconium","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-010","10","","Nunechius","—",1,"Bishop","Signatory",0,"","Laodicea","Laodicea ad Lycum","Phrygia","Asia Minor","East","Greek","","Turkey",37.83594,29.10739,"638955","BAtlas 65 B2 Laodicea ad Lycum/Diospolis/Roas","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 10; Pleiades 638955; BAtlas 65 B2 Laodicea ad Lycum/Diospolis/Roas","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-011","11","","Sergianus","—",1,"Bishop","Signatory",0,"","Antioch in Pisidia","Antiochia Caesarea; Yalvaç","Pisidia","Asia Minor","East","Greek","","Turkey",38.30537,31.18987,"609307","BAtlas 62 F5 Antiochia/Col. Caesarea","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 11; Pleiades 609307; BAtlas 62 F5 Antiochia/Col. Caesarea","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-012","12","","Epidaurus","—",1,"Bishop","Signatory",0,"","Perge","","Pamphylia","Asia Minor","East","Greek","","Turkey",36.96447,30.85326,"639048","BAtlas 65 E4 Perge","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 12; Pleiades 639048; BAtlas 65 E4 Perge","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."],["A314-013","13","","Narcissus","—",1,"Bishop","Signatory",0,"","Neronias","Irenopolis; Eirenopolis","Cilicia","Asia Minor","East","Greek","","Turkey",37.25137,36.46697,"658458","BAtlas 67 C2 Eirenopolis/Neronias","A","C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 13; Pleiades 658458; BAtlas 67 C2 Eirenopolis/Neronias","No further note on this see in the sources used for this map.","signed","Documented","Documented: his name stands in the list of subscriptions."]]};
+
+    // --- CONSTANTS & PALETTES ---
+    const DIOCESE_COLORS = {"Syria and the East": "#7459a3", "Asia Minor": "#c86419"};
+
+    const FACTION_COLORS = {"Signatory": "#2b6cb0"};
+
+    const PARTY_COLORS = {"signed": "#2563eb", "": "#9ca3af"};
+    const PARTY_LABELS = {"signed": "Subscribed to the canons", "": "Not assigned"};
+
+    const TIER_COLORS = {
+      "A": "#15803d",
+      "B": "#d97706",
+      "C": "#dc2626",
+    };
+
+    const CONTESTED_COLORS = {"Ident": "#ea580c", "None": "#64748b"};
+
+    const CURSUS_ROADS = [];
+
+    const LIMES_SEGMENTS = [];
+
+    const GEO_LABELS = [
+      [34.5, 43.0, "BLACK SEA", true],
+      [31.0, 35.0, "MEDITERRANEAN SEA", true],
+      [26.0, 38.6, "AEGEAN", true],
+      [37.0, 39.6, "ROMAN EMPIRE (EAST)", false],
+    ];
+
+    // Coordinate projection into base SVG space [0..1400, 0..760]
+    const COS_LAT = Math.cos(38 * Math.PI / 180);
+    const BASE_LON0 = 24, BASE_LON1 = 42, BASE_LAT0 = 33, BASE_LAT1 = 44;
+    const BASE_W = 1400;
+    const SCALE = BASE_W / ((BASE_LON1 - BASE_LON0) * COS_LAT);
+    const BASE_H = (BASE_LAT1 - BASE_LAT0) * SCALE;
+
+    function proj(lon, lat) {
+      return [
+        (lon - BASE_LON0) * COS_LAT * SCALE,
+        (BASE_LAT1 - lat) * SCALE
+      ];
+    }
+
+    // Presets in [lonMin, lonMax, latMin, latMax]
+    const PRESETS = {
+      full: [26, 39, 34.6, 42.6],
+    };
+
+    // Unpack sees array into objects
+    const SEES = (EMBEDDED_PAYLOAD ? EMBEDDED_PAYLOAD.sees : []).map(r => {
+      const [px, py] = proj(r[19], r[18]);
+      return {
+        id: r[0], ghc: r[1], honig: r[2],
+        bishop_en: r[3], bishop_orig: r[4], delegates: r[5],
+        rank: r[6], status: r[7], eusebian: !!r[8], contested: r[9],
+        see: r[10], variants: r[11], prov: r[12], diocese: r[13],
+        region: r[14], lang: r[15], locality: r[16], country: r[17],
+        lat: r[18], lon: r[19], pid: r[20], batlas: r[21],
+        tier: r[22], sources: r[23], notes: r[24],
+        party: r[25] || "", partyCert: r[26] || "", partyNote: r[27] || "",
+        px, py
+      };
+    });
+    const BASEMAP = EMBEDDED_PAYLOAD ? EMBEDDED_PAYLOAD.basemap : { land: [], lakes: [], rivers: [] };
+
+    // State
+    let state = {
+      colorMode: "diocese",
+      diocese: "ALL",
+      quick: "all",
+      selectedId: "A314-002",
+      showRoads: false,
+      showLimes: false,
+      showLabels: true,
+      showHalos: true,
+      showParty: false,
+      vb: { x: 0, y: 0, w: BASE_W, h: BASE_H },
+    };
+
+    const svgEl = document.getElementById("map-svg");
+    const tooltipEl = document.getElementById("tooltip");
+    const inspectorEl = document.getElementById("inspector");
+
+    function isDarkMode() {
+      if (document.documentElement.classList.contains("dark")) return true;
+      if (document.documentElement.classList.contains("light")) return false;
+      const bg = getComputedStyle(document.body).backgroundColor || "";
+      const m = bg.match(/[\d.]+/g);
+      if (m && m.length >= 3) {
+        if (m.length >= 4 && parseFloat(m[3]) === 0) return false;
+        const lum = 0.299 * +m[0] + 0.587 * +m[1] + 0.114 * +m[2];
+        return lum < 128;
+      }
+      return false;
+    }
+
+    function mapPalette() {
+      const dark = isDarkMode();
+      return dark ? {
+        ocean: "#111b27",
+        grid: "#1f3042",
+        coastHalo: "#192a3d",
+        land: "#222933",
+        landStroke: "#414d5e",
+        river: "#3b6588",
+        lake: "#152536",
+        limes: "#e05263",
+        roads: "#d99243",
+        seaLabel: "#5680a3",
+        regionLabel: "#7d8da1",
+        text: "#e7edf5",
+        nicaeaText: "#fbbf24",
+        textHalo: "#141a22",
+        tierCFill: "#1a2029",
+      } : {
+        ocean: "#d4e2ea",
+        grid: "#b6cad6",
+        coastHalo: "#bad0de",
+        land: "#f2ead9",
+        landStroke: "#a4967d",
+        river: "#7ca4ba",
+        lake: "#cbe0eb",
+        limes: "#8b2635",
+        roads: "#a66321",
+        seaLabel: "#4e748c",
+        regionLabel: "#6b5f50",
+        text: "#221b15",
+        nicaeaText: "#8b1818",
+        textHalo: "#f6f1e6",
+        tierCFill: "#fdf9f0",
+      };
+    }
+
+    function ringPath(ring) {
+      let d = "";
+      for (let i = 0; i < ring.length; i++) {
+        const [x, y] = proj(ring[i][0], ring[i][1]);
+        d += (i === 0 ? "M" : "L") + x.toFixed(1) + "," + y.toFixed(1);
+      }
+      return d + "Z";
+    }
+
+    function linePath(line) {
+      let d = "";
+      for (let i = 0; i < line.length; i++) {
+        const [x, y] = proj(line[i][0], line[i][1]);
+        d += (i === 0 ? "M" : "L") + x.toFixed(1) + "," + y.toFixed(1);
+      }
+      return d;
+    }
+
+    function contestedCategory(s) {
+      if (!s.contested) return "None";
+      if (s.contested.startsWith("Identification")) return "Ident";
+      return "None";
+    }
+
+    function seeColor(s) {
+      if (state.showParty) return PARTY_COLORS[s.party] || PARTY_COLORS[""];
+      if (state.colorMode === "diocese") return DIOCESE_COLORS[s.diocese] || "#555";
+      if (state.colorMode === "tier") return TIER_COLORS[s.tier] || "#555";
+      if (state.colorMode === "faction") {
+        return FACTION_COLORS["Signatory"];
+      }
+      if (state.colorMode === "contested") return CONTESTED_COLORS[contestedCategory(s)];
+      return "#333";
+    }
+
+    function matchesFilters(s) {
+      if (state.diocese !== "ALL" && s.diocese !== state.diocese) return false;
+      if (state.quick === "contested" && !(s.contested)) return false;
+      return true;
+    }
+
+    function shortLabel(s) {
+      if (s.id === "A314-002") return "ANCYRA (314)";
+      if (s.id === "A314-001") return "Antioch";
+      return s.see.replace(/\s*\[.*?\]/g, "").replace(/\s*\(.*?\)/g, "").trim();
+    }
+
+    function seePriority(s) {
+      if (s.id === "A314-002") return 100;
+      return 25;
+    }
+
+    function zoomFactor() {
+      return BASE_W / state.vb.w;
+    }
+
+    function applyViewBox() {
+      svgEl.setAttribute("viewBox", `${state.vb.x.toFixed(2)} ${state.vb.y.toFixed(2)} ${state.vb.w.toFixed(2)} ${state.vb.h.toFixed(2)}`);
+      renderDynamicOverlays();
+    }
+
+    function fitBounds(lon0, lon1, lat0, lat1) {
+      const [x1, y1] = proj(lon0, lat1);
+      const [x2, y2] = proj(lon1, lat0);
+      const rect = svgEl.getBoundingClientRect();
+      const aspect = rect.width > 0 && rect.height > 0 ? rect.width / rect.height : BASE_W / BASE_H;
+      let w = x2 - x1, h = y2 - y1;
+      const cx = (x1 + x2) / 2, cy = (y1 + y2) / 2;
+      if (w / h > aspect) { h = w / aspect; } else { w = h * aspect; }
+      state.vb = { x: cx - w / 2, y: cy - h / 2, w, h };
+      applyViewBox();
+    }
+
+    // Build static SVG layers once (or on theme change)
+    function renderMapBase() {
+      const pal = mapPalette();
+      let html = `<rect x="-600" y="-600" width="${BASE_W+1200}" height="${BASE_H+1200}" fill="${pal.ocean}"/>`;
+
+      // Graticule every 5 degrees
+      html += `<g id="g-grid" stroke="${pal.grid}" stroke-width="0.65" stroke-dasharray="3,4" opacity="0.8">`;
+      for (let lon = -10; lon <= 50; lon += 5) {
+        const [x1, y1] = proj(lon, 20), [x2, y2] = proj(lon, 52);
+        html += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/>`;
+      }
+      for (let lat = 25; lat <= 50; lat += 5) {
+        const [x1, y1] = proj(-12, lat), [x2, y2] = proj(52, lat);
+        html += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/>`;
+      }
+      html += `</g>`;
+
+      // Land
+      const landD = BASEMAP.land.map(poly => poly.map(ringPath).join(" ")).join(" ");
+      html += `<path d="${landD}" fill="none" stroke="${pal.coastHalo}" stroke-width="4" stroke-linejoin="round"/>`;
+      html += `<path d="${landD}" fill="${pal.land}" stroke="${pal.landStroke}" stroke-width="0.8" stroke-linejoin="round" fill-rule="evenodd"/>`;
+
+      // Rivers
+      html += `<g fill="none" stroke="${pal.river}" stroke-width="0.8" stroke-linecap="round" opacity="0.85">`;
+      for (const rv of BASEMAP.rivers) html += `<path d="${linePath(rv)}"/>`;
+      html += `</g>`;
+
+      // Lakes
+      if (BASEMAP.lakes.length) {
+        const lakeD = BASEMAP.lakes.map(poly => poly.map(ringPath).join(" ")).join(" ");
+        html += `<path d="${lakeD}" fill="${pal.lake}" stroke="${pal.river}" stroke-width="0.6" fill-rule="evenodd"/>`;
+      }
+
+      // Limes
+      html += `<g id="g-limes" fill="none" stroke="${pal.limes}" stroke-width="1.5" stroke-dasharray="6,3.5" opacity="${state.showLimes ? 0.72 : 0}">`;
+      for (const seg of LIMES_SEGMENTS) html += `<path d="${linePath(seg)}"/>`;
+      html += `</g>`;
+
+      // Roads
+      html += `<g id="g-roads" fill="none" stroke="${pal.roads}" stroke-width="1.25" opacity="${state.showRoads ? 0.65 : 0}" stroke-linecap="round" stroke-linejoin="round">`;
+      for (const seg of CURSUS_ROADS) html += `<path d="${linePath(seg)}"/>`;
+      html += `</g>`;
+
+      // Geo Region Labels
+      html += `<g id="g-geolabels" pointer-events="none">`;
+      for (const [lon, lat, txt, isSea] of GEO_LABELS) {
+        const [x, y] = proj(lon, lat);
+        html += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-family="Georgia, serif" font-size="${isSea ? 10.5 : 8.8}" font-style="${isSea ? 'italic' : 'normal'}" font-weight="700" fill="${isSea ? pal.seaLabel : pal.regionLabel}" opacity="${isSea ? 0.72 : 0.52}" letter-spacing="${isSea ? 3.5 : 1.6}">${txt}</text>`;
+      }
+      html += `</g>`;
+
+      // Dynamic Containers
+      html += `<g id="g-markers"></g><g id="g-labels"></g>`;
+      svgEl.innerHTML = html;
+      renderDynamicOverlays();
+    }
+
+    function starPoints(cx, cy, ro, ri) {
+      let pts = [];
+      for (let i = 0; i < 10; i++) {
+        const a = (-90 + i * 36) * Math.PI / 180;
+        const r = i % 2 === 0 ? ro : ri;
+        pts.push(`${(cx + r * Math.cos(a)).toFixed(2)},${(cy + r * Math.sin(a)).toFixed(2)}`);
+      }
+      return pts.join(" ");
+    }
+
+    function renderDynamicOverlays() {
+      const gMarkers = document.getElementById("g-markers");
+      const gLabels = document.getElementById("g-labels");
+      if (!gMarkers || !gLabels) return;
+
+      const gLimes = document.getElementById("g-limes");
+      const gRoads = document.getElementById("g-roads");
+      if (gLimes) gLimes.setAttribute("opacity", state.showLimes ? "0.72" : "0");
+      if (gRoads) gRoads.setAttribute("opacity", state.showRoads ? "0.65" : "0");
+
+      const pal = mapPalette();
+      const z = zoomFactor();
+      // Keep markers crisp across zoom levels (gentle sublinear scaling)
+      const inv = 1 / Math.pow(z, 0.72);
+
+      const visible = SEES.filter(matchesFilters);
+      document.getElementById("visible-counter").textContent = `Showing ${visible.length} / ${SEES.length} sees`;
+
+      const sorted = [...visible].sort((a, b) => seePriority(a) - seePriority(b));
+      let mHtml = "";
+
+      for (const s of sorted) {
+        const col = seeColor(s);
+        const isSel = s.id === state.selectedId;
+        const isNicaea = s.id === "A314-002";
+        const isMajor = false;
+        const isRefused = false;
+        const isMel = false;
+
+        let r = isMajor ? 5.2 : (s.rank === "Provincial Metropolitan" ? 4.2 : (s.rank === "Chorepiscopus" ? 3.1 : 3.5));
+        r *= inv;
+
+        mHtml += `<g class="see-marker" data-id="${s.id}">`;
+        // Generous invisible click/tap target
+        mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${Math.max(r + 5*inv, 8.5*inv).toFixed(2)}" fill="transparent"/>`;
+
+        if (isSel) {
+          mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 5.5*inv).toFixed(2)}" fill="none" stroke="var(--primary)" stroke-width="${(2.2*inv).toFixed(2)}" opacity="0.95"/>`;
+        }
+
+        if (isNicaea) {
+          mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(11*inv).toFixed(2)}" fill="#eab308" opacity="0.28"/>`;
+          mHtml += `<polygon points="${starPoints(s.px, s.py, 8.2*inv, 3.4*inv)}" fill="#eab308" stroke="#7f1d1d" stroke-width="${(1.1*inv).toFixed(2)}"/>`;
+          mHtml += `</g>`;
+          continue;
+        }
+
+        if (state.showHalos) {
+          if (isMel) {
+            mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 2.8*inv).toFixed(2)}" fill="none" stroke="#7c3aed" stroke-width="${(1.3*inv).toFixed(2)}" stroke-dasharray="${(2.2*inv).toFixed(1)},${(1.5*inv).toFixed(1)}"/>`;
+          }
+          if (isRefused) {
+            mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 3.4*inv).toFixed(2)}" fill="#dc2626" fill-opacity="0.22" stroke="#dc2626" stroke-width="${(1.5*inv).toFixed(2)}"/>`;
+          } else if (s.eusebian) {
+            mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${(r + 2.6*inv).toFixed(2)}" fill="none" stroke="#d97706" stroke-width="${(1.5*inv).toFixed(2)}"/>`;
+          }
+        }
+
+        const sw = (0.9 * inv).toFixed(2);
+        if (s.tier === "A") {
+          mHtml += `<circle cx="${s.px.toFixed(1)}" cy="${s.py.toFixed(1)}" r="${r.toFixed(2)}" fill="${col}" stroke="#ffffff" stroke-width="${sw}"/>`;
+        } else if (s.tier === "B") {
+          const d = r * 1.7;
+          mHtml += `<rect x="${(s.px - d/2).toFixed(2)}" y="${(s.py - d/2).toFixed(2)}" width="${d.toFixed(2)}" height="${d.toFixed(2)}" rx="${(0.9*inv).toFixed(2)}" fill="${col}" stroke="#ffffff" stroke-width="${sw}"/>`;
+        } else {
+          const d = r * 1.35;
+          mHtml += `<polygon points="${s.px.toFixed(1)},${(s.py-d).toFixed(1)} ${(s.px+d).toFixed(1)},${s.py.toFixed(1)} ${s.px.toFixed(1)},${(s.py+d).toFixed(1)} ${(s.px-d).toFixed(1)},${s.py.toFixed(1)}" fill="${pal.tierCFill}" stroke="${col}" stroke-width="${(1.4*inv).toFixed(2)}"/>`;
+        }
+
+        if (isRefused) {
+          const k = r * 0.65;
+          mHtml += `<line x1="${(s.px-k).toFixed(1)}" y1="${(s.py-k).toFixed(1)}" x2="${(s.px+k).toFixed(1)}" y2="${(s.py+k).toFixed(1)}" stroke="#ffffff" stroke-width="${(1.2*inv).toFixed(2)}"/>`;
+          mHtml += `<line x1="${(s.px+k).toFixed(1)}" y1="${(s.py-k).toFixed(1)}" x2="${(s.px-k).toFixed(1)}" y2="${(s.py+k).toFixed(1)}" stroke="#ffffff" stroke-width="${(1.2*inv).toFixed(2)}"/>`;
+        }
+
+        mHtml += `</g>`;
+      }
+      gMarkers.innerHTML = mHtml;
+
+      // Zoom-responsive collision-free city labels
+      if (!state.showLabels) {
+        gLabels.innerHTML = "";
+        return;
+      }
+
+      const vb = state.vb;
+      const inView = visible.filter(s => s.px >= vb.x - 20 && s.px <= vb.x + vb.w + 20 && s.py >= vb.y - 20 && s.py <= vb.y + vb.h + 20);
+      inView.sort((a, b) => (b.id === state.selectedId ? 999 : seePriority(b)) - (a.id === state.selectedId ? 999 : seePriority(a)));
+
+      const minPriority = z < 1.5 ? 55 : (z < 2.6 ? 25 : 0);
+      const fs = 10.5 / Math.pow(z, 0.85);
+      const placed = [];
+      let lHtml = "";
+
+      for (const s of inView) {
+        if (s.id !== state.selectedId && seePriority(s) < minPriority) continue;
+        if (s.rank === "Chorepiscopus" && z < 3.5 && s.id !== state.selectedId) continue;
+
+        const txt = shortLabel(s);
+        const isBold = s.id === "A314-002" || s.id === state.selectedId || seePriority(s) >= 82;
+        const w = txt.length * fs * 0.56 + 4 * inv;
+        const h = fs * 1.15;
+        const ox = s.px + 6 * inv, oy = s.py - 4 * inv;
+        const box = [ox - 1, oy - h, ox + w, oy + 2];
+
+        let hit = false;
+        for (const b of placed) {
+          if (!(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3])) { hit = true; break; }
+        }
+        if (hit && s.id !== state.selectedId && s.id !== "A314-002") continue;
+        placed.push(box);
+
+        lHtml += `<text class="see-marker" data-id="${s.id}" x="${ox.toFixed(1)}" y="${oy.toFixed(1)}" font-family="Georgia, serif" font-size="${fs.toFixed(2)}" font-weight="${isBold ? '700' : '600'}" fill="${s.id === 'A314-002' ? pal.nicaeaText : pal.text}" stroke="${pal.textHalo}" stroke-width="${(2.6*inv).toFixed(2)}" paint-order="stroke" stroke-linejoin="round">${txt}</text>`;
+      }
+      gLabels.innerHTML = lHtml;
+    }
+
+    function renderLegend() {
+      const titleEl = document.getElementById("legend-title");
+      const itemsEl = document.getElementById("legend-items");
+      let rows = [];
+      if (state.colorMode === "diocese") {
+        titleEl.textContent = "Regions";
+        rows = [
+          ["#c86419", "Asia Minor (12)"],
+          ["#7459a3", "Syria and the East (1)"],
+        ];
+      } else if (state.colorMode === "faction") {
+        titleEl.textContent = "Role at the Council";
+        rows = [
+          ["#2b6cb0", "Subscribed (13)"],
+        ];
+      } else if (state.colorMode === "tier") {
+        titleEl.textContent = "Localization Confidence Tiers";
+        rows = [
+          ["#15803d", "Tier A · Firmly Localized (12 · 92.3%)"],
+          ["#d97706", "Tier B · Probable Identification (1 · 7.7%)"],
+          ["#dc2626", "Tier C · Unidentified / Regional (0 · 0.0%)"],
+        ];
+      } else {
+        titleEl.textContent = "Contested & Dual Claims (1)";
+        rows = [
+          ["#ea580c", "Identification of the see uncertain (1)"],
+          ["#64748b", "Uncontested in Sources (12)"],
+        ];
+      }
+      if (state.showParty) {
+        titleEl.textContent = "Who subscribed";
+        rows = [
+          ["#2563eb", "Subscribed to the canons (13)"],
+        ];
+      }
+      itemsEl.innerHTML = rows.map(([c, l]) =>
+        `<div class="flex items-center gap-2"><span class="inline-block w-2.5 h-2.5 rounded-full shrink-0" style="background:${c}"></span><span class="text-[var(--foreground)]">${l}</span></div>`
+      ).join("") + (state.showParty ? `<div class="pt-1 text-[var(--muted-foreground)] leading-snug">${"Bishops of Asia Minor and Syria met at Ancyra soon after the persecution ended, to settle how the lapsed should be received back. Its 25 canons entered the Greek and Latin canon collections. The oldest list of its members, in the Latin Prisca, has 13 names; later copies add names taken from Neocaesarea, which this map leaves out, as Turner advises. Who presided is not known."}</div>` : "");
+    }
+
+    function esc(str) {
+      return String(str || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    }
+
+    function renderInspector(seeId, nearbyList = []) {
+      const s = SEES.find(x => x.id === seeId);
+      if (!s) return;
+      const tierBadge = s.tier === "A"
+        ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30"
+        : (s.tier === "B" ? "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" : "bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30");
+      const tierFull = s.tier === "A" ? "Tier A — Firmly Localized" : (s.tier === "B" ? "Tier B — Probable Identification" : "Tier C — Unidentified / Regional");
+
+      const nearbyHtml = nearbyList.length > 1 ? `
+        <div class="p-2 rounded-md bg-[var(--background)] border border-[var(--border)]">
+          <div class="text-xs font-semibold text-[var(--muted-foreground)] mb-1.5">Nearby sees at this click (${nearbyList.length}):</div>
+          <div class="flex flex-wrap gap-1">
+            ${nearbyList.map(n => `
+              <button data-nearby="${n.id}" class="px-2 py-0.5 rounded border text-xs ${n.id === s.id ? 'pill-active font-semibold' : 'border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-[var(--foreground)]'}">
+                ${esc(shortLabel(n))}
+              </button>
+            `).join("")}
+          </div>
+        </div>
+      ` : "";
+
+      inspectorEl.innerHTML = `
+        ${nearbyHtml}
+        <div class="flex items-start justify-between gap-2 pb-2.5 border-b border-[var(--border)]">
+          <div>
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">${esc(s.id)} · List no. ${esc(s.ghc)}</div>
+            <h2 class="text-base font-bold text-[var(--foreground)] mt-0.5">${esc(s.see)}</h2>
+            <div class="text-xs text-[var(--muted-foreground)]">${[s.locality, s.country].filter(Boolean).map(esc).join(", ")}</div>
+          </div>
+          <button id="fly-to-btn" class="shrink-0 px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium">
+            Zoom Here
+          </button>
+        </div>
+
+        <div class="p-2.5 rounded-md bg-[var(--background)] border border-[var(--border)] space-y-1">
+          <div class="text-xs text-[var(--muted-foreground)] uppercase tracking-wide font-semibold">Representative</div>
+          <div class="text-sm font-bold text-[var(--foreground)]">${esc(s.bishop_en)}</div>
+          <div class="text-xs italic text-[var(--muted-foreground)]">${esc(s.bishop_orig)}</div>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">${esc(s.rank)}</span>
+            <span class="px-2 py-0.5 rounded border border-[var(--border)] ${s.eusebian ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30' : 'bg-[var(--card)] text-[var(--foreground)]'}">${esc(s.status)}</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Region</div>
+            <div class="font-semibold text-[var(--foreground)] mt-0.5">${esc(s.diocese)}</div>
+          </div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Province (late Roman name)</div>
+            <div class="font-semibold text-[var(--foreground)] mt-0.5">${esc(s.prov)}</div>
+          </div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">WGS 84 Coordinates</div>
+            <div class="font-mono text-[var(--foreground)] mt-0.5">${s.lat.toFixed(4)}°N, ${s.lon.toFixed(4)}°${s.lon >= 0 ? 'E' : 'W'}</div>
+          </div>
+          <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Primary Language</div>
+            <div class="font-semibold text-[var(--foreground)] mt-0.5">${esc(s.lang)}</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2 py-0.5 rounded border text-xs font-medium ${tierBadge}">${tierFull}</span>
+          ${s.eusebian ? '<span class="px-2 py-0.5 rounded border border-amber-500/40 bg-amber-500/15 text-amber-700 dark:text-amber-300 font-medium">Marked (0)</span>' : ''}
+        </div>
+
+        ${s.contested ? `
+          <div class="p-2.5 rounded-md border border-purple-500/30 bg-purple-500/10 text-[var(--foreground)]">
+            <div class="font-bold text-purple-700 dark:text-purple-300 mb-0.5">Contested / Dual Claim</div>
+            <div>${esc(s.contested)}</div>
+          </div>
+        ` : ''}
+
+        <div class="p-2.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">
+          <div class="font-bold mb-0.5 flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-full" style="background:${PARTY_COLORS[s.party] || PARTY_COLORS[""]}"></span>Theological Party: ${esc(PARTY_LABELS[s.party] || "Not assigned")}</div>
+          ${s.party ? `<div class="text-[var(--muted-foreground)]"><strong>${esc(s.partyCert)}.</strong> ${esc(s.partyNote.replace(/^(Documented|Group-level|Probable): (.)/, (m, a, b) => b.toUpperCase()))}</div>` : `<div class="text-[var(--muted-foreground)]">No individual alignment is recorded in the sources used for this map, so none is assigned.</div>`}
+        </div>
+
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--foreground)]">Gazetteer Verification</div>
+          <div class="text-[var(--muted-foreground)]">
+            <strong>Pleiades:</strong> ${s.pid ? `<a href="https://pleiades.stoa.org/places/${esc(s.pid)}" target="_blank" rel="noopener" class="text-[var(--link)] underline">pleiades.stoa.org/places/${esc(s.pid)}</a>` : 'No entry used'}<br/>
+            <strong>Barrington Atlas:</strong> ${esc(s.batlas || 'No entry used')}
+          </div>
+        </div>
+
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--foreground)]">Recension Variants</div>
+          <div class="text-[var(--muted-foreground)] leading-relaxed">${esc(s.variants)}</div>
+        </div>
+
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--foreground)]">Historical &amp; Geographical Notes</div>
+          <div class="text-[var(--foreground)] leading-relaxed">${esc(s.notes)}</div>
+        </div>
+
+        <div class="pt-2 border-t border-[var(--border)] text-[var(--muted-foreground)]">
+          <strong>Sources:</strong> ${esc(s.sources)}.
+        </div>
+      `;
+
+      inspectorEl.scrollTop = 0;
+
+      document.getElementById("fly-to-btn").addEventListener("click", () => {
+        fitBounds(s.lon - 3.2, s.lon + 3.2, s.lat - 2.2, s.lat + 2.2);
+      });
+
+      inspectorEl.querySelectorAll("[data-nearby]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedId = btn.dataset.nearby;
+          renderInspector(state.selectedId, nearbyList);
+          renderDynamicOverlays();
+        });
+      });
+    }
+
+    // Convert client (mouse/touch) coordinates accurately into SVG viewBox coordinates
+    function clientToSvg(clientX, clientY) {
+      const pt = svgEl.createSVGPoint();
+      pt.x = clientX;
+      pt.y = clientY;
+      const ctm = svgEl.getScreenCTM();
+      if (ctm) {
+        const res = pt.matrixTransform(ctm.inverse());
+        return { x: res.x, y: res.y };
+      }
+      const rect = svgEl.getBoundingClientRect();
+      return {
+        x: state.vb.x + ((clientX - rect.left) / rect.width) * state.vb.w,
+        y: state.vb.y + ((clientY - rect.top) / rect.height) * state.vb.h,
+      };
+    }
+
+    function findNearbySees(clientX, clientY, radiusPx = 18) {
+      const svgPt = clientToSvg(clientX, clientY);
+      const rect = svgEl.getBoundingClientRect();
+      const svgPerPx = state.vb.w / Math.max(1, rect.width);
+      const maxDistSvg = radiusPx * svgPerPx;
+      const visible = SEES.filter(matchesFilters);
+      const hits = [];
+      for (const s of visible) {
+        const d = Math.hypot(s.px - svgPt.x, s.py - svgPt.y);
+        if (d <= maxDistSvg) hits.push({ s, d });
+      }
+      hits.sort((a, b) => a.d - b.d);
+      return hits.map(h => h.s);
+    }
+
+    function selectSeeFromMap(seeId, nearbyList = []) {
+      state.selectedId = seeId;
+      renderInspector(seeId, nearbyList);
+      renderDynamicOverlays();
+      tooltipEl.classList.add("hidden");
+    }
+
+    // --- INTERACTION: PAN, ZOOM, HOVER, CLICK ---
+    let dragging = false, captured = false, dragStart = null, vbStart = null, moved = false, downMarkerId = null;
+
+    svgEl.addEventListener("pointerdown", e => {
+      if (e.button !== 0) return;
+      dragging = true;
+      captured = false;
+      moved = false;
+      dragStart = { x: e.clientX, y: e.clientY };
+      vbStart = { ...state.vb };
+      const mk = e.target.closest(".see-marker");
+      downMarkerId = mk ? mk.dataset.id : null;
+    });
+
+    svgEl.addEventListener("pointermove", e => {
+      if (dragging) {
+        const dx = e.clientX - dragStart.x;
+        const dy = e.clientY - dragStart.y;
+        if (!moved && Math.hypot(dx, dy) > 4) {
+          moved = true;
+          if (!captured) {
+            try { svgEl.setPointerCapture(e.pointerId); captured = true; } catch (_) {}
+          }
+        }
+        if (moved) {
+          const rect = svgEl.getBoundingClientRect();
+          state.vb.x = vbStart.x - (dx / rect.width) * vbStart.w;
+          state.vb.y = vbStart.y - (dy / rect.height) * vbStart.h;
+          applyViewBox();
+          tooltipEl.classList.add("hidden");
+        }
+        return;
+      }
+      const mk = e.target.closest(".see-marker");
+      const hoverSee = mk ? SEES.find(x => x.id === mk.dataset.id) : (findNearbySees(e.clientX, e.clientY, 12)[0] || null);
+      if (hoverSee) {
+        const s = hoverSee;
+        tooltipEl.innerHTML = `
+          <div class="font-bold text-[var(--foreground)]">${esc(s.see)}</div>
+          <div class="text-[var(--foreground)]">${esc(s.bishop_en)} · <span class="text-[var(--muted-foreground)]">${esc(s.rank)}</span></div>
+          <div class="text-[var(--muted-foreground)]">${esc(s.prov)} (${esc(s.diocese)}) · Tier ${s.tier}</div>
+          ${state.showParty && s.party ? `<div class="font-semibold mt-0.5" style="color:${PARTY_COLORS[s.party]}">${esc(PARTY_LABELS[s.party])}</div>` : ''}
+          ${s.eusebian ? '<div class="text-amber-600 dark:text-amber-400 font-semibold mt-0.5">Marked</div>' : ''}
+          ${s.contested ? `<div class="text-purple-600 dark:text-purple-400 mt-0.5">${esc(s.contested.slice(0,80))}${s.contested.length>80?'…':''}</div>` : ''}
+          <div class="text-[var(--muted-foreground)] italic mt-1">Click to read full notes →</div>
+        `;
+        tooltipEl.style.left = Math.min(window.innerWidth - 290, e.clientX + 14) + "px";
+        tooltipEl.style.top = Math.min(window.innerHeight - 125, e.clientY + 14) + "px";
+        tooltipEl.classList.remove("hidden");
+      } else {
+        tooltipEl.classList.add("hidden");
+      }
+    });
+
+    svgEl.addEventListener("pointerup", e => {
+      if (!dragging) return;
+      dragging = false;
+      if (captured) {
+        try { svgEl.releasePointerCapture(e.pointerId); } catch (_) {}
+        captured = false;
+      }
+      if (!moved) {
+        const nearby = findNearbySees(e.clientX, e.clientY, 18);
+        const directMk = e.target.closest ? e.target.closest(".see-marker") : null;
+        const chosenId = downMarkerId || (directMk ? directMk.dataset.id : null) || (nearby[0] ? nearby[0].id : null);
+        if (chosenId) {
+          // Ensure chosenId is included in nearby switcher if cluster exists
+          let list = nearby;
+          if (list.length > 1 && !list.some(x => x.id === chosenId)) {
+            const c = SEES.find(x => x.id === chosenId);
+            if (c) list = [c, ...list];
+          }
+          selectSeeFromMap(chosenId, list);
+        }
+      }
+      downMarkerId = null;
+    });
+
+    svgEl.addEventListener("pointercancel", () => {
+      dragging = false;
+      captured = false;
+      downMarkerId = null;
+    });
+
+    svgEl.addEventListener("pointerleave", () => tooltipEl.classList.add("hidden"));
+
+    svgEl.addEventListener("wheel", e => {
+      e.preventDefault();
+      const rect = svgEl.getBoundingClientRect();
+      const mx = (e.clientX - rect.left) / rect.width;
+      const my = (e.clientY - rect.top) / rect.height;
+      const factor = e.deltaY > 0 ? 1.22 : 1 / 1.22;
+      const newW = Math.max(80, Math.min(BASE_W * 1.4, state.vb.w * factor));
+      const newH = state.vb.h * (newW / state.vb.w);
+      state.vb.x += (state.vb.w - newW) * mx;
+      state.vb.y += (state.vb.h - newH) * my;
+      state.vb.w = newW;
+      state.vb.h = newH;
+      applyViewBox();
+    }, { passive: false });
+
+    function zoomAtCenter(factor) {
+      const newW = Math.max(80, Math.min(BASE_W * 1.4, state.vb.w * factor));
+      const newH = state.vb.h * (newW / state.vb.w);
+      state.vb.x += (state.vb.w - newW) * 0.5;
+      state.vb.y += (state.vb.h - newH) * 0.5;
+      state.vb.w = newW;
+      state.vb.h = newH;
+      applyViewBox();
+    }
+
+    document.getElementById("zoom-in").addEventListener("click", () => zoomAtCenter(0.72));
+    document.getElementById("zoom-out").addEventListener("click", () => zoomAtCenter(1.38));
+    document.getElementById("zoom-reset").addEventListener("click", () => fitBounds(...PRESETS.full));
+
+    // Presets
+    document.querySelectorAll(".preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => fitBounds(...PRESETS[btn.dataset.preset]));
+    });
+
+    // Diocese dropdown population
+    const dioCounts = {};
+    for (const s of SEES) dioCounts[s.diocese] = (dioCounts[s.diocese] || 0) + 1;
+    const dioSel = document.getElementById("diocese-filter");
+    Object.entries(dioCounts).sort((a, b) => b[1] - a[1]).forEach(([d, c]) => {
+      const opt = document.createElement("option");
+      opt.value = d;
+      opt.textContent = `${d} (${c})`;
+      dioSel.appendChild(opt);
+    });
+
+    dioSel.addEventListener("change", e => {
+      state.diocese = e.target.value;
+      renderDynamicOverlays();
+    });
+
+    document.getElementById("color-mode").addEventListener("change", e => {
+      state.colorMode = e.target.value;
+      renderLegend();
+      renderDynamicOverlays();
+    });
+
+    document.querySelectorAll(".quick-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.quick = btn.dataset.quick;
+        document.querySelectorAll(".quick-btn").forEach(b => b.classList.remove("pill-active"));
+        btn.classList.add("pill-active");
+        renderDynamicOverlays();
+      });
+    });
+
+    document.getElementById("lyr-roads").addEventListener("change", e => { state.showRoads = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-limes").addEventListener("change", e => { state.showLimes = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-labels").addEventListener("change", e => { state.showLabels = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-halos").addEventListener("change", e => { state.showHalos = e.target.checked; renderDynamicOverlays(); });
+    document.getElementById("lyr-party").addEventListener("change", e => { state.showParty = e.target.checked; renderLegend(); renderDynamicOverlays(); renderInspector(state.selectedId); });
+
+    document.getElementById("toggle-controls-btn").addEventListener("click", () => {
+      document.getElementById("controls-bar").classList.toggle("hidden");
+    });
+
+    // Live Search
+    const searchInput = document.getElementById("search-input");
+    const searchRes = document.getElementById("search-results");
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.trim().toLowerCase();
+      if (!q) { searchRes.classList.add("hidden"); return; }
+      const hits = SEES.filter(s =>
+        s.see.toLowerCase().includes(q) ||
+        s.bishop_en.toLowerCase().includes(q) ||
+        s.bishop_orig.toLowerCase().includes(q) ||
+        s.locality.toLowerCase().includes(q) ||
+        s.prov.toLowerCase().includes(q) ||
+        s.variants.toLowerCase().includes(q) ||
+        s.pid === q
+      ).slice(0, 14);
+      if (!hits.length) {
+        searchRes.innerHTML = `<div class="p-2 text-[var(--muted-foreground)]">No matching sees</div>`;
+      } else {
+        searchRes.innerHTML = hits.map(s => `
+          <button data-hit="${s.id}" class="w-full text-left px-2.5 py-1.5 hover:bg-[var(--secondary)] border-b border-[var(--border)] last:border-b-0">
+            <div class="font-semibold text-[var(--foreground)]">${esc(s.see)} <span class="font-normal text-[var(--muted-foreground)]">(${esc(s.prov)})</span></div>
+            <div class="text-[var(--muted-foreground)]">${esc(s.bishop_en)} · ${esc(s.locality)}</div>
+          </button>
+        `).join("");
+      }
+      searchRes.classList.remove("hidden");
+    });
+
+    searchRes.addEventListener("click", e => {
+      const b = e.target.closest("[data-hit]");
+      if (!b) return;
+      const s = SEES.find(x => x.id === b.dataset.hit);
+      if (s) {
+        state.selectedId = s.id;
+        state.diocese = "ALL"; dioSel.value = "ALL";
+        state.quick = "all";
+        document.querySelectorAll(".quick-btn").forEach(q => q.classList.toggle("pill-active", q.dataset.quick === "all"));
+        renderInspector(s.id);
+        fitBounds(s.lon - 3.5, s.lon + 3.5, s.lat - 2.4, s.lat + 2.4);
+      }
+      searchRes.classList.add("hidden");
+      searchInput.value = "";
+    });
+
+    document.addEventListener("click", e => {
+      if (!e.target.closest("#search-input") && !e.target.closest("#search-results")) {
+        searchRes.classList.add("hidden");
+      }
+    });
+
+    // Live theme sync
+    window.addEventListener("themechange", () => renderMapBase());
+    window.addEventListener("resize", () => applyViewBox());
+
+    // Boot
+    renderLegend();
+    renderMapBase();
+    renderInspector("A314-002");
+    setTimeout(() => fitBounds(...PRESETS.full), 30);
+  </script>
+  <script src="assets/mobile-maps.js"></script>
+</body>
+</html>

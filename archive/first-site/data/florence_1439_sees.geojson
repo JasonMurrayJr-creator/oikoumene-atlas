@@ -1,0 +1,3486 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Episcopal Signatories of the Decree of Union at Ferrara-Florence (AD 1439)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 86,
+  "total_representatives": 86,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 75,
+   "Tier B - Probable Identification": 11,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 0,
+  "party_counts": {
+   "pope": 1,
+   "latin": 64,
+   "greek": 18,
+   "refused": 3
+  },
+  "primary_textual_basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI, bishops only, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against the edition. Coordinates follow the dataset.",
+  "party_method": "Pope Eugene IV; Latin signers; Greek and other eastern signers; eastern bishops who did not sign (St Mark Eugenikos and others).",
+  "unmapped_entries": [
+   {
+    "name": "Andrew",
+    "see_as_written": "“Roffensis”",
+    "list_no": "",
+    "note": "“Roffensis”: Rochester or Ross; not identified."
+   },
+   {
+    "name": "Julian",
+    "see_as_written": "“Citaridensis”",
+    "list_no": "",
+    "note": "Not identified."
+   },
+   {
+    "name": "John",
+    "see_as_written": "“Canapensis”",
+    "list_no": "",
+    "note": "Not identified."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "FLO-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.457,
+     41.902
+    ]
+   },
+   "properties": {
+    "id": "FLO-001",
+    "list_number": "—",
+    "name_english": "Eugene IV",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Pope",
+    "council_role": "Presided; Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.902,
+    "longitude": 12.457,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "The emperor John VIII signed first on the Greek copy. Patriarch Joseph II had died on 10 June. Pope Eugene IV signed first.",
+    "party": "pope",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Pope Eugene IV presided and signed first on the Latin copy."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.485,
+     41.892
+    ]
+   },
+   "properties": {
+    "id": "FLO-002",
+    "list_number": "—",
+    "name_english": "Niccolò Albergati",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.892,
+    "longitude": 12.485,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal priest of Santa Croce (“N.”).",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.485,
+     41.892
+    ]
+   },
+   "properties": {
+    "id": "FLO-003",
+    "list_number": "—",
+    "name_english": "Francesco Condulmer",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.892,
+    "longitude": 12.485,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal priest of San Clemente (“F.”).",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.485,
+     41.892
+    ]
+   },
+   "properties": {
+    "id": "FLO-004",
+    "list_number": "—",
+    "name_english": "A., cardinal of San Marco",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.892,
+    "longitude": 12.485,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal priest of San Marco (“A.”).",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.485,
+     41.892
+    ]
+   },
+   "properties": {
+    "id": "FLO-005",
+    "list_number": "—",
+    "name_english": "Giuliano Cesarini",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.892,
+    "longitude": 12.485,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal priest of Santa Sabina; he read the decree in Latin.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.29,
+     41.756
+    ]
+   },
+   "properties": {
+    "id": "FLO-006",
+    "list_number": "—",
+    "name_english": "Antonio Correr",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ostia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.756,
+    "longitude": 12.29,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal bishop of Ostia.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.25,
+     41.79
+    ]
+   },
+   "properties": {
+    "id": "FLO-007",
+    "list_number": "—",
+    "name_english": "Branda Castiglioni",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Porto",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.79,
+    "longitude": 12.25,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal bishop of Porto.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.485,
+     41.892
+    ]
+   },
+   "properties": {
+    "id": "FLO-008",
+    "list_number": "—",
+    "name_english": "Prospero Colonna",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.892,
+    "longitude": 12.485,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal deacon.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.485,
+     41.892
+    ]
+   },
+   "properties": {
+    "id": "FLO-009",
+    "list_number": "—",
+    "name_english": "Domenico Capranica",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.892,
+    "longitude": 12.485,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Cardinal deacon.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.235,
+     31.777
+    ]
+   },
+   "properties": {
+    "id": "FLO-010",
+    "list_number": "—",
+    "name_english": "Basil",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Latin patriarch",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.777,
+    "longitude": 35.235,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "The Latin titular patriarch of Jerusalem. Latin (titular) patriarch of Jerusalem.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.384,
+     45.678
+    ]
+   },
+   "properties": {
+    "id": "FLO-011",
+    "list_number": "—",
+    "name_english": "Mark",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Grado",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.678,
+    "longitude": 13.384,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Patriarch of Grado (Venice).",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.258,
+     50.637
+    ]
+   },
+   "properties": {
+    "id": "FLO-012",
+    "list_number": "—",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Thérouanne",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 50.637,
+    "longitude": 2.258,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Envoy of the duke of Burgundy.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.16,
+     46.99
+    ]
+   },
+   "properties": {
+    "id": "FLO-013",
+    "list_number": "—",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nevers",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 46.99,
+    "longitude": 3.16,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Envoy of the duke of Burgundy.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.44,
+     43.508
+    ]
+   },
+   "properties": {
+    "id": "FLO-014",
+    "list_number": "—",
+    "name_english": "Bartholomew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Split",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 43.508,
+    "longitude": 16.44,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.134,
+     35.34
+    ]
+   },
+   "properties": {
+    "id": "FLO-015",
+    "list_number": "—",
+    "name_english": "Fantino",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Crete (Candia)",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 35.34,
+    "longitude": 25.134,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Latin archbishop of Crete, then Venetian.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.401,
+     43.716
+    ]
+   },
+   "properties": {
+    "id": "FLO-016",
+    "list_number": "—",
+    "name_english": "Giuliano",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Pisa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.716,
+    "longitude": 10.401,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.224,
+     36.434
+    ]
+   },
+   "properties": {
+    "id": "FLO-017",
+    "list_number": "—",
+    "name_english": "Andrew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rhodes",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.434,
+    "longitude": 28.224,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Andrew Chrysoberges, Latin archbishop of Rhodes, who signed as archbishop of Colossae. Andrew Chrysoberges, Latin archbishop of Colossae, i.e. Rhodes, then held by the Knights.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.212,
+     41.106
+    ]
+   },
+   "properties": {
+    "id": "FLO-018",
+    "list_number": "—",
+    "name_english": "Nicholas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Capua",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.106,
+    "longitude": 14.212,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.256,
+     43.773
+    ]
+   },
+   "properties": {
+    "id": "FLO-019",
+    "list_number": "—",
+    "name_english": "Ludovico",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Florence",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.773,
+    "longitude": 11.256,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.417,
+     41.277
+    ]
+   },
+   "properties": {
+    "id": "FLO-020",
+    "list_number": "—",
+    "name_english": "Latino Orsini",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Trojanus”; the margin reads Tarentinus. Latino Orsini then held Trani.",
+    "see": "Trani",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.277,
+    "longitude": 16.417,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Trojanus”; the margin reads Tarentinus. Latino Orsini then held Trani. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.335,
+     40.858
+    ]
+   },
+   "properties": {
+    "id": "FLO-021",
+    "list_number": "—",
+    "name_english": "Benedict",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Conza",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.858,
+    "longitude": 15.335,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.056,
+     45.053
+    ]
+   },
+   "properties": {
+    "id": "FLO-022",
+    "list_number": "—",
+    "name_english": "James",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Adria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.053,
+    "longitude": 12.056,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.877,
+     45.408
+    ]
+   },
+   "properties": {
+    "id": "FLO-023",
+    "list_number": "—",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Padua",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.408,
+    "longitude": 11.877,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.844,
+     45.757
+    ]
+   },
+   "properties": {
+    "id": "FLO-024",
+    "list_number": "—",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Concordia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.757,
+    "longitude": 12.844,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.611,
+     41.141
+    ]
+   },
+   "properties": {
+    "id": "FLO-025",
+    "list_number": "—",
+    "name_english": "Antão",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Porto (Portugal)",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 41.141,
+    "longitude": -8.611,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.926,
+     42.048
+    ]
+   },
+   "properties": {
+    "id": "FLO-026",
+    "list_number": "—",
+    "name_english": "Bartholomew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Valva",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.048,
+    "longitude": 13.926,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Valva (Sulmona).",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.441,
+     43.172
+    ]
+   },
+   "properties": {
+    "id": "FLO-027",
+    "list_number": "—",
+    "name_english": "Thomas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Hvar",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 43.172,
+    "longitude": 16.441,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Pharos (Hvar).",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.568,
+     44.06
+    ]
+   },
+   "properties": {
+    "id": "FLO-028",
+    "list_number": "—",
+    "name_english": "Christopher",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rimini",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.06,
+    "longitude": 12.568,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4,
+     42.35
+    ]
+   },
+   "properties": {
+    "id": "FLO-029",
+    "list_number": "—",
+    "name_english": "Amicus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "L’Aquila",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.35,
+    "longitude": 13.4,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.236,
+     44.093
+    ]
+   },
+   "properties": {
+    "id": "FLO-030",
+    "list_number": "—",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Digne",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.093,
+    "longitude": 6.236,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.62,
+     44.836
+    ]
+   },
+   "properties": {
+    "id": "FLO-031",
+    "list_number": "—",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ferrara",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.836,
+    "longitude": 11.62,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.386,
+     42.46
+    ]
+   },
+   "properties": {
+    "id": "FLO-032",
+    "list_number": "—",
+    "name_english": "Valentine",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Orte",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.46,
+    "longitude": 12.386,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.76,
+     44.756
+    ]
+   },
+   "properties": {
+    "id": "FLO-033",
+    "list_number": "—",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rab",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 44.756,
+    "longitude": 14.76,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Arbe (Rab).",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.575,
+     42.854
+    ]
+   },
+   "properties": {
+    "id": "FLO-034",
+    "list_number": "—",
+    "name_english": "Bernotius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ascoli",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.854,
+    "longitude": 13.575,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.331,
+     43.318
+    ]
+   },
+   "properties": {
+    "id": "FLO-035",
+    "list_number": "—",
+    "name_english": "Charles",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Siena",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.318,
+    "longitude": 11.331,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.344,
+     37.996
+    ]
+   },
+   "properties": {
+    "id": "FLO-036",
+    "list_number": "—",
+    "name_english": "Andrew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Latin bishop of Megara.",
+    "see": "Megara",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.996,
+    "longitude": 23.344,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Latin bishop of Megara. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.925,
+     44.647
+    ]
+   },
+   "properties": {
+    "id": "FLO-037",
+    "list_number": "—",
+    "name_english": "Charles",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Former bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Modena",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.647,
+    "longitude": 10.925,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Formerly of Modena”.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.798,
+     41.963
+    ]
+   },
+   "properties": {
+    "id": "FLO-038",
+    "list_number": "—",
+    "name_english": "Nicholas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tivoli",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.963,
+    "longitude": 12.798,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.923,
+     43.658
+    ]
+   },
+   "properties": {
+    "id": "FLO-039",
+    "list_number": "—",
+    "name_english": "Antony",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Grasse",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.658,
+    "longitude": 6.923,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.87,
+     41.126
+    ]
+   },
+   "properties": {
+    "id": "FLO-040",
+    "list_number": "—",
+    "name_english": "Angelo",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Bari",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.126,
+    "longitude": 16.87,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.393,
+     44.693
+    ]
+   },
+   "properties": {
+    "id": "FLO-041",
+    "list_number": "—",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Ansarensis”, read as Absarensis (Osor).",
+    "see": "Osor",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 44.693,
+    "longitude": 14.393,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Ansarensis”, read as Absarensis (Osor). The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.6,
+     41.98
+    ]
+   },
+   "properties": {
+    "id": "FLO-042",
+    "list_number": "—",
+    "name_english": "Matthew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Zapatensis”, read as Sappa (Albania); site approximate.",
+    "see": "Sappa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Latin sees in the Adriatic, Greece and the East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Albania",
+    "latitude": 41.98,
+    "longitude": 19.6,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Zapatensis”, read as Sappa (Albania); site approximate. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.089,
+     41.152
+    ]
+   },
+   "properties": {
+    "id": "FLO-043",
+    "list_number": "—",
+    "name_english": "Angelo de Grassis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ariano",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.152,
+    "longitude": 15.089,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.556,
+     38.19
+    ]
+   },
+   "properties": {
+    "id": "FLO-044",
+    "list_number": "—",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Messina",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.19,
+    "longitude": 15.556,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.038,
+     43.837
+    ]
+   },
+   "properties": {
+    "id": "FLO-045",
+    "list_number": "—",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Cavaillon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.837,
+    "longitude": 5.038,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.243,
+     44.139
+    ]
+   },
+   "properties": {
+    "id": "FLO-046",
+    "list_number": "—",
+    "name_english": "Antony",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Cesena",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.139,
+    "longitude": 12.243,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.917,
+     43.933
+    ]
+   },
+   "properties": {
+    "id": "FLO-047",
+    "list_number": "—",
+    "name_english": "Donato",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Pistoia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.933,
+    "longitude": 10.917,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.925,
+     44.647
+    ]
+   },
+   "properties": {
+    "id": "FLO-048",
+    "list_number": "—",
+    "name_english": "Scipio",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Modena",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.647,
+    "longitude": 10.925,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.985,
+     43.275
+    ]
+   },
+   "properties": {
+    "id": "FLO-049",
+    "list_number": "—",
+    "name_english": "Christopher",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Cortona",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.275,
+    "longitude": 11.985,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.14,
+     43.0
+    ]
+   },
+   "properties": {
+    "id": "FLO-050",
+    "list_number": "—",
+    "name_english": "Andrew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Couserans",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.0,
+    "longitude": 1.14,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Saint-Lizier.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-051",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.949,
+     43.017
+    ]
+   },
+   "properties": {
+    "id": "FLO-051",
+    "list_number": "—",
+    "name_english": "Alexius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Chiusi",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.017,
+    "longitude": 11.949,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-052",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.644,
+     42.047
+    ]
+   },
+   "properties": {
+    "id": "FLO-052",
+    "list_number": "—",
+    "name_english": "García",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tui",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.047,
+    "longitude": -8.644,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-053",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.599,
+     37.177
+    ]
+   },
+   "properties": {
+    "id": "FLO-053",
+    "list_number": "—",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: Granada was then Muslim (Nasrid); a titular archbishop.",
+    "see": "Granada",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.177,
+    "longitude": -3.599,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Granada was then Muslim (Nasrid); a titular archbishop. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-054",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.82,
+     44.39
+    ]
+   },
+   "properties": {
+    "id": "FLO-054",
+    "list_number": "—",
+    "name_english": "Aimeric",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Mondovì",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.39,
+    "longitude": 7.82,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Mons Regalis”.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.168,
+     42.351
+    ]
+   },
+   "properties": {
+    "id": "FLO-055",
+    "list_number": "—",
+    "name_english": "Battista",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop-elect",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Chieti",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.351,
+    "longitude": 14.168,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-056",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.146,
+     40.62
+    ]
+   },
+   "properties": {
+    "id": "FLO-056",
+    "list_number": "—",
+    "name_english": "Nicholas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tricarico",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.62,
+    "longitude": 16.146,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.475,
+     43.31
+    ]
+   },
+   "properties": {
+    "id": "FLO-057",
+    "list_number": "—",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop-elect",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Aganensis”; the margin reads Agatensis (Agde).",
+    "see": "Agde",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.31,
+    "longitude": 3.475,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Aganensis”; the margin reads Agatensis (Agde). The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.985,
+     48.683
+    ]
+   },
+   "properties": {
+    "id": "FLO-058",
+    "list_number": "—",
+    "name_english": "William",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop-elect",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Leonensis”: Léon in Brittany.",
+    "see": "Saint-Pol-de-Léon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 48.683,
+    "longitude": -3.985,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Leonensis”: Léon in Brittany. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-059",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.127,
+     39.081
+    ]
+   },
+   "properties": {
+    "id": "FLO-059",
+    "list_number": "—",
+    "name_english": "Matthew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Cortoniensis”; the margin reads Crotoniensis.",
+    "see": "Crotone",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.081,
+    "longitude": 17.127,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Cortoniensis”; the margin reads Crotoniensis. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-060",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.058,
+     40.738
+    ]
+   },
+   "properties": {
+    "id": "FLO-060",
+    "list_number": "—",
+    "name_english": "Thaddeus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: “Acestiatensis”; the margin reads Acernensis.",
+    "see": "Acerno",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.738,
+    "longitude": 15.058,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "“Acestiatensis”; the margin reads Acernensis. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-061",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.703,
+     49.276
+    ]
+   },
+   "properties": {
+    "id": "FLO-061",
+    "list_number": "—",
+    "name_english": "Zanone",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Bayeux",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 49.276,
+    "longitude": -0.703,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Zanone da Castiglione.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-062",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.94,
+     40.796
+    ]
+   },
+   "properties": {
+    "id": "FLO-062",
+    "list_number": "—",
+    "name_english": "Lawrence",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Acerenza",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.796,
+    "longitude": 15.94,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-063",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.243,
+     45.666
+    ]
+   },
+   "properties": {
+    "id": "FLO-063",
+    "list_number": "—",
+    "name_english": "Ludovico",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Treviso",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.666,
+    "longitude": 12.243,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-064",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.567,
+     42.599
+    ]
+   },
+   "properties": {
+    "id": "FLO-064",
+    "list_number": "—",
+    "name_english": "John de Mella",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop-elect",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "León",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.599,
+    "longitude": -5.567,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-065",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.551,
+     47.471
+    ]
+   },
+   "properties": {
+    "id": "FLO-065",
+    "list_number": "—",
+    "name_english": "William",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop-elect",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Angers",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Latin signers",
+    "region": "France, Iberia and the north",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 47.471,
+    "longitude": -0.551,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "latin",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Latin copy of the decree of union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-066",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.953,
+     40.971
+    ]
+   },
+   "properties": {
+    "id": "FLO-066",
+    "list_number": "—",
+    "name_english": "Antony",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.971,
+    "longitude": 27.953,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Also as vicar of Philotheus of Alexandria.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-067",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.91,
+     31.201
+    ]
+   },
+   "properties": {
+    "id": "FLO-067",
+    "list_number": "—",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Protosyncellus",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Alexandria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.201,
+    "longitude": 29.91,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Gregory Mammas, protosyncellus and confessor, vicar of the patriarch of Alexandria; later the uniate patriarch of Constantinople.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-068",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.523,
+     50.45
+    ]
+   },
+   "properties": {
+    "id": "FLO-068",
+    "list_number": "—",
+    "name_english": "Isidore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Kiev",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Ukraine",
+    "latitude": 50.45,
+    "longitude": 30.523,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Isidore of Kiev; Moscow deposed and imprisoned him in 1441. Metropolitan of Kiev and all Rus’, also for Antioch; deposed by Moscow in 1441.",
+    "party": "greek",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Isidore of Kiev signed and was later made a cardinal; Moscow rejected the union and deposed him in 1441."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-069",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.056,
+     36.687
+    ]
+   },
+   "properties": {
+    "id": "FLO-069",
+    "list_number": "—",
+    "name_english": "Dositheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Monemvasia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.687,
+    "longitude": 23.056,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Also for Jerusalem.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-070",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.883,
+     40.386
+    ]
+   },
+   "properties": {
+    "id": "FLO-070",
+    "list_number": "—",
+    "name_english": "Metrophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Cyzicus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.386,
+    "longitude": 27.883,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Also for Ancyra; later the uniate patriarch Metrophanes II.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-071",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.73,
+     41.005
+    ]
+   },
+   "properties": {
+    "id": "FLO-071",
+    "list_number": "—",
+    "name_english": "Dorotheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Trebizond",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.005,
+    "longitude": 39.73,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Also for Caesarea.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-072",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.715,
+     40.429
+    ]
+   },
+   "properties": {
+    "id": "FLO-072",
+    "list_number": "—",
+    "name_english": "Bessarion",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Nicaea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.429,
+    "longitude": 29.715,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Bessarion read the decree in Greek; both he and Isidore became cardinals. Also for Sardis; he read the decree in Greek, and became a cardinal.",
+    "party": "greek",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Bessarion of Nicaea read the decree in Greek and was later made a cardinal."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-073",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.92,
+     40.765
+    ]
+   },
+   "properties": {
+    "id": "FLO-073",
+    "list_number": "—",
+    "name_english": "Macarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Nicomedia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.765,
+    "longitude": 29.92,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-074",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.629,
+     43.081
+    ]
+   },
+   "properties": {
+    "id": "FLO-074",
+    "list_number": "—",
+    "name_english": "Ignatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Tirnovo",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.081,
+    "longitude": 25.629,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-075",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.547,
+     39.11
+    ]
+   },
+   "properties": {
+    "id": "FLO-075",
+    "list_number": "—",
+    "name_english": "Dorotheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Mitylene",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.11,
+    "longitude": 26.547,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Also for Side.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-076",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.255,
+     47.651
+    ]
+   },
+   "properties": {
+    "id": "FLO-076",
+    "list_number": "—",
+    "name_english": "Damian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "Identification: Metropolitan of Moldavia (at Suceava); also for Sebasteia.",
+    "see": "Moldovlachia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Romania",
+    "latitude": 47.651,
+    "longitude": 26.255,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Metropolitan of Moldavia (at Suceava); also for Sebasteia. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-077",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.833,
+     40.65
+    ]
+   },
+   "properties": {
+    "id": "FLO-077",
+    "list_number": "—",
+    "name_english": "Joasaph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Amaseia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.65,
+    "longitude": 35.833,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-078",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.224,
+     36.434
+    ]
+   },
+   "properties": {
+    "id": "FLO-078",
+    "list_number": "—",
+    "name_english": "Nathanael",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Rhodes",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 36.434,
+    "longitude": 28.224,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Metropolitan of Rhodes and the Cyclades.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-079",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.26,
+     44.117
+    ]
+   },
+   "properties": {
+    "id": "FLO-079",
+    "list_number": "—",
+    "name_english": "Callistus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Dristra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 44.117,
+    "longitude": 27.26,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Dristra (Silistra).",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-080",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.27,
+     40.78
+    ]
+   },
+   "properties": {
+    "id": "FLO-080",
+    "list_number": "—",
+    "name_english": "Gennadius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Ganos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.78,
+    "longitude": 27.27,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-081",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.392,
+     41.522
+    ]
+   },
+   "properties": {
+    "id": "FLO-081",
+    "list_number": "—",
+    "name_english": "Matthew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Melenikon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 41.522,
+    "longitude": 23.392,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Melnik.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-082",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.147,
+     41.15
+    ]
+   },
+   "properties": {
+    "id": "FLO-082",
+    "list_number": "—",
+    "name_english": "Dositheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Drama",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.15,
+    "longitude": 24.147,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-083",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.645,
+     42.56
+    ]
+   },
+   "properties": {
+    "id": "FLO-083",
+    "list_number": "—",
+    "name_english": "Sophronius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory (Greek copy)",
+    "contested_or_dual_claim": "",
+    "see": "Anchialos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Eastern signers",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.56,
+    "longitude": 27.645,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "greek",
+    "party_certainty": "Group-level",
+    "party_basis": "Group-level: signed the Greek copy of the decree of union in Florence."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-084",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.342,
+     37.94
+    ]
+   },
+   "properties": {
+    "id": "FLO-084",
+    "list_number": "—",
+    "name_english": "St Mark Eugenikos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Ephesus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Eastern bishops who did not sign",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.94,
+    "longitude": 27.342,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "St. Mark Eugenikos refused to sign and led the opposition at home. Refused to sign; leader of the opposition to the union.",
+    "party": "refused",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: St Mark Eugenikos of Ephesus refused to sign and led the opposition to the union in Constantinople."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-085",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.724,
+     37.709
+    ]
+   },
+   "properties": {
+    "id": "FLO-085",
+    "list_number": "—",
+    "name_english": "Isaias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Did not sign",
+    "contested_or_dual_claim": "",
+    "see": "Stauropolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Eastern bishops who did not sign",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.709,
+    "longitude": 28.724,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "Fled from Florence before the signing.",
+    "party": "refused",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Fled from Florence before the signing."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "FLO-086",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.72,
+     41.843
+    ]
+   },
+   "properties": {
+    "id": "FLO-086",
+    "list_number": "—",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Did not sign",
+    "contested_or_dual_claim": "Identification: The Georgian metropolitan; left Florence before the signing.",
+    "see": "Iberia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Eastern bishops who did not sign",
+    "region": "Greek and other eastern sees",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Georgia",
+    "latitude": 41.843,
+    "longitude": 44.72,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+    "notes": "The Georgian metropolitan; left Florence before the signing. The Georgian metropolitan; left Florence before the signing. Mapped at Mtskheta. The identification of the see rests on a reading or a modern proposal rather than an unambiguous name in the list.",
+    "party": "refused",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: The Georgian metropolitan; left Florence before the signing. Mapped at Mtskheta."
+   }
+  }
+ ]
+}

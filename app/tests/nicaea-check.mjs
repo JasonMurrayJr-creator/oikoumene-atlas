@@ -13,7 +13,7 @@ const expect = (ok, what) => { checks++; if (!ok) problems.push(what); };
 const same = (what, old, next) => expect(JSON.stringify(old) === JSON.stringify(next), `${what}\n    old: ${JSON.stringify(old)}\n    new: ${JSON.stringify(next)}`);
 
 const old = await context.newPage();
-await old.goto(new URL("../../nicaea-325.html", import.meta.url).href, { waitUntil: "domcontentloaded" });
+await old.goto(new URL("../../archive/first-site/nicaea-325.html", import.meta.url).href, { waitUntil: "domcontentloaded" });
 const page = await context.newPage();
 page.on("pageerror", (e) => problems.push(`Script error: ${e.message}`));
 await page.goto(`${base}nicaea-325.html`);

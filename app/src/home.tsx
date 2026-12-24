@@ -54,6 +54,7 @@ function Home() {
       <footer>
         <p>Jason Murray, University of Notre Dame, 2026</p>
         <p><a href="https://github.com/JasonMurrayJr-creator/oikoumene-atlas">Source on GitHub</a></p>
+        <p><a href={`${LIVE_SITE}archive/first-site/`}>The first version of this site</a></p>
         <p>Relief: Terrain Tiles on AWS (Mapzen and its data providers). Coasts and rivers: Natural Earth.</p>
       </footer>
     </div>

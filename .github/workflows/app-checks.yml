@@ -1,8 +1,8 @@
 name: App checks
-# Checks only. This workflow never deploys anything.
+# Checks only. GitHub Pages serves the main branch by itself.
 on:
   push:
-    branches: [phase-a]
+    branches: [main]
   pull_request:
     paths: ["app/**", "data/**", ".github/workflows/app-checks.yml"]
 permissions:

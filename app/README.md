@@ -54,6 +54,10 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 
 `src/look.css` holds what every page has in common: the colours of Midnight and Vellum, the type, the bar at the top, the glass cards, the painted ground and the line of councils. A page adds only its own layout. Gold marks what is chosen or can be pressed. Dots, squares and hollow diamonds always mean a place that is firm, within its district, or uncertain.
 
+## Putting it on the live site
+
+`npm run build`, then `node scripts/publish.mjs`, copies the pages to the top of the repository and what they load to `built/`. GitHub Pages serves the `main` branch from there. The old site stays whole in `archive/first-site`, and the checks compare the new pages with it.
+
 ## Rebuilding another council page
 
 1. Write `data/councils/<id>.json` after the pattern of `nicaea-325.json`. The filters and colours name fields in the converted records, so no code changes.
