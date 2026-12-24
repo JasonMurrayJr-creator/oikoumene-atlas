@@ -18,6 +18,13 @@
 .diagram .book rect { fill: var(--crimson); stroke: none; }
 .diagram .book path { stroke: var(--gold); }
 .diagram figcaption { color: var(--soft); font-size: 13px; margin-top: 6px; }
+.on-trial { width: 100%; border-collapse: collapse; font-size: 13.5px; text-align: left; }
+.on-trial th, .on-trial td { padding: 6px 0; border-top: 1px solid var(--line); vertical-align: baseline; }
+.on-trial thead th { border: 0; color: var(--soft); font-weight: 400; }
+.on-trial tbody th { font-weight: 600; padding-right: 10px; }
+.on-trial td { color: var(--soft); }
+.on-trial [data-stage="read"] td { color: var(--gold); }
+.on-trial [data-stage="condemned"] td { color: var(--crimson); font-weight: 600; }
 .seats circle { transition: transform 1s ease, opacity 0.4s ease; }
 .acts-links path { fill: none; stroke-width: 1.4; opacity: 0.75; }
 .sees g[data-how="ghost"] { cursor: default; }

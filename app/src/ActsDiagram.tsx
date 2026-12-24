@@ -1,6 +1,6 @@
 import { onList, TONES, type ActsModel, type ActsSee, type Moment, type Session, type Step, type Tone } from "./acts-model";
 
-/* Two small diagrams that go with the acts: the two councils of 431, and the nave at Chalcedon as I. 4 describes it.
+/* What goes with the acts beside the map: the two councils of 431, the nave at Chalcedon as I. 4 describes it, and the men on trial in 649.
    Every bishop keeps one dot, which moves when the acts say that he did. */
 
 type XY = [number, number];
@@ -94,5 +94,19 @@ export function Nave({ acts, step, shade }: Props) {
       </svg>
       <figcaption>{acts.guide.seating?.[mode] || acts.guide.seating?.plain}</figcaption>
     </figure>
+  );
+}
+
+export function OnTrial({ acts, step }: Props) {
+  return (
+    <table className="on-trial">
+      <thead><tr><th scope="col">Name</th><th scope="col">At this step</th></tr></thead>
+      <tbody>
+        {acts.guide.accused!.map((a) => {
+          const [stage, text] = acts.reached(a.condemned, step) ? ["condemned", "Condemned"] : acts.reached(a.read, step) ? ["read", "His own words read out"] : acts.reached(a.named, step) ? ["named", "Accused"] : ["none", "Not yet named"];
+          return <tr key={a.name} data-stage={stage}><th scope="row">{a.name}</th><td>{text}</td></tr>;
+        })}
+      </tbody>
+    </table>
   );
 }

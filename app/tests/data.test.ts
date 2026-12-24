@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, test } from "vitest";
+import { createActs, type ActsFile, type Guide } from "../src/acts-model";
 import { read, start, write } from "../src/address";
 import { search, type Selection, type Study } from "../src/atlas-data";
 import { applyCorrections } from "../src/corrections";
@@ -441,5 +442,25 @@ describe("bad entries are refused", () => {
     const d = data();
     spoil(d);
     expect(check(d).join("\n")).toMatch(message);
+  });
+});
+
+describe("the acts told step by step", () => {
+  const files = readdirSync(new URL("../data/acts", import.meta.url)).map((f) => f.replace(".json", ""));
+  test.each(files)("%s", (id) => {
+    const file: ActsFile = json(`../../data/${id.replaceAll("-", "_")}_acts.json`);
+    const guide: Guide = json(`acts/${id}.json`);
+    const acts = createActs(file, guide);
+    const steps = new Set(file.sessions.flatMap((s) => s.beats.map((_, i) => `${s.id}-${i + 1}`)));
+    file.sessions.forEach((s, si) => {
+      if (s.list) expect(guide.kinds, s.id).toHaveProperty(s.list.kind);
+      s.beats.forEach((b, bi) => {
+        for (const seeId of (b.map.hl ?? []).flatMap((h) => h.ids)) expect(acts.byId.has(seeId), `${b.t}: ${seeId}`).toBe(true);
+        for (const l of acts.linksOf(b.map)) expect(acts.byId.has(l.to) && acts.linked(l).length > 0, b.t).toBe(true);
+        expect(acts.draw([si, bi]).length, b.t).toBeGreaterThan(0);
+        expect(acts.legend([si, bi]).length, b.t).toBeGreaterThan(0);
+      });
+    });
+    for (const a of guide.accused ?? []) expect([a.named, a.read, a.condemned].every((x) => steps.has(x)), a.name).toBe(true);
   });
 });

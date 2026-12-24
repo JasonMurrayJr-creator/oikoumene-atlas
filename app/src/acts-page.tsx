@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Nave, TwoCouncils } from "./ActsDiagram";
+import { Nave, OnTrial, TwoCouncils } from "./ActsDiagram";
 import { TONES, toneOf, type ActsModel, type Drawn, type Quote, type Session, type Step } from "./acts-model";
 import { BaseMap, onScreen, type Padding, type Target, type View } from "./BaseMap";
 import type { Bounds, CouncilConfig } from "./council-model";
@@ -79,7 +79,7 @@ export function ActsPage({ acts, config }: { acts: ActsModel; config: CouncilCon
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const Diagram = guide.seating ? Nave : TwoCouncils;
+  const [heading, Diagram] = guide.accused ? (["The accused", OnTrial] as const) : guide.seating ? (["In the nave", Nave] as const) : (["Two councils", TwoCouncils] as const);
   return (
     <div className="atlas council-map acts-map">
       <SiteBar page="councils" />
@@ -98,7 +98,7 @@ export function ActsPage({ acts, config }: { acts: ActsModel; config: CouncilCon
               return <li key={r.text}><i style={r.how === "lit" ? { background: c } : { border: `2px solid ${c}`, opacity: r.how === "ghost" ? 0.6 : 1 }} />{r.text}</li>;
             })}
           </ul>
-          <h2>{guide.seating ? "In the nave" : "Two councils"}</h2>
+          <h2>{heading}</h2>
           <Diagram acts={acts} step={step} shade={shade} />
         </section>
 
@@ -227,7 +227,7 @@ function Notes({ acts: { guide } }: { acts: ActsModel }) {
     <article>
       <header><h2>How this was made</h2></header>
       {guide.about.filter((a) => a.text.length).map((a) => <section key={a.title}><h3>{a.title}</h3>{a.text.map((t) => <p key={t} className="gap">{t}</p>)}</section>)}
-      <p><a href={`./data/${guide.council.replace("-", "_")}_acts.json`}>Get the data behind these steps (JSON)</a></p>
+      <p><a href={`./data/${guide.council.replaceAll("-", "_")}_acts.json`}>Get the data behind these steps (JSON)</a></p>
     </article>
   );
 }

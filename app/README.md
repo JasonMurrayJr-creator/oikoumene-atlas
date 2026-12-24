@@ -4,7 +4,7 @@ The home page, the unified map and the council pages, built with React, TypeScri
 
 - `index.html`: the home page, with all 36 councils on one line of time, the three saints, how sure the places are, and the data
 - `nicaea-325.html` and 35 more, one for each council: who took part, where they came from and how sure the place is. All 36 share one design
-- `ephesus-431-acts.html` and `chalcedon-451-acts.html`: the acts of these two councils, step by step
+- `ephesus-431-acts.html`, `chalcedon-451-acts.html` and `lateran-649-acts.html`: the acts of these three councils, step by step
 - `atlas.html`: one map across time. It holds three saints so far: St. Maximus the Confessor, with six councils from 636 to 681 and his three exiles; St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
 
@@ -22,7 +22,7 @@ To walk through the map in a real browser at several sizes, with and without Web
 These need `npm run build`, then `npm run preview -- --port 4173` in a second terminal, and the path of a browser in `CHROME`:
 
 - `node tests/councils-check.mjs` compares each council page with its page on the first site, record by record: every value, colour, filter, region and search. Name councils after it to check only those. It reports differences on three pages, and they are right: the old buttons "Lands taken from the Visigoths" (Orléans 511) and "From the mission in Kent" (Paris 614) found nobody, and a metropolitan of 1590 whose name is not known was called "—".
-- `node tests/acts-check.mjs` compares every step of the two pages of acts in the same way.
+- `node tests/acts-check.mjs` compares every step of the acts of Ephesus and Chalcedon in the same way. The acts of 649 are new, so the first site has nothing to compare them with; `npm test` checks that their steps, sees and lists agree.
 - `node tests/nicaea-check.mjs` does it for Nicaea, then opens it and the home page on a desktop and a phone.
 
 ## Where things are
@@ -68,7 +68,7 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 1. The records are in `data/attestations/councils/<id>.json`, and `data/councils/<id>.json` says how to show them: the facts, filters, colours, views and names on the map. The filters and colours name fields in the records, so no code changes. `src/council-model.ts` describes every field.
 2. Add the council to `data/site/councils.json`, then run `node scripts/make_council_pages.mjs`, which writes the HTML files. The build, the home page and the line of councils pick it up from there.
 3. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical`, `data/western`, `data/persian` or `data/byzantine`, or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
-4. The two pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`.
+4. The three pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`, which also chooses what stands beside the map: `seating` for the nave of Chalcedon, `accused` for the men on trial in 649, and otherwise the two councils of Ephesus.
 
 ## Rules the data checks enforce
 

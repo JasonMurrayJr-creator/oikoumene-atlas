@@ -101,7 +101,7 @@
  "foremost": [],
  "shortLabels": {"L649-101": "Milan", "L649-099": "Dor", "L649-003": "Cagliari"},
  "people": {},
- "links": [{"text": "See the council in the life of St. Maximus", "href": "./atlas.html#council-lateran-649--maximus"}],
+ "links": [{"text": "Follow the acts of the council, step by step", "href": "./lateran-649-acts.html"}, {"text": "See the council in the life of St. Maximus", "href": "./atlas.html#council-lateran-649--maximus"}],
  "views": [
   {"id": "full", "label": "Whole council", "bounds": [6, 30.5, 36.5, 47.5]},
   {"id": "italy", "label": "Italy and the islands", "bounds": [6.5, 36.4, 19.5, 47]},

@@ -5,7 +5,7 @@ export interface ActsSee {
   allegiance?: string; side_at_session_I?: string; absent_signed_by_metropolitan?: boolean;
 }
 export interface Mark { ids: string[]; c: string; g?: string; label?: string; x?: boolean; ring?: boolean; show?: boolean }
-export interface Link { to: string; c: string; label: string; prov?: string[]; dio?: string[]; rank?: string }
+export interface Link { to: string; c: string; label: string; prov?: string[]; dio?: string[]; rank?: string; list?: string }
 export interface Scene { lit: string | string[] | null; ghost?: string | string[]; color: "party" | "sides" | "plain"; fit: string | [number, number, number, number]; hl?: Mark[]; links?: Link | Link[]; move?: string; absent?: number; bec?: number }
 export interface Quote { q: string; who?: string; page: string; doc?: number; vol?: number; cite?: string }
 export interface Seats { c?: string | null; e?: string | null; etitle?: string }
@@ -18,8 +18,10 @@ export interface Session {
 export interface ActsFile { sessions: Session[]; groups: Record<string, string[]>; sees: ActsSee[] }
 export interface Guide {
   council: string; title: string; book: string; kinds: Record<string, [string, string]>; groups: Record<string, string>; lists: Record<string, string>; ghosts: Record<string, string>;
-  about: { title: string; text: string[] }[]; shortLists?: Record<string, string>; seating?: Record<string, string>;
+  about: { title: string; text: string[] }[]; shortLists?: Record<string, string>; seating?: Record<string, string>; accused?: Accused[];
 }
+/* Someone on trial, with the steps ("S1-2") at which he is accused, his own words are read out, and he is condemned. */
+export interface Accused { name: string; named: string; read: string; condemned: string }
 export type Step = [session: number, moment: number];
 
 export const TONES: Record<Tone, { dark: string; light: string }> = {
@@ -54,7 +56,7 @@ export function createActs(file: ActsFile, guide: Guide) {
     return new Set(groups.flatMap((g) => file.groups[g]!));
   }
   const linksOf = (m: Scene) => (m.links ? [m.links].flat() : []);
-  const linked = (l: Link) => file.sees.filter((s) => s.id !== l.to && s.lists.length > 0 && !s.absent_signed_by_metropolitan && (!l.prov || l.prov.includes(s.province)) && (!l.dio || l.dio.includes(s.diocese)) && (!l.rank || s.rank === l.rank));
+  const linked = (l: Link) => file.sees.filter((s) => s.id !== l.to && s.lists.length > 0 && !s.absent_signed_by_metropolitan && (!l.prov || l.prov.includes(s.province)) && (!l.dio || l.dio.includes(s.diocese)) && (!l.rank || s.rank === l.rank) && (!l.list || s.lists.includes(l.list)));
 
   function draw(step: Step): Drawn[] {
     const m = file.sessions[step[0]]!.beats[step[1]]!.map;
@@ -87,13 +89,19 @@ export function createActs(file: ActsFile, guide: Guide) {
     } else if (m.lit) rows.push({ how: "lit", tone: "cream", text: listName(keys(m.lit)[0]!) });
     rows.push(...linksOf(m).map((l) => ({ how: "lit" as const, tone: toneOf(l.c), text: l.label })));
     if (m.absent) rows.push({ how: "hollow", tone: "cream", text: "Absent, signed for by his metropolitan" });
-    if (m.ghost) rows.push(...(m.color === "party" ? keys(m.ghost).map((k) => guide.ghosts[k] ?? listName(k)) : [m.ghost === "VI9" ? "Signed the Definition, not this decree" : "In the Session I list, not in this one"]).map((text) => ({ how: "ghost" as const, tone: "grey" as const, text })));
+    if (m.ghost) rows.push(...(m.color === "party" ? keys(m.ghost).map((k) => guide.ghosts[k] ?? listName(k)) : guide.ghosts[keys(m.ghost)[0]!] ? [guide.ghosts[keys(m.ghost)[0]!]!] : [m.ghost === "VI9" ? "Signed the Definition, not this decree" : "In the Session I list, not in this one"]).map((text) => ({ how: "ghost" as const, tone: "grey" as const, text })));
     for (const h of m.hl ?? []) {
       const text = h.label ?? (h.g && guide.groups[h.g]) ?? (h.ids.length === 1 ? `${byId.get(h.ids[0]!)?.see}${h.x ? " (deposed)" : ""}` : "Named at this moment");
       if (!rows.some((r) => r.text === text)) rows.push({ how: "ring", tone: toneOf(h.c), text });
     }
     return rows;
   }
-  return { ...file, guide, byId, draw, legend, crossed, linksOf, linked, partyTone, side };
+  /* Whether a step such as "S1-2" has been reached. */
+  const reached = (address: string, [si, bi]: Step) => {
+    const [id, n] = address.split("-");
+    const at = file.sessions.findIndex((s) => s.id === id);
+    return at < si || (at === si && Number(n) - 1 <= bi);
+  };
+  return { ...file, guide, byId, reached, draw, legend, crossed, linksOf, linked, partyTone, side };
 }
 export type ActsModel = ReturnType<typeof createActs>;

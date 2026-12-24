@@ -1,0 +1,3972 @@
+{
+ "title": "The acts of the Lateran Synod (649), step by step",
+ "source": "Richard Price, The Acts of the Lateran Synod of 649, Translated Texts for Historians 61 (Liverpool University Press, 2014)",
+ "note": "Summaries are paraphrases; quotations are short and cited by page. African sees are matched by name to the atlas lists of 256, 411 and 484.",
+ "sessions": [
+  {
+   "id": "S1",
+   "short": "I",
+   "label": "First session",
+   "date": "5 October 649",
+   "day": 1,
+   "title": "St. Martin puts four patriarchs on trial",
+   "place": "The Lateran basilica in Rome",
+   "presided": "Pope St. Martin",
+   "intro": "111–113",
+   "list": {
+    "key": "ATT1",
+    "ref": "pp. 113–115",
+    "n": 105,
+    "kind": "att",
+    "mapped": 99
+   },
+   "summary": "Pope St. Martin opened the synod in the Lateran basilica with the Gospels on display and 105 names on the list. He accused Cyrus of Alexandria and three patriarchs of Constantinople, Sergius, Pyrrhus and Paul, of teaching that Christ has a single will and a single operation. Ravenna sent excuses and support, and the bishops agreed to hear a few accusers first and then to judge the accused by what they had written.",
+   "beats": [
+    {
+     "t": "The Gospels are set out",
+     "ref": "pp. 113–115",
+     "text": "The minutes date the meeting by the ninth year of the emperor Constans II, whose policy it was about to condemn. The open Gospel book was the usual sign that Christ himself presided. Most of the bishops came from Italy and Sicily, with a few from Sardinia and Corsica.",
+     "quote": {
+      "q": "there presided Martin the most holy and most blessed pope of the apostolic see of the city of Rome, with the holy and sacred and venerable gospels lying displayed",
+      "who": "The opening of the minutes",
+      "page": "113–114"
+     },
+     "map": {
+      "lit": "ATT1",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "St. Martin names the accused",
+     "ref": "pp. 117–119",
+     "text": "After the chief notary asks why they have been called together, St. Martin answers with a long address. The trouble began, he says, with the nine chapters that Cyrus published at Alexandria in 633, and Sergius then defended the same teaching in the Ekthesis, issued in the name of the emperor Heraclius.",
+     "quote": {
+      "q": "I am referring to Cyrus who was bishop of the church of Alexandria, Sergius who presided over the church of Byzantium, and those who followed him in succession, Pyrrhus and Paul",
+      "who": "Pope St. Martin",
+      "page": "118"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "ALEX"
+        ],
+        "c": "red",
+        "label": "Cyrus of Alexandria",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Sergius, Pyrrhus and Paul of Constantinople",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Pyrrhus and Paul",
+     "ref": "pp. 123–124",
+     "text": "Pyrrhus had come to Rome and signed a condemnation of his own teaching, and then went back to it. Paul had persuaded the emperor to issue the Typos, which forbade the whole argument, and he had the altar of the papal chapel in Constantinople overturned and the pope's envoys persecuted.",
+     "quote": {
+      "q": "he later like an unclean dog returned to his own vomit of impiety",
+      "who": "Pope St. Martin, on Pyrrhus",
+      "page": "123"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Pyrrhus and Paul of Constantinople",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Complaints from abroad",
+     "ref": "pp. 112, 124–125",
+     "text": "St. Martin says he called the bishops together because so many of the orthodox had written or come to Rome in person. Price points out that the protests came essentially from Africa and from churchmen of Palestine.",
+     "quote": {
+      "q": "they caused alarm to almost the whole world",
+      "who": "Pope St. Martin",
+      "page": "124"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "CARTH"
+        ],
+        "c": "teal",
+        "label": "Africa",
+        "show": true
+       },
+       {
+        "ids": [
+         "JER"
+        ],
+        "c": "teal",
+        "label": "Palestine",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Ravenna sends a letter",
+     "ref": "pp. 126–128",
+     "text": "Bishop Maurus of Ravenna has stayed at home, and Maurus of Cesena and the presbyter Deusdedit bring his letter. He writes that the army and the people kept him because of raids and because the exarch was away. He also professes two operations and two wills in Christ. Price suspects that the lines approving the synod's decrees in advance were added while the letter was being translated (p. 113).",
+     "quote": {
+      "q": "I entreat your apostolic office to deign to accept me not as absent but as present and eager",
+      "who": "Maurus of Ravenna, by letter",
+      "page": "127"
+     },
+     "map": {
+      "lit": "ATT1",
+      "color": "plain",
+      "fit": [
+       9,
+       16,
+       40.8,
+       46.2
+      ],
+      "hl": [
+       {
+        "ids": [
+         "L649-005"
+        ],
+        "c": "blue",
+        "label": "Ravenna, whose bishop stayed away",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-004"
+        ],
+        "c": "teal",
+        "label": "Cesena, whose bishop spoke for him",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Judge them from their own writings",
+     "ref": "pp. 128–130",
+     "text": "Maximus of Aquileia argues that whoever denies the two wills denies the two natures as well, and so rejects Chalcedon. He proposes hearing one or two accusers and then turning to what the accused wrote. His see was at Grado by this time, in the lagoon, because the Lombards held the mainland.",
+     "quote": {
+      "q": "Since they are accused by their own writings, with which they have alarmed the world, an accusation on other grounds is acknowledged to be somewhat superfluous",
+      "who": "Maximus of Aquileia",
+      "page": "130"
+     },
+     "map": {
+      "lit": "ATT1",
+      "color": "plain",
+      "fit": [
+       6,
+       19,
+       36,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "L649-002"
+        ],
+        "c": "teal",
+        "label": "Maximus of Aquileia",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The bishops agree",
+     "ref": "pp. 130–131",
+     "text": "Deusdedit of Cagliari supports the plan, and a speech given to all the bishops together accepts it. Price thinks that speech was composed afterwards out of shouts of approval (p. 113).",
+     "quote": {
+      "q": "the pious faith of the holy fathers and councils is being subverted by those who teach as doctrine that the Godhead and manhood of Christ have a single will and operation",
+      "who": "All the bishops",
+      "page": "130–131"
+     },
+     "map": {
+      "lit": "ATT1",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-003"
+        ],
+        "c": "teal",
+        "label": "Deusdedit of Cagliari",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "short": "II",
+   "label": "Second session",
+   "date": "8 October 649",
+   "day": 4,
+   "title": "The accusers are heard",
+   "place": "The Lateran basilica in Rome",
+   "presided": "Pope St. Martin",
+   "datenote": "Stephen's petition is dated Thursday 8 October in the Greek text and Tuesday 6 October in the Latin (Price, p. 149 n. 70).",
+   "intro": "132–139",
+   "list": {
+    "key": "ATT1",
+    "ref": "p. 139",
+    "n": 105,
+    "kind": "att",
+    "mapped": 99
+   },
+   "summary": "The day belonged to people from outside Italy. Stephen of Dora told the bishops of the oath he had sworn to St. Sophronius at Calvary, a group of Greek monks living in the West handed in a petition, and letters were read from Cyprus and from the churches of Africa. St. Martin then declared that enough witnesses had been heard.",
+   "beats": [
+    {
+     "t": "Stephen of Dora at the doors",
+     "ref": "pp. 142–143",
+     "text": "The chief notary reports that a bishop from Palestine is standing outside and asks to come in. Stephen takes his seat and hands over a petition, which is read aloud in Latin. He traces the error back past Cyrus to Theodore, once bishop of Pharan in Sinai.",
+     "quote": {
+      "q": "first of all Theodore bishop of Pharan, then Cyrus of Alexandria, and subsequently Sergius of Constantinople and his successors Pyrrhus and Paul",
+      "who": "Stephen of Dora",
+      "page": "143"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-099"
+        ],
+        "c": "teal",
+        "label": "Stephen of Dora",
+        "show": true
+       },
+       {
+        "ids": [
+         "PHARAN"
+        ],
+        "c": "red",
+        "label": "Theodore of Pharan",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The oath at Calvary",
+     "ref": "pp. 144–145",
+     "text": "Stephen says that St. Sophronius, patriarch of Jerusalem, could not travel himself because of the Arab invasion. So he took Stephen to Calvary and bound him by an oath to go to Rome and not to stop asking until the teaching was condemned.",
+     "quote": {
+      "q": "Therefore proceed in haste from one end of the world to the other until you come to the apostolic see",
+      "who": "St. Sophronius, as Stephen reports him",
+      "page": "145"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "JER"
+        ],
+        "c": "gold",
+        "label": "Jerusalem, where St. Sophronius made him swear",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-099"
+        ],
+        "c": "teal",
+        "label": "Stephen of Dora",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "A third journey to Rome",
+     "ref": "pp. 146–148",
+     "text": "This is his third visit, and he says that orders had gone out to arrest him on the way. Pope Theodore had made him his representative in Palestine, with power to depose the bishops whom Sergius of Joppa had ordained there. He asks the synod to finish what St. Sophronius began.",
+     "quote": {
+      "q": "sending instructions about me through places and regions that I should be apprehended and sent to them in irons",
+      "who": "Stephen of Dora",
+      "page": "146"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-099"
+        ],
+        "c": "teal",
+        "label": "Stephen of Dora",
+        "show": true
+       },
+       {
+        "ids": [
+         "JOPPA"
+        ],
+        "c": "red",
+        "label": "Joppa, whose bishop ordained others against the canons",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The Greek monks, St. Maximus among them",
+     "ref": "pp. 150–156",
+     "text": "Monks and abbots from the East who had settled in Rome and Africa ask for the accused to be condemned by name and for the minutes to be put into Greek. The Typos, they say, leaves Christ with no will at all. Thirty-six of them sign, and no. 34 is “Maximus, monk”, who is presumed to be St. Maximus the Confessor. The minutes mention him nowhere else.",
+     "quote": {
+      "q": "without mind or soul or motion, like the lifeless idols of the nations",
+      "who": "The monks, on Christ as the Typos would have him",
+      "page": "153"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": "full",
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople, where the Typos was issued",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "A letter from Cyprus",
+     "ref": "pp. 157–159",
+     "text": "The notaries bring older letters out of the archive. In this one, dated 29 May 643, Archbishop Sergius of Cyprus tells Pope Theodore that he rejects the new teaching and looks to Rome. Price notes that he later changed sides (p. 132 n. 2).",
+     "quote": {
+      "q": "on your foundation the pillars of the church are fixed",
+      "who": "Sergius of Cyprus to Pope Theodore, 643",
+      "page": "158"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "CYPR"
+        ],
+        "c": "teal",
+        "label": "Sergius of Cyprus",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Letters from Africa",
+     "ref": "pp. 161–169",
+     "text": "Three African primates had written to Pope Theodore in 646, and the bishops of Byzacena had written to the emperor, asking him to bring Patriarch Paul back into line. Forty-two of them signed. The map shows the eleven whose sees can be placed with some confidence.",
+     "quote": {
+      "q": "compel Paul our brother, bishop of the church of Constantinople, to hold orthodox beliefs together with us",
+      "who": "The bishops of Byzacena to Constans II",
+      "page": "166"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       5,
+       38,
+       32.5,
+       43
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople, where the letter was addressed",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ],
+      "links": {
+       "to": "CPLE",
+       "c": "teal",
+       "label": "Bishops of Byzacena who wrote to the emperor",
+       "list": "BYZ"
+      }
+     }
+    },
+    {
+     "t": "Carthage and its province",
+     "ref": "pp. 170–186",
+     "text": "Sixty-eight bishops of Proconsularis wrote to Paul himself, with passages from St. Ambrose and St. Augustine, and twenty-four of their sees can be placed. Victor, the new bishop of Carthage, wrote to the pope. One scholar, Riedinger, doubted that these letters are genuine. Price defends them, but adds that support fell well short of the whole African church (pp. 133–135).",
+     "quote": {
+      "q": "who is so senseless as to dare to proclaim with sacrilegious voice that in our Lord Jesus Christ there is only one will or one operation",
+      "who": "Victor of Carthage to Pope Theodore, 646",
+      "page": "184"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       5,
+       38,
+       32.5,
+       43
+      ],
+      "ghost": "ATT1",
+      "hl": [
+       {
+        "ids": [
+         "CARTH"
+        ],
+        "c": "gold",
+        "label": "Victor of Carthage",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Paul of Constantinople, to whom they wrote",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ],
+      "links": {
+       "to": "CPLE",
+       "c": "teal",
+       "label": "Bishops of Proconsularis who wrote to Paul",
+       "list": "PRO"
+      }
+     }
+    },
+    {
+     "t": "Enough accusers",
+     "ref": "pp. 186–189",
+     "text": "St. Martin says that two or three witnesses would have been sufficient and that the synod has now heard a crowd of them. The writings of the accused will be examined at the next session.",
+     "quote": {
+      "q": "now the time has come for the writings of each of the persons under accusation to be brought before us and canonically examined",
+      "who": "Pope St. Martin",
+      "page": "189"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "short": "III",
+   "label": "Third session",
+   "date": "17 October 649",
+   "day": 13,
+   "title": "The accused in their own words",
+   "place": "The Lateran basilica in Rome",
+   "presided": "Pope St. Martin",
+   "intro": "190–199",
+   "list": {
+    "key": "ATT3",
+    "ref": "pp. 200–202",
+    "n": 106,
+    "kind": "att",
+    "mapped": 100
+   },
+   "summary": "The notaries read out extracts from Theodore of Pharan, Cyrus, Sergius and Pyrrhus, and St. Martin answered them. The sharpest moment came when the synod compared Cyrus's quotation from St. Dionysius with the book itself and found that one word had been changed. The Ekthesis of Heraclius was then read in full.",
+   "beats": [
+    {
+     "t": "Begin with Theodore of Pharan",
+     "ref": "pp. 203–206",
+     "text": "Sergius of Tempsa asks for Theodore's book first, since Stephen had named him as the one who began it. Eleven extracts are read. Theodore speaks of everything Christ did as one operation, with the Word as its craftsman and the manhood as its instrument.",
+     "quote": {
+      "q": "everything whatsoever to do with the incarnation of Christ the Saviour one divine and truly salvific operation",
+      "who": "Theodore of Pharan",
+      "page": "205"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "L649-006"
+        ],
+        "c": "teal",
+        "label": "Sergius of Tempsa",
+        "show": true
+       },
+       {
+        "ids": [
+         "PHARAN"
+        ],
+        "c": "red",
+        "label": "Theodore of Pharan",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "St. Martin answers Theodore",
+     "ref": "pp. 206–210",
+     "text": "St. Martin sets four of Theodore's statements beside passages of the fathers and the definition of Chalcedon, and says that they condemn him. Price thinks he misreads Theodore (p. 192).",
+     "quote": {
+      "q": "he has been shown to hold different opinions than the holy fathers and to oppose the definitions of fathers and councils",
+      "who": "Pope St. Martin",
+      "page": "210"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "PHARAN"
+        ],
+        "c": "red",
+        "label": "Theodore of Pharan",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Cyrus and “one theandric operation”",
+     "ref": "pp. 210–216",
+     "text": "At the request of Benedict of Ajaccio, the synod hears the seventh of the nine chapters that Cyrus had used to reunite the churches of Egypt. It says that Christ did what is divine and what is human by a single operation, and it claims St. Dionysius for this. The letter in which Sergius congratulated him is read after it.",
+     "quote": {
+      "q": "performing what is divine and what is human by one theandric operation (according to the sainted Dionysius)",
+      "who": "Cyrus of Alexandria, the seventh chapter",
+      "page": "212"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "L649-008"
+        ],
+        "c": "teal",
+        "label": "Benedict of Ajaccio",
+        "show": true
+       },
+       {
+        "ids": [
+         "ALEX"
+        ],
+        "c": "red",
+        "label": "Cyrus of Alexandria",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Sergius of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The book is fetched",
+     "ref": "pp. 216–218",
+     "text": "Sergius of Tempsa asks to see the letter of St. Dionysius for himself. A notary brings the book from the papal library, and it says “new” where Cyrus had written “one”. St. Martin accuses Cyrus and Sergius of altering the text.",
+     "quote": {
+      "q": "exercised for us a new operation, the theandric",
+      "who": "St. Dionysius, letter to Gaius, as read to the synod",
+      "page": "217"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "L649-006"
+        ],
+        "c": "teal",
+        "label": "Sergius of Tempsa",
+        "show": true
+       },
+       {
+        "ids": [
+         "ALEX"
+        ],
+        "c": "red",
+        "label": "Cyrus of Alexandria",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Sergius of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Pyrrhus had admitted it",
+     "ref": "p. 224",
+     "text": "Deusdedit of Cagliari produces a text in which Pyrrhus concedes that the word was changed and says that no harm was meant.",
+     "quote": {
+      "q": "the document contained in all truth ‘one’ instead of ‘new’, not with ill intent (perish the thought!)",
+      "who": "Pyrrhus of Constantinople",
+      "page": "224"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "L649-003"
+        ],
+        "c": "teal",
+        "label": "Deusdedit of Cagliari",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Pyrrhus of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The Ekthesis is read",
+     "ref": "pp. 226–230",
+     "text": "This is the statement of faith that Heraclius issued and Sergius wrote. It tells everyone to stop speaking of either one operation or two, and then professes a single will in Christ.",
+     "quote": {
+      "q": "we profess one will in our Lord Jesus Christ true God",
+      "who": "The Ekthesis",
+      "page": "229"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople, where the Ekthesis was posted",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Who had approved it",
+     "ref": "pp. 231–236",
+     "text": "Extracts follow from two synods at Constantinople, under Sergius in 638 and then under Pyrrhus, which had confirmed the Ekthesis. Amabilis of Ostia asks for the letter in which Cyrus welcomed it. St. Martin then closes the session. Price observes that the synod passed over how much the two sides had in common (pp. 194–195).",
+     "quote": {
+      "q": "not only once or twice but many times",
+      "who": "Cyrus of Alexandria, on how often he read the Ekthesis",
+      "page": "235"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "L649-055"
+        ],
+        "c": "teal",
+        "label": "Amabilis of Ostia",
+        "show": true
+       },
+       {
+        "ids": [
+         "ALEX"
+        ],
+        "c": "red",
+        "label": "Cyrus of Alexandria",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Sergius and Pyrrhus of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "short": "IV",
+   "label": "Fourth session",
+   "date": "19 October 649",
+   "day": 15,
+   "title": "The patriarch in office and the emperor's edict",
+   "place": "The Lateran basilica in Rome",
+   "presided": "Pope St. Martin",
+   "intro": "237–243",
+   "list": {
+    "key": "ATT3",
+    "ref": "pp. 244–246",
+    "n": 106,
+    "kind": "att",
+    "mapped": 100
+   },
+   "summary": "The bishops asked for Paul, the reigning patriarch of Constantinople, to be judged with the others, and for the emperor's Typos to be examined. After both had been read, the synod heard the creeds and definitions of the five councils, to show that none of them taught a single will.",
+   "beats": [
+    {
+     "t": "They contradict each other",
+     "ref": "pp. 246–252",
+     "text": "St. Martin argues that the accused have condemned themselves, since the Ekthesis forbids talk of one operation and its own authors had taught it. He asks for the decrees of the councils to be brought, because the accused had claimed them for their side.",
+     "quote": {
+      "q": "in their madness they even turned against themselves, condemning themselves utterly",
+      "who": "Pope St. Martin",
+      "page": "252"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "ALEX"
+        ],
+        "c": "red",
+        "label": "Cyrus of Alexandria",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Sergius and Pyrrhus of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Add Paul to the accused",
+     "ref": "pp. 252–254",
+     "text": "The request comes from Benedict of Ajaccio, and then from all the bishops. Price thinks this was arranged so that the pope would not carry the responsibility alone for putting a reigning patriarch and an imperial edict on trial (p. 238).",
+     "quote": {
+      "q": "let Paul be added to those like-minded according to the request of our God-beloved fellow-bishop Benedict",
+      "who": "All the bishops",
+      "page": "253"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "L649-008"
+        ],
+        "c": "teal",
+        "label": "Benedict of Ajaccio",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Paul of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Paul's letter to Pope Theodore",
+     "ref": "pp. 254–260",
+     "text": "Writing in May 645, Paul begins with brotherly love and patience and then professes one will in Christ, so as not to set Christ against himself. He adds that Sergius and Pope Honorius had both taught the same. Price calls the letter “a masterpiece of feline suavity” (p. 238).",
+     "quote": {
+      "q": "it is not good for those calumniated to calumniate in return",
+      "who": "Paul of Constantinople to Pope Theodore, 645",
+      "page": "255"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Paul of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The Typos of Constans II",
+     "ref": "pp. 262–263",
+     "text": "The edict of 648 describes both opinions evenly and forbids anyone to argue for either. Bishops and clergy who disobey will lose their rank, monks will be expelled, nobles will lose their property, and commoners will be beaten and exiled for life.",
+     "quote": {
+      "q": "from now on to be denied the licence to conduct any dispute, contention or controversy with one another over one will or one operation or two operations and two wills",
+      "who": "The Typos",
+      "page": "262–263"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople, where the Typos was issued",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "A good aim, wrongly pursued",
+     "ref": "pp. 264–267",
+     "text": "The synod praises the emperor's wish for peace, but answers that peace cannot be bought by silencing true teaching along with false. It goes on to say that the Typos denies Christ any will at all. Price holds that this misreads what was only a ban on discussion (pp. 243–244).",
+     "quote": {
+      "q": "it is not a good thing to do so by suppressing the good together with the bad",
+      "who": "The synod",
+      "page": "264"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople, where the Typos was issued",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The five councils are read",
+     "ref": "pp. 268–278",
+     "text": "The notaries read the creeds of Nicaea and Constantinople, the Twelve Chapters of St. Cyril, the definition of Chalcedon and the canons of the council of 553.",
+     "src": "268–278",
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "St. Martin as Daniel",
+     "ref": "pp. 278–285",
+     "text": "Maximus of Aquileia compares the councils to Susanna, falsely accused by the elders, and St. Martin to the young Daniel who questioned them one at a time. The fathers of the church are to be read at the next session.",
+     "quote": {
+      "q": "God roused the holy spirit of a zealous man whose name was Martin",
+      "who": "Maximus of Aquileia",
+      "page": "279"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": [
+       6,
+       19,
+       36,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "L649-002"
+        ],
+        "c": "teal",
+        "label": "Maximus of Aquileia",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "short": "V",
+   "label": "Fifth session",
+   "date": "31 October 649",
+   "day": 27,
+   "title": "The fathers are read and the sentence is given",
+   "place": "The Lateran basilica in Rome",
+   "presided": "Pope St. Martin",
+   "intro": "286–301",
+   "list": {
+    "key": "ATT3",
+    "ref": "pp. 301–303",
+    "n": 106,
+    "kind": "att",
+    "mapped": 100
+   },
+   "summary": "In the last and longest session the synod heard 165 short passages, first from the fathers and then from condemned heretics. Speeches on Christ's prayer in Gethsemane followed. The bishops then approved twenty chapters that define two wills and two operations in Christ, and signed the condemnation of five men, the Ekthesis and the Typos.",
+   "beats": [
+    {
+     "t": "Whom the church counts as fathers",
+     "ref": "pp. 303–305",
+     "text": "Leontius of Naples asks for the decree of the council of 553 that names twelve fathers and teachers to be followed in everything. It is read before any of their writings.",
+     "quote": {
+      "q": "every Christian is to accept and profess the statements and doctrines of the holy fathers",
+      "who": "Leontius of Naples",
+      "page": "304"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": [
+       6,
+       19,
+       36,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "L649-086"
+        ],
+        "c": "teal",
+        "label": "Leontius of Naples",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Passages from the fathers",
+     "ref": "pp. 306–344",
+     "text": "Four collections are read, on operations and on wills, first in general and then in Christ. Price presumes that the Greek monks around St. Maximus put them together. All twenty-seven passages quoted in one of his short works turn up here, for the most part in the same order (p. 288).",
+     "quote": {
+      "q": "Therefore the operations are two, just as the essences are, while he who operates is one, the same both God and man",
+      "who": "The last passage read from the fathers",
+      "page": "344"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The synod states what it believes",
+     "ref": "pp. 344–347",
+     "text": "The synod says that the fathers have now been heard and that they taught two wills and two operations. It claims to add nothing to them and to take nothing away.",
+     "quote": {
+      "q": "We believe as the fathers believed, we preach as they preached, we teach as they taught",
+      "who": "The synod",
+      "page": "346"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Passages from the heretics",
+     "ref": "pp. 347–361",
+     "text": "Two more collections are read, from writers condemned for running Christ's two natures together and from others condemned for dividing them. St. Martin sets five of their sayings beside sayings of the accused, and asks for a heavier penalty for the accused because they had claimed the fathers as their own.",
+     "quote": {
+      "q": "how is it possible, as they claim, to ‘follow the holy fathers’ and yet openly profess the tenets of the heretics?",
+      "who": "Pope St. Martin",
+      "page": "361"
+     },
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "ghost": "ATT3",
+      "hl": [
+       {
+        "ids": [
+         "ALEX"
+        ],
+        "c": "red",
+        "label": "Cyrus of Alexandria",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Sergius, Pyrrhus and Paul of Constantinople",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The prayer in Gethsemane",
+     "ref": "pp. 361–375",
+     "text": "The accused had asked how Christ could have two wills without being at war with himself. Maximus of Aquileia, Deusdedit of Cagliari and St. Martin answer from his prayer, “let this cup pass from me”. Christ felt the fear of death as we do, accepted the cup with a human will, and healed that will along with the rest of our nature. Price recognises the teaching of St. Maximus here (pp. 296–299).",
+     "quote": {
+      "q": "he healed all the elements of our nature – body, soul, mind, operation and will – through which Adam had willingly transgressed the commandment",
+      "who": "Pope St. Martin",
+      "page": "373"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-002",
+         "L649-003"
+        ],
+        "c": "teal",
+        "label": "Maximus of Aquileia and Deusdedit of Cagliari",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Two wills and two operations",
+     "ref": "pp. 376–380",
+     "text": "The decision takes the form of twenty chapters, each ending with a condemnation. The tenth defines two wills in Christ and the eleventh two operations. Two more reject any attempt to allow both opinions or to silence both, which was the policy of the Typos.",
+     "quote": {
+      "q": "the connaturally united wills, divine and human, of the one and the same Christ God are two",
+      "who": "Chapter 10",
+      "page": "379"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": "full",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Five men condemned by name",
+     "ref": "pp. 381–383",
+     "text": "The eighteenth chapter condemns Theodore of Pharan, Cyrus, Sergius, Pyrrhus and Paul, with the Ekthesis and the Typos. It names the reigning emperor, but lays the blame for the Typos on Paul. Pope Honorius, whom Paul's letter had claimed as an ally, is not mentioned in it.",
+     "quote": {
+      "q": "the most impious Typos recently issued against the catholic church by the now serenely reigning emperor Constantine at the instigation of the same Paul",
+      "who": "Chapter 18",
+      "page": "382"
+     },
+     "map": {
+      "lit": "ATT3",
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "PHARAN"
+        ],
+        "c": "red",
+        "label": "Theodore of Pharan, condemned",
+        "show": true,
+        "x": true
+       },
+       {
+        "ids": [
+         "ALEX"
+        ],
+        "c": "red",
+        "label": "Cyrus of Alexandria, condemned",
+        "show": true,
+        "x": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Sergius, Pyrrhus and Paul, condemned",
+        "show": true,
+        "x": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The bishops sign",
+     "ref": "pp. 384–387",
+     "text": "St. Martin signs first, and then the bishops in the order of the attendance list. Stephen of Dora signs near the end, followed by John of Gabopolis and Victorianus of Uzalis in Africa.",
+     "quote": {
+      "q": "This decree for the confirmation of the orthodox faith and the condemnation of Sergius at one time bishop of Constantinople, Cyrus high-priest of Alexandria, Theodore likewise bishop, Pyrrhus and Paul likewise bishops of Constantinople, together with their heretical writings, I hereby enact and sign",
+      "who": "Pope St. Martin, in the Latin version",
+      "page": "384"
+     },
+     "map": {
+      "lit": "SIG",
+      "color": "plain",
+      "fit": [
+       4,
+       41,
+       26.5,
+       46.5
+      ],
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-099"
+        ],
+        "c": "teal",
+        "label": "Stephen of Dora",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-100"
+        ],
+        "c": "teal",
+        "label": "Victorianus of Uzalis",
+        "show": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AFTER",
+   "short": "After",
+   "label": "After the synod",
+   "date": "from November 649",
+   "day": 58,
+   "title": "The decrees go out and the pope is arrested",
+   "place": "Rome and the places the letters reached",
+   "presided": "No one session: this follows letters and trials",
+   "intro": "77–86, 389–397",
+   "list": {
+    "key": "LATE",
+    "ref": "p. 388",
+    "n": 3,
+    "kind": "late",
+    "mapped": 3
+   },
+   "summary": "Three more bishops added their names. St. Martin sent the minutes to churches in the East and the West and asked the emperor to confirm them. Constans II sent officials to arrest him instead, and both he and St. Maximus died in exile.",
+   "beats": [
+    {
+     "t": "Three late signatures",
+     "ref": "p. 388",
+     "text": "John of Milan and Malliodorus of Tortona lived under Lombard rule and could not attend. Justin, who was doubtless the next bishop of Cagliari after Deusdedit, signed as well.",
+     "src": "388",
+     "map": {
+      "lit": "LATE",
+      "color": "plain",
+      "fit": [
+       6,
+       19,
+       36,
+       46.5
+      ],
+      "ghost": "SIG",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "Letters to the West and the East",
+     "ref": "pp. 78–80, 391–397",
+     "text": "St. Martin wrote to St. Amandus of Maastricht and asked for a synod of Frankish bishops, though nothing shows that one met. He made John of Philadelphia his representative in Palestine and Syria, and he deposed Paul of Thessalonica, who had refused to condemn the accused.",
+     "src": "78–80, 391–397",
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       3,
+       43,
+       27,
+       52
+      ],
+      "ghost": "SIG",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "MAAS"
+        ],
+        "c": "teal",
+        "label": "St. Amandus of Maastricht",
+        "show": true
+       },
+       {
+        "ids": [
+         "PHIL"
+        ],
+        "c": "teal",
+        "label": "John of Philadelphia",
+        "show": true
+       },
+       {
+        "ids": [
+         "CARTH"
+        ],
+        "c": "teal",
+        "label": "The church of Carthage",
+        "show": true
+       },
+       {
+        "ids": [
+         "THESS"
+        ],
+        "c": "red",
+        "label": "Paul of Thessalonica, deposed by St. Martin",
+        "show": true,
+        "x": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "The emperor is asked to agree",
+     "ref": "pp. 78, 393–394",
+     "text": "The synod sent Constans II its minutes in Latin and Greek and promised him victory over the barbarians if he confirmed them. He had already sent a new exarch, Olympius, with orders to arrest St. Martin. Olympius made peace with the pope and turned against the emperor instead.",
+     "src": "78, 81–82, 393–394",
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       10,
+       41,
+       27.5,
+       45.5
+      ],
+      "ghost": "SIG",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constans II at Constantinople",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "St. Martin is taken away",
+     "ref": "pp. 82–83",
+     "text": "A second exarch seized him in June 653 and shipped him to Constantinople. He was tried before the Senate for treason, and when he tried to speak of the Typos he was silenced. His death sentence was changed to exile at Cherson, where he died. The sources give either 16 September 655 or 13 April 656.",
+     "src": "82–83",
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       10,
+       41,
+       27.5,
+       45.5
+      ],
+      "ghost": "SIG",
+      "hl": [
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       },
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople, where he was tried",
+        "show": true
+       },
+       {
+        "ids": [
+         "CHERS"
+        ],
+        "c": "gold",
+        "label": "Cherson, where he died in exile",
+        "show": true
+       }
+      ]
+     }
+    },
+    {
+     "t": "St. Maximus is tried",
+     "ref": "pp. 83–86",
+     "text": "St. Maximus came before the Senate in 655 and was exiled to Thrace. When an envoy told him that the synod of 649 was not valid, because no emperor had ordered it, he answered that right teaching is what makes a synod valid. He was condemned again in 662 and died that August in Lazica.",
+     "src": "83–86",
+     "map": {
+      "lit": null,
+      "color": "plain",
+      "fit": [
+       10,
+       41,
+       27.5,
+       45.5
+      ],
+      "ghost": "SIG",
+      "hl": [
+       {
+        "ids": [
+         "CPLE"
+        ],
+        "c": "red",
+        "label": "Constantinople, where he was tried",
+        "show": true
+       },
+       {
+        "ids": [
+         "L649-001"
+        ],
+        "c": "gold",
+        "label": "Rome, where the synod met",
+        "show": true
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "groups": {},
+ "sees": [
+  {
+   "id": "L649-001",
+   "see": "Rome",
+   "bishop": "Pope St. Martin",
+   "province": "Rome",
+   "diocese": "Italy",
+   "rank": "Bishop of a Major See",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.49169,
+   "latitude": 41.88987
+  },
+  {
+   "id": "L649-002",
+   "see": "Aquileia",
+   "bishop": "Maximus",
+   "province": "Venetia et Histria",
+   "diocese": "Italy",
+   "rank": "Provincial Metropolitan",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.37095,
+   "latitude": 45.76963
+  },
+  {
+   "id": "L649-003",
+   "see": "Cagliari",
+   "bishop": "Deusdedit",
+   "province": "Sardinia",
+   "diocese": "Sardinia and Corsica",
+   "rank": "Provincial Metropolitan",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 9.10952,
+   "latitude": 39.21489
+  },
+  {
+   "id": "L649-004",
+   "see": "Cesena",
+   "bishop": "Maurus",
+   "province": "Flaminia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.2418,
+   "latitude": 44.13511
+  },
+  {
+   "id": "L649-005",
+   "see": "Ravenna",
+   "bishop": "Deusdedit, presbyter, for Bishop Maurus",
+   "province": "Flaminia",
+   "diocese": "Italy",
+   "rank": "Provincial Metropolitan",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.1966,
+   "latitude": 44.41572
+  },
+  {
+   "id": "L649-006",
+   "see": "Tempsa",
+   "bishop": "Sergius",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 16.15963,
+   "latitude": 39.03645
+  },
+  {
+   "id": "L649-007",
+   "see": "Albanum",
+   "bishop": "Epiphanius",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.66021,
+   "latitude": 41.72902
+  },
+  {
+   "id": "L649-008",
+   "see": "Ajaccio",
+   "bishop": "Benedict",
+   "province": "Corsica",
+   "diocese": "Sardinia and Corsica",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 8.738,
+   "latitude": 41.919
+  },
+  {
+   "id": "L649-009",
+   "see": "Horta",
+   "bishop": "Julianus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.38642,
+   "latitude": 42.46033
+  },
+  {
+   "id": "L649-010",
+   "see": "Vibo",
+   "bishop": "Papinius",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 16.09765,
+   "latitude": 38.67558
+  },
+  {
+   "id": "L649-011",
+   "see": "Pisaurum",
+   "bishop": "Maximus",
+   "province": "Flaminia et Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.91577,
+   "latitude": 43.91208
+  },
+  {
+   "id": "L649-012",
+   "see": "Leontini",
+   "bishop": "Lucianus",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.99812,
+   "latitude": 37.28548
+  },
+  {
+   "id": "L649-013",
+   "see": "Ortona",
+   "bishop": "Viator",
+   "province": "Samnium",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.4052,
+   "latitude": 42.3569
+  },
+  {
+   "id": "L649-014",
+   "see": "Formiae",
+   "bishop": "Bonitus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.60353,
+   "latitude": 41.25604
+  },
+  {
+   "id": "L649-015",
+   "see": "Praeneste",
+   "bishop": "Majoranus",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.89231,
+   "latitude": 41.83948
+  },
+  {
+   "id": "L649-016",
+   "see": "Numana",
+   "bishop": "Germanus",
+   "province": "Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.62142,
+   "latitude": 43.51127
+  },
+  {
+   "id": "L649-017",
+   "see": "Perusia",
+   "bishop": "Laurentius",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.38991,
+   "latitude": 43.11119
+  },
+  {
+   "id": "L649-018",
+   "see": "Falerii",
+   "bishop": "Carosus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.35889,
+   "latitude": 42.29984
+  },
+  {
+   "id": "L649-019",
+   "see": "Mevania",
+   "bishop": "Marcianus",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.60939,
+   "latitude": 42.93488
+  },
+  {
+   "id": "L649-020",
+   "see": "Sutrium",
+   "bishop": "Barbatus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.22046,
+   "latitude": 42.24279
+  },
+  {
+   "id": "L649-021",
+   "see": "Messana",
+   "bishop": "Peregrinus",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.55663,
+   "latitude": 38.19225
+  },
+  {
+   "id": "L649-022",
+   "see": "Cerillae",
+   "bishop": "Romanus",
+   "province": "Lucania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.81034,
+   "latitude": 39.71563
+  },
+  {
+   "id": "L649-023",
+   "see": "Locri",
+   "bishop": "Crescentius",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 16.24434,
+   "latitude": 38.2263
+  },
+  {
+   "id": "L649-024",
+   "see": "Agrigentum",
+   "bishop": "Felix",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.58548,
+   "latitude": 37.29059
+  },
+  {
+   "id": "L649-025",
+   "see": "Clusium",
+   "bishop": "Marcellinus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 11.94774,
+   "latitude": 43.01651
+  },
+  {
+   "id": "L649-026",
+   "see": "Volaterrae",
+   "bishop": "Geminianus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 10.86006,
+   "latitude": 43.4016
+  },
+  {
+   "id": "L649-027",
+   "see": "Populonium",
+   "bishop": "Marinianus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 10.48965,
+   "latitude": 42.98824
+  },
+  {
+   "id": "L649-028",
+   "see": "Tifernum Tiberinum",
+   "bishop": "Luminosus",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.24031,
+   "latitude": 43.45742
+  },
+  {
+   "id": "L649-029",
+   "see": "Velitrae",
+   "bishop": "Potentius",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.77721,
+   "latitude": 41.68743
+  },
+  {
+   "id": "L649-030",
+   "see": "Tuscana",
+   "bishop": "Maurus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 11.87028,
+   "latitude": 42.41925
+  },
+  {
+   "id": "L649-031",
+   "see": "Gabii",
+   "bishop": "Pope St. Martin",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.71973,
+   "latitude": 41.88737
+  },
+  {
+   "id": "L649-032",
+   "see": "Spoletium",
+   "bishop": "Adeodatus",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.73839,
+   "latitude": 42.7453
+  },
+  {
+   "id": "L649-033",
+   "see": "Paestum",
+   "bishop": "John",
+   "province": "Lucania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.00508,
+   "latitude": 40.42085
+  },
+  {
+   "id": "L649-034",
+   "see": "Reate",
+   "bishop": "Gaudiosus",
+   "province": "Valeria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.86118,
+   "latitude": 42.40307
+  },
+  {
+   "id": "L649-035",
+   "see": "Taurianum",
+   "bishop": "Laurentius",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.87142,
+   "latitude": 38.39439
+  },
+  {
+   "id": "L649-036",
+   "see": "Tropea",
+   "bishop": "John",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.898,
+   "latitude": 38.677
+  },
+  {
+   "id": "L649-037",
+   "see": "Salernum",
+   "bishop": "Luminosus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.76592,
+   "latitude": 40.67799
+  },
+  {
+   "id": "L649-038",
+   "see": "Buxentum",
+   "bishop": "Sabbatius",
+   "province": "Lucania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.52465,
+   "latitude": 40.07655
+  },
+  {
+   "id": "L649-039",
+   "see": "Tarentum",
+   "bishop": "John",
+   "province": "Apulia et Calabria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 17.23304,
+   "latitude": 40.47379
+  },
+  {
+   "id": "L649-040",
+   "see": "Sipontum",
+   "bishop": "Rufinus",
+   "province": "Apulia et Calabria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.89063,
+   "latitude": 41.60939
+  },
+  {
+   "id": "L649-041",
+   "see": "Ameria",
+   "bishop": "Adeodatus",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.41347,
+   "latitude": 42.55724
+  },
+  {
+   "id": "L649-042",
+   "see": "Capua",
+   "bishop": "Gaudiosus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.25021,
+   "latitude": 41.08609
+  },
+  {
+   "id": "L649-043",
+   "see": "Ferentinum",
+   "bishop": "Bonitus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.25336,
+   "latitude": 41.69269
+  },
+  {
+   "id": "L649-044",
+   "see": "Sena Gallica",
+   "bishop": "Maurus",
+   "province": "Flaminia et Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.21799,
+   "latitude": 43.71498
+  },
+  {
+   "id": "L649-045",
+   "see": "Ancona",
+   "bishop": "Maurosus",
+   "province": "Flaminia et Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.51607,
+   "latitude": 43.61899
+  },
+  {
+   "id": "L649-046",
+   "see": "Ficocle",
+   "bishop": "Bonus",
+   "province": "Flaminia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.349,
+   "latitude": 44.262
+  },
+  {
+   "id": "L649-047",
+   "see": "Auximum",
+   "bishop": "Fortunatus",
+   "province": "Flaminia et Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.48244,
+   "latitude": 43.48612
+  },
+  {
+   "id": "L649-048",
+   "see": "Luna",
+   "bishop": "Thomas",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 10.01679,
+   "latitude": 44.06399
+  },
+  {
+   "id": "L649-049",
+   "see": "Ferentium",
+   "bishop": "Bonitus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.13129,
+   "latitude": 42.48868
+  },
+  {
+   "id": "L649-050",
+   "see": "Triocala",
+   "bishop": "Maximus",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.21758,
+   "latitude": 37.57861
+  },
+  {
+   "id": "L649-051",
+   "see": "Blanda",
+   "bishop": "Paschalis",
+   "province": "Lucania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.77856,
+   "latitude": 39.92931
+  },
+  {
+   "id": "L649-052",
+   "see": "Marsi",
+   "bishop": "Luminosus",
+   "province": "Valeria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.61429,
+   "latitude": 42.01271
+  },
+  {
+   "id": "L649-053",
+   "see": "Camerinum",
+   "bishop": "Gloriosus",
+   "province": "Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.06876,
+   "latitude": 43.14037
+  },
+  {
+   "id": "L649-054",
+   "see": "Tibur",
+   "bishop": "Decoratus",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.79818,
+   "latitude": 41.9636
+  },
+  {
+   "id": "L649-055",
+   "see": "Ostia",
+   "bishop": "Amabilis",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.28936,
+   "latitude": 41.75358
+  },
+  {
+   "id": "L649-056",
+   "see": "Portus",
+   "bishop": "Albinus",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.25632,
+   "latitude": 41.77705
+  },
+  {
+   "id": "L649-057",
+   "see": "Fundi",
+   "bishop": "Palumbus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.42792,
+   "latitude": 41.35743
+  },
+  {
+   "id": "L649-058",
+   "see": "Croton",
+   "bishop": "Theodosius",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 17.12797,
+   "latitude": 39.08117
+  },
+  {
+   "id": "L649-059",
+   "see": "Fanum Fortunae",
+   "bishop": "Scholasticus",
+   "province": "Flaminia et Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.01692,
+   "latitude": 43.8449
+  },
+  {
+   "id": "L649-060",
+   "see": "Lilybaeum",
+   "bishop": "Elias",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.42967,
+   "latitude": 37.80274
+  },
+  {
+   "id": "L649-061",
+   "see": "Asisium",
+   "bishop": "Aquilinus",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.61896,
+   "latitude": 43.07062
+  },
+  {
+   "id": "L649-062",
+   "see": "Atella",
+   "bishop": "Eusebius",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.26311,
+   "latitude": 40.96461
+  },
+  {
+   "id": "L649-063",
+   "see": "Centumcellae",
+   "bishop": "Pope St. Martin",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 11.79681,
+   "latitude": 42.09118
+  },
+  {
+   "id": "L649-064",
+   "see": "Stabiae",
+   "bishop": "Jubentinus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.49892,
+   "latitude": 40.70297
+  },
+  {
+   "id": "L649-065",
+   "see": "Saena",
+   "bishop": "Maurus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 11.33108,
+   "latitude": 43.31862
+  },
+  {
+   "id": "L649-066",
+   "see": "Luca",
+   "bishop": "Laetus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 10.50703,
+   "latitude": 43.84184
+  },
+  {
+   "id": "L649-067",
+   "see": "Rusellae",
+   "bishop": "Theodorus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 11.16,
+   "latitude": 42.82772
+  },
+  {
+   "id": "L649-068",
+   "see": "Hydruntum",
+   "bishop": "Andreas",
+   "province": "Apulia et Calabria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 18.49108,
+   "latitude": 40.14585
+  },
+  {
+   "id": "L649-069",
+   "see": "Tauromenium",
+   "bishop": "Justus",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.29212,
+   "latitude": 37.85239
+  },
+  {
+   "id": "L649-070",
+   "see": "Panormus",
+   "bishop": "Felix",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.35244,
+   "latitude": 38.11123
+  },
+  {
+   "id": "L649-071",
+   "see": "Tuder",
+   "bishop": "Laurentius",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.40849,
+   "latitude": 42.78025
+  },
+  {
+   "id": "L649-072",
+   "see": "Hyccara",
+   "bishop": "John",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.18092,
+   "latitude": 38.13162
+  },
+  {
+   "id": "L649-073",
+   "see": "Signia",
+   "bishop": "Albinus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.02223,
+   "latitude": 41.69145
+  },
+  {
+   "id": "L649-074",
+   "see": "Scolacium",
+   "bishop": "Augustinus",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 16.59444,
+   "latitude": 38.80781
+  },
+  {
+   "id": "L649-075",
+   "see": "Rhegium",
+   "bishop": "John",
+   "province": "Bruttii",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.64393,
+   "latitude": 38.10928
+  },
+  {
+   "id": "L649-076",
+   "see": "Cumae",
+   "bishop": "Barbatus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.05638,
+   "latitude": 40.84795
+  },
+  {
+   "id": "L649-077",
+   "see": "Tarracina",
+   "bishop": "Felix",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.24885,
+   "latitude": 41.29117
+  },
+  {
+   "id": "L649-078",
+   "see": "Anagnia",
+   "bishop": "Oportunus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.15896,
+   "latitude": 41.74221
+  },
+  {
+   "id": "L649-079",
+   "see": "Blera",
+   "bishop": "Firminus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.02754,
+   "latitude": 42.27268
+  },
+  {
+   "id": "L649-080",
+   "see": "Firmum Picenum",
+   "bishop": "Jovianus",
+   "province": "Picenum",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.71683,
+   "latitude": 43.16108
+  },
+  {
+   "id": "L649-081",
+   "see": "Narnia",
+   "bishop": "Anastasius",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.51568,
+   "latitude": 42.51876
+  },
+  {
+   "id": "L649-082",
+   "see": "Tyndaris",
+   "bishop": "Theodorus",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 15.04456,
+   "latitude": 38.14272
+  },
+  {
+   "id": "L649-083",
+   "see": "Nomentum",
+   "bishop": "Sapientius",
+   "province": "Suburbicarian Italy",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.64235,
+   "latitude": 42.0337
+  },
+  {
+   "id": "L649-084",
+   "see": "Misenum",
+   "bishop": "Maximus",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.08488,
+   "latitude": 40.78628
+  },
+  {
+   "id": "L649-085",
+   "see": "Nepet",
+   "bishop": "Gratiosus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.34656,
+   "latitude": 42.24406
+  },
+  {
+   "id": "L649-086",
+   "see": "Naples",
+   "bishop": "Leontius",
+   "province": "Campania",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.25287,
+   "latitude": 40.84
+  },
+  {
+   "id": "L649-087",
+   "see": "Thermae Himeraeae",
+   "bishop": "Paschalis",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.69625,
+   "latitude": 37.9852
+  },
+  {
+   "id": "L649-088",
+   "see": "Pisae",
+   "bishop": "Oportunus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 10.40011,
+   "latitude": 43.71942
+  },
+  {
+   "id": "L649-089",
+   "see": "Mariana",
+   "bishop": "Donatus",
+   "province": "Corsica",
+   "diocese": "Sardinia and Corsica",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 9.49567,
+   "latitude": 42.53915
+  },
+  {
+   "id": "L649-090",
+   "see": "Aleria",
+   "bishop": "Bonosus",
+   "province": "Corsica",
+   "diocese": "Sardinia and Corsica",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 9.51048,
+   "latitude": 42.10249
+  },
+  {
+   "id": "L649-091",
+   "see": "Lipara",
+   "bishop": "Peregrinus",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.95396,
+   "latitude": 38.4674
+  },
+  {
+   "id": "L649-092",
+   "see": "Cornus",
+   "bishop": "Boethius",
+   "province": "Sardinia",
+   "diocese": "Sardinia and Corsica",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 8.50813,
+   "latitude": 40.09336
+  },
+  {
+   "id": "L649-093",
+   "see": "Turris Libisonis",
+   "bishop": "Valentinus",
+   "province": "Sardinia",
+   "diocese": "Sardinia and Corsica",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 8.39566,
+   "latitude": 40.83724
+  },
+  {
+   "id": "L649-094",
+   "see": "Bononia",
+   "bishop": "Luminosus",
+   "province": "Aemilia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 11.34555,
+   "latitude": 44.49457
+  },
+  {
+   "id": "L649-095",
+   "see": "Forum Popilii",
+   "bishop": "Stephen",
+   "province": "Flaminia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.12589,
+   "latitude": 44.18823
+  },
+  {
+   "id": "L649-096",
+   "see": "Pola",
+   "bishop": "Potentinus",
+   "province": "Venetia et Histria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.84112,
+   "latitude": 44.86957
+  },
+  {
+   "id": "L649-097",
+   "see": "Faventia",
+   "bishop": "Leontius",
+   "province": "Aemilia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 11.88351,
+   "latitude": 44.28624
+  },
+  {
+   "id": "L649-098",
+   "see": "Sassina",
+   "bishop": "Donatus",
+   "province": "Umbria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.14216,
+   "latitude": 43.9194
+  },
+  {
+   "id": "L649-099",
+   "see": "Dora",
+   "bishop": "Stephen",
+   "province": "Palaestina I",
+   "diocese": "Palestine",
+   "rank": "Bishop",
+   "lists": [
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 34.91712,
+   "latitude": 32.6179
+  },
+  {
+   "id": "L649-100",
+   "see": "Uzalis",
+   "bishop": "Victorianus",
+   "province": "Africa Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 10.03399,
+   "latitude": 37.16905
+  },
+  {
+   "id": "L649-101",
+   "see": "Milan",
+   "bishop": "John",
+   "province": "Liguria",
+   "diocese": "Italy",
+   "rank": "Provincial Metropolitan",
+   "lists": [
+    "LATE"
+   ],
+   "longitude": 9.18806,
+   "latitude": 45.46375
+  },
+  {
+   "id": "L649-102",
+   "see": "Cagliari",
+   "bishop": "Justin",
+   "province": "Sardinia",
+   "diocese": "Sardinia and Corsica",
+   "rank": "Bishop",
+   "lists": [
+    "LATE"
+   ],
+   "longitude": 9.10952,
+   "latitude": 39.21489
+  },
+  {
+   "id": "L649-103",
+   "see": "Tortona",
+   "bishop": "Malliodorus",
+   "province": "Liguria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "LATE"
+   ],
+   "longitude": 8.86545,
+   "latitude": 44.89717
+  },
+  {
+   "id": "AF-BYZ-07",
+   "see": "Thysdrus",
+   "bishop": "Venerius",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 10.70758,
+   "latitude": 35.29606
+  },
+  {
+   "id": "AF-BYZ-12",
+   "see": "Leptis Minor",
+   "bishop": "Crescentinus",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 10.86633,
+   "latitude": 35.6781
+  },
+  {
+   "id": "AF-BYZ-13",
+   "see": "Thelepte",
+   "bishop": "Stephen",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 8.59523,
+   "latitude": 34.97874
+  },
+  {
+   "id": "AF-BYZ-22",
+   "see": "Ruspe",
+   "bishop": "Julian",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 11.00097,
+   "latitude": 35.01429
+  },
+  {
+   "id": "AF-BYZ-28",
+   "see": "Usula",
+   "bishop": "Beatus Laurentius Tarasus",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 10.92301,
+   "latitude": 34.95654
+  },
+  {
+   "id": "AF-BYZ-29",
+   "see": "Gummi",
+   "bishop": "Stephen",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 11.06759,
+   "latitude": 35.50362
+  },
+  {
+   "id": "AF-BYZ-33",
+   "see": "Thaenae",
+   "bishop": "Felix",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 10.68286,
+   "latitude": 34.65567
+  },
+  {
+   "id": "AF-BYZ-34",
+   "see": "Acholla",
+   "bishop": "Quintus",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 11.01975,
+   "latitude": 35.07897
+  },
+  {
+   "id": "AF-BYZ-37",
+   "see": "Segermes",
+   "bishop": "Felix",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 10.30169,
+   "latitude": 36.34502
+  },
+  {
+   "id": "AF-BYZ-38",
+   "see": "Turris Tamalleni",
+   "bishop": "Pentasius",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 8.92066,
+   "latitude": 33.71672
+  },
+  {
+   "id": "AF-BYZ-40",
+   "see": "Iunci",
+   "bishop": "Numidius",
+   "province": "Byzacena",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "BYZ"
+   ],
+   "longitude": 10.49732,
+   "latitude": 34.52586
+  },
+  {
+   "id": "AF-PRO-01",
+   "see": "Pupput",
+   "bishop": "Gulosus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 10.56222,
+   "latitude": 36.393
+  },
+  {
+   "id": "AF-PRO-11",
+   "see": "Hippo Diarrhytus",
+   "bishop": "Donatus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.87311,
+   "latitude": 37.27615
+  },
+  {
+   "id": "AF-PRO-12",
+   "see": "Thubursicu Bure",
+   "bishop": "Valerius",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.24712,
+   "latitude": 36.4589
+  },
+  {
+   "id": "AF-PRO-15",
+   "see": "Abitinae",
+   "bishop": "Augustalis",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.54908,
+   "latitude": 36.62787
+  },
+  {
+   "id": "AF-PRO-18",
+   "see": "Rucuma",
+   "bishop": "Maximus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.52168,
+   "latitude": 37.04818
+  },
+  {
+   "id": "AF-PRO-19",
+   "see": "Thugga",
+   "bishop": "Victor",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.21869,
+   "latitude": 36.42324
+  },
+  {
+   "id": "AF-PRO-20",
+   "see": "Cilibia",
+   "bishop": "John",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 11.09179,
+   "latitude": 36.84926
+  },
+  {
+   "id": "AF-PRO-23",
+   "see": "Vina",
+   "bishop": "Fructuosus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 10.55067,
+   "latitude": 36.51051
+  },
+  {
+   "id": "AF-PRO-24",
+   "see": "Simitthu",
+   "bishop": "Benenatus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 8.57531,
+   "latitude": 36.4901
+  },
+  {
+   "id": "AF-PRO-26",
+   "see": "Carpis",
+   "bishop": "Bassus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 10.55312,
+   "latitude": 36.76524
+  },
+  {
+   "id": "AF-PRO-28",
+   "see": "Membressa",
+   "bishop": "Victor",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.61345,
+   "latitude": 36.64869
+  },
+  {
+   "id": "AF-PRO-32",
+   "see": "Neapolis",
+   "bishop": "Redemptus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 10.71835,
+   "latitude": 36.44034
+  },
+  {
+   "id": "AF-PRO-37",
+   "see": "Thuccabor",
+   "bishop": "Stephen",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.5225,
+   "latitude": 36.70526
+  },
+  {
+   "id": "AF-PRO-45",
+   "see": "Musti",
+   "bishop": "Januarius",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.14405,
+   "latitude": 36.33658
+  },
+  {
+   "id": "AF-PRO-48",
+   "see": "Numluli",
+   "bishop": "Donatianus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.21946,
+   "latitude": 36.52348
+  },
+  {
+   "id": "AF-PRO-49",
+   "see": "Thabraca",
+   "bishop": "Clarissimus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 8.74975,
+   "latitude": 36.95678
+  },
+  {
+   "id": "AF-PRO-50",
+   "see": "Althiburos",
+   "bishop": "Constantine",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 8.78616,
+   "latitude": 35.87368
+  },
+  {
+   "id": "AF-PRO-53",
+   "see": "Sicca Veneria",
+   "bishop": "Candidus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 8.7122,
+   "latitude": 36.18057
+  },
+  {
+   "id": "AF-PRO-59",
+   "see": "Clupea",
+   "bishop": "Stephen",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 11.11579,
+   "latitude": 36.83851
+  },
+  {
+   "id": "AF-PRO-61",
+   "see": "Bulla Regia",
+   "bishop": "Mellosus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 8.75454,
+   "latitude": 36.5588
+  },
+  {
+   "id": "AF-PRO-64",
+   "see": "Uchi Maius",
+   "bishop": "Tripolius",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 9.0843,
+   "latitude": 36.41136
+  },
+  {
+   "id": "AF-PRO-65",
+   "see": "Naraggara",
+   "bishop": "Benenatus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 8.35608,
+   "latitude": 36.22344
+  },
+  {
+   "id": "AF-PRO-66",
+   "see": "Utica",
+   "bishop": "Flavian",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 10.06001,
+   "latitude": 37.05588
+  },
+  {
+   "id": "AF-PRO-67",
+   "see": "Curubis",
+   "bishop": "Benenatus",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop",
+   "lists": [
+    "PRO"
+   ],
+   "longitude": 10.86246,
+   "latitude": 36.57565
+  },
+  {
+   "id": "CPLE",
+   "see": "Constantinople",
+   "bishop": "Paul II, patriarch in 649",
+   "province": "Constantinople",
+   "diocese": "the East",
+   "rank": "Bishop of a Major See",
+   "lists": [],
+   "longitude": 28.97,
+   "latitude": 41.01
+  },
+  {
+   "id": "ALEX",
+   "see": "Alexandria",
+   "bishop": "Cyrus, patriarch from about 631",
+   "province": "Egypt",
+   "diocese": "the East",
+   "rank": "Bishop of a Major See",
+   "lists": [],
+   "longitude": 29.91,
+   "latitude": 31.2
+  },
+  {
+   "id": "JER",
+   "see": "Jerusalem",
+   "bishop": "No patriarch after St. Sophronius",
+   "province": "Palaestina I",
+   "diocese": "the East",
+   "rank": "Bishop of a Major See",
+   "lists": [],
+   "longitude": 35.235,
+   "latitude": 31.777
+  },
+  {
+   "id": "PHARAN",
+   "see": "Pharan",
+   "bishop": "Theodore, at one time its bishop",
+   "province": "Sinai",
+   "diocese": "the East",
+   "rank": "Bishop",
+   "lists": [],
+   "longitude": 33.63,
+   "latitude": 28.7
+  },
+  {
+   "id": "CARTH",
+   "see": "Carthage",
+   "bishop": "Victor, elected in July 646",
+   "province": "Proconsularis",
+   "diocese": "Africa",
+   "rank": "Bishop of a Major See",
+   "lists": [],
+   "longitude": 10.32306,
+   "latitude": 36.85306
+  },
+  {
+   "id": "CYPR",
+   "see": "Constantia",
+   "bishop": "Sergius",
+   "province": "Cyprus",
+   "diocese": "the East",
+   "rank": "Bishop",
+   "lists": [],
+   "longitude": 33.9,
+   "latitude": 35.18
+  },
+  {
+   "id": "JOPPA",
+   "see": "Joppa",
+   "bishop": "Sergius",
+   "province": "Palaestina I",
+   "diocese": "the East",
+   "rank": "Bishop",
+   "lists": [],
+   "longitude": 34.75,
+   "latitude": 32.05
+  },
+  {
+   "id": "PHIL",
+   "see": "Philadelphia",
+   "bishop": "John",
+   "province": "Arabia",
+   "diocese": "the East",
+   "rank": "Bishop",
+   "lists": [],
+   "longitude": 35.93,
+   "latitude": 31.95
+  },
+  {
+   "id": "THESS",
+   "see": "Thessalonica",
+   "bishop": "Paul",
+   "province": "Macedonia",
+   "diocese": "Illyricum",
+   "rank": "Bishop",
+   "lists": [],
+   "longitude": 22.95,
+   "latitude": 40.63
+  },
+  {
+   "id": "MAAS",
+   "see": "Maastricht",
+   "bishop": "St. Amandus",
+   "province": "Austrasia",
+   "diocese": "the Frankish kingdoms",
+   "rank": "Bishop",
+   "lists": [],
+   "longitude": 5.69,
+   "latitude": 50.85
+  },
+  {
+   "id": "CHERS",
+   "see": "Cherson",
+   "bishop": "Place of exile",
+   "province": "Crimea",
+   "diocese": "the Black Sea",
+   "rank": "Bishop",
+   "lists": [],
+   "longitude": 33.49,
+   "latitude": 44.61
+  }
+ ]
+}
