@@ -133,7 +133,7 @@ describe("the data in the repository", () => {
     const files = readdirSync(new URL("../src/portraits", import.meta.url)).sort();
     const named = [...json("people.json"), ...json("athanasius/people.json")].filter((p) => p.portrait).map((p: Row) => p.person.replace("person:", ""));
     expect(files).toEqual(named.flatMap((n) => [`${n}-face.webp`, `${n}.webp`]).sort());
-    expect(named.length).toBe(33);
+    expect(named.length).toBe(35);
   });
   test("says what each council did, uses every statement once, and gives a page for each", () => {
     const acts = json("palamas/council-acts.json") as Row[];

@@ -33,7 +33,7 @@
   {"person": "person:taronites", "years": "active 1354", "role": "Greek physician to Orhan", "portrait": "No likeness of Taronites is known to us, so the face and dress are invented. The flask is a sign of his work as a physician."},
   {"person": "person:apokaukos", "years": "murdered in summer 1345", "role": "Commander of the fleet, and the chief enemy of Kantakouzenos"},
   {"person": "person:nicholas-kabasilas", "years": "1322 to about 1392", "role": "Theologian; author of The Life in Christ"},
-  {"person": "person:theodosios-palamas", "years": "monk from 1319, died within some years", "role": "Brother of Gregory Palamas"},
+  {"person": "person:theodosios-palamas", "years": "monk from 1319, died within some years", "role": "Brother of Gregory Palamas", "portrait": "No likeness of Theodosios is known to us, so the face is invented. He is named in the family's feast, so the halo is included. The book is a general sign of the monastic life he took up in 1319."},
   {"person": "person:epicharis", "years": "died at Berroia before 1331", "role": "Elder sister of Gregory Palamas; nun"},
   {"person": "person:theodote", "years": "died August 1340", "role": "Younger sister of Gregory Palamas; nun"},
   {"person": "person:hyakinthos", "years": "died suddenly in 1346", "role": "Metropolitan of Thessalonica before Palamas"},
@@ -41,5 +41,5 @@
   {"person": "person:arsenios-tyre", "years": "active 1351 to about 1362", "role": "Metropolitan of Tyre; spoke for the patriarch of Antioch"},
   {"person": "person:lapithes", "years": "active 1340s", "role": "Philosopher in Cyprus"},
   {"person": "person:ismail", "years": "met Palamas in 1354", "role": "Grandson of the emir Orhan"},
-  {"person": "person:gregory-drimys", "years": "active about 1325", "role": "Hermit of Glossia on Mount Athos"}
+  {"person": "person:gregory-drimys", "years": "active about 1325", "role": "Hermit of Glossia on Mount Athos", "portrait": "No likeness of Drimys is known to us, so the face is invented. The rope and the staff stand for the hermit's life at Glossia. There is no halo, since he is not known to be venerated."}
 ]
