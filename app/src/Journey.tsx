@@ -5,6 +5,7 @@ import { Edges } from "./Edges";
 import { mercator, onScreen, relief, RELIEF, still, wide, WIDE, type View } from "./ground";
 import { Painting } from "./Painting";
 import athanasius from "./portraits/athanasius.webp";
+import maximus from "./portraits/maximus.webp";
 import palamas from "./portraits/gregory-palamas.webp";
 import { councilById, councils, pageOf } from "./site";
 import { CLOSE, roadsOf, sees, startOf, stops, TOTAL, within, type Road, type Spot } from "./stops";
@@ -158,7 +159,7 @@ export function Journey({ shade }: { shade: "dark" | "light" }) {
           <p><a href={pageOf("chalcedon-451")}>See where each bishop stood</a></p>
         </article>
         <article className={`${stop("maximus")} with-face`}>
-          <span className="face-letters" aria-hidden="true">Μα</span>
+          <img src={maximus} width="760" height="890" alt="St. Maximus the Confessor, a new picture that follows a later icon" />
           <p className="when">645 to 662</p>
           <h2>St. Maximus</h2>
           <p>He was a monk who had fled to Africa from the wars in the East. He went on teaching that Christ has a human will as well as a divine one after the emperor had forbidden the question.</p>

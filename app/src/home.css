@@ -33,8 +33,7 @@ html { scroll-padding-top: 16px; }
 .sheet { top: 50%; translate: 0 -50%; width: min(440px, 36vw); display: grid; gap: 14px; padding: 38px 40px 36px; border-radius: 3px; background: radial-gradient(circle at 30% 20%, #fffaf0, #f3e8d0); color: var(--ink); box-shadow: 0 30px 80px -20px #000a; font: 19px/1.5 var(--serif); }
 .sheet h2 { font: 400 clamp(46px, 4.8vw, 74px)/0.95 var(--display); letter-spacing: -0.015em; }
 .sheet .when { font: italic 20px/1 var(--serif); color: var(--gold); }
-.with-face img, .face-letters { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; object-position: 50% 14%; border: 4px solid var(--gold); box-shadow: 0 0 0 3px #fffaf0; margin-bottom: 4px; }
-.face-letters { display: grid; place-items: center; font: 600 48px/1 var(--serif); color: var(--gold); background: #fffaf0; }
+.with-face img { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; object-position: 50% 14%; border: 4px solid var(--gold); box-shadow: 0 0 0 3px #fffaf0; margin-bottom: 4px; }
 .key { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 500 15px/1.4 var(--sans); }
 .key span { display: flex; align-items: center; gap: 9px; }
 .key i { flex: none; width: 26px; height: 4px; border-radius: 2px; background: var(--gold); }
@@ -81,9 +80,7 @@ html { scroll-padding-top: 16px; }
 .lives a { color: inherit; text-decoration: none; display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--panel-solid); transition: border-color 0.2s; }
 .lives a:hover { border-color: var(--gold); }
 .lives a:hover h3 { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
-.lives img, .letters { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: top; }
-.letters { display: grid; place-items: center; background: radial-gradient(circle at 50% 46%, color-mix(in srgb, var(--gold) 30%, transparent), transparent 62%), var(--ground); }
-.letters span { width: 46%; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; border: 4px solid var(--gold); font: 600 clamp(38px, 6vw, 84px)/1 var(--serif); color: var(--gold); }
+.lives img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: top; }
 .lives a > div:last-child { padding: 20px 22px 24px; display: grid; gap: 6px; align-content: start; }
 .lives h3 { font-size: 24px; }
 
@@ -129,8 +126,7 @@ html { scroll-padding-top: 16px; }
   .opening h2 { font-size: 40px; }
   .sheet { padding: 26px 32px 24px; gap: 11px; font-size: 17px; }
   .sheet h2 { font-size: 46px; }
-  .with-face img, .face-letters { position: absolute; right: 26px; top: 22px; width: 92px; height: 92px; }
-  .face-letters { font-size: 36px; }
+  .with-face img { position: absolute; right: 26px; top: 22px; width: 92px; height: 92px; }
   .with-face h2 { padding-right: 90px; }
 }
 @media (max-width: 860px) {
@@ -147,8 +143,7 @@ html { scroll-padding-top: 16px; }
   .sheet { top: auto; translate: none; bottom: 20px; left: 14px; right: 14px; width: auto; padding: 22px 22px 20px; gap: 10px; font-size: 17px; line-height: 1.45; }
   .sheet h2 { font-size: 44px; }
   .sheet .when { font-size: 17px; }
-  .with-face img, .face-letters { width: 78px; height: 78px; position: absolute; right: 18px; top: 16px; border-width: 3px; }
-  .face-letters { font-size: 30px; }
+  .with-face img { width: 78px; height: 78px; position: absolute; right: 18px; top: 16px; border-width: 3px; }
   .rail { display: none; }
   .closing-beat { top: auto; translate: none; bottom: 60px; left: 22px; right: 22px; width: auto; }
   .with-face h2 { margin-bottom: 6px; padding-right: 76px; }
@@ -174,7 +169,7 @@ html { scroll-padding-top: 16px; }
   .collection { margin-top: 44px; }
   .lives { gap: 16px; }
   .lives a { grid-template: auto / 118px 1fr; }
-  .lives img, .letters { height: 100%; aspect-ratio: auto; min-height: 150px; }
+  .lives img { height: 100%; aspect-ratio: auto; min-height: 150px; }
   .lives img { position: static; object-position: 50% 12%; }
   .letters span { width: 84px; font-size: 38px; border-width: 3px; }
   .lives a > div:last-child { padding: 14px 16px 16px; }

@@ -11,6 +11,7 @@ import { extent, mercator, onScreen, relief, RELIEF, still, theme, wide, WIDE, t
 import { Journey } from "./Journey";
 import { Painting } from "./Painting";
 import athanasius from "./portraits/athanasius.webp";
+import maximus from "./portraits/maximus.webp";
 import palamas from "./portraits/gregory-palamas.webp";
 import smallDark from "./relief/small-dark.webp";
 import smallLight from "./relief/small-light.webp";
@@ -184,7 +185,7 @@ function Lives() {
           <div><h3>St. Athanasius of Alexandria</h3><p className="soft">Bishop from 328 to 373</p><p>He was at Nicaea as a deacon. As bishop he was sent away five times, and the map follows him to Gaul, to Rome and into hiding in Egypt.</p></div>
         </a>
         <a href={lives[1]!.href}>
-          <div className="letters" aria-hidden="true"><span>Μα</span></div>
+          <img src={maximus} width="760" height="890" alt="St. Maximus the Confessor, a new picture that follows a later icon" loading="lazy" />
           <div><h3>St. Maximus the Confessor</h3><p className="soft">About 580 to 662</p><p>A monk who fled the wars of the seventh century to Africa and Rome. He was exiled three times for teaching that Christ has a human will as well as a divine one.</p></div>
         </a>
         <a href={lives[2]!.href}>
@@ -192,7 +193,7 @@ function Lives() {
           <div><h3>St. Gregory Palamas</h3><p className="soft">1295 or 1296 to 1357, the year disputed</p><p>He left the imperial court for Mount Athos and later defended its monks and their way of prayer. Nine councils between 1341 and 1368 argued over his teaching.</p></div>
         </a>
       </div>
-      <p className="fine">The portraits are modern illustrations. St. Maximus does not have one yet.</p>
+      <p className="fine">The portraits are modern illustrations.</p>
     </section>
   );
 }

@@ -131,9 +131,9 @@ describe("the data in the repository", () => {
   });
   test("has a face and a whole picture for everyone with a portrait, and no picture without a note on what it rests on", () => {
     const files = readdirSync(new URL("../src/portraits", import.meta.url)).sort();
-    const named = [...json("people.json"), ...json("athanasius/people.json")].filter((p) => p.portrait).map((p: Row) => p.person.replace("person:", ""));
+    const named = [...json("people.json"), ...json("athanasius/people.json"), ...json("maximus/people.json")].filter((p) => p.portrait).map((p: Row) => p.person.replace("person:", ""));
     expect(files).toEqual(named.flatMap((n) => [`${n}-face.webp`, `${n}.webp`]).sort());
-    expect(named.length).toBe(44);
+    expect(named.length).toBe(52);
   });
   test("says what each council did, uses every statement once, and gives a page for each", () => {
     const acts = json("palamas/council-acts.json") as Row[];
