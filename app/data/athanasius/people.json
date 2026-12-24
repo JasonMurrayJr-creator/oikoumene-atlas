@@ -34,6 +34,6 @@
   {"person": "person:orsisius", "saint": "Orthodox calendar, 15 June", "years": "fl. 346 to 368", "role": "Head of the Pachomian monasteries"},
   {"person": "person:basil", "saint": "Orthodox calendar, 1 January", "years": "bishop 370 to 379", "role": "Bishop of Caesarea; wrote to him in his last years"},
   {"person": "person:frumentius", "saint": "Orthodox calendar, 30 November", "years": "fl. about 356", "role": "First bishop of Aksum"},
-  {"person": "person:peter-ii", "years": "bishop from 373", "role": "Presbyter and successor"},
+  {"person": "person:peter-ii", "saint": "Coptic Synaxarium, 20 Amshir", "years": "bishop from 373", "role": "Presbyter and successor"},
   {"person": "person:pachomius", "saint": "Orthodox calendar, 15 May", "years": "died about 346", "role": "Founder of the common monastic life"}
 ]

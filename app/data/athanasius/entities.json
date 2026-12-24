@@ -67,7 +67,7 @@
   {"id": "person:orsisius", "category": "person", "name": "St. Orsisius"},
   {"id": "person:basil", "category": "person", "name": "St. Basil of Caesarea"},
   {"id": "person:frumentius", "category": "person", "name": "St. Frumentius of Aksum"},
-  {"id": "person:peter-ii", "category": "person", "name": "Peter of Alexandria"},
+  {"id": "person:peter-ii", "category": "person", "name": "St. Peter of Alexandria"},
   {"id": "person:pachomius", "category": "person", "name": "St. Pachomius"},
   {"id": "concept:true-son", "category": "concept", "subtype": "doctrine", "name": "The Son is truly God"},
   {"id": "concept:word-became-man", "category": "concept", "subtype": "doctrine", "name": "Why the Word became man"},
