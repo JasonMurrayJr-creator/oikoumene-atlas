@@ -1,1 +1,0 @@
-var e=new URL(`gregory-palamas-CF_RYBR-.webp`,import.meta.url).href;export{e as t};

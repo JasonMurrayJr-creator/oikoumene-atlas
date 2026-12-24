@@ -1,0 +1,1 @@
+var e=new URL(`gregory-palamas-C84owSTk.webp`,import.meta.url).href;export{e as t};
