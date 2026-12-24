@@ -13204,10 +13204,12 @@
  "pleiades:678137": {
   "pleiades_id": "678137",
   "attested_as": [
-   "Gabae"
+   "Gabae",
+   "Gabopolis"
   ],
   "records": [
-   "EPH-046"
+   "EPH-046",
+   "L649-109"
   ]
  },
  "pleiades:540717": {
@@ -19345,6 +19347,51 @@
   ],
   "records": [
    "L649-103"
+  ]
+ },
+ "pleiades:413213": {
+  "pleiades_id": "413213",
+  "attested_as": [
+   "Manturia"
+  ],
+  "records": [
+   "L649-104"
+  ]
+ },
+ "pleiades:462225": {
+  "pleiades_id": "462225",
+  "attested_as": [
+   "Halaesa"
+  ],
+  "records": [
+   "L649-105"
+  ]
+ },
+ "pleiades:393426": {
+  "pleiades_id": "393426",
+  "attested_as": [
+   "Forum Livii"
+  ],
+  "records": [
+   "L649-106"
+  ]
+ },
+ "pleiades:413163": {
+  "pleiades_id": "413163",
+  "attested_as": [
+   "Hatria"
+  ],
+  "records": [
+   "L649-107"
+  ]
+ },
+ "local:L649-108": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Vicosabinae"
+  ],
+  "records": [
+   "L649-108"
   ]
  },
  "pleiades:256128": {

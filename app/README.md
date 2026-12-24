@@ -29,7 +29,7 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 
 | Folder | Contents |
 | --- | --- |
-| `data/attestations/councils` | All 36 council files (4,370 records) converted from `../data`. Do not edit by hand. |
+| `data/attestations/councils` | All 36 council files (4,376 records) converted from `../data`. Do not edit by hand. |
 | `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files; `../data` and the live page keep the old values |
 | `data/councils` | How a council page is shown: filters, colours, views, names on the map |
 | `data/site` | What the home page and the line of councils need: `councils.json`, `points.json` and, for the opening scroll, `sides.json`. Written by `node scripts/make_home_data.mjs`; do not edit by hand |

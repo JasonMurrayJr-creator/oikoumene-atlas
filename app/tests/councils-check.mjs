@@ -49,18 +49,25 @@ async function compare({ id, data }) {
 
   const old = await context.newPage();
   await old.goto(new URL(`../../archive/first-site/${id}.html`, import.meta.url).href, { waitUntil: "domcontentloaded" });
-  await old.evaluate((rows) => {
+  const file = read(`../../data/${data}`).features.map((f) => f.properties);
+  await old.evaluate(([rows, all]) => {
+    /* Records added to the file since the old page was made. */
+    for (const p of all) if (p.party && !SEES.some((x) => x.id === p.id)) SEES.push({
+      id: p.id, bishop_en: p.name_english, bishop_orig: p.name_original, rank: p.rank, status: p.council_role, contested: p.contested_or_dual_claim, see: p.see, variants: p.see_variants,
+      prov: p.province_or_country, diocese: p.region, region: p.region_macro, lang: p.primary_language, locality: p.modern_locality, country: p.modern_country, lat: p.latitude, lon: p.longitude,
+      pid: p.pleiades_id, batlas: p.barrington_ref, tier: p.confidence_tier.match(/Tier (.)/)[1], sources: p.sources, notes: p.notes, party: p.party, partyCert: p.party_certainty, partyNote: p.party_basis, eusebian: p.party === "later",
+    });
     for (const { record, set } of rows) {
       const s = SEES.find((x) => x.id === record);
       if (!s) continue;
-      const { see = {}, location: at = {}, person = {} } = set;
+      const { see = {}, location: at = {}, person = {}, dispute = {} } = set;
       const next = {
-        see: see.name, variants: see.variants, prov: see.province, diocese: see.region, bishop_en: person.name, notes: set.notes, sources: set.sources?.text,
+        see: see.name, variants: see.variants, prov: see.province, diocese: see.region, bishop_en: person.name, notes: set.notes, sources: set.sources?.text, contested: dispute.note,
         locality: at.modern_locality, country: at.modern_country, lat: at.lat, lon: at.lon, pid: at.pleiades_id, batlas: at.barrington_ref, tier: at.tier,
       };
       for (const [key, value] of Object.entries(next)) if (value !== undefined) s[key] = value ?? (key === "lat" || key === "lon" ? null : "");
     }
-  }, corrections);
+  }, [corrections, file]);
   const sees = await old.evaluate(() => SEES.map((s) => ({
     ...s,
     partyLabel: PARTY_LABELS[s.party] || "Not assigned",

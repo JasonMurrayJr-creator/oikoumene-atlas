@@ -87,10 +87,91 @@
     ],
     "definitionNote": null,
     "canons": {
-      "issued": [],
+      "issued": [
+        {
+          "name": "Chapter 1",
+          "claim": "claim:act-lateran-649-8"
+        },
+        {
+          "name": "Chapter 2",
+          "claim": "claim:act-lateran-649-9"
+        },
+        {
+          "name": "Chapter 3",
+          "claim": "claim:act-lateran-649-10"
+        },
+        {
+          "name": "Chapter 4",
+          "claim": "claim:act-lateran-649-11"
+        },
+        {
+          "name": "Chapter 5",
+          "claim": "claim:act-lateran-649-12"
+        },
+        {
+          "name": "Chapter 6",
+          "claim": "claim:act-lateran-649-13"
+        },
+        {
+          "name": "Chapter 7",
+          "claim": "claim:act-lateran-649-14"
+        },
+        {
+          "name": "Chapter 8",
+          "claim": "claim:act-lateran-649-15"
+        },
+        {
+          "name": "Chapter 9",
+          "claim": "claim:act-lateran-649-16"
+        },
+        {
+          "name": "Chapter 10",
+          "claim": "claim:act-lateran-649-17"
+        },
+        {
+          "name": "Chapter 11",
+          "claim": "claim:act-lateran-649-18"
+        },
+        {
+          "name": "Chapter 12",
+          "claim": "claim:act-lateran-649-19"
+        },
+        {
+          "name": "Chapter 13",
+          "claim": "claim:act-lateran-649-20"
+        },
+        {
+          "name": "Chapter 14",
+          "claim": "claim:act-lateran-649-21"
+        },
+        {
+          "name": "Chapter 15",
+          "claim": "claim:act-lateran-649-22"
+        },
+        {
+          "name": "Chapter 16",
+          "claim": "claim:act-lateran-649-23"
+        },
+        {
+          "name": "Chapter 17",
+          "claim": "claim:act-lateran-649-24"
+        },
+        {
+          "name": "Chapter 18",
+          "claim": "claim:act-lateran-649-25"
+        },
+        {
+          "name": "Chapter 19",
+          "claim": "claim:act-lateran-649-26"
+        },
+        {
+          "name": "Chapter 20",
+          "claim": "claim:act-lateran-649-27"
+        }
+      ],
       "cited": []
     },
-    "canonNote": "The acts end with a series of anathemas, often called canons. They were not read for this map."
+    "canonNote": "These are statements of faith, not rules for church life. Each one ends by condemning whoever denies it. The acts call them chapters, and Price also calls them canons (p. 375 n. 466)."
   },
   {
     "event": "event:constantinople-662",

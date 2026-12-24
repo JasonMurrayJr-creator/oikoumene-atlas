@@ -11,7 +11,9 @@ import lifeClaims from "../../data/maximus/life-claims.json";
 import personClaims from "../../data/maximus/person-claims.json";
 import exileRows from "../../data/maximus/exiles.json";
 import routeIds from "../../data/maximus/route.json";
+import corrections from "../../data/attestations/corrections.json";
 import lateran from "../../data/attestations/councils/lateran_649.json";
+import { applyCorrections } from "../corrections";
 import constantinople from "../../data/attestations/councils/constantinople_681.json";
 import { createStudy, type Signer } from "../atlas-data";
 
@@ -23,7 +25,7 @@ const signer = (r: Seat, sign: Signer["sign"]): Signer => ({
 
 /* These lists already stand on their own pages of the atlas. Three bishops signed the Lateran acts after the council. */
 const LISTS: Record<string, () => Signer[]> = {
-  "atlas:lateran-649": () => lateran.records.map((r) => signer(r, r.stance.party === "later" ? "later" : "signed")),
+  "atlas:lateran-649": () => (applyCorrections(lateran.records, corrections) as unknown as typeof lateran.records).map((r) => signer(r, r.stance.party === "later" ? "later" : "signed")),
   "atlas:constantinople-681": () => constantinople.records.map((r) => signer(r, r.stance.party === "macarius" ? "refused" : "signed")),
 };
 

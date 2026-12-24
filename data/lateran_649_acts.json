@@ -18,7 +18,7 @@
     "ref": "pp. 113–115",
     "n": 105,
     "kind": "att",
-    "mapped": 99
+    "mapped": 105
    },
    "summary": "Pope St. Martin opened the synod in the Lateran basilica with the Gospels on display and 105 names on the list. He accused Cyrus of Alexandria and three patriarchs of Constantinople, Sergius, Pyrrhus and Paul, of teaching that Christ has a single will and a single operation. Ravenna sent excuses and support, and the bishops agreed to hear a few accusers first and then to judge the accused by what they had written.",
    "beats": [
@@ -323,7 +323,7 @@
     "ref": "p. 139",
     "n": 105,
     "kind": "att",
-    "mapped": 99
+    "mapped": 105
    },
    "summary": "The day belonged to people from outside Italy. Stephen of Dora told the bishops of the oath he had sworn to St. Sophronius at Calvary, a group of Greek monks living in the West handed in a petition, and letters were read from Cyprus and from the churches of Africa. St. Martin then declared that enough witnesses had been heard.",
    "beats": [
@@ -681,7 +681,7 @@
     "ref": "pp. 200–202",
     "n": 106,
     "kind": "att",
-    "mapped": 100
+    "mapped": 106
    },
    "summary": "The notaries read out extracts from Theodore of Pharan, Cyrus, Sergius and Pyrrhus, and St. Martin answered them. The sharpest moment came when the synod compared Cyrus's quotation from St. Dionysius with the book itself and found that one word had been changed. The Ekthesis of Heraclius was then read in full.",
    "beats": [
@@ -1038,7 +1038,7 @@
     "ref": "pp. 244–246",
     "n": 106,
     "kind": "att",
-    "mapped": 100
+    "mapped": 106
    },
    "summary": "The bishops asked for Paul, the reigning patriarch of Constantinople, to be judged with the others, and for the emperor's Typos to be examined. After both had been read, the synod heard the creeds and definitions of the five councils, to show that none of them taught a single will.",
    "beats": [
@@ -1327,7 +1327,7 @@
     "ref": "pp. 301–303",
     "n": 106,
     "kind": "att",
-    "mapped": 100
+    "mapped": 106
    },
    "summary": "In the last and longest session the synod heard 165 short passages, first from the fathers and then from condemned heretics. Speeches on Christ's prayer in Gethsemane followed. The bishops then approved twenty chapters that define two wills and two operations in Christ, and signed the condemnation of five men, the Ekthesis and the Typos.",
    "beats": [
@@ -1873,7 +1873,7 @@
    "id": "L649-002",
    "see": "Aquileia",
    "bishop": "Maximus",
-   "province": "Venetia et Histria",
+   "province": "Venetia",
    "diocese": "Italy",
    "rank": "Provincial Metropolitan",
    "lists": [
@@ -1948,7 +1948,7 @@
    "id": "L649-007",
    "see": "Albanum",
    "bishop": "Epiphanius",
-   "province": "Suburbicarian Italy",
+   "province": "Campania",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2008,7 +2008,7 @@
    "id": "L649-011",
    "see": "Pisaurum",
    "bishop": "Maximus",
-   "province": "Flaminia et Picenum",
+   "province": "Picenum",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2067,8 +2067,8 @@
   {
    "id": "L649-015",
    "see": "Praeneste",
-   "bishop": "Majoranus",
-   "province": "Suburbicarian Italy",
+   "bishop": "Majorianus",
+   "province": "Campania",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2173,7 +2173,7 @@
    "id": "L649-022",
    "see": "Cerillae",
    "bishop": "Romanus",
-   "province": "Lucania",
+   "province": "Bruttii",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2277,8 +2277,8 @@
   {
    "id": "L649-029",
    "see": "Velitrae",
-   "bishop": "Potentius",
-   "province": "Suburbicarian Italy",
+   "bishop": "Potentinus",
+   "province": "Campania",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2308,7 +2308,7 @@
    "id": "L649-031",
    "see": "Gabii",
    "bishop": "Pope St. Martin",
-   "province": "Suburbicarian Italy",
+   "province": "Campania",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2428,7 +2428,7 @@
    "id": "L649-039",
    "see": "Tarentum",
    "bishop": "John",
-   "province": "Apulia et Calabria",
+   "province": "Calabria",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2443,7 +2443,7 @@
    "id": "L649-040",
    "see": "Sipontum",
    "bishop": "Rufinus",
-   "province": "Apulia et Calabria",
+   "province": "Apulia",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2503,7 +2503,7 @@
    "id": "L649-044",
    "see": "Sena Gallica",
    "bishop": "Maurus",
-   "province": "Flaminia et Picenum",
+   "province": "Picenum",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2518,7 +2518,7 @@
    "id": "L649-045",
    "see": "Ancona",
    "bishop": "Maurosus",
-   "province": "Flaminia et Picenum",
+   "province": "Picenum",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2548,7 +2548,7 @@
    "id": "L649-047",
    "see": "Auximum",
    "bishop": "Fortunatus",
-   "province": "Flaminia et Picenum",
+   "province": "Picenum",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2638,7 +2638,7 @@
    "id": "L649-053",
    "see": "Camerinum",
    "bishop": "Gloriosus",
-   "province": "Picenum",
+   "province": "Umbria",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2653,7 +2653,7 @@
    "id": "L649-054",
    "see": "Tibur",
    "bishop": "Decoratus",
-   "province": "Suburbicarian Italy",
+   "province": "Campania",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2668,7 +2668,7 @@
    "id": "L649-055",
    "see": "Ostia",
    "bishop": "Amabilis",
-   "province": "Suburbicarian Italy",
+   "province": "Tuscia",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2683,7 +2683,7 @@
    "id": "L649-056",
    "see": "Portus",
    "bishop": "Albinus",
-   "province": "Suburbicarian Italy",
+   "province": "Tuscia",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2727,8 +2727,8 @@
   {
    "id": "L649-059",
    "see": "Fanum Fortunae",
-   "bishop": "Scholasticus",
-   "province": "Flaminia et Picenum",
+   "bishop": "Scholasticius",
+   "province": "Picenum",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -2802,7 +2802,7 @@
   {
    "id": "L649-064",
    "see": "Stabiae",
-   "bishop": "Jubentinus",
+   "bishop": "Juventinus",
    "province": "Campania",
    "diocese": "Italy",
    "rank": "Bishop",
@@ -2863,7 +2863,7 @@
    "id": "L649-068",
    "see": "Hydruntum",
    "bishop": "Andreas",
-   "province": "Apulia et Calabria",
+   "province": "Calabria",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -3088,7 +3088,7 @@
    "id": "L649-083",
    "see": "Nomentum",
    "bishop": "Sapientius",
-   "province": "Suburbicarian Italy",
+   "province": "Campania",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -3282,8 +3282,8 @@
   {
    "id": "L649-096",
    "see": "Pola",
-   "bishop": "Potentinus",
-   "province": "Venetia et Histria",
+   "bishop": "Potentius",
+   "province": "Istria",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -3298,7 +3298,7 @@
    "id": "L649-097",
    "see": "Faventia",
    "bishop": "Leontius",
-   "province": "Aemilia",
+   "province": "Flaminia",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -3313,7 +3313,7 @@
    "id": "L649-098",
    "see": "Sassina",
    "bishop": "Donatus",
-   "province": "Umbria",
+   "province": "Picenum",
    "diocese": "Italy",
    "rank": "Bishop",
    "lists": [
@@ -3391,6 +3391,96 @@
    ],
    "longitude": 8.86545,
    "latitude": 44.89717
+  },
+  {
+   "id": "L649-104",
+   "see": "Manturia",
+   "bishop": "Reparatus",
+   "province": "Tuscia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.0904,
+   "latitude": 42.13558
+  },
+  {
+   "id": "L649-105",
+   "see": "Halaesa",
+   "bishop": "Calumniosus",
+   "province": "Sicilia",
+   "diocese": "Sicily",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 14.26259,
+   "latitude": 37.99871
+  },
+  {
+   "id": "L649-106",
+   "see": "Forum Livii",
+   "bishop": "Crescentius",
+   "province": "Flaminia",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.0427,
+   "latitude": 44.22128
+  },
+  {
+   "id": "L649-107",
+   "see": "Hatria",
+   "bishop": "Callionistus",
+   "province": "Samnium",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 13.98108,
+   "latitude": 42.5802
+  },
+  {
+   "id": "L649-108",
+   "see": "Vicosabinae",
+   "bishop": "John",
+   "province": "Valeria",
+   "diocese": "Italy",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 12.59,
+   "latitude": 42.24
+  },
+  {
+   "id": "L649-109",
+   "see": "Gabopolis",
+   "bishop": "John",
+   "province": "Palaestina II",
+   "diocese": "Palestine",
+   "rank": "Bishop",
+   "lists": [
+    "ATT1",
+    "ATT3",
+    "SIG"
+   ],
+   "longitude": 35.1069,
+   "latitude": 32.73036
   },
   {
    "id": "AF-BYZ-07",

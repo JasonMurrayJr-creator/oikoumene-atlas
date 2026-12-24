@@ -168,11 +168,11 @@
     "status": "candidate",
     "evidence": [
       {
-        "source": "source:max-hovorun-2003",
-        "locator": "p. 142",
+        "source": "source:price-2014",
+        "locator": "pp. 287-288",
         "role": "supports",
         "access": "read",
-        "says": "Twenty-seven of the 161 passages read to the council also stand in the works of Maximus."
+        "says": "165 passages were read out at the last session. The compilers drew on a work by Maximus that quotes twenty-seven passages, and all twenty-seven were read."
       }
     ]
   },
@@ -202,6 +202,13 @@
     "status": "candidate",
     "evidence": [
       {
+        "source": "source:price-2014",
+        "locator": "pp. 381-382",
+        "role": "supports",
+        "access": "read",
+        "says": "The eighteenth chapter condemns Theodore of Pharan, Cyrus of Alexandria, and Sergius, Pyrrhus and Paul of Constantinople."
+      },
+      {
         "source": "source:max-hovorun-2003",
         "locator": "p. 146",
         "role": "supports",
@@ -218,6 +225,13 @@
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "pp. 381-382",
+        "role": "supports",
+        "access": "read",
+        "says": "The same chapter condemns the Ekthesis of Heraclius and the Typos. It blames Sergius for the first and Paul for the second."
+      },
       {
         "source": "source:max-hovorun-2003",
         "locator": "p. 146",
@@ -253,11 +267,358 @@
     "status": "candidate",
     "evidence": [
       {
+        "source": "source:price-2014",
+        "locator": "pp. 375-376",
+        "role": "supports",
+        "access": "read",
+        "says": "The bishops repeated the definition of Chalcedon and added that Christ has two natural wills and two natural operations, divine and human."
+      },
+      {
         "source": "source:max-hovorun-2003",
         "locator": "p. 146",
         "role": "supports",
         "access": "read",
         "says": "The council confirmed that Christ has two operations and two wills."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-8",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 377",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses one God in three persons, with one nature, will and operation."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-9",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 377",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses that God the Word became man, suffered willingly, rose and will come again."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-10",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 377",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses that Mary is truly the Mother of God and remained a virgin."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-11",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "pp. 377-378",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses the two births of Christ, one from the Father before the ages and one from Mary, and that the same Christ is both passible and impassible."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-12",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 378",
+        "role": "supports",
+        "access": "read",
+        "says": "It explains the phrase “one incarnate nature of God the Word”. The word “incarnate” means that our whole human nature is in Christ, without sin."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-13",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 378",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses that Christ is from two natures and in two natures, without confusion or division."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-14",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 378",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses that the two natures remain different after the union."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-15",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 378",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses that the natures are united in one hypostasis, without division or confusion."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-16",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 379",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses that Christ keeps what is proper to each nature, so that he is perfect God and perfect man."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-17",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 379",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses two wills in Christ, divine and human, united with each other."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-18",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 379",
+        "role": "supports",
+        "access": "read",
+        "says": "It confesses two operations in Christ, divine and human, united with each other."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-19",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 379",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns anyone who says that the Godhead and manhood of Christ have one nature, one will or one operation."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-20",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "pp. 379-380",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns anyone who wants one will and one operation accepted alongside the two."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-21",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 380",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns anyone who rejects the two wills and operations together with the one. Price takes this to be aimed at the Typos."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-22",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 380",
+        "role": "supports",
+        "access": "read",
+        "says": "It explains the “new theandric operation” of Dionysius as a double one, divine and human."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-23",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 380",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns anyone who uses the two wills and operations to divide Christ into two persons."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-24",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 381",
+        "role": "supports",
+        "access": "read",
+        "says": "It requires everything handed down by the Fathers and the five ecumenical councils, to the last detail."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-25",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "pp. 381-382",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns a list of earlier heretics, then the five accused men, the Ekthesis and the Typos. It also cancels the sentences they had passed on their opponents."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-26",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 382",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns anyone who claims that the new teaching comes from the Fathers and the five councils."
+      }
+    ]
+  },
+  {
+    "id": "claim:act-lateran-649-27",
+    "entity": "event:lateran-649",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "p. 383",
+        "role": "supports",
+        "access": "read",
+        "says": "It condemns anyone who goes on inventing new creeds, decrees or synods against the faith of the Church."
       }
     ]
   },

@@ -67,10 +67,10 @@ describe("the data in the repository", () => {
     expect(configs).toHaveLength(36);
     for (const c of configs) for (const e of c.story?.events ?? [null]) expect(written, c.id).toContain(e);
   });
-  test("holds 4,370 council records with unique ids", () => {
+  test("holds 4,376 council records with unique ids", () => {
     expect(councils).toHaveLength(36);
-    expect(records).toHaveLength(4370);
-    expect(new Set(records.map((r) => r.id)).size).toBe(4370);
+    expect(records).toHaveLength(4376);
+    expect(new Set(records.map((r) => r.id)).size).toBe(4376);
   });
   test("gives every person on the map a card, a place and a sourced link", () => {
     const d = data() as unknown as Record<string, Row[]>;
@@ -357,7 +357,7 @@ describe("St. Maximus", () => {
   });
   test("holds the people, the councils, the writings and the three exiles", () => {
     expect([maximus.people, maximus.councils, maximus.works, maximus.exiles].map((x) => x.length)).toEqual([24, 6, 20, 3]);
-    expect(maximus.councils.filter((c) => c.signers.length).map((c) => [c.short, c.signers.length])).toEqual([["Lateran 649", 103], ["Constantinople 680", 166]]);
+    expect(maximus.councils.filter((c) => c.signers.length).map((c) => [c.short, c.signers.length])).toEqual([["Lateran 649", 109], ["Constantinople 680", 166]]);
   });
   test("keeps all ten disputes open: every reading on show, and no more than one preferred", () => {
     expect(maximus.questions).toHaveLength(10);

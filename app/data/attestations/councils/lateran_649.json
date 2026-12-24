@@ -6,64 +6,28 @@
   "metadata": {
    "title": "Bishops at the Lateran Synod (AD 649)",
    "crs": "WGS 84 (EPSG:4326)",
-   "total_features": 103,
-   "total_representatives": 103,
+   "total_features": 109,
+   "total_representatives": 109,
    "tier_breakdown": {
     "Tier A - Firmly Localized": 87,
-    "Tier B - Probable Identification": 16,
-    "Tier C - Unidentified / Regional Placement": 0
+    "Tier B - Probable Identification": 21,
+    "Tier C - Unidentified / Regional Placement": 1
    },
-   "pleiades_verified": 100,
+   "pleiades_verified": 105,
    "party_counts": {
     "presided": 1,
-    "bishop": 98,
+    "bishop": 104,
     "proxy": 1,
     "later": 3
    },
-   "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns.",
+   "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns. Six sees that had been left off are placed after Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014).",
    "party_method": "Every signer individually: Pope Martin, who presided; the bishops who subscribed; the presbyter who signed for Ravenna; and the three bishops who signed after the synod.",
    "unmapped_entries": [
-    {
-     "name": "Reparatus",
-     "see_as_written": "Manturianensis",
-     "list_no": "6",
-     "note": "Manturianensis; the Greek has Mantyeos. Hardouin suggested Minturnae; others read Manturanum in Tuscia. Not placed."
-    },
-    {
-     "name": "Calumniosus",
-     "see_as_written": "Alesinae",
-     "list_no": "21",
-     "note": "Alesinae; the Greek has Aleses. Halaesa in Sicily and Aletrium in Latium have both been proposed. Not placed."
-    },
-    {
-     "name": "Crescentius",
-     "see_as_written": "Libyensis",
-     "list_no": "96",
-     "note": "Libyensis; the Greek has Libyes. No see of this name in Italy is known. Not placed."
-    },
-    {
-     "name": "Callionistus",
-     "see_as_written": "Adrianensis",
-     "list_no": "98",
-     "note": "Adrianensis could be Hatria in Picenum (Atri) or Atria in Venetia (Adria). Not placed."
-    },
-    {
-     "name": "Joannes",
-     "see_as_written": "Viscosabinatis",
-     "list_no": "99",
-     "note": "Viscosabinatis; the list of those present at the first session reads Vico Sabinate, a see in the Sabine country whose seat cannot be fixed from the list. Not placed."
-    },
     {
      "name": "Joannes",
      "see_as_written": "Unnogoritanae",
      "list_no": "103",
-     "note": "Unnogoritanae; no see of this name can be identified. Not placed."
-    },
-    {
-     "name": "Joannes",
-     "see_as_written": "Gabopolitanae",
-     "list_no": "105",
-     "note": "Gabopolitanae; no see of this name can be identified. Not placed."
+     "note": "Unnogoritanae. Price takes him to be bishop of the Unnogours, a nomadic people north of the Black Sea who also reached the Pentapolis of Ravenna. He gives no place for the see (pp. 387 n. 507, 418 n. 3). Not placed."
     }
    ],
    "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
@@ -5142,6 +5106,302 @@
     "modern_locality": ""
    },
    "place": "pleiades:383633"
+  },
+  {
+   "id": "L649-104",
+   "list": {
+    "number": "6"
+   },
+   "person": {
+    "name": "Reparatus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Subscribed",
+   "dispute": {
+    "note": "Identification: Hardouin suggested Minturnae and others Manturanum in Tuscia. Price’s map puts the see where Monterano stands, and the dot is placed there."
+   },
+   "see": {
+    "name": "Manturia",
+    "variants": "Manturianensis; Monterano",
+    "province": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 42.13558,
+    "lon": 12.0904,
+    "pleiades_id": "413213",
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 6; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 385, 419, 424; Pleiades 413213"
+   },
+   "notes": "The see as written in Mansi: Manturianensis. Price places Manturia in Tuscia, inland from Centumcellae.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: his subscription stands in the acts."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "barrington_ref": ""
+   },
+   "place": "pleiades:413213"
+  },
+  {
+   "id": "L649-105",
+   "list": {
+    "number": "21"
+   },
+   "person": {
+    "name": "Calumniosus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Subscribed",
+   "dispute": {
+    "note": "Identification: Halaesa in Sicily and Aletrium in Latium have both been proposed. The next name in the list is the bishop of Messina."
+   },
+   "see": {
+    "name": "Halaesa",
+    "variants": "Alesinae; Halaisa",
+    "province": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 37.99871,
+    "lon": 14.26259,
+    "pleiades_id": "462225",
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 21; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 385, 421; Pleiades 462225"
+   },
+   "notes": "The see as written in Mansi: Alesinae. Price reads Halaesa in Sicily.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: his subscription stands in the acts."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "barrington_ref": ""
+   },
+   "place": "pleiades:462225"
+  },
+  {
+   "id": "L649-106",
+   "list": {
+    "number": "96"
+   },
+   "person": {
+    "name": "Crescentius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Subscribed",
+   "dispute": {
+    "note": "Identification: No see called Libya is known in Italy. The bishops of Bologna and Forum Popilii stand on either side of him in the list."
+   },
+   "see": {
+    "name": "Forum Livii",
+    "variants": "Libyensis; Forlì",
+    "province": "Flaminia",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 44.22128,
+    "lon": 12.0427,
+    "pleiades_id": "393426",
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 96; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 419, 424; Pleiades 393426"
+   },
+   "notes": "The see as written in Mansi: Libyensis. Price reads “[Forum] Livii”, the modern Forlì.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: his subscription stands in the acts."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "barrington_ref": ""
+   },
+   "place": "pleiades:393426"
+  },
+  {
+   "id": "L649-107",
+   "list": {
+    "number": "98"
+   },
+   "person": {
+    "name": "Callionistus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Subscribed",
+   "dispute": {
+    "note": "Identification: The name could also be Atria in Venetia (Adria), which is how the Prosopography of the Byzantine Empire reads it (Kallionistos 1)."
+   },
+   "see": {
+    "name": "Hatria",
+    "variants": "Adrianensis; Atri",
+    "province": "Samnium",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 42.5802,
+    "lon": 13.98108,
+    "pleiades_id": "413163",
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 98; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 425; Pleiades 413163"
+   },
+   "notes": "The see as written in Mansi: Adrianensis. Placed at Hatria (Atri), following Price.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: his subscription stands in the acts."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "barrington_ref": ""
+   },
+   "place": "pleiades:413163"
+  },
+  {
+   "id": "L649-108",
+   "list": {
+    "number": "99"
+   },
+   "person": {
+    "name": "Joannes",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Subscribed",
+   "dispute": {
+    "note": "Identification: The Prosopography of the Byzantine Empire (Ioannes 479) thinks Vicohabentia in Flaminia (Voghenza) more likely, because of the sees named beside his in the list."
+   },
+   "see": {
+    "name": "Vicosabinae",
+    "variants": "Viscosabinatis; Vico Sabinate",
+    "province": "Valeria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 42.24,
+    "lon": 12.59,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 99; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 424; position read from Price's map"
+   },
+   "notes": "The see as written in Mansi: Viscosabinatis. Price places Vicosabinae in Valeria, in the Sabine country north of Rome. The dot is read from his map and is approximate.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: his subscription stands in the acts."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:L649-108"
+  },
+  {
+   "id": "L649-109",
+   "list": {
+    "number": "105"
+   },
+   "person": {
+    "name": "Joannes",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Subscribed",
+   "dispute": {
+    "note": "Identification: Pleiades marks the site of Gaba with a query. The atlas uses the same place for the bishop of Gabae at Ephesus in 431."
+   },
+   "see": {
+    "name": "Gabopolis",
+    "variants": "Gabe; Gabae",
+    "province": "Palaestina II",
+    "region": "Palestine",
+    "region_macro": "East"
+   },
+   "primary_language": "Greek",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Israel",
+    "lat": 32.73036,
+    "lon": 35.1069,
+    "pleiades_id": "678137",
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 105; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 421-422; Pleiades 678137"
+   },
+   "notes": "The see as written in Mansi: Gabopolitanae. Price identifies the see as Gabe in Palestine II and thinks that the bishop was probably a refugee living in Rome.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: his subscription stands in the acts."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "barrington_ref": ""
+   },
+   "place": "pleiades:678137"
   }
  ]
 }

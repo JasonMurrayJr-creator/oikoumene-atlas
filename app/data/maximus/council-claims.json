@@ -129,6 +129,13 @@
         "role": "supports",
         "access": "read",
         "says": "Constas counts 106 bishops, and thirty-six monks and abbots from the Greek East."
+      },
+      {
+        "source": "source:price-2014",
+        "locator": "pp. 69, 418, 422",
+        "role": "supports",
+        "access": "read",
+        "says": "The synod met from 5 to 31 October in five sessions. Price counts 106 bishops, almost all of them from Italy and its islands."
       }
     ]
   },
