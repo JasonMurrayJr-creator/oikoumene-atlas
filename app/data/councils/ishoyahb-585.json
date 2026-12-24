@@ -5,6 +5,7 @@
  "when": "585",
  "where": "Seleucia-Ctesiphon, on the Tigris south of Baghdad",
  "host": "S585-001",
+ "story": {"study": "persian", "events": ["event:ishoyahb-585"]},
  "lead": "The synod of Ishoʿyahb I, from the 33 signatures in Chabot’s edition.",
  "presided": "Ishoʿyahb I, catholicos of Seleucia-Ctesiphon.",
  "represented": "32 bishops with a known see, from 33 signatures.",

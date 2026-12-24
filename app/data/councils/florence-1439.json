@@ -5,6 +5,7 @@
  "when": "1438 to 1445; the union was signed on 6 July 1439",
  "where": "Ferrara, then Florence",
  "host": "FLO-001",
+ "story": {"study": "byzantine", "events": ["event:florence-1439"]},
  "lead": "The bishops who signed the decree of union Laetentur caeli on 6 July 1439 (Mansi XXXI), Latin and Greek, with St Mark of Ephesus and the others who refused.",
  "presided": "Pope Eugene IV.",
  "represented": "86 bishops with a known see.",

@@ -5,6 +5,7 @@
  "when": "August 449",
  "where": "Ephesus, near modern Selçuk",
  "host": "E449-006",
+ "story": {"study": "byzantine", "events": ["event:ephesus-449"]},
  "lead": "The council that restored Eutyches and deposed Flavian, from the attendance list and the 140 signatures read back at Chalcedon, with the bishops condemned at its second session.",
  "presided": "Dioscorus of Alexandria.",
  "represented": "152 sees. 135 bishops were seated, and 140 signatures were read back at Chalcedon.",

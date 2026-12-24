@@ -43,6 +43,7 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 | `data/palamas/life.json` | The life of Palamas in chapters, as a list of claims. The text and its pages are in `life-claims.json` |
 | `data/athanasius` | The same files for St. Athanasius, kept apart from those of Palamas, with his own people, places, sources and disputes. `exiles.json` holds the exiles and the claims they rest on. Every record is a `candidate`: drafted from the sources and not yet reviewed |
 | `data/ecumenical` | What the councils of 381, 431, 451, 553 and 787 decided, and their canons, from Percival's translation (NPNF2-14) |
+| `data/western`, `data/persian`, `data/byzantine` | The same for the 26 councils that belong to none of the saints: the Latin councils from 256 to 1215, the synods of the Church of the East from 410 to 605, and the Greek councils from 314 to 1590. Their sources are in `council-sources.json` and their places in `council-places.json` |
 | `data/maximus` | The same for St. Maximus the Confessor. Every record is a `candidate`, and he has no idea pages yet. `node tests/maximus-check.mjs` walks through his map. |
 | `src/studies` | One file for each saint: which data belongs to them, their words, their years and their view of the map. `src/studies.ts` lists them in order of time. To add a saint, add a data folder, a file here and a line there |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
@@ -65,7 +66,7 @@ To convert again after a change in `../data`: `python3 scripts/normalize.py ../d
 
 1. The records are in `data/attestations/councils/<id>.json`, and `data/councils/<id>.json` says how to show them: the facts, filters, colours, views and names on the map. The filters and colours name fields in the records, so no code changes. `src/council-model.ts` describes every field.
 2. Add the council to `data/site/councils.json`, then run `node scripts/make_council_pages.mjs`, which writes the HTML files. The build, the home page and the line of councils pick it up from there.
-3. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical` or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
+3. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical`, `data/western`, `data/persian` or `data/byzantine`, or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
 4. The two pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`.
 
 ## Rules the data checks enforce

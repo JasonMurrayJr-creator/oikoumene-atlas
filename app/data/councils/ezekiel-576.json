@@ -5,6 +5,7 @@
  "when": "576",
  "where": "Seleucia-Ctesiphon, on the Tigris south of Baghdad",
  "host": "S576-001",
+ "story": {"study": "persian", "events": ["event:ezekiel-576"]},
  "lead": "The synod of Ezekiel, from the bishops named at its opening in Chabot’s edition.",
  "presided": "Ezekiel, catholicos of Seleucia-Ctesiphon.",
  "represented": "30 of the 31 bishops named at the opening.",

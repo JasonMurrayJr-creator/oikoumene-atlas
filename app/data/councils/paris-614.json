@@ -5,6 +5,7 @@
  "when": "October 614",
  "where": "Paris",
  "host": "P614-067",
+ "story": {"study": "western", "events": ["event:paris-614"]},
  "lead": "Chlothar II’s council of the reunited Frankish kingdom, from its 79 bishops, with Justus of Rochester and an abbot of Canterbury.",
  "represented": "73 sees, from 79 bishops and an abbot.",
  "list": "",

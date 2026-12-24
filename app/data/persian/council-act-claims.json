@@ -1,0 +1,2790 @@
+[
+ {
+  "id": "claim:act-isaac-410-1",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 253–256",
+    "role": "supports",
+    "access": "read",
+    "says": "King Yazdgerd I had ended the persecution of Christians in the Persian empire. Bishop Marutha brought a letter from bishops of the Roman empire, which was translated from Greek into Persian and read to the king."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-2",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 256–259",
+    "role": "supports",
+    "access": "read",
+    "says": "About forty bishops met under Isaac at Seleucia-Ctesiphon. The western letter was read to them and they accepted everything in it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-3",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 260–261",
+    "role": "supports",
+    "access": "read",
+    "says": "The king’s chief officials received the bishops at court and told them that the king had made Isaac head of all the Christians of the East."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-4",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 258–259",
+    "role": "supports",
+    "access": "read",
+    "says": "There is to be one bishop in each city, ordained by three bishops. Christmas and Epiphany, the forty-day fast and Easter are to be kept together on the same days, and the canons of Nicaea are to be observed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-5",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 260–261",
+    "role": "supports",
+    "access": "read",
+    "says": "Isaac, bishop of Seleucia-Ctesiphon, is recognised as catholicos over all the bishops of the East, with the king’s support."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-6",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 271–274",
+    "role": "supports",
+    "access": "read",
+    "says": "Several men claimed the see of Beth Lapat, and the synod recognised none of them. It also deposed Batai of Mashmahig and Daniel."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-7",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 262–263",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops accept the creed of the 318 fathers of Nicaea, with its condemnation of those who say there was a time when the Son did not exist."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-8",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 263",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop is chosen for his character and ordained by three bishops. He then comes to the catholicos to be confirmed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-9",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 263",
+    "role": "supports",
+    "access": "read",
+    "says": "Men who have castrated themselves cannot be clergy. Those who suffered it by force or illness may."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-10",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 264",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy do not keep women living with them in the old way. Those who do are not allowed to serve."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-11",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 264",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy do not lend at interest."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-12",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 264",
+    "role": "supports",
+    "access": "read",
+    "says": "No Christian is to use divination, charms or amulets. Those who do are put out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-13",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 264",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops meet with the catholicos every two years, when the king is at Seleucia and the catholicos writes to them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-14",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 265",
+    "role": "supports",
+    "access": "read",
+    "says": "Each church keeps a house for strangers and the poor."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-15",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 265",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy have a meal of their own at funerals and do not carry portions away. They do not sit at feasts in taverns."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-16",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 265",
+    "role": "supports",
+    "access": "read",
+    "says": "The Gospel is read and explained every Sunday, and then the sacrifice is offered."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-17",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 265–266",
+    "role": "supports",
+    "access": "read",
+    "says": "Every metropolitan keeps a copy of these canons."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-18",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 266",
+    "role": "supports",
+    "access": "read",
+    "says": "No bishop ordains another bishop alone, or acts outside his own territory. Clergy disciplined in one place are not received in another."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-19",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 266",
+    "role": "supports",
+    "access": "read",
+    "says": "All the bishops obey whoever holds the see of Seleucia-Ctesiphon."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-20",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 266–267",
+    "role": "supports",
+    "access": "read",
+    "says": "Every church keeps one form of the liturgy, following the western manner, on one altar. The Eucharist is not offered in private houses, and the great feasts are kept together."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-21",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 267",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop has only one country bishop to help him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-22",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 267–269",
+    "role": "supports",
+    "access": "read",
+    "says": "Each bishop has an archdeacon who orders the services, looks after the clergy and speaks for the bishop."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-23",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 269",
+    "role": "supports",
+    "access": "read",
+    "says": "A priest is at least thirty years old. A man must know the Psalms before he is made a subdeacon, and ordinations take place only in church."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-24",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 269–270",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops bind themselves to keep these canons. One who breaks them falls under the ban, and the king may punish him too."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-25",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 270",
+    "role": "supports",
+    "access": "read",
+    "says": "The metropolitans help the bishops under them and settle their disputes."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-26",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 271",
+    "role": "supports",
+    "access": "read",
+    "says": "A metropolitan does not force his way into the diocese of a bishop under him or make demands on him. He writes, and if that fails he tells the catholicos."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-27",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 271",
+    "role": "supports",
+    "access": "read",
+    "says": "When a bishop dies, the metropolitan gathers the other bishops and ordains the man whom the city chooses. He then sends him to the catholicos with a letter."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-isaac-410-28",
+  "entity": "event:isaac-410",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 271–274",
+    "role": "supports",
+    "access": "read",
+    "says": "The sees are ranked. Seleucia-Ctesiphon comes first, with the bishop of Kashkar as its helper, then Beth Lapat, Nisibis, Perat of Maishan, Arbela and Karka of Beth Slokh, each with the bishops under it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dadisho-424-1",
+  "entity": "event:dadisho-424",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 286–288",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops who had been deposed under earlier catholicoi turned to powerful outsiders against Dadishoʿ and said that his ordination was invalid. A later chronicle quoted by the editor says that he was imprisoned, went to a monastery when he was freed, and meant to resign."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dadisho-424-2",
+  "entity": "event:dadisho-424",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 289–292",
+    "role": "supports",
+    "access": "read",
+    "says": "Agapit of Beth Lapat read old letters from bishops of the West about an earlier catholicos, Papa, whose removal had been annulled. He argued that the catholicos stands to the bishops as Peter did to the apostles, so they cannot judge him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dadisho-424-3",
+  "entity": "event:dadisho-424",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 295",
+    "role": "supports",
+    "access": "read",
+    "says": "All the bishops fell at the feet of Dadishoʿ and begged him to take up his office again."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dadisho-424-4",
+  "entity": "event:dadisho-424",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 295–297",
+    "role": "supports",
+    "access": "read",
+    "says": "Dadishoʿ agreed to do what the bishops asked. He pardoned those who had been led astray, but not the men who had been deposed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dadisho-424-5",
+  "entity": "event:dadisho-424",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 296",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops of the East may not take a complaint against their patriarch to the patriarchs of the West. A case that cannot be settled before him is left to the judgement of Christ."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dadisho-424-6",
+  "entity": "event:dadisho-424",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 296–297",
+    "role": "supports",
+    "access": "read",
+    "says": "No one may call a synod against the catholicos or draw up written accusations against him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dadisho-424-7",
+  "entity": "event:dadisho-424",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 295–297",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops who had led the revolt lose their rank for good. If they repent they may be received as laymen."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-acacius-486-1",
+  "entity": "event:acacius-486",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 299–300",
+    "role": "supports",
+    "access": "read",
+    "says": "Acacius, the catholicos, and Bar Sauma of Nisibis had been at odds since the synod that Bar Sauma held at Beth Lapat in 484. In August 485 they made peace at Beth ʿEdrai and agreed to meet again."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-acacius-486-2",
+  "entity": "event:acacius-486",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 301–306",
+    "role": "supports",
+    "access": "read",
+    "says": "They met the next February at Seleucia. The opening of the canons names twelve bishops with Acacius. The three canons deal with the faith and false ascetics, with where such ascetics may live, and with marriage."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-acacius-486-3",
+  "entity": "event:acacius-486",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 300–301",
+    "role": "supports",
+    "access": "read",
+    "says": "At Beth ʿEdrai the two sides had promised to confirm the canons together and to teach one faith in every diocese. This synod carries that out. What the text says of Beth Lapat is unclear, and the editor thinks some words are missing."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-acacius-486-4",
+  "entity": "event:acacius-486",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 301–302",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops confess one divine nature in three persons. In Christ they confess two natures, divine and human, without mixture or confusion. Each keeps what belongs to it, and both are joined in one majesty and one worship. Suffering and change do not belong to his divinity."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-acacius-486-5",
+  "entity": "event:acacius-486",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 301–302",
+    "role": "supports",
+    "access": "read",
+    "says": "The faith is stated against wandering men in the dress of ascetics who teach otherwise. Whoever teaches that the divinity suffered or changed is under the ban."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-acacius-486-6",
+  "entity": "event:acacius-486",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 302–303",
+    "role": "supports",
+    "access": "read",
+    "says": "Such ascetics are to live in monasteries or in empty places under obedience. They are not to hold services in towns where there are clergy."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-acacius-486-7",
+  "entity": "event:acacius-486",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 303–306",
+    "role": "supports",
+    "access": "read",
+    "says": "No bishop may forbid marriage to his clergy. Each chooses either complete continence or lawful marriage, deacons already ordained may marry, and a priest whose wife has died may marry again."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-1",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 310–312",
+    "role": "supports",
+    "access": "read",
+    "says": "A decree of King Zamasp asked the Christians of his empire to reform their practice on lawful marriage. Babai, the catholicos, called the bishops together."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-2",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 312–314",
+    "role": "supports",
+    "access": "read",
+    "says": "They also ended the divisions left by the quarrel between Acacius and Bar Sauma and set rules for future assemblies."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-3",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 312",
+    "role": "supports",
+    "access": "read",
+    "says": "From the patriarch down to the lowest rank, each may openly marry one wife and have children."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-4",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 312",
+    "role": "supports",
+    "access": "read",
+    "says": "The bans that the party of Acacius and the party of Bar Sauma had laid on each other are cancelled, and the documents are to be torn up. The Synod of Beth Lapat is accepted only for what it said on marriage."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-5",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 313",
+    "role": "supports",
+    "access": "read",
+    "says": "Babai is acknowledged as catholicos and patriarch, and the first place of the see of Seleucia-Ctesiphon is confirmed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-6",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 313",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops with their metropolitans still meet twice a year. The general synod with the patriarch now meets in October every four years, where it had been every two."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-7",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 314",
+    "role": "supports",
+    "access": "read",
+    "says": "Papa of Beth Lapat and Yazdad of Rew-Ardashir have a year to accept these decisions or be deposed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-babai-497-8",
+  "entity": "event:babai-497",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 314–315",
+    "role": "supports",
+    "access": "read",
+    "says": "Where the quarrel left two bishops in one place, the one properly chosen by the clergy and the city stays."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-1",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 353",
+    "role": "supports",
+    "access": "read",
+    "says": "Joseph became catholicos in 552, after Mar Aba. The bishops had asked him for a synod and he had put it off."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-2",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 354–355",
+    "role": "supports",
+    "access": "read",
+    "says": "The assembly renewed the older canons and stated the faith. It then answered a series of abuses reported to it, each of which became a canon."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-3",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 354",
+    "role": "supports",
+    "access": "read",
+    "says": "The canons of Nicaea and of Constantinople are confirmed together with those of earlier eastern synods."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-4",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 355",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops confess Christ in two natures, each keeping its own properties without confusion or change. They reject anyone who speaks of two Christs or two Sons, and anyone who makes the Trinity four."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-5",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 355–356",
+    "role": "supports",
+    "access": "read",
+    "says": "A deacon, priest or bishop who gains a post through the influence of outsiders or powerful laypeople loses his order. Laypeople who helped him are cut off until they repent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-6",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 356–357",
+    "role": "supports",
+    "access": "read",
+    "says": "One village had an “old” and a “new” church, and a bishop’s letter using those words was passed to the Persian authorities, who pulled the new one down. Those who bring this on another congregation are punished."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-7",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 357",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops do not seize each other’s sees or ordain in them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-8",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 357",
+    "role": "supports",
+    "access": "read",
+    "says": "No one forms a party when a bishop dies in order to force a choice."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-9",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 357",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop does not move from the see he was ordained for to another."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-10",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 358",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops do not deny afterwards what they agreed to in the synod."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-11",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 358–359",
+    "role": "supports",
+    "access": "read",
+    "says": "The patriarch and the metropolitans act with the advice of others and do not force bishops to sign what they have not seen. Even in urgent cases at least three bishops must be present."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-12",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 359",
+    "role": "supports",
+    "access": "read",
+    "says": "Priests and superiors who run down a church or monastery and leave it for a richer one are given no other to govern."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-13",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 359",
+    "role": "supports",
+    "access": "read",
+    "says": "Priests who have been found guilty of serious wrongs are not made bishops."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-14",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 359",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy who marry pagan women lose their order."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-15",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 360",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops and clergy do not register church property in their own names. Secret wills that do so are void."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-16",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 360",
+    "role": "supports",
+    "access": "read",
+    "says": "People under a ban who use powerful outsiders to force a pardon are cut off for a time. Clergy who persist lose their order."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-17",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 361",
+    "role": "supports",
+    "access": "read",
+    "says": "Laypeople of bad reputation do not sit as judges among the bishops."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-18",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 361",
+    "role": "supports",
+    "access": "read",
+    "says": "The patriarch is elected with the consent of the whole community, and all the metropolitans take part in person or in writing. In dangerous times the choice of the clergy and people of Seleucia and Ctesiphon, with two metropolitans, is enough."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-19",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 362",
+    "role": "supports",
+    "access": "read",
+    "says": "A catholicos does not take the title of patriarch until the metropolitans have consented and laid hands on him. A metropolitan does not take his until the patriarch has consented."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-20",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 362",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop who refuses to attend his province’s assembly, or walks out of it, is suspended until he repents in writing."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-21",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 362",
+    "role": "supports",
+    "access": "read",
+    "says": "The penance for sexual sin is fixed according to the rank of the person."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-22",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 363",
+    "role": "supports",
+    "access": "read",
+    "says": "Sees that were newly created by the patriarch or a metropolitan stand."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-23",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 363",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians who turn to charms, divination or horoscopes and then repent are brought back slowly, with fasting, prayer, and blessed oil and water as for the sick. A priest who did so does not return to his ministry."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-24",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 364",
+    "role": "supports",
+    "access": "read",
+    "says": "Churches, monasteries and shrines of martyrs may be built in towns. The Eucharist and baptism are not celebrated there without the bishop’s leave."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-25",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 364",
+    "role": "supports",
+    "access": "read",
+    "says": "Every province keeps the rank it had from the beginning."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-26",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 365",
+    "role": "supports",
+    "access": "read",
+    "says": "The canons of the catholicos Mar Aba are to be kept."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-joseph-554-27",
+  "entity": "event:joseph-554",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 365",
+    "role": "supports",
+    "access": "read",
+    "says": "A person under a ban observes it until a higher assembly has judged the case."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-1",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 368–374",
+    "role": "supports",
+    "access": "read",
+    "says": "Ezekiel had been elected catholicos after a time of division. He called the bishops together at Seleucia-Ctesiphon to repair church order."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-2",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 374–388",
+    "role": "supports",
+    "access": "read",
+    "says": "The 39 canons take up complaints brought to the synod, from diviners and wandering Messalians to the sale of church land."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-3",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 387–388",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops signed the canons, which the text counts as thirty-nine."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-4",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 374–375",
+    "role": "supports",
+    "access": "read",
+    "says": "Messalians, who go about as ascetics and despise the sacraments, are condemned. Clergy who join them are deposed, and those who repent do a fixed penance."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-5",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 375",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy who castrate themselves lose their order. Those who suffered it through enemies, accident or illness are not at fault."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-6",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 375–376",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians who consult magicians and diviners or wear charms are put out for a time to do penance. Clergy who do so lose their order."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-7",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 376",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians do not mourn their dead with wailing, drums, torn clothes and cut hair. They are to be quiet in church or at home, as people who hope for the resurrection."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-8",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 376",
+    "role": "supports",
+    "access": "read",
+    "says": "People put out of the Church who go to pagans to force their way back must first submit. They then do penance for a time before they are absolved."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-9",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 377",
+    "role": "supports",
+    "access": "read",
+    "says": "A ban is to be observed until someone with the right to judge it has heard the case, even if the person thinks it unjust."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-10",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 377",
+    "role": "supports",
+    "access": "read",
+    "says": "Marriages forbidden by church law are to be broken off."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-11",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 378",
+    "role": "supports",
+    "access": "read",
+    "says": "Men who carry off women, and those who help them, are cut off."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-12",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 378",
+    "role": "supports",
+    "access": "read",
+    "says": "Masters who force servant women into prostitution are condemned."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-13",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 378",
+    "role": "supports",
+    "access": "read",
+    "says": "The Church does not take gifts from prostitution."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-14",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 378",
+    "role": "supports",
+    "access": "read",
+    "says": "Legacies to the Church are honoured, and slaves freed by their masters remain free."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-15",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 379",
+    "role": "supports",
+    "access": "read",
+    "says": "A slave is ordained only after being freed in writing."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-16",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 379",
+    "role": "supports",
+    "access": "read",
+    "says": "Each rank in the Church keeps its place, and a lower one does not undo what a higher one has decided."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-17",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 380",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops come when the patriarch or the metropolitan calls them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-18",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 380",
+    "role": "supports",
+    "access": "read",
+    "says": "A general synod meets every four years, before Lent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-19",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 381",
+    "role": "supports",
+    "access": "read",
+    "says": "Each province holds an assembly every year in September."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-20",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 381",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy are to live without hatred or anger. Even a bishop or metropolitan who gives way to them can be deposed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-21",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 381",
+    "role": "supports",
+    "access": "read",
+    "says": "A metropolitan is made only by the patriarch or with his consent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-22",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 381",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop is ordained by the metropolitan or the patriarch."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-23",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 382",
+    "role": "supports",
+    "access": "read",
+    "says": "Ordination is not sold."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-24",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 382",
+    "role": "supports",
+    "access": "read",
+    "says": "Priests judge fairly and take no bribes."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-25",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 383",
+    "role": "supports",
+    "access": "read",
+    "says": "No bishop ordains in another’s diocese."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-26",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 383",
+    "role": "supports",
+    "access": "read",
+    "says": "When a bishop dies, the metropolitan and his bishops choose a successor with the people of the city."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-27",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 383",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops and clergy do not move from one see to another."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-28",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 383",
+    "role": "supports",
+    "access": "read",
+    "says": "Church property does not pass to the family of the clergy."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-29",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 384",
+    "role": "supports",
+    "access": "read",
+    "says": "Deeds for church property are written in the name of the church."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-30",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 384",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishop is to know what revenue his churches have."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-31",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 384",
+    "role": "supports",
+    "access": "read",
+    "says": "No one is ordained without a place to serve."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-32",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 384",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy and leading laypeople are to know what the church owns. The bishop is free with what is his own."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-33",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 385",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops do not give church goods to their relatives."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-34",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 385",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy and laypeople do not form parties against their bishop."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-35",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 385",
+    "role": "supports",
+    "access": "read",
+    "says": "The conduct of those who bring charges is to be looked into first."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-36",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 386",
+    "role": "supports",
+    "access": "read",
+    "says": "No one stirs up factions when a bishop is to be elected."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-37",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 386",
+    "role": "supports",
+    "access": "read",
+    "says": "No one seeks ordination through the influence of outsiders."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-38",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 386",
+    "role": "supports",
+    "access": "read",
+    "says": "A new monastery is given enough to live on before it is consecrated."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-39",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 386",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy do not act as stewards for pagans or laypeople."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-40",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 386",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians no longer send their daughters to be trained in secular music."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-41",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 386",
+    "role": "supports",
+    "access": "read",
+    "says": "Priests at the bishop’s own church come before those of the country."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ezekiel-576-42",
+  "entity": "event:ezekiel-576",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 387",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops sit in a fixed order."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-1",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 390–393",
+    "role": "supports",
+    "access": "read",
+    "says": "Ishoʿyahb I, the catholicos, called the bishops together in the reign of Hormizd IV."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-2",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 393–423",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod gave 31 canons. The first explains the creed at length and the second defends Theodore of Mopsuestia. The rest deal with clergy, monasteries, marriage and money."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-3",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 424",
+    "role": "supports",
+    "access": "read",
+    "says": "The same collection adds twenty answers that Ishoʿyahb wrote for Jacob, bishop of Darai. They are his own and not canons of this synod."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-4",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 398–399",
+    "role": "supports",
+    "access": "read",
+    "says": "No one may attack Theodore or his books, openly or in secret. The synod says that his teaching agrees with the apostles and that his enemies have misrepresented him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-5",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 393–398",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops give the creed of Nicaea and Constantinople, in which the Holy Spirit proceeds from the Father. They explain it as teaching two natures united in one Christ, against Arius and Eutyches."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-6",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 393–398",
+    "role": "supports",
+    "access": "read",
+    "says": "The creed is to be held as explained above."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-7",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 398–399",
+    "role": "supports",
+    "access": "read",
+    "says": "Theodore of Mopsuestia and his writings are defended as described above."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-8",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 400",
+    "role": "supports",
+    "access": "read",
+    "says": "The benefits that come from having laws are set out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-9",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 401",
+    "role": "supports",
+    "access": "read",
+    "says": "Children and pupils honour their parents and teachers, who are to bring them up well."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-10",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 402",
+    "role": "supports",
+    "access": "read",
+    "says": "Priests, deacons and other clergy are to live as their office requires."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-11",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 404",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy and laypeople who have taken church property give it back."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-12",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 405",
+    "role": "supports",
+    "access": "read",
+    "says": "Heirs must hand over what the dead have left to churches, once the dowry and the debts have been paid."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-13",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 406",
+    "role": "supports",
+    "access": "read",
+    "says": "Monks do not wander about, and men and women do not share a monastery."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-14",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 407",
+    "role": "supports",
+    "access": "read",
+    "says": "Religious women live at least four or five together. Monasteries do not draw people away from the parish church on Sundays."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-15",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 408",
+    "role": "supports",
+    "access": "read",
+    "says": "Old monasteries are to be repaired and kept up."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-16",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 408",
+    "role": "supports",
+    "access": "read",
+    "says": "No new monastery is built without the bishop’s leave and enough income."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-17",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 408",
+    "role": "supports",
+    "access": "read",
+    "says": "People give alms first to the churches of their own place, and may then visit others."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-18",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 409–411",
+    "role": "supports",
+    "access": "read",
+    "says": "Marriage is to be chaste and lawful, with one husband and one wife. Marriages between close relatives are forbidden."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-19",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 411",
+    "role": "supports",
+    "access": "read",
+    "says": "Divination, charms and amulets are forbidden."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-20",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 412",
+    "role": "supports",
+    "access": "read",
+    "says": "Laypeople are not to lend at interest, and those who charge without mercy are condemned most strongly."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-21",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 412",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy and monks take no interest at all."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-22",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 413",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy who ignore a ban laid on them by their bishop are punished further."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-23",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 413",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy whom a synod has deposed after examination are not restored, and those who help them share the blame."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-24",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 413–414",
+    "role": "supports",
+    "access": "read",
+    "says": "Each bishop has an archdeacon, who orders the services and settles disputes among the clergy."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-25",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 414",
+    "role": "supports",
+    "access": "read",
+    "says": "Churches, monasteries and hospices have administrators appointed with the bishop’s consent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-26",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 415",
+    "role": "supports",
+    "access": "read",
+    "says": "People who band together by oath against their leaders, or accuse them in outside courts, are cut off."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-27",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 415",
+    "role": "supports",
+    "access": "read",
+    "says": "Church leaders look after the property of orphans."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-28",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 416",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy do not act as business agents or advocates, and do not marry women whose husbands have left them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-29",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 417",
+    "role": "supports",
+    "access": "read",
+    "says": "A widow has a right to her dowry, whatever else her husband has left her."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-30",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 417–418",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians do not join in the feasts of other religions or accept things sent from them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-31",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 418",
+    "role": "supports",
+    "access": "read",
+    "says": "Metropolitans and bishops must come to the synod when they are called."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-32",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 418",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians do not marry people of other religions."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-33",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 418",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy do not eat or drink in taverns."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-34",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 419–421",
+    "role": "supports",
+    "access": "read",
+    "says": "The ranks of the clergy are set out from the patriarch down, with the way a patriarch is elected."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-35",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 421",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops of a province meet with their metropolitan at fixed times."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ishoyahb-585-36",
+  "entity": "event:ishoyahb-585",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 422–423",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops promise to keep these canons and have them read out every year."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-1",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 471–472",
+    "role": "supports",
+    "access": "read",
+    "says": "King Khosrau II had the bishops brought to his court at royal expense and asked them to elect a catholicos. They chose Gregory."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-2",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 473–478",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops then stated their faith and set down rulings on teaching, wandering ascetics and monasteries."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-3",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 471–472",
+    "role": "supports",
+    "access": "read",
+    "says": "Gregory is chosen and ordained catholicos."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-4",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 474–476",
+    "role": "supports",
+    "access": "read",
+    "says": "All are to accept the commentaries and teaching of Theodore of Mopsuestia. The synod quotes the ruling made at Beth Lapat in 484 and lays a ban on those who refuse."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-5",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 476–477",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy, monks and nuns who belong to no church or monastery, and men who travel about with women, are cut off from communion. Bishops who allow it are blamed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-6",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 477",
+    "role": "supports",
+    "access": "read",
+    "says": "Monasteries that drop certain hymns and proclamations from the service because they disagree with their teaching are under the ban."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-7",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 477–478",
+    "role": "supports",
+    "access": "read",
+    "says": "The deeds of property given to monasteries are to be handed to the bishop for safe keeping."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-8",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 478",
+    "role": "supports",
+    "access": "read",
+    "says": "No bishop ordains or acts outside his own territory."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gregory-605-9",
+  "entity": "event:gregory-605",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 473–474",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops accept the creed of Nicaea and Constantinople. They confess Christ as perfect God and perfect man, two natures united in one prosopon, the word they use for person. His divinity did not suffer."
+   }
+  ]
+ }
+]

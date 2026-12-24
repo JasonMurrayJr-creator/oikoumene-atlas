@@ -5,6 +5,7 @@
  "when": "554",
  "where": "Seleucia-Ctesiphon, on the Tigris south of Baghdad",
  "host": "S554-001",
+ "story": {"study": "persian", "events": ["event:joseph-554"]},
  "lead": "The synod of Joseph, from the list of its members in Chabot’s edition: the bishops present, those who adhered by letter, and those who adhered later.",
  "presided": "Joseph, catholicos of Seleucia-Ctesiphon.",
  "represented": "All 36 bishops named in the acts.",

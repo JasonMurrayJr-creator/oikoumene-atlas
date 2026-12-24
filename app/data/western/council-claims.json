@@ -1,0 +1,232 @@
+[
+ {
+  "id": "claim:carthage-256-took-place",
+  "entity": "event:carthage-256",
+  "attribute": "took_place",
+  "place": "place:carthage",
+  "time": {
+   "from": 256.667,
+   "to": 256.669,
+   "label": "1 September 256"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:anf-5",
+    "locator": "p. 565",
+    "role": "supports",
+    "access": "read",
+    "says": "The record of the votes gives 1 September as the day. The heading in this edition prints the year 258, but the council belongs to 256."
+   }
+  ]
+ },
+ {
+  "id": "claim:arles-314-took-place",
+  "entity": "event:arles-314",
+  "attribute": "took_place",
+  "place": "place:arles",
+  "time": {
+   "from": 314.58,
+   "to": 314.7,
+   "label": "August 314"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "pp. 180–181",
+    "role": "supports",
+    "access": "read",
+    "says": "Constantine called the bishops to be at Arles by 1 August 314."
+   }
+  ]
+ },
+ {
+  "id": "claim:carthage-411-took-place",
+  "entity": "event:carthage-411",
+  "attribute": "took_place",
+  "place": "place:carthage",
+  "time": {
+   "from": 411.41,
+   "to": 411.45,
+   "label": "June 411"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hartranft-1887",
+    "locator": "pp. 393–396",
+    "role": "supports",
+    "access": "read",
+    "says": "The conference opened on 1 June 411 and had three sessions."
+   }
+  ]
+ },
+ {
+  "id": "claim:carthage-484-took-place",
+  "entity": "event:carthage-484",
+  "attribute": "took_place",
+  "place": "place:carthage",
+  "time": {
+   "from": 484.08,
+   "to": 484.17,
+   "label": "February 484"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-4",
+    "locator": "pp. 35–37",
+    "role": "supports",
+    "access": "read",
+    "says": "King Huneric summoned the bishops for 1 February 484. His edict against them is dated 24 February."
+   }
+  ]
+ },
+ {
+  "id": "claim:orleans-511-took-place",
+  "entity": "event:orleans-511",
+  "attribute": "took_place",
+  "place": "place:orleans",
+  "time": {
+   "from": 511.52,
+   "to": 511.53,
+   "label": "10 July 511"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:maassen-1893",
+    "locator": "pp. 1–9",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops signed on 10 July 511."
+   }
+  ]
+ },
+ {
+  "id": "claim:epaone-517-took-place",
+  "entity": "event:epaone-517",
+  "attribute": "took_place",
+  "place": "place:epaone",
+  "time": {
+   "from": 517.68,
+   "to": 517.71,
+   "label": "6 to 15 September 517"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-4",
+    "locator": "pp. 107–109",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops were called for 6 September 517 and finished on 15 September."
+   }
+  ]
+ },
+ {
+  "id": "claim:orleans-549-took-place",
+  "entity": "event:orleans-549",
+  "attribute": "took_place",
+  "place": "place:orleans",
+  "time": {
+   "from": 549.82,
+   "to": 549.83,
+   "label": "28 October 549"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-4",
+    "locator": "pp. 366–367",
+    "role": "supports",
+    "access": "read",
+    "says": "The council is dated 28 October 549."
+   }
+  ]
+ },
+ {
+  "id": "claim:paris-614-took-place",
+  "entity": "event:paris-614",
+  "attribute": "took_place",
+  "place": "place:paris",
+  "time": {
+   "from": 614.77,
+   "to": 614.78,
+   "label": "10 October 614"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:maassen-1893",
+    "locator": "p. 190",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops dated their canons 10 October, in the 31st year of King Chlothar II."
+   }
+  ]
+ },
+ {
+  "id": "claim:clichy-627-took-place",
+  "entity": "event:clichy-627",
+  "attribute": "took_place",
+  "place": "place:clichy",
+  "time": {
+   "from": 626.73,
+   "to": 627.75,
+   "label": "27 September 626 or 627"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:maassen-1893",
+    "locator": "pp. 196, 201",
+    "role": "supports",
+    "access": "read",
+    "says": "The canons are dated 27 September in the 43rd year of King Chlothar II. The editor allows 626 or 627, and Hefele prefers 626."
+   }
+  ]
+ },
+ {
+  "id": "claim:lateran-1215-took-place",
+  "entity": "event:lateran-1215",
+  "attribute": "took_place",
+  "place": "place:rome",
+  "time": {
+   "from": 1215.86,
+   "to": 1215.92,
+   "label": "11 to 30 November 1215"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:schroeder-1937",
+    "locator": "pp. 236–237",
+    "role": "supports",
+    "access": "read",
+    "says": "Its three sessions were held on 11, 20 and 30 November 1215."
+   }
+  ]
+ }
+]

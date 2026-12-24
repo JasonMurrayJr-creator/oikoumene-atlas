@@ -5,6 +5,7 @@
  "when": "1285",
  "where": "The Blachernae palace, Constantinople, now Istanbul",
  "host": "B1285-001",
+ "story": {"study": "byzantine", "events": ["event:blachernae-1285"]},
  "lead": "The synod that answered John Bekkos on the procession of the Holy Spirit, from the signatures to Gregory of Cyprus’s tomos edited by V. Laurent (1927).",
  "presided": "Patriarch Gregory II of Cyprus.",
  "represented": "The patriarch and 39 bishops, from 42 signatures.",

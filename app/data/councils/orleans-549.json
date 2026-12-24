@@ -5,6 +5,7 @@
  "when": "October 549",
  "where": "Orléans in Gaul",
  "host": "O549-001",
+ "story": {"study": "western", "events": ["event:orleans-549"]},
  "lead": "The bishops of all the Frankish kingdoms under Childebert I, from 50 subscriptions and the 21 clerics who signed for absent bishops.",
  "represented": "70 sees, from 50 bishops and 21 clerics who signed for absent bishops.",
  "list": "The star stands at Lyon, whose bishop Sacerdos signed first.",

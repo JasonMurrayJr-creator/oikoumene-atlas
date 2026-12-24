@@ -5,6 +5,7 @@
  "when": "September 626 or 627",
  "where": "Clichy, near Paris",
  "host": "C627-027",
+ "story": {"study": "western", "events": ["event:clichy-627"]},
  "lead": "Chlothar II’s council at his estate near Paris, from the 40 bishops, abbot and deacon in its list.",
  "represented": "40 bishops, an abbot and a deacon.",
  "list": "The star stands at Paris, since Clichy was a royal estate close by.",

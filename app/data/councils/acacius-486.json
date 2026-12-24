@@ -5,6 +5,7 @@
  "when": "486",
  "where": "Seleucia-Ctesiphon, on the Tigris south of Baghdad",
  "host": "S486-001",
+ "story": {"study": "persian", "events": ["event:acacius-486"]},
  "lead": "The synod of Acacius, from the 25 signatures in Chabot’s edition.",
  "presided": "Acacius, catholicos of Seleucia-Ctesiphon.",
  "represented": "All 25 bishops who signed.",

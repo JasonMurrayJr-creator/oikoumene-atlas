@@ -5,6 +5,7 @@
  "when": "497",
  "where": "Seleucia-Ctesiphon, on the Tigris south of Baghdad",
  "host": "S497-001",
+ "story": {"study": "persian", "events": ["event:babai-497"]},
  "lead": "The synod of Babai, from the 39 signatures in Chabot’s edition, checked against the lists of those present.",
  "presided": "Babai, catholicos of Seleucia-Ctesiphon.",
  "represented": "37 bishops with a known see, from 39 signatures.",

@@ -5,6 +5,7 @@
  "when": "424",
  "where": "Markabta of the Arabs, probably near al-Ḥīra in southern Iraq",
  "host": "SYN424-01",
+ "story": {"study": "persian", "events": ["event:dadisho-424"]},
  "lead": "The bishops of the Church of the East in Persia who stood with the catholicos Dadishoʿ in 424, and the eleven who had rebelled against him.",
  "presided": "Dadishoʿ, catholicos of Seleucia-Ctesiphon.",
  "represented": "The catholicos, 36 bishops on his side, 11 rebels, the meeting place and the monastery to which he had withdrawn.",

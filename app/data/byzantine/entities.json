@@ -1,0 +1,50 @@
+[
+ {
+  "id": "event:ancyra-314",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Ancyra, 314"
+ },
+ {
+  "id": "event:ephesus-449",
+  "category": "event",
+  "subtype": "council",
+  "name": "Second Council of Ephesus, 449"
+ },
+ {
+  "id": "event:quinisext-692",
+  "category": "event",
+  "subtype": "council",
+  "name": "Quinisext Council in Trullo"
+ },
+ {
+  "id": "event:constantinople-869",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Constantinople, 869 to 870"
+ },
+ {
+  "id": "event:constantinople-879",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Constantinople, 879 to 880"
+ },
+ {
+  "id": "event:blachernae-1285",
+  "category": "event",
+  "subtype": "council",
+  "name": "Second Synod of Blachernae"
+ },
+ {
+  "id": "event:florence-1439",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Ferrara-Florence"
+ },
+ {
+  "id": "event:constantinople-1590",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Constantinople, 1590"
+ }
+]

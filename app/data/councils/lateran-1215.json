@@ -5,6 +5,7 @@
  "when": "November 1215",
  "where": "The Lateran basilica in Rome",
  "host": "LAT4-001",
+ "story": {"study": "western", "events": ["event:lateran-1215"]},
  "lead": "Innocent III’s council, from the attendance list of the prelates edited by J. Werner (1906): the curia, the bishops of the Latin West, and the Latin East with the Maronite patriarch.",
  "presided": "Pope Innocent III.",
  "represented": "404 prelates with a known see.",

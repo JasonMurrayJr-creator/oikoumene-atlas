@@ -5,6 +5,7 @@
  "when": "November 879 to March 880",
  "where": "Constantinople, now Istanbul",
  "host": "C879-001",
+ "story": {"study": "byzantine", "events": ["event:constantinople-879"]},
  "lead": "The council that restored Photius to the patriarchal throne with the agreement of Pope John VIII’s legates, from the attendance list of the first session (Mansi XVII). 75 of the 384 names are not yet identified.",
  "presided": "Photius of Constantinople.",
  "represented": "309 sees, from 384 names in the list of the first session.",

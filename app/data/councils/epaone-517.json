@@ -5,6 +5,7 @@
  "when": "September 517",
  "where": "Epaone, in the Burgundian kingdom",
  "host": "E517-001",
+ "story": {"study": "western", "events": ["event:epaone-517"]},
  "lead": "The council of the Burgundian kingdom under Avitus of Vienne, from its 24 bishops and the presbyter who signed for Avenches.",
  "represented": "24 bishops and the presbyter who signed for Avenches.",
  "list": "The star stands at Vienne, the see of Avitus, who presided.",

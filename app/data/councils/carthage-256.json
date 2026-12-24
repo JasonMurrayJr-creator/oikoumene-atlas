@@ -5,6 +5,7 @@
  "when": "1 September 256",
  "where": "Carthage, near modern Tunis",
  "host": "C256-060",
+ "story": {"study": "western", "events": ["event:carthage-256"]},
  "lead": "Cyprian’s council on the baptism of heretics, from the opinions of its 87 bishops, each given in turn.",
  "presided": "St. Cyprian of Carthage.",
  "represented": "60 of the 87 bishops who gave their opinion.",

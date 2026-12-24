@@ -1,0 +1,72 @@
+[
+ {
+  "id": "place:seleucia-ctesiphon",
+  "name": "Seleucia-Ctesiphon",
+  "modern": "Salman Pak, Iraq",
+  "lat": 33.0952,
+  "lon": 44.521,
+  "tier": "A",
+  "pleiades": "894178",
+  "basis": "Coordinates of atlas record S410-001."
+ },
+ {
+  "id": "place:markabta",
+  "name": "Markabta of the Arabs",
+  "modern": "Probably near al-Hira, Iraq",
+  "lat": 31.93,
+  "lon": 44.34,
+  "tier": "C",
+  "pleiades": null,
+  "basis": "Coordinates of atlas record SYN424-01. The place has not been found."
+ },
+ {
+  "id": "place:orleans",
+  "name": "Orléans",
+  "modern": "Orléans, France",
+  "lat": 47.90073,
+  "lon": 1.90687,
+  "tier": "A",
+  "pleiades": "138281",
+  "basis": "Coordinates of atlas record O511-020."
+ },
+ {
+  "id": "place:epaone",
+  "name": "Epaone",
+  "modern": null,
+  "lat": null,
+  "lon": null,
+  "tier": null,
+  "pleiades": null,
+  "basis": "The place has not been fixed with certainty, so it has no point."
+ },
+ {
+  "id": "place:paris",
+  "name": "Paris",
+  "modern": "Paris, France",
+  "lat": 48.85441,
+  "lon": 2.34617,
+  "tier": "A",
+  "pleiades": "109126",
+  "basis": "Coordinates of atlas record P614-067."
+ },
+ {
+  "id": "place:clichy",
+  "name": "Clichy",
+  "modern": "Near Paris, France",
+  "lat": 48.85441,
+  "lon": 2.34617,
+  "tier": "C",
+  "pleiades": null,
+  "basis": "A royal estate near Paris, placed at the coordinates of atlas record C627-027 for Paris."
+ },
+ {
+  "id": "place:florence",
+  "name": "Florence",
+  "modern": "Florence, Italy",
+  "lat": null,
+  "lon": null,
+  "tier": null,
+  "pleiades": null,
+  "basis": "No atlas record holds coordinates for the city itself."
+ }
+]

@@ -16,9 +16,13 @@ const records = councils.flatMap((c) => c.records);
 
 const palamite = readdirSync(new URL("../data/attestations/palamite", import.meta.url));
 
+/* The councils that belong to none of the three saints, in one folder for each part of the Church. */
+const otherCouncils = ["ecumenical", "western", "persian", "byzantine"];
+const fromOthers = (file: string) => otherCouncils.flatMap((f) => json(`${f}/${file}.json`));
+
 const data = (): Dataset => ({
-  entities: [...json("entities.json"), ...json("athanasius/entities.json"), ...json("maximus/entities.json"), ...json("ecumenical/entities.json")],
-  sources: [...json("sources.json"), ...json("athanasius/sources.json"), ...json("maximus/sources.json"), ...json("ecumenical/sources.json")],
+  entities: [...json("entities.json"), ...json("athanasius/entities.json"), ...json("maximus/entities.json"), ...fromOthers("entities")],
+  sources: [...json("sources.json"), ...json("athanasius/sources.json"), ...json("maximus/sources.json"), ...json("ecumenical/sources.json"), ...json("council-sources.json")],
   relationshipTypes: [...json("relationship-types.json"), ...json("athanasius/relationship-types.json")],
   relationships: [...json("relationships.json"), ...json("athanasius/relationships.json"), ...json("maximus/relationships.json")],
   disputes: [...json("disputes.json"), ...json("athanasius/disputes.json"), ...json("maximus/disputes.json")],
@@ -35,14 +39,14 @@ const data = (): Dataset => ({
     ...["stays", "relationship-claims", "council-claims", "council-act-claims", "work-claims", "life-claims", "person-claims", "topic-claims", "tie-claims"].flatMap((f) => json(`athanasius/${f}.json`)),
     ...["stays", "relationship-claims", "council-claims", "council-act-claims", "work-claims", "life-claims", "person-claims"].flatMap((f) => json(`maximus/${f}.json`)),
     ...json("saint-link-claims.json"),
-    ...json("ecumenical/council-claims.json"),
-    ...json("ecumenical/council-act-claims.json"),
+    ...fromOthers("council-claims"),
+    ...fromOthers("council-act-claims"),
   ],
   personLinks: json("person-links.json"),
   recordIds: new Set(records.map((r) => r.id)),
-  places: [...json("places.json"), ...json("athanasius/places.json"), ...json("maximus/places.json")],
+  places: [...json("places.json"), ...json("athanasius/places.json"), ...json("maximus/places.json"), ...json("council-places.json")],
   people: [...json("people.json"), ...json("athanasius/people.json"), ...json("maximus/people.json")],
-  acts: [...json("palamas/council-acts.json"), ...json("ecumenical/council-acts.json"), ...json("athanasius/council-acts.json"), ...json("maximus/council-acts.json")],
+  acts: [...json("palamas/council-acts.json"), ...fromOthers("council-acts"), ...json("athanasius/council-acts.json"), ...json("maximus/council-acts.json")],
   works: [...json("palamas/works.json"), ...json("athanasius/works.json"), ...json("maximus/works.json")],
   topics: [...json("palamas/institutions.json"), ...json("palamas/ideas.json"), ...json("athanasius/ideas.json")],
   signatures: palamite.flatMap((f) => json(`attestations/palamite/${f}`)),
@@ -56,6 +60,12 @@ const data = (): Dataset => ({
 
 describe("the data in the repository", () => {
   test("follows every rule", () => expect(check(data())).toEqual([]));
+  test("says what every council decided", () => {
+    const written = new Set(data().acts.map((a) => (a as { event: string }).event));
+    const configs = readdirSync(new URL("../data/councils", import.meta.url)).map((f) => json(`councils/${f}`));
+    expect(configs).toHaveLength(36);
+    for (const c of configs) for (const e of c.story?.events ?? [null]) expect(written, c.id).toContain(e);
+  });
   test("holds 4,370 council records with unique ids", () => {
     expect(councils).toHaveLength(36);
     expect(records).toHaveLength(4370);

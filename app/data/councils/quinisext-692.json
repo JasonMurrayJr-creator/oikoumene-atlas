@@ -5,6 +5,7 @@
  "when": "691 to 692",
  "where": "Constantinople, now Istanbul",
  "host": "Q692-001",
+ "story": {"study": "byzantine", "events": ["event:quinisext-692"]},
  "lead": "The council that issued the canons of the fifth and sixth councils, from the signatures in H. Ohme’s edition (1990), with the patriarchs, the proxies and the places left blank for Rome and the West.",
  "presided": "Patriarch Paul of Constantinople signed first among the bishops.",
  "represented": "218 sees, from 220 signatures.",

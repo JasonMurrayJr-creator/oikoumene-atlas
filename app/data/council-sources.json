@@ -1,0 +1,86 @@
+[
+ {
+  "id": "source:anf-5",
+  "kind": "translation",
+  "short": "Ante-Nicene Fathers 5",
+  "citation": "A. Roberts, J. Donaldson and A. C. Coxe, eds., The Ante-Nicene Fathers, vol. 5 (Edinburgh and New York), \"The Seventh Council of Carthage under Cyprian\", trans. R. E. Wallis. Public domain."
+ },
+ {
+  "id": "source:hartranft-1887",
+  "kind": "scholarship",
+  "short": "Hartranft, Introduction to the anti-Donatist writings",
+  "citation": "C. D. Hartranft, \"Introductory Essay\" to Augustine, Writings against the Donatists, in P. Schaff, ed., Nicene and Post-Nicene Fathers, First Series, vol. 4 (New York: Christian Literature Publishing Co., 1887). Public domain."
+ },
+ {
+  "id": "source:csel-53",
+  "kind": "critical_edition",
+  "short": "Augustine, Breviculus collationis",
+  "citation": "Augustine, Breviculus collationis cum Donatistis, ed. M. Petschenig, Corpus Scriptorum Ecclesiasticorum Latinorum 53 (Vienna and Leipzig 1910). Latin text."
+ },
+ {
+  "id": "source:hefele-1",
+  "kind": "scholarship",
+  "short": "Hefele, History of the Councils 1",
+  "citation": "C. J. Hefele, A History of the Christian Councils, vol. 1, to the Close of the Council of Nicaea, A.D. 325, trans. W. R. Clark, 2nd ed. (Edinburgh: T. & T. Clark, 1894). Public domain."
+ },
+ {
+  "id": "source:hefele-3",
+  "kind": "scholarship",
+  "short": "Hefele, History of the Councils 3",
+  "citation": "C. J. Hefele, A History of the Councils of the Church, vol. 3, A.D. 431 to A.D. 451 (Edinburgh: T. & T. Clark, 1883). Public domain."
+ },
+ {
+  "id": "source:hefele-4",
+  "kind": "scholarship",
+  "short": "Hefele, History of the Councils 4",
+  "citation": "C. J. Hefele, A History of the Councils of the Church, vol. 4, A.D. 451 to A.D. 680, trans. W. R. Clark (Edinburgh: T. & T. Clark, 1895). Public domain."
+ },
+ {
+  "id": "source:hefele-leclercq-4-1",
+  "kind": "scholarship",
+  "short": "Hefele and Leclercq, Histoire des conciles IV.1",
+  "citation": "C. J. Hefele, Histoire des conciles, vol. IV, part 1, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1911). In French. Public domain."
+ },
+ {
+  "id": "source:hefele-leclercq-7-2",
+  "kind": "scholarship",
+  "short": "Hefele and Leclercq, Histoire des conciles VII.2",
+  "citation": "C. J. Hefele, Histoire des conciles, vol. VII, part 2, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1916). In French. Public domain."
+ },
+ {
+  "id": "source:maassen-1893",
+  "kind": "critical_edition",
+  "short": "Maassen, Concilia aevi Merovingici",
+  "citation": "F. Maassen, ed., Concilia aevi Merovingici, Monumenta Germaniae Historica, Concilia 1 (Hanover 1893). Latin text."
+ },
+ {
+  "id": "source:schroeder-1937",
+  "kind": "translation",
+  "short": "Schroeder, Disciplinary Decrees of the General Councils",
+  "citation": "H. J. Schroeder, Disciplinary Decrees of the General Councils: Text, Translation, and Commentary (St. Louis: B. Herder, 1937)."
+ },
+ {
+  "id": "source:perry-1881",
+  "kind": "translation",
+  "short": "Perry, The Second Synod of Ephesus",
+  "citation": "S. G. F. Perry, The Second Synod of Ephesus, Together with Certain Extracts Relating to It, from Syriac MSS. Preserved in the British Museum (Dartford: Orient Press, 1881). Public domain."
+ },
+ {
+  "id": "source:chabot-1902",
+  "kind": "translation",
+  "short": "Chabot, Synodicon orientale",
+  "citation": "J.-B. Chabot, ed. and trans., Synodicon orientale, ou recueil de synodes nestoriens (Paris: Imprimerie nationale, 1902). Read in the French translation, not the Syriac."
+ },
+ {
+  "id": "source:pg-142-tomos-1285",
+  "kind": "primary",
+  "short": "Tomos of 1285 (Migne)",
+  "citation": "Gregory of Cyprus, tomos of the Synod of Blachernae, with the introduction printed before it, in J.-P. Migne, ed., Patrologia Graeca 142, cols. 109-113 and 233-246. Greek text."
+ },
+ {
+  "id": "source:mouravieff-1842",
+  "kind": "scholarship",
+  "short": "Mouravieff, History of the Church of Russia",
+  "citation": "A. N. Mouravieff, A History of the Church of Russia, trans. R. W. Blackmore (Oxford: J. H. Parker, 1842). The council's letter is translated in the appendix. Public domain."
+ }
+]

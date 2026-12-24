@@ -5,6 +5,7 @@
  "when": "May 1590",
  "where": "Constantinople, now Istanbul",
  "host": "C1590-001",
+ "story": {"study": "byzantine", "events": ["event:constantinople-1590"]},
  "lead": "The synod that confirmed the patriarchate of Moscow, from the signatures of the patriarchs and bishops of the Ottoman lands edited by W. Regel (1891).",
  "presided": "Patriarch Jeremias II of Constantinople.",
  "represented": "93 sees, from 99 signatures.",

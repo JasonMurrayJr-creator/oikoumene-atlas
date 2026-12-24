@@ -5,6 +5,7 @@
  "when": "605",
  "where": "Seleucia-Ctesiphon, on the Tigris south of Baghdad",
  "host": "S605-029",
+ "story": {"study": "persian", "events": ["event:gregory-605"]},
  "lead": "The synod of Gregory I, from the 30 seals and signatures in Chabot’s edition.",
  "presided": "Gregory I, catholicos of Seleucia-Ctesiphon.",
  "represented": "29 bishops with a known see, from 30 seals and signatures.",
