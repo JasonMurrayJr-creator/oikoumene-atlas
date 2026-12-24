@@ -5,6 +5,36 @@ html { scroll-padding-top: 16px; }
 .home .fine { color: var(--soft); font-size: 14px; margin-top: 22px; max-width: 76ch; }
 .year { font: 600 40px/1 var(--serif); color: var(--gold); font-variant-numeric: lining-nums tabular-nums; }
 
+/* The opening that scrolls. The bar lies over it, and the stage stays put while the page moves. */
+.home .site-bar { position: absolute; inset: 0 0 auto; background: none; border: 0; padding: 18px max(24px, 4vw); }
+.home .brand { visibility: hidden; }
+.home .site-bar nav > a, .home .all-councils summary { color: var(--ink); }
+.home .site-bar nav > a[aria-current] { border-color: transparent; }
+.journey { height: 560svh; }
+.pin { position: sticky; top: 0; height: 100svh; min-height: 540px; overflow: hidden; background: var(--sea); }
+.pin .plate, .pin .plate > svg, .pin canvas { position: absolute; inset: 0; }
+.pin .plate > img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; }
+.pin canvas { width: 100%; height: 100%; }
+.pin .plate::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--sea), color-mix(in srgb, var(--sea) 62%, transparent) 34%, transparent 62%), linear-gradient(180deg, color-mix(in srgb, var(--sea) 70%, transparent), transparent 16%); }
+:root[data-theme="light"] .pin .plate::after { background: linear-gradient(90deg, #f3ead5, #f3ead5b0 34%, transparent 62%), linear-gradient(180deg, #f3ead5b0, transparent 16%); }
+.pin .journey-names { z-index: 1; }
+.journey-names text { font: 400 30px/1 var(--display); fill: var(--ink); stroke: var(--halo); stroke-width: 5px; paint-order: stroke; stroke-linejoin: round; }
+.beat { position: absolute; z-index: 2; left: max(24px, 6vw); opacity: 0; visibility: hidden; transform: translateY(26px); transition: opacity 0.5s, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s 0.5s; }
+.beat.on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.title-beat { top: 50%; margin-top: -250px; width: min(800px, 56vw); }
+.logo svg { display: block; width: 100%; color: var(--ink); --mark: var(--gold); overflow: visible; }
+.saying { font: 400 clamp(25px, 2.5vw, 40px)/1.15 var(--display); margin-top: clamp(34px, 5vh, 60px); }
+.saying em { color: var(--link); }
+.ways-in { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 34px; }
+.cue { font: italic 19px var(--serif); color: var(--soft); }
+.great-year { left: auto; right: max(24px, 4vw); bottom: 10px; font: 400 clamp(110px, 21vw, 330px)/0.8 var(--display); color: var(--gold); opacity: 0; letter-spacing: -0.03em; font-variant-numeric: lining-nums; }
+.great-year.on { opacity: 0.32; }
+.sheet { top: 50%; translate: 0 -50%; width: min(440px, 36vw); display: grid; gap: 14px; padding: 38px 40px 36px; border-radius: 3px; background: radial-gradient(circle at 30% 20%, #fffaf0, #f3e8d0); color: var(--ink); box-shadow: 0 30px 80px -20px #000a; font: 19px/1.5 var(--serif); }
+.sheet h2 { font: 400 clamp(46px, 4.8vw, 74px)/0.95 var(--display); letter-spacing: -0.015em; }
+.sheet .when { font: italic 20px/1 var(--serif); color: var(--gold); }
+.with-face img { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; object-position: 50% 14%; border: 4px solid var(--gold); box-shadow: 0 0 0 3px #fffaf0; margin-bottom: 4px; }
+.to-come { text-align: center; padding: 40px 24px; color: var(--soft); font: italic 19px/1.5 var(--serif); text-wrap: balance; }
+
 .hero { position: relative; height: calc(100svh - 58px); min-height: 640px; max-height: 1080px; overflow: hidden; background: var(--sea); }
 .ground > img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; }
 .ground::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--sea) 6%, color-mix(in srgb, var(--sea) 72%, transparent) 26%, transparent 50%), linear-gradient(0deg, var(--ground), transparent 24%); }
@@ -16,14 +46,14 @@ html { scroll-padding-top: 16px; }
 .lit-host { fill: var(--ink); stroke: var(--gold); stroke-width: 3; }
 .plate .lit text { font: 600 18px var(--serif); stroke-width: 4px; }
 .opening { position: absolute; z-index: 2; left: max(24px, 4vw); top: clamp(36px, 11vh, 120px); width: min(500px, 38vw); display: grid; gap: 22px; }
-.opening h1 { font-size: clamp(38px, 4.5vw, 64px); line-height: 1.04; }
+.opening h2 { font-size: clamp(38px, 4.5vw, 64px); line-height: 1.04; }
 .opening p { font: 19px/1.5 var(--serif); }
 .doors { display: flex; flex-wrap: wrap; gap: 10px; }
 .door { padding: 12px 22px; border-radius: 8px; border: 1px solid var(--gold); background: var(--gold); color: var(--gold-ink); font: 600 16px var(--sans); text-decoration: none; }
 .door.quiet { background: var(--glass); color: var(--ink); border-color: var(--line); }
 .door:hover { filter: brightness(1.08); }
 .now-showing { position: absolute; z-index: 2; right: max(24px, 4vw); bottom: 176px; width: 290px; padding: 16px 20px; display: grid; gap: 4px; font-size: 15px; }
-.now-showing h2 { font-size: 23px; }
+.now-showing h3 { font-size: 23px; }
 .time { position: absolute; z-index: 2; left: max(24px, 4vw); right: max(24px, 4vw); bottom: 24px; padding: 14px 24px 8px 16px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px; align-items: center; }
 .play { width: 48px; height: 48px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
 .play path { fill: currentColor; }
@@ -82,9 +112,24 @@ html { scroll-padding-top: 16px; }
 
 @media (min-width: 861px) and (max-height: 760px) {
   .opening { top: 26px; gap: 14px; }
-  .opening h1 { font-size: 40px; }
+  .opening h2 { font-size: 40px; }
 }
 @media (max-width: 860px) {
+  /* A phone has less to scroll through, and the words stand below the map. */
+  .journey { height: 440svh; }
+  .home .site-bar { padding: 14px 20px; justify-content: flex-end; }
+  .home .brand { display: none; }
+  .pin .plate::after { background: linear-gradient(0deg, var(--sea) 8%, color-mix(in srgb, var(--sea) 60%, transparent) 42%, transparent 66%), linear-gradient(180deg, color-mix(in srgb, var(--sea) 70%, transparent), transparent 14%); }
+  :root[data-theme="light"] .pin .plate::after { background: linear-gradient(0deg, #f3ead5 8%, #f3ead5a0 42%, transparent 66%), linear-gradient(180deg, #f3ead5b0, transparent 14%); }
+  .title-beat { top: auto; margin: 0; bottom: 44px; left: 22px; right: 22px; width: auto; }
+  .saying { margin-top: 24px; font-size: 27px; }
+  .ways-in { margin-top: 22px; }
+  .great-year { bottom: auto; top: 58px; right: 18px; font-size: 120px; }
+  .sheet { top: auto; translate: none; bottom: 20px; left: 14px; right: 14px; width: auto; padding: 22px 22px 20px; gap: 10px; font-size: 17px; line-height: 1.45; }
+  .sheet h2 { font-size: 44px; }
+  .sheet .when { font-size: 17px; }
+  .with-face img { width: 78px; height: 78px; position: absolute; right: 18px; top: 16px; border-width: 3px; }
+  .with-face h2 { margin-bottom: 6px; }
   .hero { height: auto; min-height: 0; max-height: none; display: grid; background: var(--ground); }
   .ground { position: relative; order: 2; height: 300px; }
   .ground::after, :root[data-theme="light"] .ground::after { background: linear-gradient(180deg, var(--ground), transparent 14%, transparent 80%, var(--ground)); }
@@ -113,8 +158,13 @@ html { scroll-padding-top: 16px; }
   .lives a > div:last-child { padding: 14px 16px 16px; }
   .lives h3 { font-size: 20px; }
 }
+@media (prefers-reduced-motion: reduce) { .beat, .beat.on { transform: none; transition: none; } }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   .lit { animation: come 1.2s ease-out both; }
   @keyframes come { from { opacity: 0; } 45% { opacity: 0.1; } to { opacity: 1; } }
 }
+.opening h2, .band > h2, .lives h3, .home .year { font-family: var(--display); font-weight: 400; }
+.opening h2 { font-size: clamp(44px, 5vw, 74px); }
+.band > h2 { font-size: clamp(40px, 4.6vw, 66px); }
+.lives h3 { font-size: 29px; }

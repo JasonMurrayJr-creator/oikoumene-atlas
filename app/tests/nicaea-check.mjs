@@ -82,6 +82,12 @@ await Promise.all([["desktop", 1440, 900, "dark"], ["phone", 390, 844, "light"]]
   await p.goto(base);
   await p.locator(".lit").waitFor();
   await fitsScreen("the home page");
+  /* The scrolling opening: each part of the scroll brings up its own words, and scrolling back undoes it. */
+  for (const [at, words] of [[0, "Every name"], [0.36, "Constantine"], [0.65, "206 sees"], [1, "St. Athanasius"], [0, "Every name"]]) {
+    await p.evaluate((t) => { const j = document.querySelector(".journey"); scrollTo({ top: t * (j.offsetHeight - innerHeight), behavior: "instant" }); }, at);
+    await p.locator(".title-beat.on, .sheet.on").filter({ hasText: words }).waitFor({ timeout: 5000 }).catch(() => problems.push(`${name}: the opening does not show “${words}”`));
+    expect(await p.locator(".title-beat.on, .sheet.on").count() === 1, `${name}: one card at a time in the opening`);
+  }
   same(`${name}: councils on the home page`, await p.locator(".card").count(), 36);
   const inside = await p.locator("a[href^='./'], .card > a, .council-strip a").evaluateAll((all) => [...new Set(all.map((a) => a.href.split("#")[0]).filter((h) => h.startsWith(location.origin)))]);
   for (const href of inside) expect((await p.request.get(href)).ok(), `${name}: ${href} does not open`);

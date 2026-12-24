@@ -94,3 +94,9 @@ Every Palamas record on the map is `under_review`. A place without a known locat
 Elevation: Terrain Tiles on AWS (Mapzen and its data providers, https://github.com/tilezen/joerd/blob/master/docs/attribution.md). Coasts, lakes and rivers: Natural Earth, public domain.
 
 Library PDFs never go in this repository.
+
+## The scrolling opening and the logos
+
+`src/Journey.tsx` is the opening of the home page. Everything on its stage follows from one number, how far the reader has scrolled (0 to 1), and the times are listed in `AT`. `src/camera.ts` moves the view over the painted ground. Instrument Serif (`--display`) is for the name and for large titles only.
+
+`scripts/make_logo.py` draws the two proposed logos in `src/brand` from the letters of that font. The home page uses the halo until one is chosen.

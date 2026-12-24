@@ -2,10 +2,11 @@
   --ground: #0f1b28; --panel: #16263590; --panel-solid: #162635; --line: #33485b; --ink: #f1ead9; --soft: #b3bcc3;
   --gold: #e3bd6b; --gold-ink: #1b1608; --crimson: #e08a80; --link: #f0cf8b;
   --serif: "Source Serif 4 Variable", Georgia, "Times New Roman", serif;
+  --display: "Instrument Serif", "Source Serif 4 Variable", Georgia, serif;
   --sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   color-scheme: dark;
 }
-:root[data-theme="light"] {
+:root[data-theme="light"], .vellum {
   --ground: #f8f3e7; --panel: #fffdf7b0; --panel-solid: #fffdf7; --line: #d6ccb6; --ink: #221b15; --soft: #62594b;
   --gold: #a8741a; --gold-ink: #fffdf7; --crimson: #9e3a36; --link: #7c2d2d;
   color-scheme: light;

@@ -4,9 +4,12 @@ import "./fonts";
 import "./look.css";
 import "./home.css";
 import points from "../data/site/points.json";
+import { between, ease, frame, progress } from "./camera";
 import { CouncilStrip } from "./CouncilStrip";
 import { Edges } from "./Edges";
-import { extent, mercator, onScreen, relief, RELIEF, still, theme, wide, WIDE, type Tiles, type View } from "./ground";
+import { extent, mercator, onScreen, relief, RELIEF, still, theme, wide, WIDE, type View } from "./ground";
+import { Journey } from "./Journey";
+import { Painting } from "./Painting";
 import athanasius from "./portraits/athanasius.webp";
 import palamas from "./portraits/gregory-palamas.webp";
 import smallDark from "./relief/small-dark.webp";
@@ -37,9 +40,11 @@ function useShade() {
 function Home() {
   const shade = useShade();
   return (
-    <div className="home" id="top">
+    <div className="home">
       <SiteBar page="home" />
       <main>
+        <Journey shade={shade} />
+        <p className="to-come">The scroll ends here for now. The next stops would go on through the later councils and St. Maximus to St. Gregory Palamas.</p>
         <Hero shade={shade} />
         <Lives />
         <Councils shade={shade} />
@@ -78,13 +83,13 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
     <section className="hero" id="journey" aria-labelledby="hero-title">
       <Ground council={current} shade={shade} />
       <div className="opening">
-        <h1 id="hero-title">A historical atlas of the Christian world</h1>
-        <p>The bishops who came to thirty-six councils and synods between 256 and 1590 are placed here on the map, each with the sources for the name and the town. Three saints can be followed year by year among them.</p>
-        <p className="doors"><a className="door" href="./atlas.html">Open the map</a><a className="door quiet" href="#maps">Find a council</a></p>
+        <h2 id="hero-title">Go through the councils yourself</h2>
+        <p>The bishops who came to thirty-six councils and synods between 256 and 1590 are on the map, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
+        <p className="doors"><a className="door quiet" href="#maps">Find a council</a></p>
       </div>
       <article className="glass now-showing" aria-live={playing ? "off" : "polite"}>
         <p className="year">{current.year}</p>
-        <h2>{current.name}</h2>
+        <h3>{current.name}</h3>
         <p className="soft">{current.where}</p>
         <p>{current.count} {current.unit} on the map</p>
         <p><a href={pageOf(current.id)}>Open this council</a></p>
@@ -99,23 +104,9 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
   );
 }
 
-/* Where the camera goes for a council: all its sees, clear of the words, and never past the edge of the painting. */
-function aim(c: CouncilEntry, width: number, height: number): View {
-  const spots = [...seesOf(c.id), c.host].map(([lon, lat]) => mercator(lon, lat));
-  const [xs, ys] = [spots.map((p) => p[0]), spots.map((p) => p[1])];
-  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-  const pad = width > 860 ? { left: Math.min(560, width * 0.4), right: 70, top: 50, bottom: 210 } : { left: 24, right: 24, top: 30, bottom: 30 };
-  const [w, h] = [width - pad.left - pad.right, Math.max(140, height - pad.top - pad.bottom)];
-  const e = extent(WIDE);
-  const least = Math.max(width / (e.x1 - e.x0), height / (e.y1 - e.y0));
-  const k = Math.max(least, Math.min(w / (x1 - x0 || 1), h / (y1 - y0 || 1), 512 * 2 ** 6.3));
-  const hold = (v: number, low: number, high: number) => Math.min(-low * k, Math.max(v, -high * k));
-  return {
-    k, width, height,
-    left: hold(pad.left + w / 2 - ((x0 + x1) / 2) * k, e.x0, e.x1 - width / k),
-    top: hold(pad.top + h / 2 - ((y0 + y1) / 2) * k, e.y0, e.y1 - height / k),
-  };
-}
+/* All the sees of a council, clear of the words. */
+const aim = (c: CouncilEntry, width: number, height: number) =>
+  frame([...seesOf(c.id), c.host], width, height, width > 860 ? { left: Math.min(560, width * 0.4), right: 70, top: 50, bottom: 210 } : { left: 24, right: 24, top: 30, bottom: 30 });
 
 function Ground({ council, shade }: { council: CouncilEntry; shade: "dark" | "light" }) {
   const box = useRef<HTMLDivElement>(null);
@@ -129,18 +120,13 @@ function Ground({ council, shade }: { council: CouncilEntry; shade: "dark" | "li
     const to = aim(c, clientWidth, clientHeight);
     const from = seen.current;
     if (jump || !from || still()) { setView(to); return () => {}; }
-    /* The middle of the view and the scale move together, so that the road stays straight. */
-    const mid = (v: View) => [(v.width / 2 - v.left) / v.k, (v.height / 2 - v.top) / v.k] as const;
-    const [a, b] = [mid(from), mid(to)];
     const start = performance.now();
-    let frame = requestAnimationFrame(function step(now) {
-      const t = Math.min(1, (now - start) / 1100);
-      const s = t * t * (3 - 2 * t);
-      const k = from.k * (to.k / from.k) ** s;
-      setView(t === 1 ? to : { ...to, k, left: to.width / 2 - (a[0] + (b[0] - a[0]) * s) * k, top: to.height / 2 - (a[1] + (b[1] - a[1]) * s) * k });
-      if (t < 1) frame = requestAnimationFrame(step);
+    let next = requestAnimationFrame(function step(now) {
+      const t = progress(now - start, 0, 1100);
+      setView(between(from, to, ease(t)));
+      if (t < 1) next = requestAnimationFrame(step);
     });
-    return () => cancelAnimationFrame(frame);
+    return () => cancelAnimationFrame(next);
   }, []);
 
   useLayoutEffect(() => go(council, false), [council, go]);
@@ -167,13 +153,6 @@ function Ground({ council, shade }: { council: CouncilEntry; shade: "dark" | "li
       )}
     </div>
   );
-}
-
-function Painting({ view: v, tiles, src }: { view: View; tiles: Tiles; src: string }) {
-  const e = extent(tiles);
-  const w = 1000;
-  const scale = ((e.x1 - e.x0) * v.k) / w;
-  return <img src={src} alt="" draggable={false} style={{ width: w, height: (w * (e.y1 - e.y0)) / (e.x1 - e.x0), transform: `translate(${e.x0 * v.k + v.left}px, ${e.y0 * v.k + v.top}px) scale(${scale})` }} />;
 }
 
 function Lit({ view, marks, host, name }: { view: View; marks: { lon: number; lat: number }[]; host: [number, number]; name: string }) {
