@@ -83,10 +83,12 @@ await Promise.all([["desktop", 1440, 900, "dark"], ["phone", 390, 844, "light"]]
   await p.locator(".lit").waitFor();
   await fitsScreen("the home page");
   /* The scrolling opening: each part of the scroll brings up its own words, and scrolling back undoes it. */
-  for (const [at, words] of [[0, "Every name"], [0.36, "Constantine"], [0.65, "206 sees"], [1, "St. Athanasius"], [0, "Every name"]]) {
-    await p.evaluate((t) => { const j = document.querySelector(".journey"); scrollTo({ top: t * (j.offsetHeight - innerHeight), behavior: "instant" }); }, at);
-    await p.locator(".title-beat.on, .sheet.on").filter({ hasText: words }).waitFor({ timeout: 5000 }).catch(() => problems.push(`${name}: the opening does not show “${words}”`));
-    expect(await p.locator(".title-beat.on, .sheet.on").count() === 1, `${name}: one card at a time in the opening`);
+  /* The wait is long because this browser draws without a graphics card, which can take seconds for one picture. */
+  const beats = [[0, "Every name"], [0.36, "Constantine"], [0.65, "206 sees"], [0.98, "St. Athanasius"], [1.33, "Theodosius"], [1.69, "Nestorius"], [2.05, "two natures"], [2.41, "St. Maximus"], [2.77, "icons"], [3.13, "St. Gregory Palamas"], [3.46, "Every light"], [0, "Every name"]];
+  for (const [at, words] of beats) {
+    await p.evaluate((t) => { const j = document.querySelector(".journey"); scrollTo({ top: (t / 3.46) * (j.offsetHeight - innerHeight), behavior: "instant" }); }, at);
+    await p.locator(".title-beat.on, .sheet.on, .closing-beat.on").filter({ hasText: words }).waitFor({ timeout: 20000 }).catch(() => problems.push(`${name}: the opening does not show “${words}”`));
+    expect(await p.locator(".title-beat.on, .sheet.on, .closing-beat.on").count() === 1, `${name}: one card at a time in the opening`);
   }
   same(`${name}: councils on the home page`, await p.locator(".card").count(), 36);
   const inside = await p.locator("a[href^='./'], .card > a, .council-strip a").evaluateAll((all) => [...new Set(all.map((a) => a.href.split("#")[0]).filter((h) => h.startsWith(location.origin)))]);

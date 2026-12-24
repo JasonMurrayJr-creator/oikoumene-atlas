@@ -44,7 +44,6 @@ function Home() {
       <SiteBar page="home" />
       <main>
         <Journey shade={shade} />
-        <p className="to-come">The scroll ends here for now. The next stops would go on through the later councils and St. Maximus to St. Gregory Palamas.</p>
         <Hero shade={shade} />
         <Lives />
         <Councils shade={shade} />

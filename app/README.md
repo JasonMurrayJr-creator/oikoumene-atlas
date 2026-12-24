@@ -30,7 +30,7 @@ To compare the council page with the live one, run `npm run build`, then `npm ru
 | `data/attestations/councils` | All 36 council files (4,370 records) converted from `../data`. Do not edit by hand. |
 | `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files; `../data` and the live page keep the old values |
 | `data/councils` | How a council page is shown: filters, colours, views, names on the map |
-| `data/site` | What the home page and the line of councils need: `councils.json` and `points.json`. Written by `node scripts/make_home_data.mjs`; do not edit by hand |
+| `data/site` | What the home page and the line of councils need: `councils.json`, `points.json` and, for the opening scroll, `sides.json`. Written by `node scripts/make_home_data.mjs`; do not edit by hand |
 | `data/geography/roman-325.json` | Main roads and the frontier, sketched by hand on the old page. They have no source |
 | `data/*.json` | People, sources, relationships, claims and disputes |
 | `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. A relationship can have several claims, one for each stretch of time, and every link with Palamas has a `stance`: how the person stood to him then, and after it where that is known. The rings follow it. |
@@ -97,6 +97,6 @@ Library PDFs never go in this repository.
 
 ## The scrolling opening and the logos
 
-`src/Journey.tsx` is the opening of the home page. Everything on its stage follows from one number, how far the reader has scrolled (0 to 1), and the times are listed in `AT`. `src/camera.ts` moves the view over the painted ground. Instrument Serif (`--display`) is for the name and for large titles only.
+`src/Journey.tsx` is the opening of the home page. Everything on its stage follows from one number, how far the reader has scrolled. The opening and Nicaea run from 0 to 1, with their times in `AT`. The six stops after them are in `src/stops.ts`, where each has its part of the map, its names and its roads. `src/camera.ts` moves the view over the painted ground. Instrument Serif (`--display`) is for the name and for large titles only.
 
 `scripts/make_logo.py` draws the two proposed logos in `src/brand` from the letters of that font. The home page uses the halo until one is chosen.

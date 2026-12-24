@@ -1,4 +1,4 @@
-/* Builds data/site/councils.json and data/site/points.json for the home page and the strip of councils.
+/* Builds data/site/councils.json, points.json and sides.json for the home page and the strip of councils.
    The words come from the present home page (../index.html), the points from the converted council files.
    Run "node scripts/make_home_data.mjs" again after a council file or its corrections change. */
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
@@ -16,15 +16,23 @@ const plain = (s) => s && s.replace(/<[^>]+>/g, "").replace(/&#x([0-9a-f]+);/gi,
 const corrections = new Map(JSON.parse(read("../data/attestations/corrections.json")).map((c) => [c.record, c.set.location ?? {}]));
 const files = new Map(readdirSync(at("../data/attestations/councils")).map((f) => {
   const d = JSON.parse(read(`../data/attestations/councils/${f}`));
-  return [d.source_file, d.records.map((r) => ({ ...r.location, ...corrections.get(r.id) }))];
+  return [d.source_file, d.records.map((r) => ({ ...r.location, ...corrections.get(r.id), role: r.council_role, party: r.stance?.party }))];
 }));
 const degrees = ({ proj: p }, [x, y]) => [x / (p.c * p.s) + p.lon0, p.lat1 - y / p.s].map((n) => +n.toFixed(2));
 
+/* One letter for each point, in the same order. Ephesus: c with Cyril or the pope, j with John of Antioch, b went over to Cyril.
+   Chalcedon: n would not sign the letter of Leo, a absent, s everyone else. */
+const sideOf = {
+  "ephesus-431": (r) => ({ cyril: "c", rome: "c", orient: "j", became: "b" })[r.party],
+  "chalcedon-451": (r) => (r.role.startsWith("Refused") ? "n" : r.role.startsWith("Absent") ? "a" : "s"),
+};
+const sides = {};
 const points = {};
 const all = [...ALLC, ...LATER].map((c) => {
   const id = c.href.replace(".html", "");
   const records = files.get(c.geo.replace("data/", ""));
   points[id] = records.filter((r) => r.lat !== null).map((r) => [+r.lon.toFixed(2), +r.lat.toFixed(2)]);
+  if (sideOf[id]) sides[id] = records.filter((r) => r.lat !== null).map(sideOf[id]).join("");
   const main = ALLC.indexOf(c);
   return {
     id, year: c.year, name: plain(c.title.join("")), where: plain(c.where), text: plain(c.text), unit: c.unit, count: records.length,
@@ -45,5 +53,6 @@ mkdirSync(at("../data/site"), { recursive: true });
 const rows = (list) => `[\n${list.map((x) => `  ${JSON.stringify(x)}`).join(",\n")}\n]`;
 writeFileSync(at("../data/site/councils.json"), `{\n"tiers": ${JSON.stringify(tiers)},\n"councils": ${rows(all)},\n"collections": ${rows(collections)}\n}\n`);
 writeFileSync(at("../data/site/points.json"), `{\n${Object.entries(points).map(([k, v]) => `  "${k}": ${JSON.stringify(v)}`).join(",\n")}\n}\n`);
+writeFileSync(at("../data/site/sides.json"), `${JSON.stringify(sides, null, 2)}\n`);
 console.log(all.length, tiers, all.reduce((n, c) => n + c.count, 0));
 for (const c of [...ALLC, ...LATER]) { const n = files.get(c.geo.replace("data/", "")).length; if (n !== c.n) console.log(`The present home page says ${c.n} for ${c.href}; the file has ${n}`); }
