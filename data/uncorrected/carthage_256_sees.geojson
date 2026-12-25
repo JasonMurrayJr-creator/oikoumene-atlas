@@ -1,0 +1,2589 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Bishops at the Council of Carthage (AD 256)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 60,
+  "total_representatives": 60,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 48,
+   "Tier B - Probable Identification": 8,
+   "Tier C - Unidentified / Regional Placement": 4
+  },
+  "pleiades_verified": 60,
+  "party_counts": {
+   "voted": 57,
+   "proxy": 2,
+   "presided": 1
+  },
+  "primary_textual_basis": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), read bishop by bishop by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas; sees whose site is not known are listed and not placed.",
+  "party_method": "Every bishop individually from his opinion in the acts: Cyprian, who presided; those who spoke in person; and the two absent bishops for whom Natalis of Oea voted.",
+  "unmapped_entries": [
+   {
+    "name": "Caecilius",
+    "see_as_written": "a Biltha",
+    "list_no": "1",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Primus",
+    "see_as_written": "a Misgirpa",
+    "list_no": "2",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Lucius",
+    "see_as_written": "a Castra Galbae",
+    "list_no": "7",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Successus",
+    "see_as_written": "ab Abbir Germaniciana",
+    "list_no": "16",
+    "note": "Abbir Germaniciana, in Byzacena; its site is not known."
+   },
+   {
+    "name": "Ianuarius",
+    "see_as_written": "a Vico Caesaris",
+    "list_no": "23",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Quietus",
+    "see_as_written": "a Buruc",
+    "list_no": "27",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Felix",
+    "see_as_written": "a Bamaccora",
+    "list_no": "33",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Adelphius",
+    "see_as_written": "a Thasualthe",
+    "list_no": "35",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Iambus",
+    "see_as_written": "a Germaniciana",
+    "list_no": "42",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Pelagianus",
+    "see_as_written": "a Luperciana",
+    "list_no": "44",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Felix",
+    "see_as_written": "a Marazana",
+    "list_no": "46",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Pomponius",
+    "see_as_written": "a Dionysiana",
+    "list_no": "48",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Ahymmus",
+    "see_as_written": "ab Ausuaga",
+    "list_no": "50",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Saturninus",
+    "see_as_written": "a Victoriana",
+    "list_no": "51",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Saturninus",
+    "see_as_written": "a Tucca",
+    "list_no": "52",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Irenaeus",
+    "see_as_written": "ab Ululis",
+    "list_no": "54",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Donatus",
+    "see_as_written": "a Cibaliana",
+    "list_no": "55",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Zosimus",
+    "see_as_written": "a Tharassa",
+    "list_no": "56",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Rogatianus",
+    "see_as_written": "a Nova",
+    "list_no": "60",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Felix",
+    "see_as_written": "a Buslacenis",
+    "list_no": "63",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Quintus",
+    "see_as_written": "ab Aggya",
+    "list_no": "65",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Iulianus",
+    "see_as_written": "a Marcelliana",
+    "list_no": "66",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Lucius",
+    "see_as_written": "ab Ausafa",
+    "list_no": "73",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Felix",
+    "see_as_written": "a Gurgitibus",
+    "list_no": "74",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Victor",
+    "see_as_written": "ab Octavu",
+    "list_no": "78",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Secundianus",
+    "see_as_written": "a Thambis",
+    "list_no": "80",
+    "note": "No located site of this name is known."
+   },
+   {
+    "name": "Aurelius",
+    "see_as_written": "a Chullabi",
+    "list_no": "81",
+    "note": "No located site of this name is known."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "C256-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.63878,
+     35.82587
+    ]
+   },
+   "properties": {
+    "id": "C256-001",
+    "list_number": "3",
+    "name_english": "Polycarpus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Hadrumetum",
+    "see_variants": "Sousse",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.82587,
+    "longitude": 10.63878,
+    "pleiades_id": "324716",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324716",
+    "barrington_ref": "BAtlas 33 G1 Hadrumetum/Iustinianopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 3; Pleiades 324716; BAtlas 33 G1 Hadrumetum/Iustinianopolis",
+    "notes": "The see as written: ab Hadrumeto.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.46822,
+     35.48522
+    ]
+   },
+   "properties": {
+    "id": "C256-002",
+    "list_number": "4",
+    "name_english": "Novatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thamugadi",
+    "see_variants": "Timgad",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.48522,
+    "longitude": 6.46822,
+    "pleiades_id": "334636",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334636",
+    "barrington_ref": "BAtlas 34 E2 Thamugadi",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 4; Pleiades 334636; BAtlas 34 E2 Thamugadi",
+    "notes": "The see as written: a Thamogade.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.35016,
+     35.35042
+    ]
+   },
+   "properties": {
+    "id": "C256-003",
+    "list_number": "5",
+    "name_english": "Nemesianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thubunae",
+    "see_variants": "Tobna",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.35042,
+    "longitude": 5.35016,
+    "pleiades_id": "334641",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334641",
+    "barrington_ref": "BAtlas 34 D2 Thubunae/Tuben Oppidum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 5; Pleiades 334641; BAtlas 34 D2 Thubunae/Tuben Oppidum",
+    "notes": "The see as written: a Thubunas.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.25484,
+     35.48966
+    ]
+   },
+   "properties": {
+    "id": "C256-004",
+    "list_number": "6",
+    "name_english": "Ianuarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Lambaesis",
+    "see_variants": "Tazoult",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.48966,
+    "longitude": 6.25484,
+    "pleiades_id": "334570",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334570",
+    "barrington_ref": "BAtlas 34 E2 Lambaesis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 6; Pleiades 334570; BAtlas 34 E2 Lambaesis",
+    "notes": "The see as written: a Lambese.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6133,
+     36.36811
+    ]
+   },
+   "properties": {
+    "id": "C256-005",
+    "list_number": "8",
+    "name_english": "Crescens",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Cirta",
+    "see_variants": "Constantine",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.36811,
+    "longitude": 6.6133,
+    "pleiades_id": "305064",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305064",
+    "barrington_ref": "BAtlas 31 F4 Cirta/Constantina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 8; Pleiades 305064; BAtlas 31 F4 Cirta/Constantina",
+    "notes": "The see as written: a Cirta.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.30169,
+     36.34502
+    ]
+   },
+   "properties": {
+    "id": "C256-006",
+    "list_number": "9",
+    "name_english": "Nicomedes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Segermes",
+    "see_variants": "",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.34502,
+    "longitude": 10.30169,
+    "pleiades_id": "315147",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315147",
+    "barrington_ref": "BAtlas 32 F4 Segermes",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 9; Pleiades 315147; BAtlas 32 F4 Segermes",
+    "notes": "The see as written: a Segermis.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.85956,
+     33.87478
+    ]
+   },
+   "properties": {
+    "id": "C256-007",
+    "list_number": "10",
+    "name_english": "Monnulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: Placed on the island of Jerba, which Pleiades gives with a query.",
+    "see": "Girba",
+    "see_variants": "Meninx; Jerba",
+    "province_or_country": "Tripolitania",
+    "region": "Tripolitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 33.87478,
+    "longitude": 10.85956,
+    "pleiades_id": "344383",
+    "pleiades_uri": "https://pleiades.stoa.org/places/344383",
+    "barrington_ref": "BAtlas 35 C1 Girba?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 10; Pleiades 344383; BAtlas 35 C1 Girba?",
+    "notes": "The see as written: a Girba. Placed on the island of Jerba, which Pleiades gives with a query.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.27473,
+     35.25548
+    ]
+   },
+   "properties": {
+    "id": "C256-008",
+    "list_number": "11",
+    "name_english": "Secundinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Cedias",
+    "see_variants": "",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.25548,
+    "longitude": 7.27473,
+    "pleiades_id": "334525",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334525",
+    "barrington_ref": "BAtlas 34 F2 Cedias",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 11; Pleiades 334525; BAtlas 34 F2 Cedias",
+    "notes": "The see as written: a Cedias.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.11823,
+     35.53558
+    ]
+   },
+   "properties": {
+    "id": "C256-009",
+    "list_number": "12",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Bagai",
+    "see_variants": "Baghai",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.53558,
+    "longitude": 7.11823,
+    "pleiades_id": "334501",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334501",
+    "barrington_ref": "BAtlas 34 F2 Bagai",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 12; Pleiades 334501; BAtlas 34 F2 Bagai",
+    "notes": "The see as written: a Bagai.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2677,
+     36.45128
+    ]
+   },
+   "properties": {
+    "id": "C256-010",
+    "list_number": "13",
+    "name_english": "Polianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Milev",
+    "see_variants": "Mila",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.45128,
+    "longitude": 6.2677,
+    "pleiades_id": "305109",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305109",
+    "barrington_ref": "BAtlas 31 E4 Milev",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 13; Pleiades 305109; BAtlas 31 E4 Milev",
+    "notes": "The see as written: a Mileo.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.75015,
+     36.88254
+    ]
+   },
+   "properties": {
+    "id": "C256-011",
+    "list_number": "14",
+    "name_english": "Theogenes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Hippo Regius",
+    "see_variants": "Annaba",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.88254,
+    "longitude": 7.75015,
+    "pleiades_id": "305090",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305090",
+    "barrington_ref": "BAtlas 31 H3 Hippo Regius",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 14; Pleiades 305090; BAtlas 31 H3 Hippo Regius",
+    "notes": "The see as written: ab Hippone regio.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.67125,
+     34.75023
+    ]
+   },
+   "properties": {
+    "id": "C256-012",
+    "list_number": "15",
+    "name_english": "Dativus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: The text reads a Vadis; usually taken as Badias in southern Numidia.",
+    "see": "Badias",
+    "see_variants": "Vadis; Badès",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 34.75023,
+    "longitude": 6.67125,
+    "pleiades_id": "334500",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334500",
+    "barrington_ref": "BAtlas 34 E3 Badias",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 15; Pleiades 334500; BAtlas 34 E3 Badias",
+    "notes": "The see as written: a Vadis. The text reads a Vadis; usually taken as Badias in southern Numidia.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5225,
+     36.70526
+    ]
+   },
+   "properties": {
+    "id": "C256-013",
+    "list_number": "17",
+    "name_english": "Fortunatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thuccabor",
+    "see_variants": "Tuccabor",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.70526,
+    "longitude": 9.5225,
+    "pleiades_id": "315231",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315231",
+    "barrington_ref": "BAtlas 32 E3 Tuccabor",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 17; Pleiades 315231; BAtlas 32 E3 Tuccabor",
+    "notes": "The see as written: a Thuccabori.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.90432,
+     36.40048
+    ]
+   },
+   "properties": {
+    "id": "C256-014",
+    "list_number": "18",
+    "name_english": "Sedatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: The text says only Thuburbo; there were two cities of the name, Thuburbo Maius and Thuburbo Minus. Placed at Thuburbo Maius.",
+    "see": "Thuburbo",
+    "see_variants": "Thuburbo Maius",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.40048,
+    "longitude": 9.90432,
+    "pleiades_id": "315220",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315220",
+    "barrington_ref": "BAtlas 32 E4 Thuburbo Maius",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 18; Pleiades 315220; BAtlas 32 E4 Thuburbo Maius",
+    "notes": "The see as written: a Thuburbo. The text says only Thuburbo; there were two cities of the name, Thuburbo Maius and Thuburbo Minus. Placed at Thuburbo Maius.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.11899,
+     35.24103
+    ]
+   },
+   "properties": {
+    "id": "C256-015",
+    "list_number": "19",
+    "name_english": "Privatianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Sufetula",
+    "see_variants": "Sbeitla",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.24103,
+    "longitude": 9.11899,
+    "pleiades_id": "324816",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324816",
+    "barrington_ref": "BAtlas 33 D2 Sufetula",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 19; Pleiades 324816; BAtlas 33 D2 Sufetula",
+    "notes": "The see as written: a Sufetula.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.0732,
+     35.54336
+    ]
+   },
+   "properties": {
+    "id": "C256-016",
+    "list_number": "20",
+    "name_english": "Privatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Sufes",
+    "see_variants": "Sbiba",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.54336,
+    "longitude": 9.0732,
+    "pleiades_id": "324815",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324815",
+    "barrington_ref": "BAtlas 33 D1 Sufes",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 20; Pleiades 324815; BAtlas 33 D1 Sufes",
+    "notes": "The see as written: a Sufibus.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.8414,
+     36.08129
+    ]
+   },
+   "properties": {
+    "id": "C256-017",
+    "list_number": "21",
+    "name_english": "Hortensianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Lares",
+    "see_variants": "Lorbeus",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.08129,
+    "longitude": 8.8414,
+    "pleiades_id": "315061",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315061",
+    "barrington_ref": "BAtlas 32 C4 Lares",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 21; Pleiades 315061; BAtlas 32 C4 Lares",
+    "notes": "The see as written: a Laribus.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.16518,
+     35.8254
+    ]
+   },
+   "properties": {
+    "id": "C256-018",
+    "list_number": "22",
+    "name_english": "Cassius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: There were several towns of the name; placed at Macomades in Numidia, which Pleiades gives with a query.",
+    "see": "Macomades",
+    "see_variants": "",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.8254,
+    "longitude": 7.16518,
+    "pleiades_id": "334583",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334583",
+    "barrington_ref": "BAtlas 34 F2 Macomades?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 22; Pleiades 334583; BAtlas 34 F2 Macomades?",
+    "notes": "The see as written: a Macomadibus. There were several towns of the name; placed at Macomades in Numidia, which Pleiades gives with a query.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.55312,
+     36.76524
+    ]
+   },
+   "properties": {
+    "id": "C256-019",
+    "list_number": "24",
+    "name_english": "Secundinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Carpis",
+    "see_variants": "Carpi",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.76524,
+    "longitude": 10.55312,
+    "pleiades_id": "314920",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314920",
+    "barrington_ref": "BAtlas 32 G3 Carpi(s)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 24; Pleiades 314920; BAtlas 32 G3 Carpi(s)",
+    "notes": "The see as written: a Carpos.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.74975,
+     36.95678
+    ]
+   },
+   "properties": {
+    "id": "C256-020",
+    "list_number": "25",
+    "name_english": "Victoricus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thabraca",
+    "see_variants": "Tabarka",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.95678,
+    "longitude": 8.74975,
+    "pleiades_id": "315192",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315192",
+    "barrington_ref": "BAtlas 32 C3 Thabraca",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 25; Pleiades 315192; BAtlas 32 C3 Thabraca",
+    "notes": "The see as written: a Thabraca.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.17229,
+     36.60746
+    ]
+   },
+   "properties": {
+    "id": "C256-021",
+    "list_number": "26",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Uthina",
+    "see_variants": "Oudna",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.60746,
+    "longitude": 10.17229,
+    "pleiades_id": "315247",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315247",
+    "barrington_ref": "BAtlas 32 F3 Uthina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 26; Pleiades 315247; BAtlas 32 F3 Uthina",
+    "notes": "The see as written: ab Uthina.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.7122,
+     36.18057
+    ]
+   },
+   "properties": {
+    "id": "C256-022",
+    "list_number": "28",
+    "name_english": "Castus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Sicca Veneria",
+    "see_variants": "El Kef",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.18057,
+    "longitude": 8.7122,
+    "pleiades_id": "315152",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315152",
+    "barrington_ref": "BAtlas 32 C4 Sicca Veneria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 28; Pleiades 315152; BAtlas 32 C4 Sicca Veneria",
+    "notes": "The see as written: a Sicca.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.68286,
+     34.65567
+    ]
+   },
+   "properties": {
+    "id": "C256-023",
+    "list_number": "29",
+    "name_english": "Eucratius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thaenae",
+    "see_variants": "Thenae",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 34.65567,
+    "longitude": 10.68286,
+    "pleiades_id": "324825",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324825",
+    "barrington_ref": "BAtlas 33 G3 Thaenae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 29; Pleiades 324825; BAtlas 33 G3 Thaenae",
+    "notes": "The see as written: a Thenis.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.18416,
+     36.72658
+    ]
+   },
+   "properties": {
+    "id": "C256-024",
+    "list_number": "30",
+    "name_english": "Libosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Vaga",
+    "see_variants": "Béja",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.72658,
+    "longitude": 9.18416,
+    "pleiades_id": "315253",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315253",
+    "barrington_ref": "BAtlas 32 D3 Vaga",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 30; Pleiades 315253; BAtlas 32 D3 Vaga",
+    "notes": "The see as written: a Vaga.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.12231,
+     35.40417
+    ]
+   },
+   "properties": {
+    "id": "C256-025",
+    "list_number": "31",
+    "name_english": "Leucius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Theveste",
+    "see_variants": "Tébessa",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.40417,
+    "longitude": 8.12231,
+    "pleiades_id": "324831",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324831",
+    "barrington_ref": "BAtlas 33 B2 Theveste",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 31; Pleiades 324831; BAtlas 33 B2 Theveste",
+    "notes": "The see as written: a Thebeste.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.45578,
+     35.5653
+    ]
+   },
+   "properties": {
+    "id": "C256-026",
+    "list_number": "32",
+    "name_english": "Eugenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Ammaedara",
+    "see_variants": "Haïdra",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.5653,
+    "longitude": 8.45578,
+    "pleiades_id": "324665",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324665",
+    "barrington_ref": "BAtlas 33 B1 Ammaedara",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 32; Pleiades 324665; BAtlas 33 B1 Ammaedara",
+    "notes": "The see as written: ab Ammedera.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.71038,
+     35.97901
+    ]
+   },
+   "properties": {
+    "id": "C256-027",
+    "list_number": "34",
+    "name_english": "Ianuarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: The text reads Muzulensis; Pleiades has two places called Muzuc in the region. Placed at the first, with that doubt.",
+    "see": "Muzuc",
+    "see_variants": "Muzula",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.97901,
+    "longitude": 9.71038,
+    "pleiades_id": "324789",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324789",
+    "barrington_ref": "BAtlas 33 E1 Muzuc",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 34; Pleiades 324789; BAtlas 33 E1 Muzuc",
+    "notes": "The see as written: Muzulensis. The text reads Muzulensis; Pleiades has two places called Muzuc in the region. Placed at the first, with that doubt.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.86633,
+     35.6781
+    ]
+   },
+   "properties": {
+    "id": "C256-028",
+    "list_number": "36",
+    "name_english": "Demetrius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Leptis Minor",
+    "see_variants": "Lamta",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.6781,
+    "longitude": 10.86633,
+    "pleiades_id": "324767",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324767",
+    "barrington_ref": "BAtlas 33 G1 Lepti Minus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 36; Pleiades 324767; BAtlas 33 G1 Lepti Minus",
+    "notes": "The see as written: a Leptiminus.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.08304,
+     36.50539
+    ]
+   },
+   "properties": {
+    "id": "C256-029",
+    "list_number": "37",
+    "name_english": "Vincentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thibari",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.50539,
+    "longitude": 9.08304,
+    "pleiades_id": "315201",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315201",
+    "barrington_ref": "BAtlas 32 D4 Thibari",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 37; Pleiades 315201; BAtlas 32 D4 Thibari",
+    "notes": "The see as written: a Thibari.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.20654,
+     35.8532
+    ]
+   },
+   "properties": {
+    "id": "C256-030",
+    "list_number": "38",
+    "name_english": "Marcus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Mactaris",
+    "see_variants": "Makthar",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.8532,
+    "longitude": 9.20654,
+    "pleiades_id": "324774",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324774",
+    "barrington_ref": "BAtlas 33 D1 Mactaris",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 38; Pleiades 324774; BAtlas 33 D1 Mactaris",
+    "notes": "The see as written: a Macthari.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8736,
+     36.68588
+    ]
+   },
+   "properties": {
+    "id": "C256-031",
+    "list_number": "39",
+    "name_english": "Sattius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Sicilibba",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.68588,
+    "longitude": 9.8736,
+    "pleiades_id": "315153",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315153",
+    "barrington_ref": "BAtlas 32 E3 Sicilibba",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 39; Pleiades 315153; BAtlas 32 E3 Sicilibba",
+    "notes": "The see as written: a Sicilibba.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.97604,
+     36.43432
+    ]
+   },
+   "properties": {
+    "id": "C256-032",
+    "list_number": "40",
+    "name_english": "Victor",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Gor",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.43432,
+    "longitude": 9.97604,
+    "pleiades_id": "314967",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314967",
+    "barrington_ref": "BAtlas 32 E4 Gor(...)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 40; Pleiades 314967; BAtlas 32 E4 Gor(...)",
+    "notes": "The see as written: a Gorduba.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.06001,
+     37.05588
+    ]
+   },
+   "properties": {
+    "id": "C256-033",
+    "list_number": "41",
+    "name_english": "Aurelius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Utica",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 37.05588,
+    "longitude": 10.06001,
+    "pleiades_id": "315248",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315248",
+    "barrington_ref": "BAtlas 32 F2 Utica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 41; Pleiades 315248; BAtlas 32 F2 Utica",
+    "notes": "The see as written: ab Utica.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.52168,
+     37.04818
+    ]
+   },
+   "properties": {
+    "id": "C256-034",
+    "list_number": "43",
+    "name_english": "Lucianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Rucuma",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 37.04818,
+    "longitude": 9.52168,
+    "pleiades_id": "315131",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315131",
+    "barrington_ref": "BAtlas 32 E2 Rucuma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 43; Pleiades 315131; BAtlas 32 E2 Rucuma",
+    "notes": "The see as written: a Rucuma.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4,
+     34.63334
+    ]
+   },
+   "properties": {
+    "id": "C256-035",
+    "list_number": "45",
+    "name_english": "Iader",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: Pleiades gives the site with a query.",
+    "see": "Midili",
+    "see_variants": "",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 34.63334,
+    "longitude": 7.4,
+    "pleiades_id": "334593",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334593",
+    "barrington_ref": "BAtlas 34 F3 Midili?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 45; Pleiades 334593; BAtlas 34 F3 Midili?",
+    "notes": "The see as written: a Midili. Pleiades gives the site with a query.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.82959,
+     35.94474
+    ]
+   },
+   "properties": {
+    "id": "C256-036",
+    "list_number": "47",
+    "name_english": "Paulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Obba",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.94474,
+    "longitude": 8.82959,
+    "pleiades_id": "324795",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324795",
+    "barrington_ref": "BAtlas 33 C1 Obba",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 47; Pleiades 324795; BAtlas 33 C1 Obba",
+    "notes": "The see as written: ab Obba.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.12461,
+     37.21447
+    ]
+   },
+   "properties": {
+    "id": "C256-037",
+    "list_number": "49",
+    "name_english": "Venantius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: Pleiades gives the site with a query.",
+    "see": "Thinisa",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 37.21447,
+    "longitude": 10.12461,
+    "pleiades_id": "315212",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315212",
+    "barrington_ref": "BAtlas 32 F2 Thinisa?/Tuneiza?/Tunisa?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 49; Pleiades 315212; BAtlas 32 F2 Thinisa?/Tuneiza?/Tunisa?",
+    "notes": "The see as written: a Thinisa. Pleiades gives the site with a query.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.28599,
+     36.11165
+    ]
+   },
+   "properties": {
+    "id": "C256-038",
+    "list_number": "53",
+    "name_english": "Marcellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: The text says only Zama; placed at Zama Regia. Zama Minor is also possible.",
+    "see": "Zama",
+    "see_variants": "Zama Regia",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.11165,
+    "longitude": 9.28599,
+    "pleiades_id": "315267",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315267",
+    "barrington_ref": "BAtlas 32 D4 Zama Regia/Zama *Maior",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 53; Pleiades 315267; BAtlas 32 D4 Zama Regia/Zama *Maior",
+    "notes": "The see as written: a Zama. The text says only Zama; placed at Zama Regia. Zama Minor is also possible.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.59523,
+     34.97874
+    ]
+   },
+   "properties": {
+    "id": "C256-039",
+    "list_number": "57",
+    "name_english": "Iulianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thelepte",
+    "see_variants": "",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 34.97874,
+    "longitude": 8.59523,
+    "pleiades_id": "324828",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324828",
+    "barrington_ref": "BAtlas 33 C3 Thelepte",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 57; Pleiades 324828; BAtlas 33 C3 Thelepte",
+    "notes": "The see as written: a Thelepte.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.14184,
+     36.64074
+    ]
+   },
+   "properties": {
+    "id": "C256-040",
+    "list_number": "58",
+    "name_english": "Faustus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Thimida Regia",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.64074,
+    "longitude": 10.14184,
+    "pleiades_id": "315210",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315210",
+    "barrington_ref": "BAtlas 32 F3 Thimida Regia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 58; Pleiades 315210; BAtlas 32 F3 Thimida Regia",
+    "notes": "The see as written: a Timida regia.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.58259,
+     36.13648
+    ]
+   },
+   "properties": {
+    "id": "C256-041",
+    "list_number": "59",
+    "name_english": "Geminius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: The text reads a Furnis; there were two towns called Furnos, Maius and Minus. Placed at Furnos Maius.",
+    "see": "Furni",
+    "see_variants": "Furnos Maius",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.13648,
+    "longitude": 9.58259,
+    "pleiades_id": "314959",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314959",
+    "barrington_ref": "BAtlas 32 E4 Furnos Maius",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 59; Pleiades 314959; BAtlas 32 E4 Furnos Maius",
+    "notes": "The see as written: a Furnis. The text reads a Furnis; there were two towns called Furnos, Maius and Minus. Placed at Furnos Maius.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.75454,
+     36.5588
+    ]
+   },
+   "properties": {
+    "id": "C256-042",
+    "list_number": "61",
+    "name_english": "Therapius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Bulla Regia",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.5588,
+    "longitude": 8.75454,
+    "pleiades_id": "314912",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314912",
+    "barrington_ref": "BAtlas 32 C3 Bulla Regia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 61; Pleiades 314912; BAtlas 32 C3 Bulla Regia",
+    "notes": "The see as written: a Bulla.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.61345,
+     36.64869
+    ]
+   },
+   "properties": {
+    "id": "C256-043",
+    "list_number": "62",
+    "name_english": "Lucius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Membressa",
+    "see_variants": "Medjez el-Bab",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.64869,
+    "longitude": 9.61345,
+    "pleiades_id": "315075",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315075",
+    "barrington_ref": "BAtlas 32 E3 Membressa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 62; Pleiades 315075; BAtlas 32 E3 Membressa",
+    "notes": "The see as written: a Membresa.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.70459,
+     36.40987
+    ]
+   },
+   "properties": {
+    "id": "C256-044",
+    "list_number": "64",
+    "name_english": "Saturninus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: The text reads ab Avitinis; usually taken as Avitta Bibba.",
+    "see": "Avitta Bibba",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.40987,
+    "longitude": 9.70459,
+    "pleiades_id": "314897",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314897",
+    "barrington_ref": "BAtlas 32 E4 Avitta Bibba",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 64; Pleiades 314897; BAtlas 32 E4 Avitta Bibba",
+    "notes": "The see as written: ab Avitinis. The text reads ab Avitinis; usually taken as Avitta Bibba.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.50791,
+     36.0301
+    ]
+   },
+   "properties": {
+    "id": "C256-045",
+    "list_number": "67",
+    "name_english": "Tenax",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Horrea Caelia",
+    "see_variants": "Hergla",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.0301,
+    "longitude": 10.50791,
+    "pleiades_id": "315041",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315041",
+    "barrington_ref": "BAtlas 32 G4 Horrea Caelia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 67; Pleiades 315041; BAtlas 32 G4 Horrea Caelia",
+    "notes": "The see as written: ab Horreis Caeliae.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.02236,
+     35.99262
+    ]
+   },
+   "properties": {
+    "id": "C256-046",
+    "list_number": "68",
+    "name_english": "Victor",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Assuras",
+    "see_variants": "",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.99262,
+    "longitude": 9.02236,
+    "pleiades_id": "324669",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324669",
+    "barrington_ref": "BAtlas 33 D1 Assuras",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 68; Pleiades 324669; BAtlas 33 D1 Assuras",
+    "notes": "The see as written: ab Assuras.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.78553,
+     34.42054
+    ]
+   },
+   "properties": {
+    "id": "C256-047",
+    "list_number": "69",
+    "name_english": "Donatulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Capsa",
+    "see_variants": "Gafsa",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 34.42054,
+    "longitude": 8.78553,
+    "pleiades_id": "324684",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324684",
+    "barrington_ref": "BAtlas 33 C4 Capsa (Iustiniana)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 69; Pleiades 324684; BAtlas 33 C4 Capsa (Iustiniana)",
+    "notes": "The see as written: a Capse.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.90558,
+     36.88144
+    ]
+   },
+   "properties": {
+    "id": "C256-048",
+    "list_number": "70",
+    "name_english": "Verulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Rusicade",
+    "see_variants": "Skikda",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.88144,
+    "longitude": 6.90558,
+    "pleiades_id": "305137",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305137",
+    "barrington_ref": "BAtlas 31 F3 Rusicade/Thapsus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 70; Pleiades 305137; BAtlas 31 F3 Rusicade/Thapsus",
+    "notes": "The see as written: a Rusiccade.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.73539,
+     36.32101
+    ]
+   },
+   "properties": {
+    "id": "C256-049",
+    "list_number": "71",
+    "name_english": "Pudentianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Cuicul",
+    "see_variants": "Djemila",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.32101,
+    "longitude": 5.73539,
+    "pleiades_id": "305068",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305068",
+    "barrington_ref": "BAtlas 31 D4 Cuicul",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 71; Pleiades 305068; BAtlas 31 D4 Cuicul",
+    "notes": "The see as written: a Cuiculi.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.87311,
+     37.27615
+    ]
+   },
+   "properties": {
+    "id": "C256-050",
+    "list_number": "72",
+    "name_english": "Petrus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Hippo Diarrhytus",
+    "see_variants": "Bizerte",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 37.27615,
+    "longitude": 9.87311,
+    "pleiades_id": "315038",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315038",
+    "barrington_ref": "BAtlas 32 E2 Hippo Diarrhytus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 72; Pleiades 315038; BAtlas 32 E2 Hippo Diarrhytus",
+    "notes": "The see as written: ab Hippone Diarrhyto.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-051",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.91058,
+     35.62836
+    ]
+   },
+   "properties": {
+    "id": "C256-051",
+    "list_number": "75",
+    "name_english": "Pusillus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Lamasba",
+    "see_variants": "",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.62836,
+    "longitude": 5.91058,
+    "pleiades_id": "334569",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334569",
+    "barrington_ref": "BAtlas 34 D2 Lamasba",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 75; Pleiades 334569; BAtlas 34 D2 Lamasba",
+    "notes": "The see as written: a Lamasba.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-052",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.25886,
+     36.08167
+    ]
+   },
+   "properties": {
+    "id": "C256-052",
+    "list_number": "76",
+    "name_english": "Salvianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Gadiaufala",
+    "see_variants": "Gazaufala",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.08167,
+    "longitude": 7.25886,
+    "pleiades_id": "305082",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305082",
+    "barrington_ref": "BAtlas 31 G4 Gadiaufala",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 76; Pleiades 305082; BAtlas 31 G4 Gadiaufala",
+    "notes": "The see as written: a Gazaufala.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-053",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.21869,
+     36.42324
+    ]
+   },
+   "properties": {
+    "id": "C256-053",
+    "list_number": "77",
+    "name_english": "Honoratus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: The text reads a Thucca; there were several towns of the name. Placed at Thugga (Dougga), with that doubt.",
+    "see": "Thucca",
+    "see_variants": "Thugga",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.42324,
+    "longitude": 9.21869,
+    "pleiades_id": "315223",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315223",
+    "barrington_ref": "BAtlas 32 D4 Thugga/Tokai?",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 77; Pleiades 315223; BAtlas 32 D4 Thugga/Tokai?",
+    "notes": "The see as written: a Thucca. The text reads a Thucca; there were several towns of the name. Placed at Thugga (Dougga), with that doubt.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-054",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.14837,
+     35.43564
+    ]
+   },
+   "properties": {
+    "id": "C256-054",
+    "list_number": "79",
+    "name_english": "Clarus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Mascula",
+    "see_variants": "Khenchela",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 35.43564,
+    "longitude": 7.14837,
+    "pleiades_id": "334587",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334587",
+    "barrington_ref": "BAtlas 34 F2 Mascula Tiberia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 79; Pleiades 334587; BAtlas 34 F2 Mascula Tiberia",
+    "notes": "The see as written: a Mascula.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.52288,
+     34.63657
+    ]
+   },
+   "properties": {
+    "id": "C256-055",
+    "list_number": "82",
+    "name_english": "Litteus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "Identification: There were two towns called Gemellae, in Numidia and in Byzacena; placed at the Numidian one.",
+    "see": "Gemellae",
+    "see_variants": "",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 34.63657,
+    "longitude": 5.52288,
+    "pleiades_id": "334553",
+    "pleiades_uri": "https://pleiades.stoa.org/places/334553",
+    "barrington_ref": "BAtlas 34 D3 Gemellae",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 82; Pleiades 334553; BAtlas 34 D3 Gemellae",
+    "notes": "The see as written: a Gemellis. There were two towns called Gemellae, in Numidia and in Byzacena; placed at the Numidian one.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-056",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.17527,
+     32.89759
+    ]
+   },
+   "properties": {
+    "id": "C256-056",
+    "list_number": "83",
+    "name_english": "Natalis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Oea",
+    "see_variants": "Tripoli",
+    "province_or_country": "Tripolitania",
+    "region": "Tripolitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Libya",
+    "latitude": 32.89759,
+    "longitude": 13.17527,
+    "pleiades_id": "344456",
+    "pleiades_uri": "https://pleiades.stoa.org/places/344456",
+    "barrington_ref": "BAtlas 35 F2 Oea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 83; Pleiades 344456; BAtlas 35 F2 Oea",
+    "notes": "The see as written: ab Oea. He also voted for the absent bishops of Sabratha and Leptis Magna.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.48535,
+     32.80495
+    ]
+   },
+   "properties": {
+    "id": "C256-057",
+    "list_number": "84",
+    "name_english": "Pompeius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Voted through Natalis of Oea",
+    "contested_or_dual_claim": "",
+    "see": "Sabratha",
+    "see_variants": "",
+    "province_or_country": "Tripolitania",
+    "region": "Tripolitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Libya",
+    "latitude": 32.80495,
+    "longitude": 12.48535,
+    "pleiades_id": "344282",
+    "pleiades_uri": "https://pleiades.stoa.org/places/344282",
+    "barrington_ref": "BAtlas 35 E2 Abrotonum/Sabratha",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 84; Pleiades 344282; BAtlas 35 E2 Abrotonum/Sabratha",
+    "notes": "The see as written: Sabratensis. Not present; Natalis of Oea gave his vote for him.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: absent; another bishop gave his vote."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.29709,
+     32.63645
+    ]
+   },
+   "properties": {
+    "id": "C256-058",
+    "list_number": "85",
+    "name_english": "Dioga",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Voted through Natalis of Oea",
+    "contested_or_dual_claim": "",
+    "see": "Lepcis Magna",
+    "see_variants": "Leptis Magna",
+    "province_or_country": "Tripolitania",
+    "region": "Tripolitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Libya",
+    "latitude": 32.63645,
+    "longitude": 14.29709,
+    "pleiades_id": "344448",
+    "pleiades_uri": "https://pleiades.stoa.org/places/344448",
+    "barrington_ref": "BAtlas 35 G2 Neapolis/Lepcis Magna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 85; Pleiades 344448; BAtlas 35 G2 Neapolis/Lepcis Magna",
+    "notes": "The see as written: Leptimagnensis. Not present; Natalis of Oea gave his vote for him.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: absent; another bishop gave his vote."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-059",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.71835,
+     36.44034
+    ]
+   },
+   "properties": {
+    "id": "C256-059",
+    "list_number": "86",
+    "name_english": "Iunius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave his opinion",
+    "contested_or_dual_claim": "",
+    "see": "Neapolis",
+    "see_variants": "Nabeul",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.44034,
+    "longitude": 10.71835,
+    "pleiades_id": "315093",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315093",
+    "barrington_ref": "BAtlas 32 G4 Neapolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 86; Pleiades 315093; BAtlas 32 G4 Neapolis",
+    "notes": "The see as written: a Neapoli.",
+    "party": "voted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his opinion is recorded in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C256-060",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.32306,
+     36.85306
+    ]
+   },
+   "properties": {
+    "id": "C256-060",
+    "list_number": "87",
+    "name_english": "Cyprianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Carthage",
+    "see_variants": "Carthago",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa Proconsularis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.85306,
+    "longitude": 10.32306,
+    "pleiades_id": "314921",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314921",
+    "barrington_ref": "BAtlas 32 F3 Carthago",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 87; Pleiades 314921; BAtlas 32 F3 Carthago",
+    "notes": "The see as written: a Carthagine. Cyprian presided and gave his opinion last.",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: presided and spoke last."
+   }
+  }
+ ]
+}

@@ -4,7 +4,7 @@
     "entity": "person:gregory-palamas", "attribute": "died_on",
     "date": { "startEarliest": 1357, "startLatest": 1357, "monthDay": "11-14", "calendar": "julian" },
     "assessment": "disputed", "dispute": "dispute:palamas-death-year", "preferred": true,
-    "interpretation": "Three chronicles name this year outright and do not depend on one another. Palamas's successor also appears in office, still awaiting his see, during a dispute of 1357 and 1358. The other two years have to be worked out from intervals.",
+    "interpretation": "Three chronicles name this year outright, and Russell, through whom they are cited here, judges them independent of one another. Palamas's successor also appears in office, still awaiting his see, during a dispute of 1357 and 1358. The other two years have to be worked out from intervals.",
     "status": "under_review",
     "evidence": [
       { "source": "source:brief-chronicles", "locator": "Schreiner, pp. 387, 565, 625", "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39 n. 13" }, "says": "Each gives the Byzantine year 6866, which ran from September 1357 to August 1358. Its only 14 November fell in 1357.",

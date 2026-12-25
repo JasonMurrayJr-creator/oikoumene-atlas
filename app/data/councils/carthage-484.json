@@ -8,7 +8,7 @@
  "story": {"study": "western", "events": ["event:carthage-484"]},
  "lead": "The Catholic bishops whom the Vandal king Huneric summoned to Carthage, from the list of their sees, with what became of them.",
  "presided": "Cyrila, the Arian patriarch, took the president’s seat.",
- "represented": "143 bishops with a known see. The list names 461 bishops and 12 sees without one.",
+ "represented": "142 bishops with a known see, and Horrea Caelia, a see without a bishop. The whole list names 461 bishops and 12 sees without one.",
  "list": "",
  "basis": "Notitia provinciarum et civitatum Africae, ed. C. Halm, Victoris Vitensis historia persecutionis Africanae provinciae, MGH Auctores antiquissimi 3.1 (Berlin 1879), pp. 63-71, read name by name by this atlas from the page images, with Halm's notes; identifications are marked where uncertain. Places from the Pleiades Gazetteer and the Barrington Atlas; sees whose site is not known are listed and not placed.",
  "numbers": [["Province and number in the list", "list.number"]],

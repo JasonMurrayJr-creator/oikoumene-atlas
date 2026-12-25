@@ -12,6 +12,8 @@ const corrections = read("../data/attestations/corrections.json");
 const wanted = process.argv.slice(2);
 const queue = councils.filter((c) => (wanted.length ? wanted.includes(c.id) : c.id !== "nicaea-325"));
 const browser = await chromium.launch({ executablePath: process.env.CHROME, args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
+/* Labels that were wrong on the first site, and what they say now. */
+const relabelled = { "Present at the council restoring Photius": "Present at the council that confirmed Photius" };
 const flat = (s) => String(s).replace(/\s+/g, " ").trim();
 const problems = [];
 let checks = 0;
@@ -34,7 +36,7 @@ async function compare({ id, data }) {
 
   if (id === "dadisho-424") {
     /* This page had a form of its own, so it is compared with the file it was drawn from. */
-    const { features } = read(`../../data/${data}`);
+    const { features } = read(`../../data/uncorrected/${data}`);
     for (const { properties: p } of features) {
       const text = await panel(p.id);
       for (const [key, value] of Object.entries(p)) {
@@ -49,7 +51,7 @@ async function compare({ id, data }) {
 
   const old = await context.newPage();
   await old.goto(new URL(`../../archive/first-site/${id}.html`, import.meta.url).href, { waitUntil: "domcontentloaded" });
-  const file = read(`../../data/${data}`).features.map((f) => f.properties);
+  const file = read(`../../data/uncorrected/${data}`).features.map((f) => f.properties);
   await old.evaluate(([rows, all]) => {
     /* Records added to the file since the old page was made. */
     for (const p of all) if (p.party && !SEES.some((x) => x.id === p.id)) SEES.push({
@@ -83,7 +85,7 @@ async function compare({ id, data }) {
     const text = await panel(s.id);
     for (const key of ["see", "bishop_en", "bishop_orig", "rank", "status", "contested", "prov", "diocese", "ghc", "lang", "locality", "country", "coordinates", "pid", "batlas", "variants", "notes", "partyLabel", "partyCert", "partyText", "sources"]) {
       if (!s[key] || s[key] === "—") continue; // The old page prints a dash for a name in another script that is not known.
-      const value = flat(s[key]);
+      const value = flat(relabelled[s[key]] ?? s[key]);
       expect(text.includes(value) || (key === "partyLabel" && text.includes(value.replace("St ", "St. "))), `${s.id} ${key} is missing from the new panel: ${s[key]}`);
     }
     if (badge) expect(text.includes(`${badge}.`) === s.eusebian, `${s.id}: ${badge}`);

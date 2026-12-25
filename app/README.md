@@ -29,10 +29,10 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 
 | Folder | Contents |
 | --- | --- |
-| `data/attestations/councils` | All 36 council files (4,376 records) converted from `../data`. Do not edit by hand. |
-| `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files; `../data` and the live page keep the old values |
+| `data/attestations/councils` | All 36 council files (4,376 records) converted from `../data/uncorrected`. Do not edit by hand. |
+| `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files, and `scripts/make_downloads.py` writes the same result to the public files in `../data` |
 | `data/councils` | How a council page is shown: filters, colours, views, names on the map |
-| `data/site` | What the home page and the line of councils need: `councils.json`, `points.json` and, for the opening scroll, `sides.json`. Written by `node scripts/make_home_data.mjs`; do not edit by hand |
+| `data/site` | What the home page and the line of councils need: `councils.json`, `points.json` and, for the opening scroll, `sides.json`. Written by `node scripts/make_home_data.mjs`; do not edit by hand. `wording.json` is the exception: it holds the words of the home page that have been corrected since the first site, and the script applies it |
 | `data/geography/roman-325.json` | Main roads and the frontier, sketched by hand on the old page. They have no source |
 | `data/*.json` | People, sources, relationships, claims and disputes |
 | `data/palamas` | Stays, relationship claims and councils for the map, each with its source and page. `route.json` lists the stays drawn as the journey. A relationship can have several claims, one for each stretch of time, and every link with Palamas has a `stance`: how the person stood to him then, and after it where that is known. The rings follow it. |
@@ -50,10 +50,11 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |
 | `scripts/make_relief.py` | Paints the relief in `src/relief` (`wide` for the whole empire, `relief` for the eastern half, `aegean` close up) and cuts the coastlines |
-| `scripts/normalize.py` | Converts `../data`, then rebuilds every original file and compares it byte for byte |
+| `scripts/make_downloads.py` | Writes the GeoJSON files people download, from the converted records and `corrections.json`. `--check` says whether they are up to date, and `npm test` compares them with the pages |
+| `scripts/normalize.py` | Converts `../data/uncorrected`, then rebuilds every original file and compares it byte for byte |
 | `src/schema.ts` | The rules the data must pass |
 
-To convert again after a change in `../data`: `python3 scripts/normalize.py ../data data/attestations`. It also writes `report.json`, which is not kept.
+After a change in `corrections.json`: `python3 scripts/make_downloads.py`, then `node scripts/make_home_data.mjs`. To convert again after a change in `../data/uncorrected`, first run `python3 scripts/normalize.py ../data/uncorrected data/attestations`. It also writes `report.json`, which is not kept.
 
 ## The shared look
 

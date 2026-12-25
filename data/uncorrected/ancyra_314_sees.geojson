@@ -1,0 +1,544 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Bishops at the Council of Ancyra (AD 314)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 13,
+  "total_representatives": 13,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 12,
+   "Tier B - Probable Identification": 1,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 13,
+  "party_counts": {
+   "signed": 13
+  },
+  "primary_textual_basis": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), read name by name by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas.",
+  "party_method": "Every bishop individually from his entry in the list.",
+  "unmapped_entries": [],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "A314-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "A314-001",
+    "list_number": "1",
+    "name_english": "Vitalis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "Antiochia; Theoupolis; Antakya",
+    "province_or_country": "Syria",
+    "region": "Syria and the East",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 1; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "His name stands first in the list.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.85933,
+     39.94379
+    ]
+   },
+   "properties": {
+    "id": "A314-002",
+    "list_number": "2",
+    "name_english": "Marcellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Ancyra",
+    "see_variants": "Ankara",
+    "province_or_country": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.94379,
+    "longitude": 32.85933,
+    "pleiades_id": "619103",
+    "pleiades_uri": "https://pleiades.stoa.org/places/619103",
+    "barrington_ref": "BAtlas 63 B1 Ancyra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 2; Pleiades 619103; BAtlas 63 B1 Ancyra",
+    "notes": "Bishop of the city where the council met.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.47436,
+     38.7264
+    ]
+   },
+   "properties": {
+    "id": "A314-003",
+    "list_number": "3",
+    "name_english": "Agricolaus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: the list names only Caesarea; Caesarea in Cappadocia is the usual reading.",
+    "see": "Caesarea",
+    "see_variants": "Mazaca; Kayseri",
+    "province_or_country": "Cappadocia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.7264,
+    "longitude": 35.47436,
+    "pleiades_id": "629035",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629035",
+    "barrington_ref": "BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 3; Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "notes": "Agricolaus is placed at Caesarea in Cappadocia, where Leontius was bishop by 325; the list does not name the province.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89647,
+     36.91404
+    ]
+   },
+   "properties": {
+    "id": "A314-004",
+    "list_number": "4",
+    "name_english": "Lupus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tarsus",
+    "see_variants": "",
+    "province_or_country": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.91404,
+    "longitude": 34.89647,
+    "pleiades_id": "648789",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648789",
+    "barrington_ref": "BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 4; Pleiades 648789; BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.82794,
+     40.66681
+    ]
+   },
+   "properties": {
+    "id": "A314-005",
+    "list_number": "5",
+    "name_english": "Basilius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Amaseia",
+    "see_variants": "Amasya",
+    "province_or_country": "Diospontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.66681,
+    "longitude": 35.82794,
+    "pleiades_id": "857018",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857018",
+    "barrington_ref": "BAtlas 87 A4 Amaseia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 5; Pleiades 857018; BAtlas 87 A4 Amaseia",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.645,
+     40.10706
+    ]
+   },
+   "properties": {
+    "id": "A314-006",
+    "list_number": "6",
+    "name_english": "Philadelphus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Iuliopolis",
+    "see_variants": "Gordioukome",
+    "province_or_country": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.10706,
+    "longitude": 31.645,
+    "pleiades_id": "844935",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844935",
+    "barrington_ref": "BAtlas 86 B3 Gordioukome/Iuliopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 6; Pleiades 844935; BAtlas 86 B3 Gordioukome/Iuliopolis",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.91989,
+     40.76519
+    ]
+   },
+   "properties": {
+    "id": "A314-007",
+    "list_number": "7",
+    "name_english": "Eustolus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nicomedia",
+    "see_variants": "İzmit",
+    "province_or_country": "Bithynia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.76519,
+    "longitude": 29.91989,
+    "pleiades_id": "511337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511337",
+    "barrington_ref": "BAtlas 52 F3 Nicomedia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 7; Pleiades 511337; BAtlas 52 F3 Nicomedia",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.89019,
+     40.30388
+    ]
+   },
+   "properties": {
+    "id": "A314-008",
+    "list_number": "8",
+    "name_english": "Heraclius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Zela",
+    "see_variants": "Zile",
+    "province_or_country": "Diospontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.30388,
+    "longitude": 35.89019,
+    "pleiades_id": "857382",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857382",
+    "barrington_ref": "BAtlas 87 A4 Zela",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 8; Pleiades 857382; BAtlas 87 A4 Zela",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.4923,
+     37.87246
+    ]
+   },
+   "properties": {
+    "id": "A314-009",
+    "list_number": "9",
+    "name_english": "Petrus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Iconium",
+    "see_variants": "Konya",
+    "province_or_country": "Pisidia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.87246,
+    "longitude": 32.4923,
+    "pleiades_id": "648647",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648647",
+    "barrington_ref": "BAtlas 66 B1 Iconium/Claudiconium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 9; Pleiades 648647; BAtlas 66 B1 Iconium/Claudiconium",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.10739,
+     37.83594
+    ]
+   },
+   "properties": {
+    "id": "A314-010",
+    "list_number": "10",
+    "name_english": "Nunechius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Laodicea",
+    "see_variants": "Laodicea ad Lycum",
+    "province_or_country": "Phrygia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.83594,
+    "longitude": 29.10739,
+    "pleiades_id": "638955",
+    "pleiades_uri": "https://pleiades.stoa.org/places/638955",
+    "barrington_ref": "BAtlas 65 B2 Laodicea ad Lycum/Diospolis/Roas",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 10; Pleiades 638955; BAtlas 65 B2 Laodicea ad Lycum/Diospolis/Roas",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.18987,
+     38.30537
+    ]
+   },
+   "properties": {
+    "id": "A314-011",
+    "list_number": "11",
+    "name_english": "Sergianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Antioch in Pisidia",
+    "see_variants": "Antiochia Caesarea; Yalvaç",
+    "province_or_country": "Pisidia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.30537,
+    "longitude": 31.18987,
+    "pleiades_id": "609307",
+    "pleiades_uri": "https://pleiades.stoa.org/places/609307",
+    "barrington_ref": "BAtlas 62 F5 Antiochia/Col. Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 11; Pleiades 609307; BAtlas 62 F5 Antiochia/Col. Caesarea",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.85326,
+     36.96447
+    ]
+   },
+   "properties": {
+    "id": "A314-012",
+    "list_number": "12",
+    "name_english": "Epidaurus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Perge",
+    "see_variants": "",
+    "province_or_country": "Pamphylia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.96447,
+    "longitude": 30.85326,
+    "pleiades_id": "639048",
+    "pleiades_uri": "https://pleiades.stoa.org/places/639048",
+    "barrington_ref": "BAtlas 65 E4 Perge",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 12; Pleiades 639048; BAtlas 65 E4 Perge",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A314-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.46697,
+     37.25137
+    ]
+   },
+   "properties": {
+    "id": "A314-013",
+    "list_number": "13",
+    "name_english": "Narcissus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Neronias",
+    "see_variants": "Irenopolis; Eirenopolis",
+    "province_or_country": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.25137,
+    "longitude": 36.46697,
+    "pleiades_id": "658458",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658458",
+    "barrington_ref": "BAtlas 67 C2 Eirenopolis/Neronias",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 13; Pleiades 658458; BAtlas 67 C2 Eirenopolis/Neronias",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his name stands in the list of subscriptions."
+   }
+  }
+ ]
+}

@@ -6,7 +6,7 @@
  "where": "Constantinople, now Istanbul",
  "host": "C681-009",
  "story": {"study": "maximus", "events": ["event:constantinople-680"]},
- "represented": "166 sees, one for each signature that can be placed.",
+ "represented": "166 entries, one for each signature that can be placed.",
  "list": "",
  "basis": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, checked against the Greek and Latin of the edition. Transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated); then checked line by line. Pleiades Gazetteer and Barrington Atlas (Talbert 2000). Macarius of Antioch, deposed in sessions VIII-IX, is added from the acts (ACO ser. 2 II.1) and Hefele, History of the Councils V.",
  "numbers": [["List number", "list.number"]],

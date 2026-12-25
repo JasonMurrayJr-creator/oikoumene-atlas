@@ -1,0 +1,14 @@
+{
+"councils": {
+  "carthage-256": {"receivedLabel": "Its canon named among those received by", "note": "canon 2 of the Quinisext council says it was kept only in Africa, by local custom; Rome rejected its ruling on rebaptism"},
+  "carthage-411": {"text": "The great meeting of the Catholic and Donatist bishops of Africa, from both roll calls in its acts, with the towns where each church had a bishop."},
+  "carthage-484": {"text": "The Catholic bishops whom the Vandal king Huneric summoned to Carthage, from the list of their sees, with what became of them. The list also names sees that had no bishop, and one of those is on the map."},
+  "ephesus-449": {"receivedLabel": "Traditionally defended by", "note": "these churches condemn the teaching of Eutyches, whom the council restored; Chalcedon annulled its decisions in 451, and Pope Leo called it a robber council"},
+  "constantinople-879": {"text": "The council that confirmed Photius as patriarch, an office he had held again since 877, with the agreement of Pope John VIII’s legates. From the attendance list of the first session (Mansi XVII).", "note": "many Orthodox count it as the eighth ecumenical council; how far Rome accepted its acts is debated"},
+  "florence-1439": {"text": "The pope, cardinals and bishops who signed the decree of union Laetentur caeli on 6 July 1439 (Mansi XXXI), Latin and Greek, with St. Mark of Ephesus and the others who refused."}
+},
+"collections": {
+  "latin-byzantine": {"note": "The Catholic Church receives the union council of Ferrara-Florence (1438–45), so it stands under Latin councils only. The Orthodox rejected it at the Synod of Constantinople in 1484. The earlier union council, Lyons II (1274), has no map here yet. The Orthodox rejected it in the synods held at Constantinople in 1283–85, and the second of Blachernae (1285) is on this list."},
+  "oriental": {"text": "The Syriac, Coptic, Armenian and Ethiopian churches receive Nicaea, Constantinople and Ephesus but not Chalcedon. The one council here, Ephesus in 449, was called by the emperor before the churches divided. It is placed here because the quarrel over it, and over Dioscorus who presided, became part of that division."}
+}
+}

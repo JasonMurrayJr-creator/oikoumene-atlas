@@ -31,6 +31,7 @@
 
 .received { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; font-size: 14px; }
 .received span { color: var(--soft); margin-right: 3px; }
+.received .but { flex-basis: 100%; }
 .received b { font-weight: 500; padding: 1px 9px; border: 1px solid var(--line); border-radius: 20px; }
 .council-map .gap { margin-top: 8px; }
 .onward { display: grid; gap: 6px; }

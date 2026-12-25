@@ -6,7 +6,7 @@
  "where": "Constantinople, now Istanbul",
  "host": "PAL-001",
  "story": {"study": "palamas", "events": ["event:constantinople-1351", "event:constantinople-1341-june"]},
- "represented": "45 bishops: 35 from the Tome of 1351, eight from the Tome of 1341, and two opponents who were deposed.",
+ "represented": "45 bishops: 35 from the Tome of 1351, eight from the Tome of 1341, and two opponents who were deposed. One of the 45 is kept off the map because his see is uncertain.",
  "list": "The list of 1341 is only partial. The names were read in Migne and have not yet been checked against the critical edition.",
  "basis": "Signatures of the Tome of 1351 (PG 151, 761-763) and of the copy of the Tome of 1341 (PG 151, 691), read by this atlas from the Migne text. Not yet checked against the critical edition (H. Hunger and O. Kresten, Das Register des Patriarchats von Konstantinopel). The 1341 list is partial: only the signatures in the copy are given. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
  "numbers": [["Signature number", "list.number"]],

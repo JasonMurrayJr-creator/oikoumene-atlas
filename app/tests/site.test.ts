@@ -15,6 +15,27 @@ test("the home page counts every record of every council", () => {
   for (const c of site.councils) expect(points[c.id].length, c.id).toBeGreaterThan(0);
 });
 
+test("a download holds what the map shows, record by record", () => {
+  const corrections = json("attestations/corrections.json");
+  const councils = Object.fromEntries(readdirSync(new URL("../data/attestations/councils", import.meta.url)).map((f) => { const d = json(`attestations/councils/${f}`); return [d.source_file, d]; }));
+  let corrected = 0;
+  for (const c of site.councils) {
+    const file = json(`../../data/${c.data}`);
+    const shown = createCouncil(json(`councils/${c.id}.json`), councils[c.data].records, corrections).records;
+    expect(file.features.map((f: { id: string }) => f.id), c.id).toEqual(shown.map((r) => r.id));
+    file.features.forEach((f: { geometry: { coordinates: number[] } | null; properties: Record<string, unknown> }, i: number) => {
+      const r = shown[i]!;
+      const { lat, lon } = r.location;
+      expect(f.geometry && f.geometry.coordinates, r.id).toEqual(lat === null ? null : [lon, lat]);
+      const values = Object.values(f.properties);
+      for (const v of [r.see.name, r.location.tier_label, r.sources.text, r.notes, r.location.pleiades_id]) if (v) expect(values, r.id).toContain(v);
+      if (f.properties.correction) corrected++;
+    });
+    expect(c.placed, c.id).toBe(shown.filter((r) => r.location.lat !== null).length);
+  }
+  expect(corrected).toBe(corrections.length);
+});
+
 for (const id of ["nicaea-325"]) {
   const config = json(`councils/${id}.json`) as CouncilConfig;
   const council = createCouncil(config, json(`attestations/councils/${id.replace("-", "_")}.json`).records, json("attestations/corrections.json"));

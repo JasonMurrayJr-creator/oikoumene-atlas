@@ -12,7 +12,7 @@ An open, citable digital humanities atlas of the Christian world. Its first part
 |---|---|
 | `app/` | The source of the site: the home page, the map of the saints and the council pages. `app/README.md` explains how it works and how to add to it |
 | `built/` and the `.html` files at the top | What visitors load. The rebuilt pages are written here from `app/`; do not edit them by hand |
-| `data/` | Every council's list as open GeoJSON, one file each |
+| `data/` | Every council's list as GeoJSON, one file each, with the same corrections as the maps. `data/README.md` explains the fields. `data/uncorrected/` keeps the lists as first transcribed |
 | `archive/first-site/` | The first version of the site, whole and unchanged: https://jasonmurrayjr-creator.github.io/oikoumene-atlas/archive/first-site/ |
 
 ## Publishing Updates
@@ -46,7 +46,7 @@ Every council map after Nicaea except the Synod of Dadishoʿ has a **Theological
 
 To add a new council map later:
 
-1. Place the new self-contained `<council-year>.html` file in the root folder and its `.geojson` file in `data/`.
+1. Place the new self-contained `<council-year>.html` file in the root folder and its `.geojson` file in `data/uncorrected/`.
 2. Add a matching link in the `<nav class="site-nav">` bar across the map pages.
 3. On `index.html`, add the council to the `COUNCILS` list in the script at the bottom, and regenerate `assets/atlas-data.js` so the journey includes its sees.
 4. Commit and push. GitHub Pages redeploys within a minute or two.

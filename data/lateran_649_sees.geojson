@@ -6,11 +6,11 @@
   "total_features": 109,
   "total_representatives": 109,
   "tier_breakdown": {
-   "Tier A - Firmly Localized": 87,
-   "Tier B - Probable Identification": 21,
-   "Tier C - Unidentified / Regional Placement": 1
+   "Tier A - Firmly Localized": 84,
+   "Tier B - Probable Identification": 25,
+   "Tier C - Unidentified / Regional Placement": 0
   },
-  "pleiades_verified": 105,
+  "pleiades_verified": 106,
   "party_counts": {
    "presided": 1,
    "bishop": 104,
@@ -27,7 +27,46 @@
     "note": "Unnogoritanae. Price takes him to be bishop of the Unnogours, a nomadic people north of the Black Sea who also reached the Pentapolis of Ravenna. He gives no place for the see (pp. 387 n. 507, 418 n. 3). Not placed."
    }
   ],
-  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map.",
+  "corrected_records": [
+   "L649-002",
+   "L649-004",
+   "L649-005",
+   "L649-007",
+   "L649-011",
+   "L649-015",
+   "L649-022",
+   "L649-029",
+   "L649-031",
+   "L649-039",
+   "L649-040",
+   "L649-043",
+   "L649-044",
+   "L649-045",
+   "L649-047",
+   "L649-049",
+   "L649-050",
+   "L649-053",
+   "L649-054",
+   "L649-055",
+   "L649-056",
+   "L649-059",
+   "L649-064",
+   "L649-068",
+   "L649-072",
+   "L649-083",
+   "L649-092",
+   "L649-093",
+   "L649-096",
+   "L649-097",
+   "L649-098",
+   "L649-101",
+   "L649-102",
+   "L649-103",
+   "L649-107",
+   "L649-108"
+  ],
+  "corrections_note": "These records differ from the list as first transcribed. Each gives the reason and the source under correction. The earlier values are in data/uncorrected."
  },
  "features": [
   {
@@ -91,7 +130,7 @@
     "contested_or_dual_claim": "",
     "see": "Aquileia",
     "see_variants": "Aquileia; the bishops then lived at Grado",
-    "province_or_country": "Venetia et Histria",
+    "province_or_country": "Venetia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -103,11 +142,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/187290",
     "barrington_ref": "BAtlas 19 F4 Aquileia",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 2; Pleiades 187290; BAtlas 19 F4 Aquileia",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 2; Pleiades 187290; BAtlas 19 F4 Aquileia; Price 2014, p. 418",
     "notes": "The see as written: Aquilejensis. The see is Aquileia; by this time its bishops lived on the island of Grado.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Venetia. (Price 2014, p. 418)"
    }
   },
   {
@@ -183,11 +223,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/393397",
     "barrington_ref": "BAtlas 40 C4 Caesena",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 4; Pleiades 393397; BAtlas 40 C4 Caesena",
-    "notes": "The see as written: Caesenatis. He signed in his own name, and a presbyter of Ravenna also signed for Maurus of Ravenna.",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 4; Pleiades 393397; BAtlas 40 C4 Caesena; Price 2014, p. 385",
+    "notes": "The see as written: Caesenatis. He and the presbyter Deusdedit signed together, and Price translates that both of them represented Maurus, the bishop of Ravenna. Price still counts him among the bishops as bishop of Cesena.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price has Maurus of Cesena and the presbyter Deusdedit sign together for the bishop of Ravenna. (Price 2014, p. 385)"
    }
   },
   {
@@ -223,11 +264,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/393480",
     "barrington_ref": "BAtlas 40 C4 Ravenna",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 4a; Pleiades 393480; BAtlas 40 C4 Ravenna",
-    "notes": "The see as written: for Maurus of Ravenna.",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 4a; Pleiades 393480; BAtlas 40 C4 Ravenna; Price 2014, p. 385",
+    "notes": "The see as written: for Maurus of Ravenna. The presbyter Deusdedit signed together with Maurus of Cesena, and both represented the bishop of Ravenna.",
     "party": "proxy",
     "party_certainty": "Documented",
-    "party_basis": "Documented: a presbyter signed in place of the archbishop of Ravenna."
+    "party_basis": "Documented: a presbyter signed in place of the archbishop of Ravenna.",
+    "correction": "Price has Maurus of Cesena and the presbyter Deusdedit sign together for the bishop of Ravenna. (Price 2014, p. 385)"
    }
   },
   {
@@ -291,7 +333,7 @@
     "contested_or_dual_claim": "",
     "see": "Albanum",
     "see_variants": "Albano Laziale",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Campania",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -303,11 +345,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/422885",
     "barrington_ref": "BAtlas 43 C3 Castra Albana",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 7; Pleiades 422885; BAtlas 43 C3 Castra Albana",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 7; Pleiades 422885; BAtlas 43 C3 Castra Albana; Price 2014, p. 420",
     "notes": "The see as written: Albanensis. Placed at Castra Albana, the site of Albano.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Campania. (Price 2014, p. 420)"
    }
   },
   {
@@ -451,7 +494,7 @@
     "contested_or_dual_claim": "",
     "see": "Pisaurum",
     "see_variants": "Pesaro",
-    "province_or_country": "Flaminia et Picenum",
+    "province_or_country": "Picenum",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -463,11 +506,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/413256",
     "barrington_ref": "BAtlas 42 D1 Pisaurum",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 11; Pleiades 413256; BAtlas 42 D1 Pisaurum",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 11; Pleiades 413256; BAtlas 42 D1 Pisaurum; Price 2014, p. 419",
     "notes": "The see as written: Pisaurensis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Picenum. (Price 2014, p. 419)"
    }
   },
   {
@@ -603,7 +647,7 @@
    "properties": {
     "id": "L649-015",
     "list_number": "15",
-    "name_english": "Majoranus",
+    "name_english": "Majorianus",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Bishop",
@@ -611,7 +655,7 @@
     "contested_or_dual_claim": "",
     "see": "Praeneste",
     "see_variants": "Palestrina",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Campania",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -623,11 +667,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/423013",
     "barrington_ref": "BAtlas 43 D2 Praeneste",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 15; Pleiades 423013; BAtlas 43 D2 Praeneste",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 15; Pleiades 423013; BAtlas 43 D2 Praeneste; Price 2014, p. 385, p. 420",
     "notes": "The see as written: Praenestinae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price gives the name as Majorianus, not Majoranus. Price lists the see under Campania. (Price 2014, p. 385, p. 420)"
    }
   },
   {
@@ -891,7 +936,7 @@
     "contested_or_dual_claim": "",
     "see": "Cerillae",
     "see_variants": "Cirella; Greek Kerelles",
-    "province_or_country": "Lucania",
+    "province_or_country": "Bruttii",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -903,11 +948,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/452296",
     "barrington_ref": "BAtlas 46 C2 Cerilli",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 23; Pleiades 452296; BAtlas 46 C2 Cerilli",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 23; Pleiades 452296; BAtlas 46 C2 Cerilli; Price 2014, p. 421",
     "notes": "The see as written: Cerellitanae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Bruttii. (Price 2014, p. 421)"
    }
   },
   {
@@ -1163,7 +1209,7 @@
    "properties": {
     "id": "L649-029",
     "list_number": "30",
-    "name_english": "Potentius",
+    "name_english": "Potentinus",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Bishop",
@@ -1171,7 +1217,7 @@
     "contested_or_dual_claim": "",
     "see": "Velitrae",
     "see_variants": "Velletri",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Campania",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -1183,11 +1229,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/423117",
     "barrington_ref": "BAtlas 43 D3 Velitrae",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 30; Pleiades 423117; BAtlas 43 D3 Velitrae",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 30; Pleiades 423117; BAtlas 43 D3 Velitrae; Price 2014, p. 385, p. 420",
     "notes": "The see as written: Belliternensis (margin: Veliternae).",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price gives the name as Potentinus, not Potentius. Price lists the see under Campania. (Price 2014, p. 385, p. 420)"
    }
   },
   {
@@ -1251,7 +1298,7 @@
     "contested_or_dual_claim": "",
     "see": "Gabii",
     "see_variants": "Gabii",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Campania",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -1263,11 +1310,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/422932",
     "barrington_ref": "BAtlas 43 C2 Gabii",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 32; Pleiades 422932; BAtlas 43 C2 Gabii",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 32; Pleiades 422932; BAtlas 43 C2 Gabii; Price 2014, p. 420",
     "notes": "The see as written: Gabinatis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Campania. (Price 2014, p. 420)"
    }
   },
   {
@@ -1571,7 +1619,7 @@
     "contested_or_dual_claim": "",
     "see": "Tarentum",
     "see_variants": "Taranto",
-    "province_or_country": "Apulia et Calabria",
+    "province_or_country": "Calabria",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -1583,11 +1631,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/442810",
     "barrington_ref": "BAtlas 45 F4 Taras/Tarentum/Neptunia",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 40; Pleiades 442810; BAtlas 45 F4 Taras/Tarentum/Neptunia",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 40; Pleiades 442810; BAtlas 45 F4 Taras/Tarentum/Neptunia; Price 2014, p. 421",
     "notes": "The see as written: Tarentinae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Calabria. (Price 2014, p. 421)"
    }
   },
   {
@@ -1611,7 +1660,7 @@
     "contested_or_dual_claim": "",
     "see": "Sipontum",
     "see_variants": "Siponto",
-    "province_or_country": "Apulia et Calabria",
+    "province_or_country": "Apulia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -1623,11 +1672,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/442797",
     "barrington_ref": "BAtlas 45 C1 Sipous/Sipontum",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 41; Pleiades 442797; BAtlas 45 C1 Sipous/Sipontum",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 41; Pleiades 442797; BAtlas 45 C1 Sipous/Sipontum; Price 2014, p. 420",
     "notes": "The see as written: Sipontinae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Apulia. (Price 2014, p. 420)"
    }
   },
   {
@@ -1716,8 +1766,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     13.25336,
-     41.69269
+     12.13129,
+     42.48868
     ]
    },
    "properties": {
@@ -1728,26 +1778,27 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Subscribed",
-    "contested_or_dual_claim": "",
-    "see": "Ferentinum",
-    "see_variants": "Ferentino",
-    "province_or_country": "Campania",
+    "contested_or_dual_claim": "Identification: Mansi’s spelling led this atlas to place him first at Ferentinum (Ferentino) in Campania. Price places him at Ferentia in Tuscia without giving a reason, and the Greek text has “Φερέντου”.",
+    "see": "Ferentium",
+    "see_variants": "Ferento; Ferentia (Price)",
+    "province_or_country": "Tuscia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
     "modern_locality": "",
     "modern_country": "Italy",
-    "latitude": 41.69269,
-    "longitude": 13.25336,
-    "pleiades_id": "432830",
-    "pleiades_uri": "https://pleiades.stoa.org/places/432830",
-    "barrington_ref": "BAtlas 44 D2 Ferentinum",
-    "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 44; Pleiades 432830; BAtlas 44 D2 Ferentinum",
-    "notes": "The see as written: Ferentinatis.",
+    "latitude": 42.48868,
+    "longitude": 12.13129,
+    "pleiades_id": "413132",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413132",
+    "barrington_ref": null,
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 44; Price 2014, pp. 386, 419, 424; Prosopography of the Byzantine Empire, Bonitos 2 (Greek text of the acts, ed. Riedinger, ACO II.1, pp. 4, 394); Pleiades 413132",
+    "notes": "The see as written in Mansi: Ferentinatis. Placed at Ferentia in Tuscia, following Price.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price reads the see as Ferentia in Tuscia, not Ferentinum in Campania. (Price 2014, pp. 386, 419, 424)"
    }
   },
   {
@@ -1771,7 +1822,7 @@
     "contested_or_dual_claim": "",
     "see": "Sena Gallica",
     "see_variants": "Senigallia",
-    "province_or_country": "Flaminia et Picenum",
+    "province_or_country": "Picenum",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -1783,11 +1834,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/413310",
     "barrington_ref": "BAtlas 42 E1 Sena Gallica",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 45; Pleiades 413310; BAtlas 42 E1 Sena Gallica",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 45; Pleiades 413310; BAtlas 42 E1 Sena Gallica; Price 2014, p. 419",
     "notes": "The see as written: Senogalliensis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Picenum. (Price 2014, p. 419)"
    }
   },
   {
@@ -1811,7 +1863,7 @@
     "contested_or_dual_claim": "",
     "see": "Ancona",
     "see_variants": "Ancon",
-    "province_or_country": "Flaminia et Picenum",
+    "province_or_country": "Picenum",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -1823,11 +1875,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/413014",
     "barrington_ref": "BAtlas 42 F1 Ancon(a)",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 46; Pleiades 413014; BAtlas 42 F1 Ancon(a)",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 46; Pleiades 413014; BAtlas 42 F1 Ancon(a); Price 2014, p. 419",
     "notes": "The see as written: Anconitanae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Picenum. (Price 2014, p. 419)"
    }
   },
   {
@@ -1891,7 +1944,7 @@
     "contested_or_dual_claim": "",
     "see": "Auximum",
     "see_variants": "Osimo",
-    "province_or_country": "Flaminia et Picenum",
+    "province_or_country": "Picenum",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -1903,11 +1956,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/413045",
     "barrington_ref": "BAtlas 42 E2 Auximum",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 48; Pleiades 413045; BAtlas 42 E2 Auximum",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 48; Pleiades 413045; BAtlas 42 E2 Auximum; Price 2014, p. 419",
     "notes": "The see as written: Auximatis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Picenum. (Price 2014, p. 419)"
    }
   },
   {
@@ -1956,8 +2010,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     12.13129,
-     42.48868
+     12.24831,
+     42.48815
     ]
    },
    "properties": {
@@ -1968,26 +2022,27 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Subscribed",
-    "contested_or_dual_claim": "Identification: The see is named as Ferentium joined with Polimartium; placed at Ferentium.",
-    "see": "Ferentium",
-    "see_variants": "Ferento, with Polimartium (Bomarzo)",
+    "contested_or_dual_claim": "Identification: The name joins Ferentium and Polimartium. Price’s map shows this see south-east of Ferentia.",
+    "see": "Ferentum Polymartium",
+    "see_variants": "Polimartium (Bomarzo)",
     "province_or_country": "Tuscia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
     "modern_locality": "",
     "modern_country": "Italy",
-    "latitude": 42.48868,
-    "longitude": 12.13129,
-    "pleiades_id": "413132",
-    "pleiades_uri": "https://pleiades.stoa.org/places/413132",
-    "barrington_ref": "BAtlas 42 C4 Ferentium",
+    "latitude": 42.48815,
+    "longitude": 12.24831,
+    "pleiades_id": "413268",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413268",
+    "barrington_ref": null,
     "confidence_tier": "Tier B - Probable Identification",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 50; Pleiades 413132; BAtlas 42 C4 Ferentium",
-    "notes": "The see as written: Ferentis Polimartiae. The see is named as Ferentium joined with Polimartium; placed at Ferentium.",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 50; Price 2014, pp. 386, 419, 424; Pleiades 413268",
+    "notes": "The see as written in Mansi: Ferentis Polimartiae. Price lists Ferentum Polymartium separately from Ferentia, so it is placed at Polimartium, the modern Bomarzo.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price keeps this see apart from Ferentia, so it is placed at Polimartium. (Price 2014, pp. 386, 419, 424)"
    }
   },
   {
@@ -2023,11 +2078,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/462525",
     "barrington_ref": "BAtlas 47 C3 Triokala?",
     "confidence_tier": "Tier B - Probable Identification",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 51; Pleiades 462525; BAtlas 47 C3 Triokala?",
-    "notes": "The see as written: Trocalitanae. Trocalitanae read as Triocala.",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 51; Pleiades 462525; BAtlas 47 C3 Triokala?; Price 2014, pp. 386, 426",
+    "notes": "The see as written: Trocalitanae. Price calls it Trecalae and marks it on the coast, a little south-west of Triocala, where this atlas places it.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price calls the see Trecalae. (Price 2014, pp. 386, 426)"
    }
   },
   {
@@ -2131,7 +2187,7 @@
     "contested_or_dual_claim": "",
     "see": "Camerinum",
     "see_variants": "Camerino",
-    "province_or_country": "Picenum",
+    "province_or_country": "Umbria",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -2143,11 +2199,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/413060",
     "barrington_ref": "BAtlas 42 E2 Camerinum",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 54; Pleiades 413060; BAtlas 42 E2 Camerinum",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 54; Pleiades 413060; BAtlas 42 E2 Camerinum; Price 2014, p. 419",
     "notes": "The see as written: Camerinae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Umbria. (Price 2014, p. 419)"
    }
   },
   {
@@ -2171,7 +2228,7 @@
     "contested_or_dual_claim": "",
     "see": "Tibur",
     "see_variants": "Tivoli",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Campania",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -2183,11 +2240,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/423081",
     "barrington_ref": "BAtlas 43 D2 Tibur",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 55; Pleiades 423081; BAtlas 43 D2 Tibur",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 55; Pleiades 423081; BAtlas 43 D2 Tibur; Price 2014, p. 420",
     "notes": "The see as written: Tiburtinae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Campania. (Price 2014, p. 420)"
    }
   },
   {
@@ -2211,7 +2269,7 @@
     "contested_or_dual_claim": "Identification: Read with Mansi's margin as Ostia.",
     "see": "Ostia",
     "see_variants": "Ostia",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Tuscia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -2223,11 +2281,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/422995",
     "barrington_ref": "BAtlas 43 B2 Ostia",
     "confidence_tier": "Tier B - Probable Identification",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 56; Pleiades 422995; BAtlas 43 B2 Ostia",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 56; Pleiades 422995; BAtlas 43 B2 Ostia; Price 2014, pp. 419-420",
     "notes": "The see as written: Hortensis (margin: Hostiensis or Ostiensis). Read with Mansi's margin as Ostia.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Tuscia. (Price 2014, pp. 419-420)"
    }
   },
   {
@@ -2251,7 +2310,7 @@
     "contested_or_dual_claim": "",
     "see": "Portus",
     "see_variants": "Porto",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Tuscia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -2263,11 +2322,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/423012",
     "barrington_ref": "BAtlas 43 B2 Portus",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 57; Pleiades 423012; BAtlas 43 B2 Portus",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 57; Pleiades 423012; BAtlas 43 B2 Portus; Price 2014, pp. 419-420",
     "notes": "The see as written: Portuensis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Tuscia. (Price 2014, pp. 419-420)"
    }
   },
   {
@@ -2363,7 +2423,7 @@
    "properties": {
     "id": "L649-059",
     "list_number": "60",
-    "name_english": "Scholasticus",
+    "name_english": "Scholasticius",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Bishop",
@@ -2371,7 +2431,7 @@
     "contested_or_dual_claim": "",
     "see": "Fanum Fortunae",
     "see_variants": "Fano",
-    "province_or_country": "Flaminia et Picenum",
+    "province_or_country": "Picenum",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -2383,11 +2443,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/413129",
     "barrington_ref": "BAtlas 42 E1 Fanum Fortunae",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 60; Pleiades 413129; BAtlas 42 E1 Fanum Fortunae",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 60; Pleiades 413129; BAtlas 42 E1 Fanum Fortunae; Price 2014, p. 386, p. 419",
     "notes": "The see as written: Fanensis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price gives the name as Scholasticius, not Scholasticus. Price lists the see under Picenum. (Price 2014, p. 386, p. 419)"
    }
   },
   {
@@ -2563,7 +2624,7 @@
    "properties": {
     "id": "L649-064",
     "list_number": "65",
-    "name_english": "Jubentinus",
+    "name_english": "Juventinus",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Bishop",
@@ -2583,11 +2644,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/433128",
     "barrington_ref": "BAtlas 44 F4 Stabiae",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 65; Pleiades 433128; BAtlas 44 F4 Stabiae",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 65; Pleiades 433128; BAtlas 44 F4 Stabiae; Price 2014, p. 386",
     "notes": "The see as written: Stabiensis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price gives the name as Juventinus, not Jubentinus. (Price 2014, p. 386)"
    }
   },
   {
@@ -2731,7 +2793,7 @@
     "contested_or_dual_claim": "",
     "see": "Hydruntum",
     "see_variants": "Otranto",
-    "province_or_country": "Apulia et Calabria",
+    "province_or_country": "Calabria",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -2743,11 +2805,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/442615",
     "barrington_ref": "BAtlas 45 H4 Hydruntum/Hydrous",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 69; Pleiades 442615; BAtlas 45 H4 Hydruntum/Hydrous",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 69; Pleiades 442615; BAtlas 45 H4 Hydruntum/Hydrous; Price 2014, p. 421",
     "notes": "The see as written: Hydruntensis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Calabria. (Price 2014, p. 421)"
    }
   },
   {
@@ -2903,11 +2966,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/462254",
     "barrington_ref": "BAtlas 47 C2 Hykkara?",
     "confidence_tier": "Tier B - Probable Identification",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 73; Pleiades 462254; BAtlas 47 C2 Hykkara?",
-    "notes": "The see as written: Carinensis. The see of Carini, placed at ancient Hyccara.",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 73; Pleiades 462254; BAtlas 47 C2 Hykkara?; Price 2014, pp. 387, 426",
+    "notes": "The see as written: Carinensis. The see of Carini, which Price calls Carinae, placed at ancient Hyccara.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price calls the see Carinae. (Price 2014, pp. 387, 426)"
    }
   },
   {
@@ -3331,7 +3395,7 @@
     "contested_or_dual_claim": "",
     "see": "Nomentum",
     "see_variants": "Mentana",
-    "province_or_country": "Suburbicarian Italy",
+    "province_or_country": "Campania",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -3343,11 +3407,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/422986",
     "barrington_ref": "BAtlas 43 C1 Nomentum",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 84; Pleiades 422986; BAtlas 43 C1 Nomentum",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 84; Pleiades 422986; BAtlas 43 C1 Nomentum; Price 2014, p. 420",
     "notes": "The see as written: Numentanae.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Campania. (Price 2014, p. 420)"
    }
   },
   {
@@ -3676,8 +3741,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     8.50813,
-     40.09336
+     11.70754,
+     44.35399
     ]
    },
    "properties": {
@@ -3688,26 +3753,27 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Subscribed",
-    "contested_or_dual_claim": "",
-    "see": "Cornus",
-    "see_variants": "Cornus",
-    "province_or_country": "Sardinia",
-    "region": "Sardinia and Corsica",
+    "contested_or_dual_claim": "Identification: Mansi’s spelling led this atlas to place him first at Cornus in Sardinia. Price reads “[Forum] Cornelii” without giving a reason. The names that follow soon after his in the list include Bologna, Forum Livii, Forum Popilii and Faenza, all near Imola.",
+    "see": "Forum Cornelii",
+    "see_variants": "Imola",
+    "province_or_country": "Flaminia",
+    "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
     "modern_locality": "",
     "modern_country": "Italy",
-    "latitude": 40.09336,
-    "longitude": 8.50813,
-    "pleiades_id": "471907",
-    "pleiades_uri": "https://pleiades.stoa.org/places/471907",
-    "barrington_ref": "BAtlas 48 A2 Cornus",
-    "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 93; Pleiades 471907; BAtlas 48 A2 Cornus",
-    "notes": "The see as written: Cornensis.",
+    "latitude": 44.35399,
+    "longitude": 11.70754,
+    "pleiades_id": "393424",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393424",
+    "barrington_ref": null,
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 93; Price 2014, pp. 387, 419, 424; Prosopography of the Byzantine Empire, Boethios 1 (Greek text of the acts, ed. Riedinger, ACO II.1, pp. 6, 400); Pleiades 393424",
+    "notes": "The see as written in Mansi: Cornensis. Read as Forum Cornelii (Imola), following Price.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price reads the see as Forum Cornelii, not Cornus in Sardinia. (Price 2014, pp. 387, 419, 424)"
    }
   },
   {
@@ -3716,8 +3782,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     8.39566,
-     40.83724
+     16.49426,
+     39.71733
     ]
    },
    "properties": {
@@ -3728,26 +3794,27 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Subscribed",
-    "contested_or_dual_claim": "",
-    "see": "Turris Libisonis",
-    "see_variants": "Porto Torres",
-    "province_or_country": "Sardinia",
-    "region": "Sardinia and Corsica",
+    "contested_or_dual_claim": "Identification: The Greek text has “Τούρρης”, and Turris Libisonis (Porto Torres) in Sardinia, where this atlas first placed him, remains possible. Price reads Thurii without giving a reason. The Greek list of 680 spells Thurii in much the same way, “Τούρης”, for Bishop Theophanes.",
+    "see": "Thurii",
+    "see_variants": "Turris (Greek text)",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
     "modern_locality": "",
     "modern_country": "Italy",
-    "latitude": 40.83724,
-    "longitude": 8.39566,
-    "pleiades_id": "472035",
-    "pleiades_uri": "https://pleiades.stoa.org/places/472035",
-    "barrington_ref": "BAtlas 48 A2 Turris Libisonis",
-    "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 94; Pleiades 472035; BAtlas 48 A2 Turris Libisonis",
-    "notes": "The see as written: Turritanae.",
+    "latitude": 39.71733,
+    "longitude": 16.49426,
+    "pleiades_id": "452457",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452457",
+    "barrington_ref": null,
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 94; Price 2014, pp. 387, 421; Prosopography of the Byzantine Empire, Valentinus 5 and Theophanes 4 (Greek text of the acts, ed. Riedinger, ACO II.1, pp. 6, 400); Pleiades 452457",
+    "notes": "The see as written in Mansi: Turritanae. Read as Thurii in Bruttii, following Price.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price reads the see as Thurii, not Turris Libisonis in Sardinia. (Price 2014, pp. 387, 421)"
    }
   },
   {
@@ -3843,7 +3910,7 @@
    "properties": {
     "id": "L649-096",
     "list_number": "100",
-    "name_english": "Potentinus",
+    "name_english": "Potentius",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Bishop",
@@ -3851,7 +3918,7 @@
     "contested_or_dual_claim": "Identification: Read with the margin and the Greek as Pola in Istria.",
     "see": "Pola",
     "see_variants": "Pula; Greek Polon",
-    "province_or_country": "Venetia et Histria",
+    "province_or_country": "Istria",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -3863,11 +3930,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/197448",
     "barrington_ref": "BAtlas 20 A5 Pola",
     "confidence_tier": "Tier B - Probable Identification",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 100; Pleiades 197448; BAtlas 20 A5 Pola",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 100; Pleiades 197448; BAtlas 20 A5 Pola; Price 2014, p. 387, p. 418",
     "notes": "The see as written: Potensis (margin: Polensis). Read with the margin and the Greek as Pola in Istria.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price gives the name as Potentius, not Potentinus. Price lists the see under Istria. (Price 2014, p. 387, p. 418)"
    }
   },
   {
@@ -3891,7 +3959,7 @@
     "contested_or_dual_claim": "",
     "see": "Faventia",
     "see_variants": "Faenza",
-    "province_or_country": "Aemilia",
+    "province_or_country": "Flaminia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -3903,11 +3971,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/393420",
     "barrington_ref": "BAtlas 40 B4 Faventia",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 101; Pleiades 393420; BAtlas 40 B4 Faventia",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 101; Pleiades 393420; BAtlas 40 B4 Faventia; Price 2014, pp. 418-419",
     "notes": "The see as written: Faventinatis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Flaminia. (Price 2014, pp. 418-419)"
    }
   },
   {
@@ -3931,7 +4000,7 @@
     "contested_or_dual_claim": "",
     "see": "Sassina",
     "see_variants": "Sarsina",
-    "province_or_country": "Umbria",
+    "province_or_country": "Picenum",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
@@ -3943,11 +4012,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/413306",
     "barrington_ref": "BAtlas 42 C1 Sarsina",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 102; Pleiades 413306; BAtlas 42 C1 Sarsina",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 102; Pleiades 413306; BAtlas 42 C1 Sarsina; Price 2014, p. 419",
     "notes": "The see as written: Sassinatis.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "Price lists the see under Picenum. (Price 2014, p. 419)"
    }
   },
   {
@@ -4042,7 +4112,7 @@
    },
    "properties": {
     "id": "L649-101",
-    "list_number": "P1",
+    "list_number": "107",
     "name_english": "Joannes",
     "name_original": "—",
     "delegate_count": 1,
@@ -4063,11 +4133,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/383706",
     "barrington_ref": "BAtlas 39 E3 Mediolan(i)um",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P1; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P1; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um; Price 2014, p. 388",
     "notes": "The see as written: Mediolanensis. His subscription follows the close of the acts.",
     "party": "later",
     "party_certainty": "Documented",
-    "party_basis": "Documented: added his subscription after the synod had ended."
+    "party_basis": "Documented: added his subscription after the synod had ended.",
+    "correction": "Price numbers him 107. (Price 2014, p. 388)"
    }
   },
   {
@@ -4082,7 +4153,7 @@
    },
    "properties": {
     "id": "L649-102",
-    "list_number": "P2",
+    "list_number": "108",
     "name_english": "Justinus",
     "name_original": "—",
     "delegate_count": 1,
@@ -4103,11 +4174,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/471899",
     "barrington_ref": "BAtlas 48 B3 Caralis",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P2; Pleiades 471899; BAtlas 48 B3 Caralis",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P2; Pleiades 471899; BAtlas 48 B3 Caralis; Price 2014, p. 388",
     "notes": "The see as written: Caralitanae (of the island of Sardinia). His subscription follows the close of the acts.",
     "party": "later",
     "party_certainty": "Documented",
-    "party_basis": "Documented: added his subscription after the synod had ended."
+    "party_basis": "Documented: added his subscription after the synod had ended.",
+    "correction": "Price numbers him 108. (Price 2014, p. 388)"
    }
   },
   {
@@ -4122,7 +4194,7 @@
    },
    "properties": {
     "id": "L649-103",
-    "list_number": "P3",
+    "list_number": "109",
     "name_english": "Malliodorus",
     "name_original": "—",
     "delegate_count": 1,
@@ -4143,11 +4215,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/383633",
     "barrington_ref": "BAtlas 39 D4 Dertona",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P3; Pleiades 383633; BAtlas 39 D4 Dertona",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P3; Pleiades 383633; BAtlas 39 D4 Dertona; Price 2014, p. 388",
     "notes": "The see as written: Dertonensis. His subscription follows the close of the acts.",
     "party": "later",
     "party_certainty": "Documented",
-    "party_basis": "Documented: added his subscription after the synod had ended."
+    "party_basis": "Documented: added his subscription after the synod had ended.",
+    "correction": "Price numbers him 109. (Price 2014, p. 388)"
    }
   },
   {
@@ -4276,8 +4349,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     13.98108,
-     42.5802
+     12.0562,
+     45.0577
     ]
    },
    "properties": {
@@ -4288,26 +4361,27 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Subscribed",
-    "contested_or_dual_claim": "Identification: The name could also be Atria in Venetia (Adria), which is how the Prosopography of the Byzantine Empire reads it (Kallionistos 1).",
-    "see": "Hatria",
-    "see_variants": "Adrianensis; Atri",
-    "province_or_country": "Samnium",
+    "contested_or_dual_claim": "Identification: Price reads Hatria, the modern Atri. No diocese is known there before 1252, while Adria counts Callionistus as its first known bishop. The Prosopography of the Byzantine Empire also reads Adria.",
+    "see": "Atria",
+    "see_variants": "Adrianensis; Adria",
+    "province_or_country": "Venetia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
     "modern_locality": "",
     "modern_country": "Italy",
-    "latitude": 42.5802,
-    "longitude": 13.98108,
-    "pleiades_id": "413163",
-    "pleiades_uri": "https://pleiades.stoa.org/places/413163",
+    "latitude": 45.0577,
+    "longitude": 12.0562,
+    "pleiades_id": "393436",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393436",
     "barrington_ref": "",
     "confidence_tier": "Tier B - Probable Identification",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 98; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 425; Pleiades 413163",
-    "notes": "The see as written in Mansi: Adrianensis. Placed at Hatria (Atri), following Price.",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 98; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 425; Prosopography of the Byzantine Empire, Kallionistos 1; Pleiades 393436",
+    "notes": "The see as written in Mansi: Adrianensis. Read as Atria in Venetia, the modern Adria.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "This atlas reads the see as Adria in Venetia, where Price has Hatria (Atri). (Price 2014, pp. 387, 420, 425)"
    }
   },
   {
@@ -4316,8 +4390,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     12.59,
-     42.24
+     11.75613,
+     44.75329
     ]
    },
    "properties": {
@@ -4328,26 +4402,27 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Subscribed",
-    "contested_or_dual_claim": "Identification: The Prosopography of the Byzantine Empire (Ioannes 479) thinks Vicohabentia in Flaminia (Voghenza) more likely, because of the sees named beside his in the list.",
-    "see": "Vicosabinae",
-    "see_variants": "Viscosabinatis; Vico Sabinate",
-    "province_or_country": "Valeria",
+    "contested_or_dual_claim": "Identification: Price reads Vicosabinae, in the Sabine country north of Rome. The Prosopography of the Byzantine Empire thinks Vicohabentia more likely, because the bishops listed around him came from the north-east.",
+    "see": "Vicohabentia",
+    "see_variants": "Viscosabinatis; Vico Sabinate; Voghenza",
+    "province_or_country": "Flaminia",
     "region": "Italy",
     "region_macro": "West",
     "primary_language": "Latin",
     "modern_locality": "",
     "modern_country": "Italy",
-    "latitude": 42.24,
-    "longitude": 12.59,
-    "pleiades_id": "",
-    "pleiades_uri": "",
+    "latitude": 44.75329,
+    "longitude": 11.75613,
+    "pleiades_id": "393514",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393514",
     "barrington_ref": "",
-    "confidence_tier": "Tier C - Unidentified / Regional Placement",
-    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 99; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 424; position read from Price's map",
-    "notes": "The see as written in Mansi: Viscosabinatis. Price places Vicosabinae in Valeria, in the Sabine country north of Rome. The dot is read from his map and is approximate.",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 99; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 424; Prosopography of the Byzantine Empire, Ioannes 479; Pleiades 393514",
+    "notes": "The see as written in Mansi: Viscosabinatis. Read as Vicohabentia, the modern Voghenza near Ferrara.",
     "party": "bishop",
     "party_certainty": "Documented",
-    "party_basis": "Documented: his subscription stands in the acts."
+    "party_basis": "Documented: his subscription stands in the acts.",
+    "correction": "This atlas reads the see as Vicohabentia, where Price has Vicosabinae in Valeria. (Price 2014, pp. 387, 420, 424)"
    }
   },
   {

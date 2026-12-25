@@ -1,0 +1,4394 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Bishops at the Lateran Synod (AD 649)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 109,
+  "total_representatives": 109,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 87,
+   "Tier B - Probable Identification": 21,
+   "Tier C - Unidentified / Regional Placement": 1
+  },
+  "pleiades_verified": 105,
+  "party_counts": {
+   "presided": 1,
+   "bishop": 104,
+   "proxy": 1,
+   "later": 3
+  },
+  "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns. Six sees that had been left off are placed after Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014).",
+  "party_method": "Every signer individually: Pope Martin, who presided; the bishops who subscribed; the presbyter who signed for Ravenna; and the three bishops who signed after the synod.",
+  "unmapped_entries": [
+   {
+    "name": "Joannes",
+    "see_as_written": "Unnogoritanae",
+    "list_no": "103",
+    "note": "Unnogoritanae. Price takes him to be bishop of the Unnogours, a nomadic people north of the Black Sea who also reached the Pentapolis of Ravenna. He gives no place for the see (pp. 387 n. 507, 418 n. 3). Not placed."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "L649-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49169,
+     41.88987
+    ]
+   },
+   "properties": {
+    "id": "L649-001",
+    "list_number": "1",
+    "name_english": "Martinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Pope",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "Roma",
+    "province_or_country": "Rome",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88987,
+    "longitude": 12.49169,
+    "pleiades_id": "423025",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 1; Pleiades 423025; BAtlas 43 B2 Roma",
+    "notes": "The see as written: Romanae. Pope Martin I, bishop of the city where the synod met.",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: presided over the synod and signed first."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.37095,
+     45.76963
+    ]
+   },
+   "properties": {
+    "id": "L649-002",
+    "list_number": "2",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Aquileia",
+    "see_variants": "Aquileia; the bishops then lived at Grado",
+    "province_or_country": "Venetia et Histria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.76963,
+    "longitude": 13.37095,
+    "pleiades_id": "187290",
+    "pleiades_uri": "https://pleiades.stoa.org/places/187290",
+    "barrington_ref": "BAtlas 19 F4 Aquileia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 2; Pleiades 187290; BAtlas 19 F4 Aquileia",
+    "notes": "The see as written: Aquilejensis. The see is Aquileia; by this time its bishops lived on the island of Grado.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.10952,
+     39.21489
+    ]
+   },
+   "properties": {
+    "id": "L649-003",
+    "list_number": "3",
+    "name_english": "Deusdedit",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Caralis",
+    "see_variants": "Cagliari",
+    "province_or_country": "Sardinia",
+    "region": "Sardinia and Corsica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.21489,
+    "longitude": 9.10952,
+    "pleiades_id": "471899",
+    "pleiades_uri": "https://pleiades.stoa.org/places/471899",
+    "barrington_ref": "BAtlas 48 B3 Caralis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 3; Pleiades 471899; BAtlas 48 B3 Caralis",
+    "notes": "The see as written: Caralitanae. Metropolitan of Sardinia.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2418,
+     44.13511
+    ]
+   },
+   "properties": {
+    "id": "L649-004",
+    "list_number": "4",
+    "name_english": "Maurus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Caesena",
+    "see_variants": "Cesena",
+    "province_or_country": "Flaminia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.13511,
+    "longitude": 12.2418,
+    "pleiades_id": "393397",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393397",
+    "barrington_ref": "BAtlas 40 C4 Caesena",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 4; Pleiades 393397; BAtlas 40 C4 Caesena",
+    "notes": "The see as written: Caesenatis. He signed in his own name, and a presbyter of Ravenna also signed for Maurus of Ravenna.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1966,
+     44.41572
+    ]
+   },
+   "properties": {
+    "id": "L649-005",
+    "list_number": "4a",
+    "name_english": "Deusdedit",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Presbyter",
+    "council_role": "Signed for his bishop",
+    "contested_or_dual_claim": "",
+    "see": "Ravenna",
+    "see_variants": "Ravenna",
+    "province_or_country": "Flaminia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.41572,
+    "longitude": 12.1966,
+    "pleiades_id": "393480",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393480",
+    "barrington_ref": "BAtlas 40 C4 Ravenna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 4a; Pleiades 393480; BAtlas 40 C4 Ravenna",
+    "notes": "The see as written: for Maurus of Ravenna.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: a presbyter signed in place of the archbishop of Ravenna."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.15963,
+     39.03645
+    ]
+   },
+   "properties": {
+    "id": "L649-006",
+    "list_number": "5",
+    "name_english": "Sergius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tempsa",
+    "see_variants": "Temesa; Tempsa",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.03645,
+    "longitude": 16.15963,
+    "pleiades_id": "452469",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452469",
+    "barrington_ref": "BAtlas 46 D3 Temesa/Tempsa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 5; Pleiades 452469; BAtlas 46 D3 Temesa/Tempsa",
+    "notes": "The see as written: Tempsanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.66021,
+     41.72902
+    ]
+   },
+   "properties": {
+    "id": "L649-007",
+    "list_number": "7",
+    "name_english": "Epiphanius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Albanum",
+    "see_variants": "Albano Laziale",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.72902,
+    "longitude": 12.66021,
+    "pleiades_id": "422885",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422885",
+    "barrington_ref": "BAtlas 43 C3 Castra Albana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 7; Pleiades 422885; BAtlas 43 C3 Castra Albana",
+    "notes": "The see as written: Albanensis. Placed at Castra Albana, the site of Albano.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.738,
+     41.919
+    ]
+   },
+   "properties": {
+    "id": "L649-008",
+    "list_number": "8",
+    "name_english": "Benedictus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Placed at modern Ajaccio; the Greek has Aiakiou and Mansi's note puts the see in Corsica.",
+    "see": "Ajaccio",
+    "see_variants": "Adiacium; Ajaccio",
+    "province_or_country": "Corsica",
+    "region": "Sardinia and Corsica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 41.919,
+    "longitude": 8.738,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 8; modern location of Ajaccio",
+    "notes": "The see as written: Ajacensis. Placed at modern Ajaccio; the Greek has Aiakiou and Mansi's note puts the see in Corsica.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.38642,
+     42.46033
+    ]
+   },
+   "properties": {
+    "id": "L649-009",
+    "list_number": "9",
+    "name_english": "Julianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Horta",
+    "see_variants": "Orte; Greek Horton",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.46033,
+    "longitude": 12.38642,
+    "pleiades_id": "413172",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413172",
+    "barrington_ref": "BAtlas 42 C4 Horta",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 9; Pleiades 413172; BAtlas 42 C4 Horta",
+    "notes": "The see as written: Hortanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.09765,
+     38.67558
+    ]
+   },
+   "properties": {
+    "id": "L649-010",
+    "list_number": "10",
+    "name_english": "Papinius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Vibo",
+    "see_variants": "Hipponion; Vibo Valentia",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.67558,
+    "longitude": 16.09765,
+    "pleiades_id": "452337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452337",
+    "barrington_ref": "BAtlas 46 D4 Hipponion/Vibo Valentia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 10; Pleiades 452337; BAtlas 46 D4 Hipponion/Vibo Valentia",
+    "notes": "The see as written: Vibonensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.91577,
+     43.91208
+    ]
+   },
+   "properties": {
+    "id": "L649-011",
+    "list_number": "11",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pisaurum",
+    "see_variants": "Pesaro",
+    "province_or_country": "Flaminia et Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.91208,
+    "longitude": 12.91577,
+    "pleiades_id": "413256",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413256",
+    "barrington_ref": "BAtlas 42 D1 Pisaurum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 11; Pleiades 413256; BAtlas 42 D1 Pisaurum",
+    "notes": "The see as written: Pisaurensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.99812,
+     37.28548
+    ]
+   },
+   "properties": {
+    "id": "L649-012",
+    "list_number": "12",
+    "name_english": "Lucianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Leontini",
+    "see_variants": "Lentini",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.28548,
+    "longitude": 14.99812,
+    "pleiades_id": "462279",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462279",
+    "barrington_ref": "BAtlas 47 G4 Leontini",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 12; Pleiades 462279; BAtlas 47 G4 Leontini",
+    "notes": "The see as written: Leontinensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4052,
+     42.3569
+    ]
+   },
+   "properties": {
+    "id": "L649-013",
+    "list_number": "13",
+    "name_english": "Viator",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ortona",
+    "see_variants": "Hortona",
+    "province_or_country": "Samnium",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.3569,
+    "longitude": 14.4052,
+    "pleiades_id": "413234",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413234",
+    "barrington_ref": "BAtlas 42 G4 Ortona",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 13; Pleiades 413234; BAtlas 42 G4 Ortona",
+    "notes": "The see as written: Hortonensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.60353,
+     41.25604
+    ]
+   },
+   "properties": {
+    "id": "L649-014",
+    "list_number": "14",
+    "name_english": "Bonitus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Formiae",
+    "see_variants": "Formia",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.25604,
+    "longitude": 13.60353,
+    "pleiades_id": "432839",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432839",
+    "barrington_ref": "BAtlas 44 E3 Formiae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 14; Pleiades 432839; BAtlas 44 E3 Formiae",
+    "notes": "The see as written: Formianae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.89231,
+     41.83948
+    ]
+   },
+   "properties": {
+    "id": "L649-015",
+    "list_number": "15",
+    "name_english": "Majoranus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Praeneste",
+    "see_variants": "Palestrina",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.83948,
+    "longitude": 12.89231,
+    "pleiades_id": "423013",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423013",
+    "barrington_ref": "BAtlas 43 D2 Praeneste",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 15; Pleiades 423013; BAtlas 43 D2 Praeneste",
+    "notes": "The see as written: Praenestinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.62142,
+     43.51127
+    ]
+   },
+   "properties": {
+    "id": "L649-016",
+    "list_number": "16",
+    "name_english": "Germanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Numana",
+    "see_variants": "Numana",
+    "province_or_country": "Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.51127,
+    "longitude": 13.62142,
+    "pleiades_id": "413228",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413228",
+    "barrington_ref": "BAtlas 42 F1 Numana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 16; Pleiades 413228; BAtlas 42 F1 Numana",
+    "notes": "The see as written: Numanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.38991,
+     43.11119
+    ]
+   },
+   "properties": {
+    "id": "L649-017",
+    "list_number": "17",
+    "name_english": "Laurentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Perusia",
+    "see_variants": "Perugia",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.11119,
+    "longitude": 12.38991,
+    "pleiades_id": "413248",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413248",
+    "barrington_ref": "BAtlas 42 C2 Perusia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 17; Pleiades 413248; BAtlas 42 C2 Perusia",
+    "notes": "The see as written: Perusinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.35889,
+     42.29984
+    ]
+   },
+   "properties": {
+    "id": "L649-018",
+    "list_number": "18",
+    "name_english": "Carosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Read with the margin and the Greek as Falerii.",
+    "see": "Falerii",
+    "see_variants": "Falerii Novi; Greek Phalareos",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.29984,
+    "longitude": 12.35889,
+    "pleiades_id": "413125",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413125",
+    "barrington_ref": "BAtlas 42 C4 Falerii",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 18; Pleiades 413125; BAtlas 42 C4 Falerii",
+    "notes": "The see as written: Faralitanae (margin: Falaritanae). Read with the margin and the Greek as Falerii.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.60939,
+     42.93488
+    ]
+   },
+   "properties": {
+    "id": "L649-019",
+    "list_number": "19",
+    "name_english": "Marcianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Mebiensis read as Mevania (Bevagna).",
+    "see": "Mevania",
+    "see_variants": "Bevagna; Greek Mebias",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.93488,
+    "longitude": 12.60939,
+    "pleiades_id": "413200",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413200",
+    "barrington_ref": "BAtlas 42 D3 Mevania",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 19; Pleiades 413200; BAtlas 42 D3 Mevania",
+    "notes": "The see as written: Mebiensis. Mebiensis read as Mevania (Bevagna).",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.22046,
+     42.24279
+    ]
+   },
+   "properties": {
+    "id": "L649-020",
+    "list_number": "20",
+    "name_english": "Barbatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sutrium",
+    "see_variants": "Sutri",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.24279,
+    "longitude": 12.22046,
+    "pleiades_id": "413328",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413328",
+    "barrington_ref": "BAtlas 42 C4 Sutrium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 20; Pleiades 413328; BAtlas 42 C4 Sutrium",
+    "notes": "The see as written: Sutrinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.55663,
+     38.19225
+    ]
+   },
+   "properties": {
+    "id": "L649-021",
+    "list_number": "22",
+    "name_english": "Peregrinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Messana",
+    "see_variants": "Messina",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.19225,
+    "longitude": 15.55663,
+    "pleiades_id": "462538",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462538",
+    "barrington_ref": "BAtlas 47 H2 Zancle/Messana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 22; Pleiades 462538; BAtlas 47 H2 Zancle/Messana",
+    "notes": "The see as written: Messanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.81034,
+     39.71563
+    ]
+   },
+   "properties": {
+    "id": "L649-022",
+    "list_number": "23",
+    "name_english": "Romanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cerillae",
+    "see_variants": "Cirella; Greek Kerelles",
+    "province_or_country": "Lucania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.71563,
+    "longitude": 15.81034,
+    "pleiades_id": "452296",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452296",
+    "barrington_ref": "BAtlas 46 C2 Cerilli",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 23; Pleiades 452296; BAtlas 46 C2 Cerilli",
+    "notes": "The see as written: Cerellitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.24434,
+     38.2263
+    ]
+   },
+   "properties": {
+    "id": "L649-023",
+    "list_number": "24",
+    "name_english": "Crescentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Locri",
+    "see_variants": "Locri Epizephyrii",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.2263,
+    "longitude": 16.24434,
+    "pleiades_id": "452369",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452369",
+    "barrington_ref": "BAtlas 46 D5 Lokroi Epizephyrioi",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 24; Pleiades 452369; BAtlas 46 D5 Lokroi Epizephyrioi",
+    "notes": "The see as written: Locrensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.58548,
+     37.29059
+    ]
+   },
+   "properties": {
+    "id": "L649-024",
+    "list_number": "25",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Agrigentum",
+    "see_variants": "Akragas; Agrigento",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.29059,
+    "longitude": 13.58548,
+    "pleiades_id": "462086",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462086",
+    "barrington_ref": "BAtlas 47 D4 Akragas/Agrigentum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 25; Pleiades 462086; BAtlas 47 D4 Akragas/Agrigentum",
+    "notes": "The see as written: Agrigentinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.94774,
+     43.01651
+    ]
+   },
+   "properties": {
+    "id": "L649-025",
+    "list_number": "26",
+    "name_english": "Marcellinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Clusium",
+    "see_variants": "Chiusi",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.01651,
+    "longitude": 11.94774,
+    "pleiades_id": "413096",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413096",
+    "barrington_ref": "BAtlas 42 B2 Clusium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 26; Pleiades 413096; BAtlas 42 B2 Clusium",
+    "notes": "The see as written: Clusinatis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.86006,
+     43.4016
+    ]
+   },
+   "properties": {
+    "id": "L649-026",
+    "list_number": "27",
+    "name_english": "Geminianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Volaterrae",
+    "see_variants": "Volterra",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.4016,
+    "longitude": 10.86006,
+    "pleiades_id": "403292",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403292",
+    "barrington_ref": "BAtlas 41 D3 Velathri/Volaterrae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 27; Pleiades 403292; BAtlas 41 D3 Velathri/Volaterrae",
+    "notes": "The see as written: Volaterranae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.48965,
+     42.98824
+    ]
+   },
+   "properties": {
+    "id": "L649-027",
+    "list_number": "28",
+    "name_english": "Marinianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Populonium",
+    "see_variants": "Populonia",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.98824,
+    "longitude": 10.48965,
+    "pleiades_id": "403212",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403212",
+    "barrington_ref": "BAtlas 41 C4 Fufluna/Populonium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 28; Pleiades 403212; BAtlas 41 C4 Fufluna/Populonium",
+    "notes": "The see as written: Populoniensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.24031,
+     43.45742
+    ]
+   },
+   "properties": {
+    "id": "L649-028",
+    "list_number": "29",
+    "name_english": "Luminosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tifernum Tiberinum",
+    "see_variants": "Citta di Castello",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.45742,
+    "longitude": 12.24031,
+    "pleiades_id": "413339",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413339",
+    "barrington_ref": "BAtlas 42 C2 Tifernum Tiberinum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 29; Pleiades 413339; BAtlas 42 C2 Tifernum Tiberinum",
+    "notes": "The see as written: Tifernis Tiberinorum.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.77721,
+     41.68743
+    ]
+   },
+   "properties": {
+    "id": "L649-029",
+    "list_number": "30",
+    "name_english": "Potentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Velitrae",
+    "see_variants": "Velletri",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.68743,
+    "longitude": 12.77721,
+    "pleiades_id": "423117",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423117",
+    "barrington_ref": "BAtlas 43 D3 Velitrae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 30; Pleiades 423117; BAtlas 43 D3 Velitrae",
+    "notes": "The see as written: Belliternensis (margin: Veliternae).",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.87028,
+     42.41925
+    ]
+   },
+   "properties": {
+    "id": "L649-030",
+    "list_number": "31",
+    "name_english": "Maurus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tuscana",
+    "see_variants": "Tuscania",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.41925,
+    "longitude": 11.87028,
+    "pleiades_id": "413356",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413356",
+    "barrington_ref": "BAtlas 42 B4 Tuscana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 31; Pleiades 413356; BAtlas 42 B4 Tuscana",
+    "notes": "The see as written: Tuscanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.71973,
+     41.88737
+    ]
+   },
+   "properties": {
+    "id": "L649-031",
+    "list_number": "32",
+    "name_english": "Martinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Gabii",
+    "see_variants": "Gabii",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88737,
+    "longitude": 12.71973,
+    "pleiades_id": "422932",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422932",
+    "barrington_ref": "BAtlas 43 C2 Gabii",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 32; Pleiades 422932; BAtlas 43 C2 Gabii",
+    "notes": "The see as written: Gabinatis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.73839,
+     42.7453
+    ]
+   },
+   "properties": {
+    "id": "L649-032",
+    "list_number": "33",
+    "name_english": "Adeodatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Spoletium",
+    "see_variants": "Spoleto",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.7453,
+    "longitude": 12.73839,
+    "pleiades_id": "413320",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413320",
+    "barrington_ref": "BAtlas 42 D3 Spoletium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 33; Pleiades 413320; BAtlas 42 D3 Spoletium",
+    "notes": "The see as written: Spoletinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.00508,
+     40.42085
+    ]
+   },
+   "properties": {
+    "id": "L649-033",
+    "list_number": "34",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Paestum",
+    "see_variants": "Paestum",
+    "province_or_country": "Lucania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.42085,
+    "longitude": 15.00508,
+    "pleiades_id": "442733",
+    "pleiades_uri": "https://pleiades.stoa.org/places/442733",
+    "barrington_ref": "BAtlas 45 B4 Poseidonia/Paestum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 34; Pleiades 442733; BAtlas 45 B4 Poseidonia/Paestum",
+    "notes": "The see as written: Paestanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.86118,
+     42.40307
+    ]
+   },
+   "properties": {
+    "id": "L649-034",
+    "list_number": "35",
+    "name_english": "Gaudiosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Reate",
+    "see_variants": "Rieti",
+    "province_or_country": "Valeria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.40307,
+    "longitude": 12.86118,
+    "pleiades_id": "413283",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413283",
+    "barrington_ref": "BAtlas 42 D4 Reate",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 35; Pleiades 413283; BAtlas 42 D4 Reate",
+    "notes": "The see as written: Reatinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.87142,
+     38.39439
+    ]
+   },
+   "properties": {
+    "id": "L649-035",
+    "list_number": "36",
+    "name_english": "Laurentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Taurianum",
+    "see_variants": "Tauriana",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.39439,
+    "longitude": 15.87142,
+    "pleiades_id": "452466",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452466",
+    "barrington_ref": "BAtlas 46 C5 Taurianum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 36; Pleiades 452466; BAtlas 46 C5 Taurianum",
+    "notes": "The see as written: Taurianensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.898,
+     38.677
+    ]
+   },
+   "properties": {
+    "id": "L649-036",
+    "list_number": "37",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Read with the margin and the Greek as Tropea; placed at the modern town.",
+    "see": "Tropea",
+    "see_variants": "Tropea; Greek Tropeon",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.677,
+    "longitude": 15.898,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 37; modern location of Tropea",
+    "notes": "The see as written: Trapejanae (margin: Tropeorum). Read with the margin and the Greek as Tropea; placed at the modern town.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.76592,
+     40.67799
+    ]
+   },
+   "properties": {
+    "id": "L649-037",
+    "list_number": "38",
+    "name_english": "Luminosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Salernum",
+    "see_variants": "Salerno",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.67799,
+    "longitude": 14.76592,
+    "pleiades_id": "433075",
+    "pleiades_uri": "https://pleiades.stoa.org/places/433075",
+    "barrington_ref": "BAtlas 44 G4 Salernum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 38; Pleiades 433075; BAtlas 44 G4 Salernum",
+    "notes": "The see as written: Salernitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.52465,
+     40.07655
+    ]
+   },
+   "properties": {
+    "id": "L649-038",
+    "list_number": "39",
+    "name_english": "Sabbatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Buxentum",
+    "see_variants": "Pyxous; Policastro",
+    "province_or_country": "Lucania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.07655,
+    "longitude": 15.52465,
+    "pleiades_id": "452411",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452411",
+    "barrington_ref": "BAtlas 46 C1 Pyxous/Buxentum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 39; Pleiades 452411; BAtlas 46 C1 Pyxous/Buxentum",
+    "notes": "The see as written: Buxentis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.23304,
+     40.47379
+    ]
+   },
+   "properties": {
+    "id": "L649-039",
+    "list_number": "40",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tarentum",
+    "see_variants": "Taranto",
+    "province_or_country": "Apulia et Calabria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.47379,
+    "longitude": 17.23304,
+    "pleiades_id": "442810",
+    "pleiades_uri": "https://pleiades.stoa.org/places/442810",
+    "barrington_ref": "BAtlas 45 F4 Taras/Tarentum/Neptunia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 40; Pleiades 442810; BAtlas 45 F4 Taras/Tarentum/Neptunia",
+    "notes": "The see as written: Tarentinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.89063,
+     41.60939
+    ]
+   },
+   "properties": {
+    "id": "L649-040",
+    "list_number": "41",
+    "name_english": "Rufinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sipontum",
+    "see_variants": "Siponto",
+    "province_or_country": "Apulia et Calabria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.60939,
+    "longitude": 15.89063,
+    "pleiades_id": "442797",
+    "pleiades_uri": "https://pleiades.stoa.org/places/442797",
+    "barrington_ref": "BAtlas 45 C1 Sipous/Sipontum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 41; Pleiades 442797; BAtlas 45 C1 Sipous/Sipontum",
+    "notes": "The see as written: Sipontinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.41347,
+     42.55724
+    ]
+   },
+   "properties": {
+    "id": "L649-041",
+    "list_number": "42",
+    "name_english": "Adeodatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ameria",
+    "see_variants": "Amelia",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.55724,
+    "longitude": 12.41347,
+    "pleiades_id": "413012",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413012",
+    "barrington_ref": "BAtlas 42 C3 Ameria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 42; Pleiades 413012; BAtlas 42 C3 Ameria",
+    "notes": "The see as written: Amerinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.25021,
+     41.08609
+    ]
+   },
+   "properties": {
+    "id": "L649-042",
+    "list_number": "43",
+    "name_english": "Gaudiosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Capua",
+    "see_variants": "Santa Maria Capua Vetere",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.08609,
+    "longitude": 14.25021,
+    "pleiades_id": "432754",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432754",
+    "barrington_ref": "BAtlas 44 F3 Capua",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 43; Pleiades 432754; BAtlas 44 F3 Capua",
+    "notes": "The see as written: Capuanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.25336,
+     41.69269
+    ]
+   },
+   "properties": {
+    "id": "L649-043",
+    "list_number": "44",
+    "name_english": "Bonitus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ferentinum",
+    "see_variants": "Ferentino",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.69269,
+    "longitude": 13.25336,
+    "pleiades_id": "432830",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432830",
+    "barrington_ref": "BAtlas 44 D2 Ferentinum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 44; Pleiades 432830; BAtlas 44 D2 Ferentinum",
+    "notes": "The see as written: Ferentinatis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.21799,
+     43.71498
+    ]
+   },
+   "properties": {
+    "id": "L649-044",
+    "list_number": "45",
+    "name_english": "Maurus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sena Gallica",
+    "see_variants": "Senigallia",
+    "province_or_country": "Flaminia et Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.71498,
+    "longitude": 13.21799,
+    "pleiades_id": "413310",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413310",
+    "barrington_ref": "BAtlas 42 E1 Sena Gallica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 45; Pleiades 413310; BAtlas 42 E1 Sena Gallica",
+    "notes": "The see as written: Senogalliensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.51607,
+     43.61899
+    ]
+   },
+   "properties": {
+    "id": "L649-045",
+    "list_number": "46",
+    "name_english": "Maurosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ancona",
+    "see_variants": "Ancon",
+    "province_or_country": "Flaminia et Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.61899,
+    "longitude": 13.51607,
+    "pleiades_id": "413014",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413014",
+    "barrington_ref": "BAtlas 42 F1 Ancon(a)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 46; Pleiades 413014; BAtlas 42 F1 Ancon(a)",
+    "notes": "The see as written: Anconitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.349,
+     44.262
+    ]
+   },
+   "properties": {
+    "id": "L649-046",
+    "list_number": "47",
+    "name_english": "Bonus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Ficuclensis read as Ficocle, the old town of Cervia; placed at the modern town.",
+    "see": "Ficocle",
+    "see_variants": "Ficocle; Cervia",
+    "province_or_country": "Flaminia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.262,
+    "longitude": 12.349,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 47; modern location of Cervia",
+    "notes": "The see as written: Ficuclensis. Ficuclensis read as Ficocle, the old town of Cervia; placed at the modern town.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.48244,
+     43.48612
+    ]
+   },
+   "properties": {
+    "id": "L649-047",
+    "list_number": "48",
+    "name_english": "Fortunatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Auximum",
+    "see_variants": "Osimo",
+    "province_or_country": "Flaminia et Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.48612,
+    "longitude": 13.48244,
+    "pleiades_id": "413045",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413045",
+    "barrington_ref": "BAtlas 42 E2 Auximum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 48; Pleiades 413045; BAtlas 42 E2 Auximum",
+    "notes": "The see as written: Auximatis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.01679,
+     44.06399
+    ]
+   },
+   "properties": {
+    "id": "L649-048",
+    "list_number": "49",
+    "name_english": "Thomas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Luna",
+    "see_variants": "Luni",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.06399,
+    "longitude": 10.01679,
+    "pleiades_id": "403235",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403235",
+    "barrington_ref": "BAtlas 41 C1 Luna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 49; Pleiades 403235; BAtlas 41 C1 Luna",
+    "notes": "The see as written: Lunensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.13129,
+     42.48868
+    ]
+   },
+   "properties": {
+    "id": "L649-049",
+    "list_number": "50",
+    "name_english": "Bonitus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: The see is named as Ferentium joined with Polimartium; placed at Ferentium.",
+    "see": "Ferentium",
+    "see_variants": "Ferento, with Polimartium (Bomarzo)",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.48868,
+    "longitude": 12.13129,
+    "pleiades_id": "413132",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413132",
+    "barrington_ref": "BAtlas 42 C4 Ferentium",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 50; Pleiades 413132; BAtlas 42 C4 Ferentium",
+    "notes": "The see as written: Ferentis Polimartiae. The see is named as Ferentium joined with Polimartium; placed at Ferentium.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.21758,
+     37.57861
+    ]
+   },
+   "properties": {
+    "id": "L649-050",
+    "list_number": "51",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Trocalitanae read as Triocala.",
+    "see": "Triocala",
+    "see_variants": "Triokala; Caltabellotta",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.57861,
+    "longitude": 13.21758,
+    "pleiades_id": "462525",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462525",
+    "barrington_ref": "BAtlas 47 C3 Triokala?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 51; Pleiades 462525; BAtlas 47 C3 Triokala?",
+    "notes": "The see as written: Trocalitanae. Trocalitanae read as Triocala.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-051",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.77856,
+     39.92931
+    ]
+   },
+   "properties": {
+    "id": "L649-051",
+    "list_number": "52",
+    "name_english": "Paschalis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Blanda",
+    "see_variants": "Blanda",
+    "province_or_country": "Lucania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.92931,
+    "longitude": 15.77856,
+    "pleiades_id": "452274",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452274",
+    "barrington_ref": "BAtlas 46 C2 Blanda",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 52; Pleiades 452274; BAtlas 46 C2 Blanda",
+    "notes": "The see as written: Blandanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-052",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.61429,
+     42.01271
+    ]
+   },
+   "properties": {
+    "id": "L649-052",
+    "list_number": "53",
+    "name_english": "Luminosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: The see of the Marsi, placed at Marruvium.",
+    "see": "Marsi",
+    "see_variants": "Marruvium",
+    "province_or_country": "Valeria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.01271,
+    "longitude": 13.61429,
+    "pleiades_id": "432927",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432927",
+    "barrington_ref": "BAtlas 44 E1 Marruvium",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 53; Pleiades 432927; BAtlas 44 E1 Marruvium",
+    "notes": "The see as written: Marsensis. The see of the Marsi, placed at Marruvium.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-053",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.06876,
+     43.14037
+    ]
+   },
+   "properties": {
+    "id": "L649-053",
+    "list_number": "54",
+    "name_english": "Gloriosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Camerinum",
+    "see_variants": "Camerino",
+    "province_or_country": "Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.14037,
+    "longitude": 13.06876,
+    "pleiades_id": "413060",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413060",
+    "barrington_ref": "BAtlas 42 E2 Camerinum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 54; Pleiades 413060; BAtlas 42 E2 Camerinum",
+    "notes": "The see as written: Camerinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-054",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.79818,
+     41.9636
+    ]
+   },
+   "properties": {
+    "id": "L649-054",
+    "list_number": "55",
+    "name_english": "Decoratus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tibur",
+    "see_variants": "Tivoli",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.9636,
+    "longitude": 12.79818,
+    "pleiades_id": "423081",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423081",
+    "barrington_ref": "BAtlas 43 D2 Tibur",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 55; Pleiades 423081; BAtlas 43 D2 Tibur",
+    "notes": "The see as written: Tiburtinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.28936,
+     41.75358
+    ]
+   },
+   "properties": {
+    "id": "L649-055",
+    "list_number": "56",
+    "name_english": "Amabilis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Read with Mansi's margin as Ostia.",
+    "see": "Ostia",
+    "see_variants": "Ostia",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.75358,
+    "longitude": 12.28936,
+    "pleiades_id": "422995",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422995",
+    "barrington_ref": "BAtlas 43 B2 Ostia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 56; Pleiades 422995; BAtlas 43 B2 Ostia",
+    "notes": "The see as written: Hortensis (margin: Hostiensis or Ostiensis). Read with Mansi's margin as Ostia.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-056",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.25632,
+     41.77705
+    ]
+   },
+   "properties": {
+    "id": "L649-056",
+    "list_number": "57",
+    "name_english": "Albinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Portus",
+    "see_variants": "Porto",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.77705,
+    "longitude": 12.25632,
+    "pleiades_id": "423012",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423012",
+    "barrington_ref": "BAtlas 43 B2 Portus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 57; Pleiades 423012; BAtlas 43 B2 Portus",
+    "notes": "The see as written: Portuensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.42792,
+     41.35743
+    ]
+   },
+   "properties": {
+    "id": "L649-057",
+    "list_number": "58",
+    "name_english": "Palumbus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Fundi",
+    "see_variants": "Fondi",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.35743,
+    "longitude": 13.42792,
+    "pleiades_id": "432855",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432855",
+    "barrington_ref": "BAtlas 44 D3 Fundi",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 58; Pleiades 432855; BAtlas 44 D3 Fundi",
+    "notes": "The see as written: Fundanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.12797,
+     39.08117
+    ]
+   },
+   "properties": {
+    "id": "L649-058",
+    "list_number": "59",
+    "name_english": "Theodosius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Croton",
+    "see_variants": "Crotone",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.08117,
+    "longitude": 17.12797,
+    "pleiades_id": "452317",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452317",
+    "barrington_ref": "BAtlas 46 F3 Croto(n)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 59; Pleiades 452317; BAtlas 46 F3 Croto(n)",
+    "notes": "The see as written: Crotonensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-059",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.01692,
+     43.8449
+    ]
+   },
+   "properties": {
+    "id": "L649-059",
+    "list_number": "60",
+    "name_english": "Scholasticus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Fanum Fortunae",
+    "see_variants": "Fano",
+    "province_or_country": "Flaminia et Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.8449,
+    "longitude": 13.01692,
+    "pleiades_id": "413129",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413129",
+    "barrington_ref": "BAtlas 42 E1 Fanum Fortunae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 60; Pleiades 413129; BAtlas 42 E1 Fanum Fortunae",
+    "notes": "The see as written: Fanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-060",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.42967,
+     37.80274
+    ]
+   },
+   "properties": {
+    "id": "L649-060",
+    "list_number": "61",
+    "name_english": "Elias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lilybaeum",
+    "see_variants": "Marsala",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.80274,
+    "longitude": 12.42967,
+    "pleiades_id": "462281",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462281",
+    "barrington_ref": "BAtlas 47 A3 Lilybaeum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 61; Pleiades 462281; BAtlas 47 A3 Lilybaeum",
+    "notes": "The see as written: Lilybaetanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-061",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.61896,
+     43.07062
+    ]
+   },
+   "properties": {
+    "id": "L649-061",
+    "list_number": "62",
+    "name_english": "Aquilinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Asisium",
+    "see_variants": "Assisi",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.07062,
+    "longitude": 12.61896,
+    "pleiades_id": "413037",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413037",
+    "barrington_ref": "BAtlas 42 D2 Asisium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 62; Pleiades 413037; BAtlas 42 D2 Asisium",
+    "notes": "The see as written: Assisinatis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-062",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.26311,
+     40.96461
+    ]
+   },
+   "properties": {
+    "id": "L649-062",
+    "list_number": "63",
+    "name_english": "Eusebius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Atella",
+    "see_variants": "Atella",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.96461,
+    "longitude": 14.26311,
+    "pleiades_id": "432705",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432705",
+    "barrington_ref": "BAtlas 44 F4 Atella",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 63; Pleiades 432705; BAtlas 44 F4 Atella",
+    "notes": "The see as written: Atellanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-063",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.79681,
+     42.09118
+    ]
+   },
+   "properties": {
+    "id": "L649-063",
+    "list_number": "64",
+    "name_english": "Martinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Centumcellae",
+    "see_variants": "Civitavecchia",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.09118,
+    "longitude": 11.79681,
+    "pleiades_id": "413076",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413076",
+    "barrington_ref": "BAtlas 42 B4 Centum Cellae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 64; Pleiades 413076; BAtlas 42 B4 Centum Cellae",
+    "notes": "The see as written: Centumcellensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-064",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.49892,
+     40.70297
+    ]
+   },
+   "properties": {
+    "id": "L649-064",
+    "list_number": "65",
+    "name_english": "Jubentinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Stabiae",
+    "see_variants": "Castellammare di Stabia",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.70297,
+    "longitude": 14.49892,
+    "pleiades_id": "433128",
+    "pleiades_uri": "https://pleiades.stoa.org/places/433128",
+    "barrington_ref": "BAtlas 44 F4 Stabiae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 65; Pleiades 433128; BAtlas 44 F4 Stabiae",
+    "notes": "The see as written: Stabiensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-065",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.33108,
+     43.31862
+    ]
+   },
+   "properties": {
+    "id": "L649-065",
+    "list_number": "66",
+    "name_english": "Maurus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Senatis read as Sena (Siena).",
+    "see": "Saena",
+    "see_variants": "Siena",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.31862,
+    "longitude": 11.33108,
+    "pleiades_id": "413293",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413293",
+    "barrington_ref": "BAtlas 42 A2 Saena",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 66; Pleiades 413293; BAtlas 42 A2 Saena",
+    "notes": "The see as written: Senatis. Senatis read as Sena (Siena).",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-066",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.50703,
+     43.84184
+    ]
+   },
+   "properties": {
+    "id": "L649-066",
+    "list_number": "67",
+    "name_english": "Laetus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Lucanae read as Luca (Lucca).",
+    "see": "Luca",
+    "see_variants": "Lucca",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.84184,
+    "longitude": 10.50703,
+    "pleiades_id": "403234",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403234",
+    "barrington_ref": "BAtlas 41 C2 Luca",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 67; Pleiades 403234; BAtlas 41 C2 Luca",
+    "notes": "The see as written: Lucanae. Lucanae read as Luca (Lucca).",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-067",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.16,
+     42.82772
+    ]
+   },
+   "properties": {
+    "id": "L649-067",
+    "list_number": "68",
+    "name_english": "Theodorus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Rusellae",
+    "see_variants": "Roselle",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.82772,
+    "longitude": 11.16,
+    "pleiades_id": "413288",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413288",
+    "barrington_ref": "BAtlas 42 A3 Rusellae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 68; Pleiades 413288; BAtlas 42 A3 Rusellae",
+    "notes": "The see as written: Rosellanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-068",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.49108,
+     40.14585
+    ]
+   },
+   "properties": {
+    "id": "L649-068",
+    "list_number": "69",
+    "name_english": "Andreas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Hydruntum",
+    "see_variants": "Otranto",
+    "province_or_country": "Apulia et Calabria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.14585,
+    "longitude": 18.49108,
+    "pleiades_id": "442615",
+    "pleiades_uri": "https://pleiades.stoa.org/places/442615",
+    "barrington_ref": "BAtlas 45 H4 Hydruntum/Hydrous",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 69; Pleiades 442615; BAtlas 45 H4 Hydruntum/Hydrous",
+    "notes": "The see as written: Hydruntensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-069",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.29212,
+     37.85239
+    ]
+   },
+   "properties": {
+    "id": "L649-069",
+    "list_number": "70",
+    "name_english": "Justus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tauromenium",
+    "see_variants": "Taormina; Greek Tauromeniou",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.85239,
+    "longitude": 15.29212,
+    "pleiades_id": "462506",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462506",
+    "barrington_ref": "BAtlas 47 G3 Tauromenium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 70; Pleiades 462506; BAtlas 47 G3 Tauromenium",
+    "notes": "The see as written: Thaurianensis (margin: Tauromenitanae). The final list reads Thaurianensis; the list of those present at the first session reads Tauromenitano, as do the margin and the Greek.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-070",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.35244,
+     38.11123
+    ]
+   },
+   "properties": {
+    "id": "L649-070",
+    "list_number": "71",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Panormus",
+    "see_variants": "Palermo",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.11123,
+    "longitude": 13.35244,
+    "pleiades_id": "462410",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462410",
+    "barrington_ref": "BAtlas 47 C2 Pan(h)ormus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 71; Pleiades 462410; BAtlas 47 C2 Pan(h)ormus",
+    "notes": "The see as written: Panormitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-071",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.40849,
+     42.78025
+    ]
+   },
+   "properties": {
+    "id": "L649-071",
+    "list_number": "72",
+    "name_english": "Laurentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tuder",
+    "see_variants": "Todi",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.78025,
+    "longitude": 12.40849,
+    "pleiades_id": "413354",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413354",
+    "barrington_ref": "BAtlas 42 C3 Tuder",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 72; Pleiades 413354; BAtlas 42 C3 Tuder",
+    "notes": "The see as written: Tudertinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-072",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.18092,
+     38.13162
+    ]
+   },
+   "properties": {
+    "id": "L649-072",
+    "list_number": "73",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: The see of Carini, placed at ancient Hyccara.",
+    "see": "Hyccara",
+    "see_variants": "Carini",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.13162,
+    "longitude": 13.18092,
+    "pleiades_id": "462254",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462254",
+    "barrington_ref": "BAtlas 47 C2 Hykkara?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 73; Pleiades 462254; BAtlas 47 C2 Hykkara?",
+    "notes": "The see as written: Carinensis. The see of Carini, placed at ancient Hyccara.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-073",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.02223,
+     41.69145
+    ]
+   },
+   "properties": {
+    "id": "L649-073",
+    "list_number": "74",
+    "name_english": "Albinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Signia",
+    "see_variants": "Segni",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.69145,
+    "longitude": 13.02223,
+    "pleiades_id": "423072",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423072",
+    "barrington_ref": "BAtlas 43 E3 Signia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 74; Pleiades 423072; BAtlas 43 E3 Signia",
+    "notes": "The see as written: Signensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-074",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.59444,
+     38.80781
+    ]
+   },
+   "properties": {
+    "id": "L649-074",
+    "list_number": "75",
+    "name_english": "Augustinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Scolacium",
+    "see_variants": "Squillace",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.80781,
+    "longitude": 16.59444,
+    "pleiades_id": "452439",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452439",
+    "barrington_ref": "BAtlas 46 E4 Scylletium/Scolacium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 75; Pleiades 452439; BAtlas 46 E4 Scylletium/Scolacium",
+    "notes": "The see as written: Squillacinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-075",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.64393,
+     38.10928
+    ]
+   },
+   "properties": {
+    "id": "L649-075",
+    "list_number": "76",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Rhegium",
+    "see_variants": "Reggio Calabria",
+    "province_or_country": "Bruttii",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.10928,
+    "longitude": 15.64393,
+    "pleiades_id": "452416",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452416",
+    "barrington_ref": "BAtlas 46 C5 Rhegion/Regium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 76; Pleiades 452416; BAtlas 46 C5 Rhegion/Regium",
+    "notes": "The see as written: Rhegitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-076",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.05638,
+     40.84795
+    ]
+   },
+   "properties": {
+    "id": "L649-076",
+    "list_number": "77",
+    "name_english": "Barbatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cumae",
+    "see_variants": "Cuma",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.84795,
+    "longitude": 14.05638,
+    "pleiades_id": "432808",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432808",
+    "barrington_ref": "BAtlas 44 F4 Cumae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 77; Pleiades 432808; BAtlas 44 F4 Cumae",
+    "notes": "The see as written: Cumanensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-077",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.24885,
+     41.29117
+    ]
+   },
+   "properties": {
+    "id": "L649-077",
+    "list_number": "78",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tarracina",
+    "see_variants": "Terracina",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.29117,
+    "longitude": 13.24885,
+    "pleiades_id": "433143",
+    "pleiades_uri": "https://pleiades.stoa.org/places/433143",
+    "barrington_ref": "BAtlas 44 D3 Tarracina(e)/Anxur",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 78; Pleiades 433143; BAtlas 44 D3 Tarracina(e)/Anxur",
+    "notes": "The see as written: Terracinensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-078",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.15896,
+     41.74221
+    ]
+   },
+   "properties": {
+    "id": "L649-078",
+    "list_number": "79",
+    "name_english": "Oportunus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Anagnia",
+    "see_variants": "Anagni",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.74221,
+    "longitude": 13.15896,
+    "pleiades_id": "422833",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422833",
+    "barrington_ref": "BAtlas 43 E3 Anagnia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 79; Pleiades 422833; BAtlas 43 E3 Anagnia",
+    "notes": "The see as written: Anagninae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-079",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.02754,
+     42.27268
+    ]
+   },
+   "properties": {
+    "id": "L649-079",
+    "list_number": "80",
+    "name_english": "Firminus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Blera",
+    "see_variants": "Blera",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.27268,
+    "longitude": 12.02754,
+    "pleiades_id": "413054",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413054",
+    "barrington_ref": "BAtlas 42 C4 Blera",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 80; Pleiades 413054; BAtlas 42 C4 Blera",
+    "notes": "The see as written: Bleranae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-080",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.71683,
+     43.16108
+    ]
+   },
+   "properties": {
+    "id": "L649-080",
+    "list_number": "81",
+    "name_english": "Jovianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Firmum Picenum",
+    "see_variants": "Fermo",
+    "province_or_country": "Picenum",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.16108,
+    "longitude": 13.71683,
+    "pleiades_id": "413135",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413135",
+    "barrington_ref": "BAtlas 42 F2 Firmum Picenum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 81; Pleiades 413135; BAtlas 42 F2 Firmum Picenum",
+    "notes": "The see as written: Firmianae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-081",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.51568,
+     42.51876
+    ]
+   },
+   "properties": {
+    "id": "L649-081",
+    "list_number": "82",
+    "name_english": "Anastasius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Narnia",
+    "see_variants": "Narni",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.51876,
+    "longitude": 12.51568,
+    "pleiades_id": "413225",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413225",
+    "barrington_ref": "BAtlas 42 D3 Nequinum/Narnia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 82; Pleiades 413225; BAtlas 42 D3 Nequinum/Narnia",
+    "notes": "The see as written: Narniensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-082",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.04456,
+     38.14272
+    ]
+   },
+   "properties": {
+    "id": "L649-082",
+    "list_number": "83",
+    "name_english": "Theodorus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tyndaris",
+    "see_variants": "Tindari",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.14272,
+    "longitude": 15.04456,
+    "pleiades_id": "462527",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462527",
+    "barrington_ref": "BAtlas 47 G2 Tyndaris",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 83; Pleiades 462527; BAtlas 47 G2 Tyndaris",
+    "notes": "The see as written: Tyndaritanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-083",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.64235,
+     42.0337
+    ]
+   },
+   "properties": {
+    "id": "L649-083",
+    "list_number": "84",
+    "name_english": "Sapientius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Nomentum",
+    "see_variants": "Mentana",
+    "province_or_country": "Suburbicarian Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.0337,
+    "longitude": 12.64235,
+    "pleiades_id": "422986",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422986",
+    "barrington_ref": "BAtlas 43 C1 Nomentum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 84; Pleiades 422986; BAtlas 43 C1 Nomentum",
+    "notes": "The see as written: Numentanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-084",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.08488,
+     40.78628
+    ]
+   },
+   "properties": {
+    "id": "L649-084",
+    "list_number": "85",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Mesinatis read as Misenum; Messina is already no. 22.",
+    "see": "Misenum",
+    "see_variants": "Miseno",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.78628,
+    "longitude": 14.08488,
+    "pleiades_id": "432941",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432941",
+    "barrington_ref": "BAtlas 44 F4 Misenum",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 85; Pleiades 432941; BAtlas 44 F4 Misenum",
+    "notes": "The see as written: Mesinatis. Mesinatis read as Misenum; Messina is already no. 22.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-085",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.34656,
+     42.24406
+    ]
+   },
+   "properties": {
+    "id": "L649-085",
+    "list_number": "86",
+    "name_english": "Gratiosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Nepet",
+    "see_variants": "Nepi",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.24406,
+    "longitude": 12.34656,
+    "pleiades_id": "413224",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413224",
+    "barrington_ref": "BAtlas 42 C4 Nepet",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 86; Pleiades 413224; BAtlas 42 C4 Nepet",
+    "notes": "The see as written: Nepesinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-086",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.25287,
+     40.84
+    ]
+   },
+   "properties": {
+    "id": "L649-086",
+    "list_number": "87",
+    "name_english": "Leontius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Neapolis",
+    "see_variants": "Naples",
+    "province_or_country": "Campania",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.84,
+    "longitude": 14.25287,
+    "pleiades_id": "433014",
+    "pleiades_uri": "https://pleiades.stoa.org/places/433014",
+    "barrington_ref": "BAtlas 44 F4 Parthenope/Neapolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 87; Pleiades 433014; BAtlas 44 F4 Parthenope/Neapolis",
+    "notes": "The see as written: Neapolitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-087",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.69625,
+     37.9852
+    ]
+   },
+   "properties": {
+    "id": "L649-087",
+    "list_number": "88",
+    "name_english": "Paschalis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Thermae Himeraeae",
+    "see_variants": "Termini Imerese",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.9852,
+    "longitude": 13.69625,
+    "pleiades_id": "462513",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462513",
+    "barrington_ref": "BAtlas 47 D3 Thermae Himeraeae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 88; Pleiades 462513; BAtlas 47 D3 Thermae Himeraeae",
+    "notes": "The see as written: Thermensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-088",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.40011,
+     43.71942
+    ]
+   },
+   "properties": {
+    "id": "L649-088",
+    "list_number": "89",
+    "name_english": "Oportunus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pisae",
+    "see_variants": "Pisa",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.71942,
+    "longitude": 10.40011,
+    "pleiades_id": "403253",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403253",
+    "barrington_ref": "BAtlas 41 C2 Pisae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 89; Pleiades 403253; BAtlas 41 C2 Pisae",
+    "notes": "The see as written: Pisanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-089",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.49567,
+     42.53915
+    ]
+   },
+   "properties": {
+    "id": "L649-089",
+    "list_number": "90",
+    "name_english": "Donatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Mariana",
+    "see_variants": "Mariana",
+    "province_or_country": "Corsica",
+    "region": "Sardinia and Corsica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 42.53915,
+    "longitude": 9.49567,
+    "pleiades_id": "472096",
+    "pleiades_uri": "https://pleiades.stoa.org/places/472096",
+    "barrington_ref": "BAtlas 48 D2 Mariana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 90; Pleiades 472096; BAtlas 48 D2 Mariana",
+    "notes": "The see as written: Marianensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-090",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.51048,
+     42.10249
+    ]
+   },
+   "properties": {
+    "id": "L649-090",
+    "list_number": "91",
+    "name_english": "Bonosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Aleria",
+    "see_variants": "Aleria",
+    "province_or_country": "Corsica",
+    "region": "Sardinia and Corsica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 42.10249,
+    "longitude": 9.51048,
+    "pleiades_id": "472048",
+    "pleiades_uri": "https://pleiades.stoa.org/places/472048",
+    "barrington_ref": "BAtlas 48 D2 Alalie/Aleria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 91; Pleiades 472048; BAtlas 48 D2 Alalie/Aleria",
+    "notes": "The see as written: Alerinae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-091",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.95396,
+     38.4674
+    ]
+   },
+   "properties": {
+    "id": "L649-091",
+    "list_number": "92",
+    "name_english": "Peregrinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lipara",
+    "see_variants": "Lipari",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.4674,
+    "longitude": 14.95396,
+    "pleiades_id": "462283",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462283",
+    "barrington_ref": "BAtlas 47 F2 Lipara",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 92; Pleiades 462283; BAtlas 47 F2 Lipara",
+    "notes": "The see as written: Liparitanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-092",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.50813,
+     40.09336
+    ]
+   },
+   "properties": {
+    "id": "L649-092",
+    "list_number": "93",
+    "name_english": "Boethius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cornus",
+    "see_variants": "Cornus",
+    "province_or_country": "Sardinia",
+    "region": "Sardinia and Corsica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.09336,
+    "longitude": 8.50813,
+    "pleiades_id": "471907",
+    "pleiades_uri": "https://pleiades.stoa.org/places/471907",
+    "barrington_ref": "BAtlas 48 A2 Cornus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 93; Pleiades 471907; BAtlas 48 A2 Cornus",
+    "notes": "The see as written: Cornensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-093",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.39566,
+     40.83724
+    ]
+   },
+   "properties": {
+    "id": "L649-093",
+    "list_number": "94",
+    "name_english": "Valentinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Turris Libisonis",
+    "see_variants": "Porto Torres",
+    "province_or_country": "Sardinia",
+    "region": "Sardinia and Corsica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.83724,
+    "longitude": 8.39566,
+    "pleiades_id": "472035",
+    "pleiades_uri": "https://pleiades.stoa.org/places/472035",
+    "barrington_ref": "BAtlas 48 A2 Turris Libisonis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 94; Pleiades 472035; BAtlas 48 A2 Turris Libisonis",
+    "notes": "The see as written: Turritanae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-094",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.34555,
+     44.49457
+    ]
+   },
+   "properties": {
+    "id": "L649-094",
+    "list_number": "95",
+    "name_english": "Luminosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Read with the margin as Bononia (Bologna).",
+    "see": "Bononia",
+    "see_variants": "Bologna",
+    "province_or_country": "Aemilia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.49457,
+    "longitude": 11.34555,
+    "pleiades_id": "393421",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393421",
+    "barrington_ref": "BAtlas 40 A4 Felsina/Bononia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 95; Pleiades 393421; BAtlas 40 A4 Felsina/Bononia",
+    "notes": "The see as written: Bonensis (margin: Bononiensis). Read with the margin as Bononia (Bologna).",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-095",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.12589,
+     44.18823
+    ]
+   },
+   "properties": {
+    "id": "L649-095",
+    "list_number": "97",
+    "name_english": "Stephanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Popiliensis read as Forum Popilii.",
+    "see": "Forum Popilii",
+    "see_variants": "Forlimpopoli",
+    "province_or_country": "Flaminia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.18823,
+    "longitude": 12.12589,
+    "pleiades_id": "393427",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393427",
+    "barrington_ref": "BAtlas 40 C4 Forum Popilii",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 97; Pleiades 393427; BAtlas 40 C4 Forum Popilii",
+    "notes": "The see as written: Popiliensis. Popiliensis read as Forum Popilii.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-096",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.84112,
+     44.86957
+    ]
+   },
+   "properties": {
+    "id": "L649-096",
+    "list_number": "100",
+    "name_english": "Potentinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Read with the margin and the Greek as Pola in Istria.",
+    "see": "Pola",
+    "see_variants": "Pula; Greek Polon",
+    "province_or_country": "Venetia et Histria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 44.86957,
+    "longitude": 13.84112,
+    "pleiades_id": "197448",
+    "pleiades_uri": "https://pleiades.stoa.org/places/197448",
+    "barrington_ref": "BAtlas 20 A5 Pola",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 100; Pleiades 197448; BAtlas 20 A5 Pola",
+    "notes": "The see as written: Potensis (margin: Polensis). Read with the margin and the Greek as Pola in Istria.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-097",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.88351,
+     44.28624
+    ]
+   },
+   "properties": {
+    "id": "L649-097",
+    "list_number": "101",
+    "name_english": "Leontius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Faventia",
+    "see_variants": "Faenza",
+    "province_or_country": "Aemilia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.28624,
+    "longitude": 11.88351,
+    "pleiades_id": "393420",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393420",
+    "barrington_ref": "BAtlas 40 B4 Faventia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 101; Pleiades 393420; BAtlas 40 B4 Faventia",
+    "notes": "The see as written: Faventinatis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-098",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.14216,
+     43.9194
+    ]
+   },
+   "properties": {
+    "id": "L649-098",
+    "list_number": "102",
+    "name_english": "Donatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sassina",
+    "see_variants": "Sarsina",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.9194,
+    "longitude": 12.14216,
+    "pleiades_id": "413306",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413306",
+    "barrington_ref": "BAtlas 42 C1 Sarsina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 102; Pleiades 413306; BAtlas 42 C1 Sarsina",
+    "notes": "The see as written: Sassinatis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-099",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.91712,
+     32.6179
+    ]
+   },
+   "properties": {
+    "id": "L649-099",
+    "list_number": "104",
+    "name_english": "Stephanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Dora",
+    "see_variants": "Dor",
+    "province_or_country": "Palaestina I",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel",
+    "latitude": 32.6179,
+    "longitude": 34.91712,
+    "pleiades_id": "678121",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678121",
+    "barrington_ref": "BAtlas 69 A4 Dor(a)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 104; Pleiades 678121; BAtlas 69 A4 Dor(a)",
+    "notes": "The see as written: Dorensis. Stephen of Dor, sent to Rome by Sophronius of Jerusalem to seek the condemnation of Monothelitism.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-100",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.03399,
+     37.16905
+    ]
+   },
+   "properties": {
+    "id": "L649-100",
+    "list_number": "106",
+    "name_english": "Victorianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Uzalis",
+    "see_variants": "Uzalis",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 37.16905,
+    "longitude": 10.03399,
+    "pleiades_id": "315251",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315251",
+    "barrington_ref": "BAtlas 32 F2 Uzalis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 106; Pleiades 315251; BAtlas 32 F2 Uzalis",
+    "notes": "The see as written: Uzaliensis.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-101",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.18806,
+     45.46375
+    ]
+   },
+   "properties": {
+    "id": "L649-101",
+    "list_number": "P1",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed after the synod",
+    "contested_or_dual_claim": "",
+    "see": "Mediolanum",
+    "see_variants": "Milan",
+    "province_or_country": "Liguria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.46375,
+    "longitude": 9.18806,
+    "pleiades_id": "383706",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383706",
+    "barrington_ref": "BAtlas 39 E3 Mediolan(i)um",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P1; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um",
+    "notes": "The see as written: Mediolanensis. His subscription follows the close of the acts.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: added his subscription after the synod had ended."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-102",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.10952,
+     39.21489
+    ]
+   },
+   "properties": {
+    "id": "L649-102",
+    "list_number": "P2",
+    "name_english": "Justinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed after the synod",
+    "contested_or_dual_claim": "",
+    "see": "Caralis",
+    "see_variants": "Cagliari",
+    "province_or_country": "Sardinia",
+    "region": "Sardinia and Corsica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.21489,
+    "longitude": 9.10952,
+    "pleiades_id": "471899",
+    "pleiades_uri": "https://pleiades.stoa.org/places/471899",
+    "barrington_ref": "BAtlas 48 B3 Caralis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P2; Pleiades 471899; BAtlas 48 B3 Caralis",
+    "notes": "The see as written: Caralitanae (of the island of Sardinia). His subscription follows the close of the acts.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: added his subscription after the synod had ended."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-103",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.86545,
+     44.89717
+    ]
+   },
+   "properties": {
+    "id": "L649-103",
+    "list_number": "P3",
+    "name_english": "Malliodorus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed after the synod",
+    "contested_or_dual_claim": "",
+    "see": "Dertona",
+    "see_variants": "Tortona",
+    "province_or_country": "Liguria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.89717,
+    "longitude": 8.86545,
+    "pleiades_id": "383633",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383633",
+    "barrington_ref": "BAtlas 39 D4 Dertona",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P3; Pleiades 383633; BAtlas 39 D4 Dertona",
+    "notes": "The see as written: Dertonensis. His subscription follows the close of the acts.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: added his subscription after the synod had ended."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-104",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0904,
+     42.13558
+    ]
+   },
+   "properties": {
+    "id": "L649-104",
+    "list_number": "6",
+    "name_english": "Reparatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Hardouin suggested Minturnae and others Manturanum in Tuscia. Price’s map puts the see where Monterano stands, and the dot is placed there.",
+    "see": "Manturia",
+    "see_variants": "Manturianensis; Monterano",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.13558,
+    "longitude": 12.0904,
+    "pleiades_id": "413213",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413213",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 6; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 385, 419, 424; Pleiades 413213",
+    "notes": "The see as written in Mansi: Manturianensis. Price places Manturia in Tuscia, inland from Centumcellae.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-105",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.26259,
+     37.99871
+    ]
+   },
+   "properties": {
+    "id": "L649-105",
+    "list_number": "21",
+    "name_english": "Calumniosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Halaesa in Sicily and Aletrium in Latium have both been proposed. The next name in the list is the bishop of Messina.",
+    "see": "Halaesa",
+    "see_variants": "Alesinae; Halaisa",
+    "province_or_country": "Sicilia",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.99871,
+    "longitude": 14.26259,
+    "pleiades_id": "462225",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462225",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 21; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 385, 421; Pleiades 462225",
+    "notes": "The see as written in Mansi: Alesinae. Price reads Halaesa in Sicily.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-106",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0427,
+     44.22128
+    ]
+   },
+   "properties": {
+    "id": "L649-106",
+    "list_number": "96",
+    "name_english": "Crescentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: No see called Libya is known in Italy. The bishops of Bologna and Forum Popilii stand on either side of him in the list.",
+    "see": "Forum Livii",
+    "see_variants": "Libyensis; Forlì",
+    "province_or_country": "Flaminia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.22128,
+    "longitude": 12.0427,
+    "pleiades_id": "393426",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393426",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 96; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 419, 424; Pleiades 393426",
+    "notes": "The see as written in Mansi: Libyensis. Price reads “[Forum] Livii”, the modern Forlì.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-107",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.98108,
+     42.5802
+    ]
+   },
+   "properties": {
+    "id": "L649-107",
+    "list_number": "98",
+    "name_english": "Callionistus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: The name could also be Atria in Venetia (Adria), which is how the Prosopography of the Byzantine Empire reads it (Kallionistos 1).",
+    "see": "Hatria",
+    "see_variants": "Adrianensis; Atri",
+    "province_or_country": "Samnium",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.5802,
+    "longitude": 13.98108,
+    "pleiades_id": "413163",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413163",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 98; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 425; Pleiades 413163",
+    "notes": "The see as written in Mansi: Adrianensis. Placed at Hatria (Atri), following Price.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-108",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.59,
+     42.24
+    ]
+   },
+   "properties": {
+    "id": "L649-108",
+    "list_number": "99",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: The Prosopography of the Byzantine Empire (Ioannes 479) thinks Vicohabentia in Flaminia (Voghenza) more likely, because of the sees named beside his in the list.",
+    "see": "Vicosabinae",
+    "see_variants": "Viscosabinatis; Vico Sabinate",
+    "province_or_country": "Valeria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.24,
+    "longitude": 12.59,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 99; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 420, 424; position read from Price's map",
+    "notes": "The see as written in Mansi: Viscosabinatis. Price places Vicosabinae in Valeria, in the Sabine country north of Rome. The dot is read from his map and is approximate.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L649-109",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1069,
+     32.73036
+    ]
+   },
+   "properties": {
+    "id": "L649-109",
+    "list_number": "105",
+    "name_english": "Joannes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: Pleiades marks the site of Gaba with a query. The atlas uses the same place for the bishop of Gabae at Ephesus in 431.",
+    "see": "Gabopolis",
+    "see_variants": "Gabe; Gabae",
+    "province_or_country": "Palaestina II",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel",
+    "latitude": 32.73036,
+    "longitude": 35.1069,
+    "pleiades_id": "678137",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678137",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 105; Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), pp. 387, 421-422; Pleiades 678137",
+    "notes": "The see as written in Mansi: Gabopolitanae. Price identifies the see as Gabe in Palestine II and thinks that the bishop was probably a refugee living in Rome.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his subscription stands in the acts."
+   }
+  }
+ ]
+}

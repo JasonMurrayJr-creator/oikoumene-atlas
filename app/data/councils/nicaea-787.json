@@ -8,7 +8,7 @@
  "story": {"study": "ecumenical", "events": ["event:nicaea-787"]},
  "lead": "The bishops who restored the veneration of icons, from the subscriptions to session VII, with Pope Hadrian’s legates, the monks who stood for the eastern patriarchs, and the former iconoclasts received back.",
  "presided": "St. Tarasius of Constantinople.",
- "represented": "309 sees, one for each signature that can be placed.",
+ "represented": "309 entries, one for each signature that can be placed.",
  "list": "",
  "basis": "Subscriptions to the horos of session VII, numbered as in E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), checked against R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018); the Latin version (Mansi XIII cols. 379-398) is given as a variant. Theodosius of Amorium and Leo of Carpathos, present at session VII but not in its subscriptions, are added from the attendance list. Transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated); then checked line by line. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
  "numbers": [["List number", "list.number"]],

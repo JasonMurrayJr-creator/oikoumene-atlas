@@ -10,6 +10,9 @@ export const ASSESSMENT: Record<Claim["assessment"], string> = {
 };
 const ACCESS: Record<Evidence["access"], string> = { read: "", cited_via: "", catalogue_only: "Not opened.", legacy_unchecked: "Page not reopened." };
 
+/* How far the atlas itself has checked a statement. This is a different question from how certain the history is. */
+const reviewOf = (c: Claim) => (c.status === "approved" || c.status === "published" ? `Reviewed by ${c.approvedBy}, ${c.approvedOn}` : c.status === "under_review" ? "Under review" : "Not yet reviewed");
+
 export function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean }) {
   const [cited, setCited] = useState(false);
   return (
@@ -21,6 +24,7 @@ export function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean 
         {claim.evidence.map((e, i) => (
           <span key={i}><button type="button" className="cite" aria-expanded={cited} title="Show the full reference" onClick={() => setCited(!cited)}>{sources.get(e.source)!.short}{e.locator && `, ${e.locator}`}{e.via && `, as reported in ${sources.get(e.via.source)!.short}, ${e.via.locator}`}.</button> {ACCESS[e.access]} </span>
         ))}
+        <span className="review" title="How far this atlas has checked its own wording and references. It does not say how certain the event is.">{reviewOf(claim)}</span>
       </p>
       {cited && <ul className="citations">{[...new Set(claim.evidence.flatMap((e) => [e.source, ...(e.via ? [e.via.source] : [])]))].map((s) => <li key={s}>{sources.get(s)!.citation}</li>)}</ul>}
     </>

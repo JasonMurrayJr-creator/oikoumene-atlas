@@ -73,6 +73,7 @@ select { background: var(--panel-solid); }
 .plain { border: 0; padding: 0; min-height: 0 !important; color: var(--link); text-decoration: underline; text-underline-offset: 3px; text-align: left; font-size: inherit; }
 .reasoning { color: var(--soft); font-size: 14px; }
 .proof { color: var(--soft); font-size: 14px; }
+.proof .review { white-space: nowrap; font-size: 12.5px; padding: 0 7px; border: 1px solid var(--line); border-radius: 20px; }
 .proof em { font-style: normal; font-weight: 600; color: var(--crimson); margin-right: 8px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .chips span { flex: 1 0 100%; color: var(--soft); font-size: 14px; }

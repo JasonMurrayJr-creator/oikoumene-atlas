@@ -789,6 +789,23 @@
   ]
  },
  {
+  "id": "claim:act-ephesus-449-19",
+  "entity": "event:ephesus-449",
+  "attribute": "described",
+  "interpretation": "The statement does not mention this council. It does show that defending the council is not the same as accepting what Eutyches taught.",
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:joint-commission-1990",
+    "locator": "second statement, points 1 and 8",
+    "role": "supports",
+    "access": "read",
+    "says": "Theologians of the Eastern and Oriental Orthodox churches agreed in 1990 that both families condemn the Eutychian heresy and that both accept the first three ecumenical councils."
+   }
+  ]
+ },
+ {
   "id": "claim:act-quinisext-692-1",
   "entity": "event:quinisext-692",
   "attribute": "described",

@@ -6,9 +6,9 @@
  "where": "Constantinople, now Istanbul",
  "host": "C879-001",
  "story": {"study": "byzantine", "events": ["event:constantinople-879"]},
- "lead": "The council that restored Photius to the patriarchal throne with the agreement of Pope John VIII’s legates, from the attendance list of the first session (Mansi XVII). 75 of the 384 names are not yet identified.",
+ "lead": "The council that confirmed Photius as patriarch, an office he had held again since 877, with the agreement of Pope John VIII’s legates. From the attendance list of the first session (Mansi XVII).",
  "presided": "Photius of Constantinople.",
- "represented": "309 sees, from 384 names in the list of the first session.",
+ "represented": "309 of the 384 names in the list of the first session. Nine pairs of entries look like one bishop written twice, so this is not a count of different bishops.",
  "list": "The names come from an open dataset by I. Lazaridis and have not yet been checked against the printed edition.",
  "basis": "Attendance list of the first session, Mansi XVII, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against the edition. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
  "numbers": [["List number", "list.number"]],
@@ -21,7 +21,7 @@
    "presided": "Photius, who presided",
    "rome": "Legates of Pope John VIII",
    "east": "Legate of the patriarch of Jerusalem",
-   "present": "Present at the council restoring Photius"
+   "present": "Present at the council that confirmed Photius"
   },
   "method": "Photius (presided), the legates of Pope John VIII and of the patriarch of Jerusalem individually; all other bishops at group level as present at the council."
  },
@@ -66,7 +66,7 @@
    "id": "party",
    "label": "Part in the council, in detail",
    "groups": [
-    {"label": "Present at the council restoring Photius", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "stance.party", "is": "present"}},
+    {"label": "Present at the council that confirmed Photius", "dark": "#ee7b6c", "light": "#a52f24", "when": {"field": "stance.party", "is": "present"}},
     {"label": "Photius, who presided", "dark": "#f0c05a", "light": "#a8660a", "when": {"field": "stance.party", "is": "presided"}},
     {"label": "Legate of the patriarch of Jerusalem", "dark": "#5fd0bd", "light": "#12695c", "when": {"field": "stance.party", "is": "east"}},
     {"label": "Legates of Pope John VIII", "dark": "#82aef5", "light": "#2b569c", "when": {"field": "stance.party", "is": "rome"}}

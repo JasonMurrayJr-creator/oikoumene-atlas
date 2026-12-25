@@ -15,11 +15,14 @@ import maximus from "./portraits/maximus.webp";
 import palamas from "./portraits/gregory-palamas.webp";
 import smallDark from "./relief/small-dark.webp";
 import smallLight from "./relief/small-light.webp";
-import { churchOf, collections, councilById, councils, LIVE_SITE, pageOf, tiers, type CouncilEntry } from "./site";
+import { churchOf, collections, councilById, councils, LIVE_SITE, pageOf, tally, tiers, type CouncilEntry } from "./site";
 import { SiteBar } from "./SiteBar";
 
 const seesOf = (id: string) => (points as unknown as Record<string, [number, number][]>)[id]!;
 const total = councils.reduce((n, c) => n + c.count, 0);
+const undrawn = councils.reduce((n, c) => n + c.count - c.placed, 0);
+const unplaced = councils.reduce((n, c) => n + c.unplaced, 0);
+const REPO = "https://github.com/JasonMurrayJr-creator/oikoumene-atlas";
 const CITE = "Murray, Jason. Oikoumene: A Historical Atlas of the Christian World. University of Notre Dame, 2026.";
 
 const lives = [
@@ -85,14 +88,14 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
       <Ground council={current} shade={shade} />
       <div className="opening">
         <h2 id="hero-title">Go through the councils yourself</h2>
-        <p>The bishops who came to thirty-six councils and synods between 256 and 1590 are on the map, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
+        <p>The map holds the names on the lists of thirty-six councils and synods between 256 and 1590, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
         <p className="doors"><a className="door quiet" href="#maps">Find a council</a></p>
       </div>
       <article className="glass now-showing" aria-live={playing ? "off" : "polite"}>
         <p className="year">{current.year}</p>
         <h3>{current.name}</h3>
         <p className="soft">{current.where}</p>
-        <p>{current.count} {current.unit} on the map</p>
+        <p>{tally(current)}</p>
         <p><a href={pageOf(current.id)}>Open this council</a></p>
       </article>
       <div className="glass time">
@@ -246,7 +249,7 @@ function Card({ council: c, small }: { council: CouncilEntry; small: string }) {
         <b className="year">{c.year}</b>
         <span className="name">{c.name}</span>
       </a>
-      <p className="soft">{c.where} · {c.count} {c.unit}</p>
+      <p className="soft">{c.where} · {tally(c)}</p>
       <p className="about">{c.text}</p>
       <p className="church">{c.receivedLabel} {c.received.map(churchOf).join(", ")}{c.note && ` (${c.note})`}. <a href={`${LIVE_SITE}data/${c.data}`}>Data</a></p>
     </li>
@@ -274,7 +277,7 @@ function Certainty() {
           </li>
         ))}
       </ul>
-      <p className="fine">These add up to the {total.toLocaleString("en")} entries on the {councils.length} maps. A bishop who came to two councils is counted at each.</p>
+      <p className="fine">These add up to {total.toLocaleString("en")} entries from {councils.length} lists{undrawn > 0 && `, ${undrawn} of them kept off the map until its see is settled`}. An entry is one name in one list, so this is not a count of different bishops or towns: a bishop who came to two councils is counted at each, and a few names stand twice in the same list. Another {unplaced} names could not be placed. They are in the downloads and on the council pages.</p>
     </section>
   );
 }
@@ -303,7 +306,7 @@ function Data() {
   return (
     <section className="band" id="data" aria-labelledby="data-title">
       <h2 id="data-title">Use and cite the data</h2>
-      <p className="under">Every council’s list can be downloaded as GeoJSON from its entry above. Each point gives the bishop, the province, the sources, how sure the place is, and its Pleiades and Barrington Atlas references where they exist.</p>
+      <p className="under">Every council’s list can be downloaded as GeoJSON from its entry above. The files hold the same corrections as the maps, and each corrected entry says what was changed and why. The <a href={`${REPO}/tree/main/data`}>data folder</a> explains the fields and keeps the lists as they were before correction. Each point gives the bishop, the province, the sources, how sure the place is, and its Pleiades and Barrington Atlas references where they exist.</p>
       <div className="cite-box" id="cite">
         <p>Murray, Jason. <cite>Oikoumene: A Historical Atlas of the Christian World</cite>. University of Notre Dame, 2026. <a href={LIVE_SITE}>{LIVE_SITE}</a></p>
         <button type="button" onClick={() => navigator.clipboard.writeText(`${CITE} ${LIVE_SITE}`).then(() => setCopied(true), () => setCopied(false))}>{copied ? "Copied" : "Copy citation"}</button>

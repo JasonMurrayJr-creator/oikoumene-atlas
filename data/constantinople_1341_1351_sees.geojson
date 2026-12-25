@@ -10,7 +10,7 @@
    "Tier B - Probable Identification": 5,
    "Tier C - Unidentified / Regional Placement": 4
   },
-  "pleiades_verified": 37,
+  "pleiades_verified": 36,
   "party_counts": {
    "presided": 1,
    "signed": 23,
@@ -23,7 +23,21 @@
   "primary_textual_basis": "Signatures of the Tome of 1351 (PG 151, 761-763) and of the copy of the Tome of 1341 (PG 151, 691), read by this atlas from the Migne text. Not yet checked against the critical edition (H. Hunger and O. Kresten, Das Register des Patriarchats von Konstantinopel). The 1341 list is partial: only the signatures in the copy are given. Pleiades Gazetteer and Barrington Atlas (Talbert 2000).",
   "party_method": "From the Tome of 1351 and its notes: presiding patriarch, St Gregory Palamas, signatories, bishops recorded as taking part by vote or signing later, bishops recorded as present, signatories of 1341, and the two bishops condemned as opponents (PG 151, 731A).",
   "unmapped_entries": [],
-  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map.",
+  "corrected_records": [
+   "PAL-004",
+   "PAL-013",
+   "PAL-015",
+   "PAL-034",
+   "PAL-038",
+   "PAL-040",
+   "PAL-041",
+   "PAL-042",
+   "PAL-043",
+   "PAL-044",
+   "PAL-045"
+  ],
+  "corrections_note": "These records differ from the list as first transcribed. Each gives the reason and the source under correction. The earlier values are in data/uncorrected."
  },
  "features": [
   {
@@ -159,7 +173,7 @@
    "properties": {
     "id": "PAL-004",
     "list_number": "4",
-    "name_english": "(name lost in the PG text)",
+    "name_english": "Arsenios",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Metropolitan",
@@ -179,11 +193,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/511218",
     "barrington_ref": "BAtlas 52 B4 Cyzicus",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 511218; BAtlas 52 B4 Cyzicus",
-    "notes": "The line breaks off in the PG text after the title, so the name is missing.",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Russell 2020, p. 374; Pleiades 511218; BAtlas 52 B4 Cyzicus",
+    "notes": "The line breaks off in the PG text after the title. The name is from Russell.",
     "party": "signed",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers.",
+    "correction": "Russell gives the name that the PG text has lost. (Russell 2020, p. 374)"
    }
   },
   {
@@ -512,8 +527,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     25.84,
-     40.93
+     26.0572,
+     40.8588
     ]
    },
    "properties": {
@@ -533,8 +548,8 @@
     "primary_language": "Greek",
     "modern_locality": "near Loutra, Evros",
     "modern_country": "Greece",
-    "latitude": 40.93,
-    "longitude": 25.84,
+    "latitude": 40.8588,
+    "longitude": 26.0572,
     "pleiades_id": "501649",
     "pleiades_uri": "https://pleiades.stoa.org/places/501649",
     "barrington_ref": "BAtlas 51 G3 Traianoupolis",
@@ -543,7 +558,8 @@
     "notes": "Exarch of all Rhodope.",
     "party": "signed",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers.",
+    "correction": "The live atlas places the see about 20 km from the site in Pleiades. (Pleiades, 501649)"
    }
   },
   {
@@ -592,8 +608,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     23.62194,
-     38.45714
+     27.10736,
+     40.92694
     ]
    },
    "properties": {
@@ -605,25 +621,26 @@
     "rank": "Metropolitan",
     "council_role": "Signatory; held the place of Euchaita",
     "contested_or_dual_claim": "",
-    "see": "Euripos",
-    "see_variants": "No variant recorded",
-    "province_or_country": "Euboea",
-    "region": "Macedonia & Greece",
+    "see": "Apros",
+    "see_variants": "Εὕπρω (PG)",
+    "province_or_country": "Thrace",
+    "region": "Constantinople & Thrace",
     "region_macro": "East",
     "primary_language": "Greek",
-    "modern_locality": "Chalkida",
-    "modern_country": "Greece",
-    "latitude": 38.45714,
-    "longitude": 23.62194,
-    "pleiades_id": "540703",
-    "pleiades_uri": "https://pleiades.stoa.org/places/540703",
-    "barrington_ref": "BAtlas 55 F4 Chalcis",
+    "modern_locality": "near Kermeyan",
+    "modern_country": "Turkey",
+    "latitude": 40.92694,
+    "longitude": 27.10736,
+    "pleiades_id": "511153",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511153",
+    "barrington_ref": "BAtlas 52 A3 Aproi/Col. Claudia Aprensis/Nova Theodosiopolis",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 540703; BAtlas 55 F4 Chalcis",
-    "notes": "He signs as holding the place of the metropolitan of Euchaita. Euripos is the medieval name of Chalcis on Euboea. The PG text reads Εὕπρω, an OCR or printing slip for Εὐρίπου.",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Russell 2020, p. 375; Meyendorff 1963, p. 224; Pleiades 511153; BAtlas 52 A3 Aproi",
+    "notes": "He signs as holding the place of the metropolitan of Euchaita. Russell translates the see as Apros. The PG print has the garbled Εὕπρω, which this atlas first read as Euripos, on Euboea. In 1347 the bishop of Apros also held the place of Euchaita (Meyendorff 1963, p. 224).",
     "party": "signed",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers."
+    "party_basis": "Group-level: signed the Tome of 1351, which confirmed the teaching of Gregory Palamas on the divine energies and condemned Barlaam, Akindynos and their followers.",
+    "correction": "The see is Apros in Thrace, not Euripos on Euboea. (Russell 2020, p. 375)"
    }
   },
   {
@@ -1349,13 +1366,7 @@
   {
    "type": "Feature",
    "id": "PAL-034",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     30.54613,
-     38.53396
-    ]
-   },
+   "geometry": null,
    "properties": {
     "id": "PAL-034",
     "list_number": "—",
@@ -1367,23 +1378,24 @@
     "contested_or_dual_claim": "Reading uncertain: the PG text of this line is unclear.",
     "see": "Synada (reading uncertain)",
     "see_variants": "No variant recorded",
-    "province_or_country": "Phrygia",
+    "province_or_country": "Not known",
     "region": "Asia Minor",
     "region_macro": "East",
     "primary_language": "Greek",
-    "modern_locality": "Şuhut",
-    "modern_country": "Turkey",
-    "latitude": 38.53396,
-    "longitude": 30.54613,
-    "pleiades_id": "609538",
-    "pleiades_uri": "https://pleiades.stoa.org/places/609538",
-    "barrington_ref": "BAtlas 62 E4 Synnada",
+    "modern_locality": null,
+    "modern_country": null,
+    "latitude": null,
+    "longitude": null,
+    "pleiades_id": null,
+    "pleiades_uri": null,
+    "barrington_ref": null,
     "confidence_tier": "Tier C - Unidentified / Regional Placement",
-    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 609538; BAtlas 62 E4 Synnada",
-    "notes": "Recorded as present; the reading is uncertain in the PG text. The PG text names a bishop of Συνάδων under a metropolitan whose name the OCR gives as Sardis. The reading and the see are uncertain; the point is ancient Synnada and should be checked against the edition.",
+    "sources": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Russell 2020, pp. 331, 375",
+    "notes": "Recorded as present. Russell lists a bishop of Synada among those under Thessalonica (p. 375), and has Sinaos in the list at the opening of the Tomos (p. 331). The PG text puts him under Sardis. The see is taken off the map until the critical edition has been checked.",
     "party": "present",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome."
+    "party_basis": "Group-level: a bishop under a metropolitan, recorded as present at the synod; bishops did not sign the Tome.",
+    "correction": "The see is uncertain, so it is not placed until the critical edition has been checked. (Russell 2020, pp. 331, 375)"
    }
   },
   {
@@ -1539,11 +1551,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/520998",
     "barrington_ref": "BAtlas 53 A2 Constantinopolis",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 520998; BAtlas 53 A2 Constantinopolis",
-    "notes": "Patriarch of Constantinople. The synod of June 1341 met under the emperor Andronikos III; the Tome is dated August, ninth indiction. Kalekas later turned against Palamas and was deposed in 1347.",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Russell 2020, p. 230; Pleiades 520998; BAtlas 53 A2 Constantinopolis",
+    "notes": "Patriarch of Constantinople. The synod of June 1341 met under the emperor Andronikos III; the Tome is dated August, ninth indiction, in the PG text, and July in Russell (p. 230). Kalekas later turned against Palamas and was deposed in 1347.",
     "party": "signed1341",
     "party_certainty": "Documented",
-    "party_basis": "Documented: signed the Tome of 1341 as patriarch; he later turned against Palamas and was deposed in 1347."
+    "party_basis": "Documented: signed the Tome of 1341 as patriarch; he later turned against Palamas and was deposed in 1347.",
+    "correction": "Russell dates the Tomos to July, not August. (Russell 2020, p. 230)"
    }
   },
   {
@@ -1599,7 +1612,7 @@
    "properties": {
     "id": "PAL-040",
     "list_number": "1341",
-    "name_english": "(no name given)",
+    "name_english": "Gregory",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Metropolitan",
@@ -1619,11 +1632,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/550867",
     "barrington_ref": "BAtlas 56 G5 Sardis/Hyde?",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 550867; BAtlas 56 G5 Sardis/Hyde?",
-    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Meyendorff 1964, p. 60; Pleiades 550867; BAtlas 56 G5 Sardis/Hyde?",
+    "notes": "The copy in PG gives only the see. The name is from Meyendorff, who found it in two of the best copies of the Tomos.",
     "party": "signed1341",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks.",
+    "correction": "Meyendorff gives the name that the PG text leaves out. (Meyendorff 1964, p. 60)"
    }
   },
   {
@@ -1639,7 +1653,7 @@
    "properties": {
     "id": "PAL-041",
     "list_number": "1341",
-    "name_english": "(no name given)",
+    "name_english": "Gregory",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Metropolitan",
@@ -1659,11 +1673,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/481818",
     "barrington_ref": "BAtlas 49 B2 Dyrr(h)achium/Epidamnos",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 481818; BAtlas 49 B2 Dyrr(h)achium/Epidamnos",
-    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Meyendorff 1964, p. 60; Pleiades 481818; BAtlas 49 B2 Dyrr(h)achium/Epidamnos",
+    "notes": "The copy in PG gives only the see. The name is from Meyendorff, who found it in two of the best copies of the Tomos.",
     "party": "signed1341",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks.",
+    "correction": "Meyendorff gives the name that the PG text leaves out. (Meyendorff 1964, p. 60)"
    }
   },
   {
@@ -1679,7 +1694,7 @@
    "properties": {
     "id": "PAL-042",
     "list_number": "1341",
-    "name_english": "(no name given)",
+    "name_english": "Neilos",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Metropolitan",
@@ -1699,11 +1714,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/570685",
     "barrington_ref": "BAtlas 58 C3 Sparta",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 570685; BAtlas 58 C3 Sparta",
-    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Meyendorff 1964, p. 60; Pleiades 570685; BAtlas 58 C3 Sparta",
+    "notes": "The copy in PG gives only the see. The name is from Meyendorff, who found it in two of the best copies of the Tomos.",
     "party": "signed1341",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks.",
+    "correction": "Meyendorff gives the name that the PG text leaves out. (Meyendorff 1964, p. 60)"
    }
   },
   {
@@ -1719,7 +1735,7 @@
    "properties": {
     "id": "PAL-043",
     "list_number": "1341",
-    "name_english": "(no name given)",
+    "name_english": "Isaac",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Metropolitan",
@@ -1739,11 +1755,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/501503",
     "barrington_ref": "BAtlas 51 G4 Madytos",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 501503; BAtlas 51 G4 Madytos",
-    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Meyendorff 1964, p. 60; Pleiades 501503; BAtlas 51 G4 Madytos",
+    "notes": "The copy in PG gives only the see. The name is from Meyendorff, who found it in two of the best copies of the Tomos.",
     "party": "signed1341",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks.",
+    "correction": "Meyendorff gives the name that the PG text leaves out. (Meyendorff 1964, p. 60)"
    }
   },
   {
@@ -1759,7 +1776,7 @@
    "properties": {
     "id": "PAL-044",
     "list_number": "1341",
-    "name_english": "(no name given)",
+    "name_english": "Malachy",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Metropolitan",
@@ -1779,11 +1796,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/550738",
     "barrington_ref": "BAtlas 56 C3 Methymna",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 550738; BAtlas 56 C3 Methymna",
-    "notes": "The copy records his signature among those \"found\" on the original, without his name.",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Meyendorff 1964, p. 60; Pleiades 550738; BAtlas 56 C3 Methymna",
+    "notes": "The copy in PG gives only the see. The name is from Meyendorff, who found it in two of the best copies of the Tomos.",
     "party": "signed1341",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks.",
+    "correction": "Meyendorff gives the name that the PG text leaves out. (Meyendorff 1964, p. 60)"
    }
   },
   {
@@ -1799,7 +1817,7 @@
    "properties": {
     "id": "PAL-045",
     "list_number": "1341",
-    "name_english": "(no name given)",
+    "name_english": "Makarios",
     "name_original": "—",
     "delegate_count": 1,
     "rank": "Metropolitan",
@@ -1819,11 +1837,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/206975",
     "barrington_ref": "BAtlas 21 E5 Bononia",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Pleiades 206975; BAtlas 21 E5 Bononia",
-    "notes": "The copy records his signature among those \"found\" on the original, without his name. Vidin (ancient Bononia), then the seat of a Bulgarian ruler.",
+    "sources": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Meyendorff 1964, p. 60; Pleiades 206975; BAtlas 21 E5 Bononia",
+    "notes": "The copy in PG gives only the see. The name is from Meyendorff, who found it in two of the best copies of the Tomos.",
     "party": "signed1341",
     "party_certainty": "Group-level",
-    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks."
+    "party_basis": "Group-level: signed the Tome of 1341, which condemned Barlaam the Calabrian and upheld the hesychast monks.",
+    "correction": "Meyendorff gives the name that the PG text leaves out. (Meyendorff 1964, p. 60)"
    }
   }
  ]

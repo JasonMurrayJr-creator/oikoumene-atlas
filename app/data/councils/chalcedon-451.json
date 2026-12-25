@@ -8,7 +8,7 @@
  "story": {"study": "ecumenical", "events": ["event:chalcedon-451"]},
  "lead": "The bishops at Chalcedon from Price and Gaddis’s translation of the Acts: signatories, proxies, the absent named by their metropolitans, and where each stood on Ephesus II (449).",
  "sketch": true,
- "represented": "475 sees, with the absent bishops whose metropolitans signed for them.",
+ "represented": "475 entries, with the absent bishops whose metropolitans signed for them.",
  "list": "",
  "basis": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): the signatures to the Definition (session VI.9, including the block lists of absent bishops, nos 342-450), Dionysius Exiguus' Latin list (VI.9D), and the attendance list of session I (I.3), read through the translators' index of bishops and Appendix 2 on attendance. Pleiades Gazetteer and Barrington Atlas (Talbert 2000). The earlier build (Latin list of the Collectio Dionysiana aucta, ACO II.2.2) is used only for coordinates already checked.",
  "numbers": [["List number", "list.number"]],

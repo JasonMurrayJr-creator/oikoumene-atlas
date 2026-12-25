@@ -1,0 +1,2433 @@
+{
+  "type": "FeatureCollection",
+  "name": "Synod_of_Dadisho_424_AD_Ecclesiastical_Sees",
+  "metadata": {
+    "title": "Ecclesiastical Sees and Synodal Sites of the Synod of Dadishoʿ (424 AD)",
+    "crs": "EPSG:4326 (WGS 84, GeoJSON RFC 7946 [longitude, latitude])",
+    "primary_sources": [
+      "Jean-Baptiste Chabot (ed. & trans.), Synodicon Orientale ou Recueil de synodes nestoriens (Paris: Imprimerie Nationale, 1902), pp. 43–53 (Syriac), pp. 285–298 (French).",
+      "Kyle Smith (ed.), 'The Synod of Dadishoʿ (424)', in A. Melloni & E. A. Ishac (eds.), Corpus Christianorum Conciliorum Oecumenicorum Generaliumque Decreta (CCCOGD) V/2: The General Councils of the Eastern Christian Churches (Turnhout: Brepols, 2023).",
+      "Mari ibn Sulayman, Kitāb al-Majdal (ed. H. Gismondi, Rome, 1899), II, p. 31; Bar Hebraeus, Chronicon Ecclesiasticum III, col. 60 (for Deir Qabut)."
+    ],
+    "reference_gazetteers": [
+      "Jean-Maurice Fiey, Pour un Oriens Christianus novus (Beirut: Orient-Institut, 1993).",
+      "Jean-Maurice Fiey, Assyrie chrétienne, 3 vols. (Beirut: Imprimerie Catholique, 1965–1968).",
+      "Jean-Maurice Fiey, Jalons pour une histoire de l'Église en Iraq (CSCO 310, Louvain, 1970).",
+      "Richard J. A. Talbert (ed.), Barrington Atlas of the Greek and Roman World (Princeton, 2000).",
+      "Pleiades Gazetteer of Ancient Places (pleiades.stoa.org) & Syriaca.org: The Syriac Gazetteer."
+    ],
+    "count_reconciliation_note": "Contains 50 total Feature records: 2 non-episcopal synodal/narrative sites (Markabta de-Ṭayyāyē; Deir Qabut) + 1 Catholicos (Dadishoʿ of Seleucia-Ctesiphon) + 36 loyalist bishop signatories (6 Metropolitans + 30 Suffragan/Exterior Bishops, including both attestations of the Shoshtera doublet: ʿAbdishoʿ and Milis) + 11 excommunicated rebel clerics = 50 prosopographical/site features (corresponding to 49 unique site-attributions if the Shoshtera loyalist doublet is collapsed into a single see-entry, or 45 unique physical geographic loci once Kashkar [2], Balashpar [2], and Shoshtera [2] overlaps are deduplicated).",
+    "summary_counts": {
+      "total_features": 50,
+      "loyalist_hierarchs": 37,
+      "rebel_clerics": 11,
+      "non_episcopal_sites": 2,
+      "by_confidence_tier": {
+        "Tier C - Unlocalized or Ambiguous": 10,
+        "Tier A - Firmly Localized": 25,
+        "Tier B - Regional / Micro-District Placement": 15
+      },
+      "by_province": {
+        "Beth Aramaye": {
+          "loyalist": 4,
+          "rebel": 4,
+          "non_episcopal": 2,
+          "total": 10
+        },
+        "Beth Huzaye / Elam": {
+          "loyalist": 4,
+          "rebel": 2,
+          "non_episcopal": 0,
+          "total": 6
+        },
+        "Nisibis": {
+          "loyalist": 5,
+          "rebel": 0,
+          "non_episcopal": 0,
+          "total": 5
+        },
+        "Maishan": {
+          "loyalist": 4,
+          "rebel": 0,
+          "non_episcopal": 0,
+          "total": 4
+        },
+        "Adiabene": {
+          "loyalist": 3,
+          "rebel": 1,
+          "non_episcopal": 0,
+          "total": 4
+        },
+        "Beth Garmaï": {
+          "loyalist": 5,
+          "rebel": 1,
+          "non_episcopal": 0,
+          "total": 6
+        },
+        "Fars": {
+          "loyalist": 3,
+          "rebel": 2,
+          "non_episcopal": 0,
+          "total": 5
+        },
+        "Exterior / Frontier": {
+          "loyalist": 9,
+          "rebel": 1,
+          "non_episcopal": 0,
+          "total": 10
+        }
+      },
+      "by_rank": {
+        "Synod Venue (Non-Episcopal Site)": 1,
+        "Catholicos": 1,
+        "Retreat Monastery (Non-Episcopal Site)": 1,
+        "Metropolitan": 6,
+        "Suffragan": 30,
+        "Excommunicated Rebel": 11
+      },
+      "by_modern_country": {
+        "Iraq": 23,
+        "Iran": 15,
+        "Turkey": 6,
+        "Turkmenistan": 1,
+        "Afghanistan": 1,
+        "Afghanistan / Iran": 1,
+        "Armenia": 1,
+        "Iraq / Turkey": 1,
+        "Oman": 1
+      },
+      "true_overlapping_episcopal_sees": [
+        "Kashkar (Loyalist vs. Rebel)",
+        "Balashpar (Loyalist Captivity vs. Rebel)",
+        "Shoshtera (Loyalist-Loyalist Doublet)"
+      ],
+      "additional_contested_or_textual_cases": [
+        "Seleucia-Ctesiphon (Historical patriarchal usurpation by Farbokht of Ardashir-Khurrah in 421)",
+        "Ra[dan]i vs. Rai (Scribal corruption doublet in Alqosh Syr. 169, not a true dual episcopate in Ray)"
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "SYN424-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.34,
+          31.93
+        ]
+      },
+      "properties": {
+        "id": "SYN424-01",
+        "category": "Synod Venue",
+        "allegiance": "Loyalist Venue",
+        "bishop_name_en": null,
+        "bishop_name_syr": null,
+        "rank": "Synod Venue (Non-Episcopal Site)",
+        "see_name": "Markabta of the Arabs",
+        "see_name_syr": "ܡܪܟܒܬܐ ܕܛܝܝܐ",
+        "see_variants": [
+          "Markabtā d-Ṭayyāyē",
+          "Markabta de-Ṭayyāyē",
+          "Markabta of the Ṭayyāyē"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Lakhmid-Sasanian desert frontier adjacent to Beth Aramaye / al-Ḥīra",
+        "modern_locality": "Unlocalized; conjecturally near al-Ḥīra / Najaf (Lakhmid borderlands)",
+        "country": "Iraq",
+        "latitude_wgs84": 31.93,
+        "longitude_wgs84": 44.34,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); Smith CCCOGD 5/2 (2023)",
+        "references": [
+          "Fiey, Jalons, 76–80",
+          "Tisserant, DTC XI, col. 173",
+          "Labourt 1904, 121–125"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Middle Euphrates steppe / al-Anbar–Hit pastoral corridor",
+            "lat": 33.4,
+            "lon": 43.2,
+            "note": "Alternative hypothesis placing the 'station/chariot-camp of the Arabs' further north along the Euphrates desert edge."
+          }
+        ],
+        "notes": "Convening site of the 424 AD synod in the fourth year of Bahram V. Literally 'chariot/station/encampment of the Ṭayyāyē (Arabs)'. No archaeological trace has been identified; most scholars (Tisserant, Labourt, Fiey) situate it within the Lakhmid sphere near al-Ḥīra, offering Catholicos Dadishoʿ and the loyalist bishops relative security away from Zoroastrian royal scrutiny in Seleucia-Ctesiphon."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.54,
+          33.0933
+        ]
+      },
+      "properties": {
+        "id": "SYN424-02",
+        "category": "Patriarchal See",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Mar Dadishoʿ (Dadishoʿ I)",
+        "bishop_name_syr": "ܡܪܝ ܕܕܝܫܘܥ",
+        "rank": "Catholicos",
+        "see_name": "Seleucia-Ctesiphon (Kokhe)",
+        "see_name_syr": "ܣܠܝܩ ܘܩܛܝܣܦܘܢ (ܟܘܟܐ)",
+        "see_variants": [
+          "Salīq w-Qṭēspōn",
+          "Kokhe (Cathedral of Kokhe)",
+          "Veh-Ardashir",
+          "Māḥōzē",
+          "al-Madāʾin"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Patriarchal Province (Grand Eparchy of Seleucia-Ctesiphon / Beth Aramaye)",
+        "modern_locality": "Kokhe / Veh-Ardashir ruins (al-Madāʾin, west bank of Tigris opposite Salman Pak)",
+        "country": "Iraq",
+        "latitude_wgs84": 33.0933,
+        "longitude_wgs84": 44.54,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Seleucia-Ctesiphon (Historical Usurpation)",
+        "dual_claim_type": "Resolved Patriarchal Rivalry (vs. Farbokht of Ardashir-Khurrah, usurper in 421)",
+        "source_citation": "Synodicon Orientale, Chabot pp. 43–53 (Syr.) / pp. 285–298 (Fr.); Smith CCCOGD 5/2 (2023)",
+        "references": [
+          "Fiey, POCN, 130–131",
+          "Fiey, Jalons, 76–80",
+          "Barrington Atlas Map 91 F4",
+          "Pleiades 893989 (Ctesiphon) / 894131 (Veh-Ardashir)",
+          "Syriaca Place 58 & 2349"
+        ],
+        "alternative_localizations": [],
+        "notes": "Primatial seat of the Church of the East, specifically located at the cathedral church of Kokhe inside Veh-Ardashir on the west bank of the Tigris (opposite Sasanian Ctesiphon / Taq Kasra at 33.0936°N, 44.5806°E). Imprisoned under Bahram V after accusations by rebel bishops and freed c. 422 through Roman diplomatic intervention, Dadishoʿ sought to resign at Markabta but was reinstated as supreme 'Peter of the East' with appeals to Western patriarchs canonically barred."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.32,
+          32.05
+        ]
+      },
+      "properties": {
+        "id": "SYN424-03",
+        "category": "Biographical / Monastic Site",
+        "allegiance": "Loyalist Retreat Site",
+        "bishop_name_en": "Mar Dadishoʿ (place of retirement, 422–424)",
+        "bishop_name_syr": "ܡܪܝ ܕܕܝܫܘܥ",
+        "rank": "Retreat Monastery (Non-Episcopal Site)",
+        "see_name": "Deir Qabut",
+        "see_name_syr": "ܕܝܪܐ ܕܩܒܘܛ",
+        "see_variants": [
+          "Dayr Qābūt",
+          "Dayr Qabūṭ",
+          "Monastery of Qabut"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Uncertain provincial placement (Beth Aramaye / al-Ḥīra desert vs. Beth Qardu)",
+        "modern_locality": "Unlocalized monastery; conjecturally placed in the al-Ḥīra / lower Beth Aramaye steppe (alternatively near Beth Qardu)",
+        "country": "Iraq",
+        "latitude_wgs84": 32.05,
+        "longitude_wgs84": 44.32,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Mari ibn Sulayman, Kitāb al-Majdal (ed. Gismondi II, p. 31); Bar Hebraeus, Chron. Eccl. III, col. 60; cf. Synodicon Orientale p. 43/285",
+        "references": [
+          "Encyclopaedia Iranica s.v. 'Dādīšoʿ'",
+          "Fiey, Jalons, 77",
+          "Tisserant, DTC XI, col. 173"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Beth Qardu foothills (northern Mesopotamia / Cizre–Mt. Judi)",
+            "lat": 37.35,
+            "lon": 42.2,
+            "note": "Some medieval chronicles and modern summaries (e.g., following Bar Hebraeus / Arabic textual variants) associate Dadishoʿ's retreat monastery with Qardu rather than the Lakhmid/Beth Aramaye desert."
+          }
+        ],
+        "notes": "Monastery to which Catholicos Dadishoʿ retired after his release from Sasanian imprisonment (c. 422) until the loyalist bishops assembled at Markabta in 424 to entreat his return. Not named directly in Chabot pp. 43–53, but integral to the prosopographical dossier of 424 via Mari ibn Sulayman and Bar Hebraeus. Unexcavated and topographically unresolved."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5167,
+          32.2833
+        ]
+      },
+      "properties": {
+        "id": "SYN424-04",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Agapiṭa (Agapitus)",
+        "bishop_name_syr": "ܐܓܦܝܛܐ",
+        "rank": "Metropolitan",
+        "see_name": "Beth Lapaṭ",
+        "see_name_syr": "ܒܝܬ ܠܦܛ",
+        "see_variants": [
+          "Beit Lapaṭ",
+          "Gundeshapur",
+          "Veh-az-Andiokh-Shapur",
+          "Jundishapur"
+        ],
+        "ecclesiastical_province": "Beth Huzaye / Elam",
+        "province_note": "1st-ranking Metropolitan Province (Elam / Khuzestan)",
+        "modern_locality": "Gundeshapur ruins (Shahabad / Eslamabad, Dezful County, Khuzestan)",
+        "country": "Iran",
+        "latitude_wgs84": 32.2833,
+        "longitude_wgs84": 48.5167,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43, 46–50 (Syr.) / p. 285, 289–294 (Fr.)",
+        "references": [
+          "Fiey, POCN, 83–85",
+          "Fiey, 'L'Élam' (1970)",
+          "Barrington Atlas Map 93 D2",
+          "Pleiades 912858",
+          "Syriaca Place 37"
+        ],
+        "alternative_localizations": [],
+        "notes": "Senior metropolitan of the Church of the East (1st in precedence after the Catholicos). Agapiṭa delivered the pivotal keynote address at Markabta, reading the historic letters of the Western Fathers and articulating the Petrine primacy of the Catholicos of Seleucia-Ctesiphon. Gundeshapur (founded by Shapur I for Roman deportees) was the metropolitan hub of Khuzestan."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2153,
+          37.075
+        ]
+      },
+      "properties": {
+        "id": "SYN424-05",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Hoshaʿ (Hosea)",
+        "bishop_name_syr": "ܗܘܫܥ",
+        "rank": "Metropolitan",
+        "see_name": "Nisibis",
+        "see_name_syr": "ܢܨܝܒܝܢ",
+        "see_variants": [
+          "Nṣībīn",
+          "Ṣobā",
+          "Antiochia Mygdoniae"
+        ],
+        "ecclesiastical_province": "Nisibis",
+        "province_note": "2nd-ranking Metropolitan Province (Nisibis / Beth ʿArabaye)",
+        "modern_locality": "Nusaybin, Mardin Province",
+        "country": "Turkey",
+        "latitude_wgs84": 37.075,
+        "longitude_wgs84": 41.2153,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43, 50 (Syr.) / p. 285, 294 (Fr.)",
+        "references": [
+          "Fiey, POCN, 114–116",
+          "Barrington Atlas Map 89 D4",
+          "Pleiades 874624",
+          "Syriaca Place 142"
+        ],
+        "alternative_localizations": [],
+        "notes": "Metropolitan of Nisibis (ceded by Rome to Persia in 363 AD). Delivered the second major rallying speech at Markabta immediately after Agapiṭa, urging the assembled bishops to prostrate themselves before Dadishoʿ. His entire province stood 100% loyal to the Catholicos despite sitting directly on the volatile Roman–Sasanian warfront of 421–422."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.7833,
+          30.55
+        ]
+      },
+      "properties": {
+        "id": "SYN424-06",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Zabda",
+        "bishop_name_syr": "ܙܒܕܐ",
+        "rank": "Metropolitan",
+        "see_name": "Prat d-Maishan",
+        "see_name_syr": "ܦܪܬ ܕܡܝܫܢ",
+        "see_variants": [
+          "Prat",
+          "Perat d-Maishan",
+          "Forat",
+          "Wahman-Ardashir",
+          "Bahman-Ardashir",
+          "al-Ubulla / Basra"
+        ],
+        "ecclesiastical_province": "Maishan",
+        "province_note": "3rd-ranking Metropolitan Province (Maishan / Mesene)",
+        "modern_locality": "Maqil / al-Ubulla area (northern Basra, Shatt al-Arab), Basra Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 30.55,
+        "longitude_wgs84": 47.7833,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, AC III, 266–271",
+          "Fiey, POCN, 59–60",
+          "Barrington Atlas Map 93 B3",
+          "Pleiades 912851 (Forat)",
+          "Syriaca Place 162"
+        ],
+        "alternative_localizations": [],
+        "notes": "Confirmed as Metropolitan of Maishan at the Synod of Isaac in 410 and still holding the see in 424. Prat d-Maishan (classical Forat, Sasanian Wahman-Ardashir) was the premier maritime gateway of lower Mesopotamia on the Shatt al-Arab at modern Maqil/Basra. All attested Maishan sees rallied unanimously to Dadishoʿ."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0092,
+          36.1911
+        ]
+      },
+      "properties": {
+        "id": "SYN424-07",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Daniyel (Daniel)",
+        "bishop_name_syr": "ܕܢܝܐܝܠ",
+        "rank": "Metropolitan",
+        "see_name": "Arbil",
+        "see_name_syr": "ܐܪܒܝܠ",
+        "see_variants": [
+          "Arbela",
+          "Irbil",
+          "Ḥadyab (metropolis)"
+        ],
+        "ecclesiastical_province": "Adiabene",
+        "province_note": "4th-ranking Metropolitan Province (Adiabene / Ḥadyab)",
+        "modern_locality": "Erbil (Citadel), Kurdistan Region",
+        "country": "Iraq",
+        "latitude_wgs84": 36.1911,
+        "longitude_wgs84": 44.0092,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, AC I, 40–97",
+          "Fiey, POCN, 54–56",
+          "Barrington Atlas Map 89 F5",
+          "Pleiades 874347",
+          "Syriaca Place 24"
+        ],
+        "alternative_localizations": [],
+        "notes": "Metropolitan of Adiabene, seated at the ancient citadel city of Arbela (modern Erbil) between the Great and Lesser Zab rivers. Already confirmed as metropolitan in 410 (Chabot p. 273) and loyalist leader of northern Mesopotamia in 424."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3958,
+          35.4711
+        ]
+      },
+      "properties": {
+        "id": "SYN424-08",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "ʿAqbalaha (ʿAqballaha)",
+        "bishop_name_syr": "ܥܩܒܐܠܗܐ",
+        "rank": "Metropolitan",
+        "see_name": "Karka d-Beth Slokh",
+        "see_name_syr": "ܟܪܟܐ ܕܒܝܬ ܣܠܘܟ",
+        "see_variants": [
+          "Karka d-Bet Slok",
+          "Karka d'Beth Slokh",
+          "Karkhā d-Bēṯ Slōḵ",
+          "Kirkuk"
+        ],
+        "ecclesiastical_province": "Beth Garmaï",
+        "province_note": "5th-ranking Metropolitan Province (Beth Garmaï / Garamakan)",
+        "modern_locality": "Kirkuk (Citadel), Kirkuk Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 35.4711,
+        "longitude_wgs84": 44.3958,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, AC III, 16–53",
+          "Fiey, POCN, 62–63",
+          "Barrington Atlas Map 91 F1",
+          "Pleiades 893977",
+          "Syriaca Place 108"
+        ],
+        "alternative_localizations": [],
+        "notes": "Metropolitan of Beth Garmaï, confirmed at the Synod of Isaac in 410 and signatory in 424. Karka d-Beth Slokh (modern Kirkuk) was the chief urban stronghold between the Lesser Zab and Diyala rivers and would later suffer famous martyrdoms under Yazdgird II in 446."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.8244,
+          28.9022
+        ]
+      },
+      "properties": {
+        "id": "SYN424-09",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Yazdad",
+        "bishop_name_syr": "ܝܙܕܕ",
+        "rank": "Metropolitan",
+        "see_name": "Rev-Ardashir",
+        "see_name_syr": "ܪܝܘ ܐܪܕܫܝܪ",
+        "see_variants": [
+          "Rew-Ardashir",
+          "Rewardashir",
+          "Rishahr",
+          "Rayshahr"
+        ],
+        "ecclesiastical_province": "Fars",
+        "province_note": "6th-ranking Metropolitan Province (Fars / Beth Parsaye — elevated between 410 and 424)",
+        "modern_locality": "Rishahr (Bushehr Peninsula), Bushehr Province",
+        "country": "Iran",
+        "latitude_wgs84": 28.9022,
+        "longitude_wgs84": 50.8244,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 125–126",
+          "Barrington Atlas Map 94 C4",
+          "Pleiades 922723 (Rishahr)",
+          "Syriaca Place 172"
+        ],
+        "alternative_localizations": [],
+        "notes": "Listed immediately after the five Mesopotamian/Elamite metropolitans established in 410 and ahead of all suffragan bishops, indicating the recognition of Rev-Ardashir (modern Rishahr on the Bushehr Peninsula, Sasanian Persian Gulf port and hub of Persis) as the sixth metropolitan see (Fars), likely formalized under Yahballaha I (420) or Dadishoʿ. Crucial loyalist anchor in Fars counterbalancing the two Fars rebels (Ardashir-Khurrah and Darabgerd)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.2027,
+          37.3326
+        ]
+      },
+      "properties": {
+        "id": "SYN424-10",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Milis (Miles)",
+        "bishop_name_syr": "ܡܝܠܝܣ",
+        "rank": "Suffragan",
+        "see_name": "Qardu",
+        "see_name_syr": "ܩܪܕܘ",
+        "see_variants": [
+          "Beth Qardu",
+          "Qardo",
+          "Corduene",
+          "Gordyene",
+          "Gazarta d-Qardu"
+        ],
+        "ecclesiastical_province": "Nisibis",
+        "province_note": "Suffragan of Nisibis (410 Canon XXI)",
+        "modern_locality": "Cizre / Mount Judi (Cudi Dağı) corridor (Upper Tigris), Şırnak Province",
+        "country": "Turkey",
+        "latitude_wgs84": 37.3326,
+        "longitude_wgs84": 42.2027,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 120–121",
+          "Fiey, Nisibe (1977), 160–176",
+          "Barrington Atlas Map 89 E4",
+          "Pleiades 874435 (Corduene)"
+        ],
+        "alternative_localizations": [],
+        "notes": "Bishop of the mountainous Corduene / Beth Qardu district east of the Upper Tigris (assigned to Nisibis in 410). Placed at Tier B because 5th-century sources designate the whole district (*Qardu*) rather than a single excavated cathedral city (later medieval bishops resided at Tamanon and Gazarta/Cizre)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8567,
+          32.0456
+        ]
+      },
+      "properties": {
+        "id": "SYN424-11",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "ʿAbdishoʿ",
+        "bishop_name_syr": "ܥܒܕܝܫܘܥ",
+        "rank": "Suffragan",
+        "see_name": "Shoshtera",
+        "see_name_syr": "ܫܘܫܛܪܐ",
+        "see_variants": [
+          "Shushtar",
+          "Shushter",
+          "Sostera",
+          "Shustra",
+          "Tustar"
+        ],
+        "ecclesiastical_province": "Beth Huzaye / Elam",
+        "province_note": "Suffragan of Beth Lapaṭ (1st of the Shoshtera loyalist doublet)",
+        "modern_locality": "Shushtar, Khuzestan Province",
+        "country": "Iran",
+        "latitude_wgs84": 32.0456,
+        "longitude_wgs84": 48.8567,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Shoshtera",
+        "dual_claim_type": "Loyalist-Loyalist Doublet (with Milis of Shoshtera, SYN424-22)",
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 134–135",
+          "Fiey, 'L'Élam' (1970)",
+          "Barrington Atlas Map 93 D2",
+          "Pleiades 912953",
+          "Syriaca Place 2545"
+        ],
+        "alternative_localizations": [],
+        "notes": "First of two loyalist bishops of Shoshtera (Shushtar) listed at the 424 synod (the second being Milis, SYN424-22). Despite Canon XXI of 410 prohibiting two bishops in one city (when Shoshtera already had Abishoʿ and Shemʿon Bar Duq), dual episcopal lines—commonly attributed to distinct indigenous Aramaic vs. deported Roman/Greek-speaking Christian congregations in Khuzestan—persisted into 424."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.3847,
+          37.9739
+        ]
+      },
+      "properties": {
+        "id": "SYN424-12",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Daniyel (Daniel)",
+        "bishop_name_syr": "ܕܢܝܐܝܠ",
+        "rank": "Suffragan",
+        "see_name": "Arzon",
+        "see_name_syr": "ܐܪܙܘܢ",
+        "see_variants": [
+          "Arzun",
+          "Arzen",
+          "Arzanene",
+          "Ałzn"
+        ],
+        "ecclesiastical_province": "Nisibis",
+        "province_note": "Suffragan of Nisibis (410 Canon XXI)",
+        "modern_locality": "Arzen ruins (Golamasya, on the Garzan/Yanarsu River near Kurtalan), Siirt Province",
+        "country": "Turkey",
+        "latitude_wgs84": 37.9739,
+        "longitude_wgs84": 41.3847,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, POCN, 56–57",
+          "Fiey, Nisibe, 177–190",
+          "Barrington Atlas Map 89 D3",
+          "Pleiades 874357"
+        ],
+        "alternative_localizations": [],
+        "notes": "Same bishop Daniyel of Arzon confirmed as suffragan of Nisibis in 410. Arzon (Arzanene, ceded by Rome in 363) is archaeologically identified with the extensive walled ruins of Arzen/Golamasya on the Yanarsu (Garzan) River in Siirt Province."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3833,
+          31.9833
+        ]
+      },
+      "properties": {
+        "id": "SYN424-13",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Shemʿon (Simeon)",
+        "bishop_name_syr": "ܫܡܥܘܢ",
+        "rank": "Suffragan",
+        "see_name": "Ḥirta of the Arabs",
+        "see_name_syr": "ܚܝܪܬܐ ܕܛܝܝܐ",
+        "see_variants": [
+          "Ḥirtā d-Ṭayyāyē",
+          "Ḥirta d-Nuʿman",
+          "al-Ḥīra",
+          "Hērt"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Suffragan of the Patriarchal Province (Seleucia-Ctesiphon / Beth Aramaye)",
+        "modern_locality": "al-Ḥīra ruins (near Kufa / Najaf), Najaf Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 31.9833,
+        "longitude_wgs84": 44.3833,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 90–91",
+          "Fiey, AC III, 203–220",
+          "Barrington Atlas Map 91 F5",
+          "Pleiades 894013",
+          "Syriaca Place 99"
+        ],
+        "alternative_localizations": [],
+        "notes": "Bishop of the Lakhmid/Naṣrid Arab client capital of al-Ḥīra (on the desert margin south of Kufa). Loyalist stronghold near the synod venue of Markabta; Catholicos Dadishoʿ was later buried at al-Ḥīra upon his death in 455/456."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.58,
+          30.8
+        ]
+      },
+      "properties": {
+        "id": "SYN424-14",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Abraham",
+        "bishop_name_syr": "ܐܒܪܗܡ",
+        "rank": "Suffragan",
+        "see_name": "Rima",
+        "see_name_syr": "ܪܝܡܐ",
+        "see_variants": [
+          "Beth Rima",
+          "Dayr Mihraq",
+          "Nahr al-Dayr"
+        ],
+        "ecclesiastical_province": "Maishan",
+        "province_note": "Suffragan of Prat d-Maishan (410 Canon XXI)",
+        "modern_locality": "Nahr al-Dayr / Dayr Mihraq riverine corridor (north of Basra along the lower Tigris/Shatt al-Arab), Basra Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 30.8,
+        "longitude_wgs84": 47.58,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, AC III, 272–278",
+          "Fiey, POCN, 126–127"
+        ],
+        "alternative_localizations": [],
+        "notes": "Confirmed in 410 as suffragan of Maishan and signatory in 424. Known in Arabic sources as Nahr al-Dayr / Dayr Mihraq, situated along the lower Tigris–Shatt al-Arab alluvial corridor between Qurna and Basra, though its exact Sasanian site remains unexcavated due to deltaic channel shifts."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3,
+          31.25
+        ]
+      },
+      "properties": {
+        "id": "SYN424-15",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Yoḥannan (John)",
+        "bishop_name_syr": "ܝܘܚܢܢ",
+        "rank": "Suffragan",
+        "see_name": "Nahargor",
+        "see_name_syr": "ܢܗܪܓܘܪ",
+        "see_variants": [
+          "Nhargor",
+          "Nahargur",
+          "Nahr-Gur",
+          "ʿAbdasi"
+        ],
+        "ecclesiastical_province": "Maishan",
+        "province_note": "Suffragan of Prat d-Maishan (410 Canon XXI; later transferred to Patriarchal Province as ʿAbdasi)",
+        "modern_locality": "Lower Tigris / al-Madhar–Qurna alluvial district (Maysan), Maysan Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 31.25,
+        "longitude_wgs84": 47.3,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, AC III, 278–282",
+          "Fiey, POCN, 112–113"
+        ],
+        "alternative_localizations": [],
+        "notes": "Same Yoḥannan confirmed as suffragan of Maishan in 410. Nahargor (lit. 'Canal of Gur' / later Arabized as ʿAbdasi in Eliya of Damascus) lay in the lower Tigris marshland corridor of northern Maishan between Kashkar and Qurna; exact urban ruins unexcavated."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.578,
+          30.8947
+        ]
+      },
+      "properties": {
+        "id": "SYN424-16",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Narsa (Narsai)",
+        "bishop_name_syr": "ܢܪܣܝ",
+        "rank": "Suffragan",
+        "see_name": "Karka [d-Maishan vs. d-Ledan]",
+        "see_name_syr": "ܟܪܟܐ",
+        "see_variants": [
+          "Karka (unqualified)",
+          "Karka d-Maishan (Charax Spasinu / Astarabad-Ardashir)",
+          "Karka d-Ledan (Eran-Khwarrah-Shapur)"
+        ],
+        "ecclesiastical_province": "Maishan",
+        "province_note": "Primary attribution: Maishan (Karka d-Maishan, following positional clustering next to Rima & Nahargor); debated alternative: Beth Huzaye / Elam (Karka d-Ledan)",
+        "modern_locality": "Primary: Jabal Khayyabir / Naysan (Charax Spasinu), Basra Governorate, Iraq; Alternative: Ivan-e Karkheh (Karka d-Ledan), Khuzestan, Iran",
+        "country": "Iraq",
+        "latitude_wgs84": 30.8947,
+        "longitude_wgs84": 47.578,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 n. 4 (Fr.)",
+        "references": [
+          "Fiey, POCN, 100 (Karka d-Maishan) & 99–100 (Karka d-Ledan)",
+          "Barrington Atlas Map 93 B3 (Charax Spasinu) / D2 (Karka d-Ledan)",
+          "Pleiades 912832"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Karka d-Ledan (Ivan-e Karkheh / Eran-Khwarrah-Shapur, Khuzestan, Iran)",
+            "lat": 32.2333,
+            "lon": 48.1333,
+            "note": "Major Sasanian city and suffragan of Beth Huzaye/Elam (founded by Shapur II for deportees); lacks another attested bishop in 424, making it a credible alternative to Karka d-Maishan."
+          }
+        ],
+        "notes": "The Syriac text gives only unqualified 'Narsa, bishop of Karka'. Its immediate placement after Abraham of Rima (SYN424-14) and Yoḥannan of Nahargor (SYN424-15)—the other two suffragans of Maishan—strongly favors Karka d-Maishan (Charax Spasinu, modern Jabal Khayyabir), as argued by Chabot and Fiey (POCN 100, who even wonder if Narsa is the same individual as Maraï of 410). However, Karka d-Ledan (Khuzestan) is also absent from the 424 list, keeping the attribution formally ambiguous (Tier C)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.45,
+          34.35
+        ]
+      },
+      "properties": {
+        "id": "SYN424-17",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Narsa (Narsai)",
+        "bishop_name_syr": "ܢܪܣܝ",
+        "rank": "Suffragan",
+        "see_name": "Ra[dan]i (MS: Rai)",
+        "see_name_syr": "ܪܕܢܝ (MS: ܪܝ)",
+        "see_variants": [
+          "Radani",
+          "Radhan",
+          "Rāḏān",
+          "Rai (MS scribal corruption)"
+        ],
+        "ecclesiastical_province": "Beth Garmaï",
+        "province_note": "Suffragan of Beth Garmaï (410 Canon XXI; later medieval Radhan linked to Patriarchal Province)",
+        "modern_locality": "Radhan district along the ʿAdhaim / Radhan river valley (between Tuz Khurmatu and Samarra), Salah al-Din / Diyala border",
+        "country": "Iraq",
+        "latitude_wgs84": 34.35,
+        "longitude_wgs84": 44.45,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": "Rai / Ra[dan]i (Textual Doublet)",
+        "dual_claim_type": "Scribal Corruption Doublet (MS reads 'Rai', emended to 'Ra[dan]i'; distinct from Dawid of Ray, SYN424-28)",
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 n. 5 (Fr.); cf. 410 Canon XXI",
+        "references": [
+          "Fiey, AC III, 76–81",
+          "Fiey, POCN, 122",
+          "Barrington Atlas Map 91 F3 (Radani fl.)"
+        ],
+        "alternative_localizations": [],
+        "notes": "The single manuscript (Alqosh Syr. 169) reads 'Narsa of Rai' (ܪܝ), creating an apparent doublet with Dawid of Ray (SYN424-28). Chabot and Fiey convincingly emend ܪܝ to ܪܕܢܝ (Radani), because (1) 'Narsaï of Radani' was explicitly confirmed as a suffragan of Beth Garmaï in Canon XXI of 410, and (2) SYN424-17 stands directly amid Mesopotamian/Beth Garmaï suffragans (Kashkar, Lashom, Ḥarbat Gelal), whereas Dawid of Ray sits in the Khorasan/Iranian Plateau cluster."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.2981,
+          32.1881
+        ]
+      },
+      "properties": {
+        "id": "SYN424-18",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Mari",
+        "bishop_name_syr": "ܡܐܪܝ",
+        "rank": "Suffragan",
+        "see_name": "Kashkar",
+        "see_name_syr": "ܟܫܟܪ",
+        "see_variants": [
+          "Kaskar",
+          "Kaškar",
+          "Wasit (twin city across the Tigris)"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Senior suffragan of the Patriarchal Province (nāṭar kursyā, guardian of the vacant throne)",
+        "modern_locality": "Kaskar / Old Wasit archaeological site (east bank of old Tigris / Shatt al-Gharraf), Wasit Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 32.1881,
+        "longitude_wgs84": 46.2981,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Kashkar",
+        "dual_claim_type": "Loyalist vs. Rebel Rivalry (vs. ʿAbnir of Kashkar, SYN424-45)",
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, AC III, 151–187",
+          "Fiey, POCN, 102–103",
+          "Barrington Atlas Map 91 G5",
+          "Pleiades 894025",
+          "Syriaca Place 111 & 2323"
+        ],
+        "alternative_localizations": [],
+        "notes": "Loyalist bishop of Kashkar, the prestigious second see of Beth Aramaye whose bishop served as right arm of the Catholicos and interim administrator (nāṭar kursyā) during patriarchal vacancies. Directly contested by the excommunicated rebel ʿAbnir of Kashkar (SYN424-45), highlighting acute factional division in the patriarchal heartland."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.435,
+          35.125
+        ]
+      },
+      "properties": {
+        "id": "SYN424-19",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Baṭa",
+        "bishop_name_syr": "ܒܛܐ",
+        "rank": "Suffragan",
+        "see_name": "Lashom",
+        "see_name_syr": "ܠܫܘܡ",
+        "see_variants": [
+          "Lasom",
+          "Lašōm",
+          "Lasim"
+        ],
+        "ecclesiastical_province": "Beth Garmaï",
+        "province_note": "Suffragan of Beth Garmaï (410 Canon XXI)",
+        "modern_locality": "Lasim / Daquq micro-district (southwest of Daquq, ~9 hours south of Kirkuk), Kirkuk Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 35.125,
+        "longitude_wgs84": 44.435,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, AC III, 54–66",
+          "Fiey, POCN, 106–107",
+          "Budge, Book of Governors, II, 213"
+        ],
+        "alternative_localizations": [],
+        "notes": "Same bishop Baṭa confirmed as suffragan of Beth Garmaï in 410. Placed by Syriac itineraries nine hours south of Kirkuk near Daquq; Budge and Fiey associate it with the village/mound of Lasim immediately southwest of Daquq, though unexcavated (Tier B)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.75,
+          35.65
+        ]
+      },
+      "properties": {
+        "id": "SYN424-20",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Yawsep (Joseph)",
+        "bishop_name_syr": "ܝܘܣܦ",
+        "rank": "Suffragan",
+        "see_name": "Ḥarbat Gelal",
+        "see_name_syr": "ܚܪܒܬ ܓܠܠ",
+        "see_variants": [
+          "Harbgelal",
+          "Hrbath Glal",
+          "Ḫirbat Ğalāl",
+          "Ḥarbaṯ Glāl"
+        ],
+        "ecclesiastical_province": "Beth Garmaï",
+        "province_note": "Suffragan of Beth Garmaï (410 Canon XXI)",
+        "modern_locality": "Unlocalized; debated within northern Beth Garmaï / Natosharagan (between Kirkuk, Chamchamal, and the Lesser Zab foothills), Kirkuk / Sulaymaniyah border",
+        "country": "Iraq",
+        "latitude_wgs84": 35.65,
+        "longitude_wgs84": 44.75,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); also 410 Canon XXI",
+        "references": [
+          "Fiey, AC III, 136–138",
+          "Fiey, POCN, 92",
+          "Nováček et al., BEO (OpenEdition 8336)"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Qara Anjir / Galala (Choman / Rawanduz or Chamchamal basin)",
+            "lat": 35.56,
+            "lon": 44.62,
+            "note": "Hoffmann and recent archaeological surveys in Iraqi Kurdistan debate multiple Galala/Qara Anjir candidates in northern Beth Garmaï (Natosharagan)."
+          }
+        ],
+        "notes": "Same bishop Yawsep confirmed under Karka d-Beth Slokh in 410. Frequently paired with Shahrgard in early Syriac texts (e.g., Acts of Mar Mari), pointing to northern Beth Garmaï / Natosharagan, but its exact Sasanian site remains unexcavated and hotly debated (Tier C)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.65,
+          38.12
+        ]
+      },
+      "properties": {
+        "id": "SYN424-21",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Yoḥannan (John)",
+        "bishop_name_syr": "ܝܘܚܢܢ",
+        "rank": "Suffragan",
+        "see_name": "Ostan d-Arzon",
+        "see_name_syr": "ܐܘܣܛܢ ܕܐܪܙܘܢ",
+        "see_variants": [
+          "Austan d-Arzon",
+          "Aoustan d'Arzun",
+          "Baita d'Aoustan",
+          "Ostān d-Arzōn"
+        ],
+        "ecclesiastical_province": "Nisibis",
+        "province_note": "Suffragan of Nisibis (410 Canon XXI; canonical sister-see to Arzon city)",
+        "modern_locality": "Upper Arzanene / Garzan–Siirt–Bitlis corridor (royal domain of Arzon), Siirt / Bitlis Provinces",
+        "country": "Turkey",
+        "latitude_wgs84": 38.12,
+        "longitude_wgs84": 41.65,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); cf. 410 Canon XXI",
+        "references": [
+          "Fiey, POCN, 57",
+          "Fiey, Nisibe, 181–183",
+          "Hübschmann, Altarmenische Ortsnamen"
+        ],
+        "alternative_localizations": [],
+        "notes": "Middle Persian loanword ostān ('royal crown domain / administrative canton') of Arzon. Distinct canonical jurisdiction from the city of Arzon (Daniyel, SYN424-12), already recognized in 410 (Samuel 'of Arzon for Baita d-Aoustan'). Placed in the northern/eastern upland corridor of Arzanene toward Siirt/Bitlis (some scholars compare Armenian Ingilene/Angeł-tun, though Fiey places it within Persian Arzanene)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8567,
+          32.0456
+        ]
+      },
+      "properties": {
+        "id": "SYN424-22",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Milis (Miles)",
+        "bishop_name_syr": "ܡܝܠܝܣ",
+        "rank": "Suffragan",
+        "see_name": "Shoshtera",
+        "see_name_syr": "ܫܘܫܛܪܐ",
+        "see_variants": [
+          "Shushtar",
+          "Shushter",
+          "Sostera",
+          "Shustra",
+          "Tustar"
+        ],
+        "ecclesiastical_province": "Beth Huzaye / Elam",
+        "province_note": "Suffragan of Beth Lapaṭ (2nd of the Shoshtera loyalist doublet)",
+        "modern_locality": "Shushtar, Khuzestan Province",
+        "country": "Iran",
+        "latitude_wgs84": 32.0456,
+        "longitude_wgs84": 48.8567,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Shoshtera",
+        "dual_claim_type": "Loyalist-Loyalist Doublet (with ʿAbdishoʿ of Shoshtera, SYN424-11)",
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 n. 7 (Fr.)",
+        "references": [
+          "Fiey, POCN, 134–135",
+          "Fiey, 'L'Élam' (1970)",
+          "Barrington Atlas Map 93 D2",
+          "Pleiades 912953"
+        ],
+        "alternative_localizations": [],
+        "notes": "Second loyalist bishop of Shoshtera attested at Markabta alongside ʿAbdishoʿ (SYN424-11). Reflects the notorious persistence of dual episcopacy in Khuzestan's major deportation/indigenous cities (or a co-bishop/retired incumbent situation) despite the 410 canonical ban on two bishops per city."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.1925,
+          37.6628
+        ]
+      },
+      "properties": {
+        "id": "SYN424-23",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Barshabba (Barsaba)",
+        "bishop_name_syr": "ܒܪܫܒܐ",
+        "rank": "Suffragan",
+        "see_name": "Merv",
+        "see_name_syr": "ܡܪܘ",
+        "see_variants": [
+          "Marw",
+          "Margiana",
+          "Antiochia Margiana",
+          "Gyaur Kala"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Khorasan / Margiana (elevated to Metropolitanate by 544)",
+        "modern_locality": "Ancient Merv (Gyaur Kala / Erk Kala, near Baýramaly), Mary Province",
+        "country": "Turkmenistan",
+        "latitude_wgs84": 37.6628,
+        "longitude_wgs84": 62.1925,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 110–111",
+          "Fiey, 'Chrétientés syriaques d'Iran' (1979)",
+          "Barrington Atlas Map 98 D2",
+          "Pleiades 961918",
+          "Syriaca Place 137"
+        ],
+        "alternative_localizations": [],
+        "notes": "Earliest synodally attested bishop of Merv (Sasanian Gyaur Kala on the Murghab oasis), legendary namesake of the apostle of Khorasan (Mar Barshabba). Demonstrates the vast eastern reach of the Church of the East along the Silk Road by 424 and the staunch loyalty of the Khorasanian episcopate to Dadishoʿ."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.1997,
+          34.3482
+        ]
+      },
+      "properties": {
+        "id": "SYN424-24",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Yazdoy (Yazdwi)",
+        "bishop_name_syr": "ܝܙܕܘܝ",
+        "rank": "Suffragan",
+        "see_name": "Herat",
+        "see_name_syr": "ܗܪܝܘ",
+        "see_variants": [
+          "Haryo",
+          "Harew",
+          "Harēw",
+          "Aria",
+          "Artacoana"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Khorasan / Aria (later Metropolitanate of Herat by 585)",
+        "modern_locality": "Herat (Old City), Herat Province",
+        "country": "Afghanistan",
+        "latitude_wgs84": 34.3482,
+        "longitude_wgs84": 62.1997,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 89–90",
+          "Barrington Atlas Map 98 D4 (Alexandria in Ariis / Artacoana)",
+          "Pleiades 961874"
+        ],
+        "alternative_localizations": [],
+        "notes": "First attested bishop of Herat (Syriac Haryo / Middle Persian Harēw) on the Hari Rud oasis of western Afghanistan. Easternmost inland Iranian-frontier bishopric participating in the restoration of Dadishoʿ."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.86,
+          30.96
+        ]
+      },
+      "properties": {
+        "id": "SYN424-25",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Afrid (Aprid)",
+        "bishop_name_syr": "ܐܦܪܝܕ",
+        "rank": "Suffragan",
+        "see_name": "Segistan",
+        "see_name_syr": "ܣܓܣܬܢ",
+        "see_variants": [
+          "Sakastan",
+          "Sistan",
+          "Sijistan",
+          "Zarang / Zaranj"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Sakastan / Sistan (southeastern Iranian frontier)",
+        "modern_locality": "Sistan basin / Zaranj–Nad-i Ali–Dahan-e Gholaman region, Nimruz Province / Sistan and Baluchestan",
+        "country": "Afghanistan / Iran",
+        "latitude_wgs84": 30.96,
+        "longitude_wgs84": 61.86,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 129–130",
+          "Barrington Atlas Map 3 D4 (Drangiana / Sakastene)"
+        ],
+        "alternative_localizations": [],
+        "notes": "Bishop of the Sasanian frontier province of Sakastan (Sistan / Helmand basin). Placed at Tier B around Zaranj (ancient Zarang, the Sasanian provincial capital) because the 424 acts name the entire region (*Segistan*) without specifying the exact cathedral town (later medieval bishops also sat at Zaranj, Bust, and Farah)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.7958,
+          36.2133
+        ]
+      },
+      "properties": {
+        "id": "SYN424-26",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Dawid (David)",
+        "bishop_name_syr": "ܕܘܝܕ",
+        "rank": "Suffragan",
+        "see_name": "Abrashahr",
+        "see_name_syr": "ܐܒܪܫܗܪ",
+        "see_variants": [
+          "Abrasahar",
+          "Aparshahr",
+          "Nishapur (district)",
+          "Tus–Nishapur"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Khorasan (named in 410 Canon XXI among remote Iranian sees)",
+        "modern_locality": "Nishapur / Shadyakh district (Abrashahr), Razavi Khorasan Province",
+        "country": "Iran",
+        "latitude_wgs84": 36.2133,
+        "longitude_wgs84": 58.7958,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); cf. 410 Canon XXI",
+        "references": [
+          "Fiey, POCN, 45–46",
+          "Barrington Atlas Map 96 D2 (Abarshahr / Nev-Shapur)"
+        ],
+        "alternative_localizations": [],
+        "notes": "Bishop of the Khorasanian province/district of Abrashahr (Middle Persian Aparšahr), centered on Sasanian Nev-Shapur (modern Nishapur) and extending toward Tus. Tier B because 'Abrashahr' denotes the broader administrative district rather than a pinpointed excavated cathedral."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4439,
+          36.8427
+        ]
+      },
+      "properties": {
+        "id": "SYN424-27",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Domaṭ (Domitian / Domat)",
+        "bishop_name_syr": "ܕܘܡܛ",
+        "rank": "Suffragan",
+        "see_name": "Sawita d-Gorgan",
+        "see_name_syr": "ܫܘܝܬܐ ܕܓܘܪܓܢ (emend. ܫܒܝܬܐ)",
+        "see_variants": [
+          "Shawita d-Gorgan",
+          "Sabyuta d-Gorgan (Captivity/Deportation of Gurgan)",
+          "Hyrcania",
+          "Astarabad / Jurjan"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Hyrcania / Gurgan (southeast Caspian steppe)",
+        "modern_locality": "Unlocalized deportation settlement in the Gorgan plain (Hyrcania; plausibly near Astarabad/modern Gorgan or ancient Jurjan/Gonbad-e Kavus), Golestan Province",
+        "country": "Iran",
+        "latitude_wgs84": 36.8427,
+        "longitude_wgs84": 54.4439,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 n. 8 (Fr.)",
+        "references": [
+          "Fiey, POCN, 86",
+          "Fiey, 'Médie chrétienne' (1970)",
+          "Barrington Atlas Map 96 B2 (Hyrcania)"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Ancient Jurjan / Dasht-e Qalʿeh (near Gonbad-e Kavus)",
+            "lat": 37.25,
+            "lon": 55.17,
+            "note": "Alternative urban center of Sasanian/early Islamic Gurgan along the Gorgan River and Great Wall of Gorgan."
+          }
+        ],
+        "notes": "The MS reads šawītā ('couch/plain'?), almost universally emended by Chabot and Fiey to šabyūtā ('captivity/deportation', paralleling Ḥaṭṭa of the 'captivity of Balashpar', SYN424-39). Bishop Domaṭ (Latin/Greek Domitius/Domitianus) evidently ministered to Roman Christian captives deported to Hyrcania; the exact deportee colony in the Gorgan plain is unlocalized (Tier C)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4344,
+          35.5975
+        ]
+      },
+      "properties": {
+        "id": "SYN424-28",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Dawid (David)",
+        "bishop_name_syr": "ܕܘܝܕ",
+        "rank": "Suffragan",
+        "see_name": "Ray",
+        "see_name_syr": "ܪܝ",
+        "see_variants": [
+          "Rai",
+          "Rhagae",
+          "Beth Raziqaye",
+          "Shahr-e Rey"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Media / Ray (named in 410 Canon XXI as Beth Raziqaye; later Metropolitanate in 790)",
+        "modern_locality": "Shahr-e Rey (southern Tehran), Tehran Province",
+        "country": "Iran",
+        "latitude_wgs84": 35.5975,
+        "longitude_wgs84": 51.4344,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Rai / Ra[dan]i (Textual Doublet)",
+        "dual_claim_type": "True See of Ray (distinct from scribal corruption 'Rai' for Ra[dan]i, SYN424-17)",
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); cf. 410 Canon XXI",
+        "references": [
+          "Fiey, POCN, 123–124",
+          "Barrington Atlas Map 96 A3 (Rhagai)",
+          "Pleiades 942466",
+          "Syriaca Place 171"
+        ],
+        "alternative_localizations": [],
+        "notes": "First attested bishop of Ray (ancient Rhagae / Beth Raziqaye, modern Shahr-e Rey), the strategic northern Iranian plateau crossroads linking Media and Khorasan. Unlike SYN424-17 (Narsa of Ra[dan]i), Dawid appears squarely within the Khorasan–Caspian–Plateau block (#20–25)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.65,
+          35.26
+        ]
+      },
+      "properties": {
+        "id": "SYN424-29",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Addai (Adai)",
+        "bishop_name_syr": "ܐܕܝ",
+        "rank": "Suffragan",
+        "see_name": "Outer Ariwan [vs. Mahoze d-Ariwan]",
+        "see_name_syr": "ܐܪܝܘܢ ܕܥܒܪܐ",
+        "see_variants": [
+          "Ariwan d-ʿAbra",
+          "Arewan d'ʿAbra",
+          "Outer Ariwan",
+          "Mahoze d-Ariwan"
+        ],
+        "ecclesiastical_province": "Beth Garmaï",
+        "province_note": "Suffragan of Beth Garmaï (410 Canon XXI lists 'Arewan' under Karka d-Beth Slokh)",
+        "modern_locality": "Unlocalized; debated between western Beth Garmaï (near the Lesser Zab–Tigris confluence / Hawija–al-Zab) and a trans-riverine district across the Tigris/Zab",
+        "country": "Iraq",
+        "latitude_wgs84": 35.26,
+        "longitude_wgs84": 43.65,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, AC III, 91–94",
+          "Fiey, POCN, 108",
+          "Chabot 1902, 285 & 677"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Jabal Hamrin / lower ʿAdhaim crossing",
+            "lat": 34.7,
+            "lon": 44.1,
+            "note": "Alternative proposed siting for Mahoze d-Ariwan along the southern margin of Beth Garmaï."
+          }
+        ],
+        "notes": "Syriac 'Ariwan d-ʿAbra' (lit. 'Ariwan of the crossing / beyond', translated 'Outer Ariwan'). Generally identified by Fiey and Wilmshurst with the Beth Garmaï suffragan see of Mahoze d-Ariwan (attested in 410, 486, 554–605), though the qualifier d-ʿAbra ('beyond/outer') has prompted debate over whether it lay across the Tigris or Lesser Zab; exact site unexcavated (Tier C)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9333,
+          33.1167
+        ]
+      },
+      "properties": {
+        "id": "SYN424-30",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Ṣaṣar (Sasar)",
+        "bishop_name_syr": "ܨܨܪ",
+        "rank": "Suffragan",
+        "see_name": "Beth Daraye",
+        "see_name_syr": "ܒܝܬ ܕܪܝܐ",
+        "see_variants": [
+          "Beit Daraye",
+          "Ba Daraya",
+          "Bādarāyā",
+          "Badra"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Suffragan of the Patriarchal Province (eastern Beth Aramaye)",
+        "modern_locality": "Badra / Jassan district (eastern Wasit piedmont), Wasit Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 33.1167,
+        "longitude_wgs84": 45.9333,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, AC III, 194–202",
+          "Fiey, POCN, 61–62"
+        ],
+        "alternative_localizations": [],
+        "notes": "First attested bishop of Beth Daraye (Arabic Bādarāyā, preserved in modern Badra on the eastern alluvial piedmont toward the Zagros foothills). Placed at Tier B as a well-defined micro-district whose late antique cathedral remains unexcavated."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.7964,
+          38.1286
+        ]
+      },
+      "properties": {
+        "id": "SYN424-31",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "ʿAtiq (Atiq)",
+        "bishop_name_syr": "ܥܬܝܩ",
+        "rank": "Suffragan",
+        "see_name": "Beth Moksaye",
+        "see_name_syr": "ܒܝܬ ܡܘܟܣܝܐ",
+        "see_variants": [
+          "Beit Moksaye",
+          "Moxoene",
+          "Moks",
+          "Müküs",
+          "Bahçesaray"
+        ],
+        "ecclesiastical_province": "Nisibis",
+        "province_note": "Suffragan of Nisibis (410 Canon XXI)",
+        "modern_locality": "Unlocalized seat in the Moks (Bahçesaray / Müküs) mountain canton south of Lake Van, Van Province",
+        "country": "Turkey",
+        "latitude_wgs84": 38.1286,
+        "longitude_wgs84": 42.7964,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); cf. 410 Canon XXI",
+        "references": [
+          "Fiey, POCN, 64–65",
+          "Fiey, Nisibe, 190–194",
+          "Barrington Atlas Map 89 F3 (Moxoene)"
+        ],
+        "alternative_localizations": [],
+        "notes": "Mountainous Armenian–Syriac frontier canton of Moxoene (Armenian Mokkʿ, Syriac Beth Moksaye) ceded to Persia in 363 and placed under Nisibis in 410. Although the highland valley of Bahçesaray/Müküs preserves the district name, no 5th-century episcopal center has been archaeologically identified (Tier C)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.5789,
+          40.0047
+        ]
+      },
+      "properties": {
+        "id": "SYN424-32",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Arṭashahr (Ardashir)",
+        "bishop_name_syr": "ܐܪܛܫܗܪ",
+        "rank": "Suffragan",
+        "see_name": "Armenia",
+        "see_name_syr": "ܐܪܡܢܝܐ",
+        "see_variants": [
+          "Persarmenia",
+          "Arminiyya"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Frontier Diocese for East Syriac Christians in Persarmenia (later attached to Nisibis in the Umayyad period)",
+        "modern_locality": "Persarmenia — Ararat Plain administrative core (Dvin / Artashat corridor; alternatively Lake Van / Vaspurakan borderlands)",
+        "country": "Armenia",
+        "latitude_wgs84": 40.0047,
+        "longitude_wgs84": 44.5789,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 56",
+          "Fiey, Nisibe, 240–244",
+          "Barrington Atlas Map 89 H1 (Dvin / Artaxata)"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Lake Van / Vaspurakan–Taron borderlands (eastern Turkey)",
+            "lat": 38.5,
+            "lon": 43.38,
+            "note": "Some scholars suggest the East Syriac diocese of 'Armenia' served Syriac-speaking communities along the southern Persarmenian frontier near Lake Van."
+          }
+        ],
+        "notes": "Earliest synodal attestation of an East Syriac bishop of 'Armenia' (Arṭashahr, bearing a Persian name, right on the eve of the 428 abolition of the Arsacid Armenian monarchy by Bahram V). Represents the Syriac-rite Christian hierarchy operating in Sasanian Persarmenia alongside the Armenian Church; placed at Tier B at the Persarmenian political core (Dvin/Artashat)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.4872,
+          37.0925
+        ]
+      },
+      "properties": {
+        "id": "SYN424-33",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Qiris (Cyrus)",
+        "bishop_name_syr": "ܩܝܪܝܣ",
+        "rank": "Suffragan",
+        "see_name": "Dasen",
+        "see_name_syr": "ܕܣܢ",
+        "see_variants": [
+          "Beth Dasen",
+          "Dasen and Beth Ture"
+        ],
+        "ecclesiastical_province": "Adiabene",
+        "province_note": "Suffragan of Adiabene (410 Canon XXI)",
+        "modern_locality": "Unlocalized seat in the Dasen mountain district (Sapna valley / Amadiya–Berwari–Zibar / upper Great Zab), Dohuk Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 37.0925,
+        "longitude_wgs84": 43.4872,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); cf. 410 Canon XXI",
+        "references": [
+          "Fiey, AC I, 224–230",
+          "Fiey, POCN, 73–74",
+          "Wilmshurst 2000, 128–132"
+        ],
+        "alternative_localizations": [],
+        "notes": "Suffragan of Adiabene covering the rugged Zagros highland zone north of Marga (Sapna valley, Amadiya, Berwari, and Lower Tiyari along the upper Great Zab). Because no 5th-century cathedral town is archaeologically pinpointed, placed as Tier C using the Sapna/Amadiya corridor centroid."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.7408,
+          37.5744
+        ]
+      },
+      "properties": {
+        "id": "SYN424-34",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Mara",
+        "bishop_name_syr": "ܡܪܐ",
+        "rank": "Suffragan",
+        "see_name": "Beth Bagash",
+        "see_name_syr": "ܒܝܬ ܒܓܫ",
+        "see_variants": [
+          "Beit Bagas",
+          "Beth Bgash",
+          "Bēṯ Bgaš"
+        ],
+        "ecclesiastical_province": "Adiabene",
+        "province_note": "Suffragan of Adiabene (410 Canon XXI)",
+        "modern_locality": "Unlocalized seat in the Hakkari / Upper Great Zab highland district (Çölemerik–Başkale–Albak), Hakkari Province",
+        "country": "Turkey",
+        "latitude_wgs84": 37.5744,
+        "longitude_wgs84": 43.7408,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.); cf. 410 Canon XXI",
+        "references": [
+          "Fiey, AC I, 230–234",
+          "Fiey, POCN, 61",
+          "Wilmshurst 2000, 285"
+        ],
+        "alternative_localizations": [],
+        "notes": "Highland suffragan see of Adiabene spanning the upper Great Zab / Hakkari valleys north of Dasen (including Albak / Başkale and Çölemerik). Exact Sasanian episcopal residence unknown (Tier C)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.668,
+          32.6546
+        ]
+      },
+      "properties": {
+        "id": "SYN424-35",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Aphrahaṭ (Aprahat)",
+        "bishop_name_syr": "ܐܦܪܗܛ",
+        "rank": "Suffragan",
+        "see_name": "Isfahan",
+        "see_name_syr": "ܐܣܦܗܢ",
+        "see_variants": [
+          "Ispahan",
+          "Spahan",
+          "Gay / Jay",
+          "Gabae"
+        ],
+        "ecclesiastical_province": "Beth Huzaye / Elam",
+        "province_note": "Assigned to Beth Huzaye / Elam in Fiey (POCN 96) and later synods; in 424 transitional between Elam and the Exterior Iranian plateau",
+        "modern_locality": "Isfahan (ancient Jay / Shahrestan), Isfahan Province",
+        "country": "Iran",
+        "latitude_wgs84": 32.6546,
+        "longitude_wgs84": 51.668,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 96–97",
+          "Barrington Atlas Map 94 C1 (Gabae / Aspadana)",
+          "Pleiades 922668"
+        ],
+        "alternative_localizations": [],
+        "notes": "Earliest synodal attestation of Isfahan (Sasanian Spahan / Gay / Jay, situated on the Zayandeh Rud oasis). Not yet listed among the four core suffragans of Beth Huzaye in 410, but subsequently incorporated into the metropolitan province of Beth Huzaye/Elam."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.5,
+          37.25
+        ]
+      },
+      "properties": {
+        "id": "SYN424-36",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Ardaq",
+        "bishop_name_syr": "ܐܪܕܩ",
+        "rank": "Suffragan",
+        "see_name": "Maskna of Qurad",
+        "see_name_syr": "ܡܫܟܢܐ ܕܩܘܪܕ",
+        "see_variants": [
+          "Mashkna of Qurad",
+          "Mashkena d-Qurdu",
+          "Mašknā d-Qūrād",
+          "Tent/Encampment of the Kurds / Qardu"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Unassigned / Pastoral-Frontier Diocese (likely northern Mesopotamia / Zagros foothills)",
+        "modern_locality": "Completely unlocalized; conjectural placement in the Qardu / northern Zagros pastoral zone",
+        "country": "Iraq / Turkey",
+        "latitude_wgs84": 37.25,
+        "longitude_wgs84": 42.5,
+        "confidence_tier": "Tier C - Unlocalized or Ambiguous",
+        "confidence_code": "C",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 n. 10 (Fr.)",
+        "references": [
+          "Fiey, POCN, 110",
+          "Chabot 1902, 285 & 678",
+          "Wilmshurst 2011"
+        ],
+        "alternative_localizations": [
+          {
+            "name": "Fars / Zagros nomadic Qurt (Kurd) pastoral zone",
+            "lat": 30.2,
+            "lon": 52.0,
+            "note": "Given Ardaq's placement immediately between Aphrahaṭ of Isfahan (SYN424-35) and Yazdoy of Iṣṭakhr (SYN424-37), some scholars note a possible Zagros/Fars nomadic-tent bishopric among Iranian pastoralists (Middle Persian kurt / kurd)."
+          }
+        ],
+        "notes": "Hapax toponym in the Synodicon Orientale: literally 'the Tent/Tabernacle/Encampment (mašknā) of Qurad (or Qurdu/Kurds)'. Wholly unlocalized (Tier C). Its juxtaposition in the signatory list between Isfahan and Iṣṭakhr raises the intriguing possibility of a mobile pastoral bishopric in the Zagros/Fars uplands alongside the more traditional Qardu/Upper Tigris hypothesis."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.9094,
+          29.9808
+        ]
+      },
+      "properties": {
+        "id": "SYN424-37",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Yazdoy (Yazdwi / Zadoi)",
+        "bishop_name_syr": "ܝܙܕܘܝ",
+        "rank": "Suffragan",
+        "see_name": "Iṣṭakhr",
+        "see_name_syr": "ܐܣܛܟܪ",
+        "see_variants": [
+          "Istahar",
+          "Stakhr",
+          "Estakhr",
+          "Persepolis (nearby)"
+        ],
+        "ecclesiastical_province": "Fars",
+        "province_note": "Suffragan of Fars (Rev-Ardashir)",
+        "modern_locality": "Iṣṭakhr ruins (5 km north of Persepolis, Marvdasht County), Fars Province",
+        "country": "Iran",
+        "latitude_wgs84": 29.9808,
+        "longitude_wgs84": 52.9094,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 97",
+          "Barrington Atlas Map 94 D3 (Stakhr / Istakhr)",
+          "Pleiades 922731"
+        ],
+        "alternative_localizations": [],
+        "notes": "First attested bishop of Iṣṭakhr (Middle Persian Stakhr), ancestral dynastic and Zoroastrian cult center of the Sasanian house 5 km north of Persepolis. Notably, Iṣṭakhr backed Dadishoʿ in 424 even while the other two inland Fars sees (Ardashir-Khurrah and Darabgerd) joined the rebellion."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.7468,
+          24.3643
+        ]
+      },
+      "properties": {
+        "id": "SYN424-38",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Yoḥannan (John)",
+        "bishop_name_syr": "ܝܘܚܢܢ",
+        "rank": "Suffragan",
+        "see_name": "Mazon",
+        "see_name_syr": "ܡܙܘܢ",
+        "see_variants": [
+          "Mazun",
+          "Beth Mazunaye",
+          "Māzūn",
+          "Oman"
+        ],
+        "ecclesiastical_province": "Fars",
+        "province_note": "Suffragan of Fars / Beth Qatraye maritime sphere (Arabian shore of the Persian Gulf / Sea of Oman)",
+        "modern_locality": "Northern Oman coastal plain (Sohar / Al Batinah coast, ancient Mazun)",
+        "country": "Oman",
+        "latitude_wgs84": 24.3643,
+        "longitude_wgs84": 56.7468,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 110",
+          "Potts, Arabian Gulf in Antiquity II",
+          "Barrington Atlas Map 3 C5 (Omana / Mazun)"
+        ],
+        "alternative_localizations": [],
+        "notes": "Earliest attested bishop of Mazon (Middle Persian Mazūn, modern Oman and UAE coast), the southernmost see represented at Markabta. Placed at Tier B at Sohar (the Sasanian administrative/maritime anchor of Mazun), as the 424 text designates the entire coastal province."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8614,
+          34.4589
+        ]
+      },
+      "properties": {
+        "id": "SYN424-39",
+        "category": "Loyalist Bishop",
+        "allegiance": "Loyalist",
+        "bishop_name_en": "Ḥaṭṭa (Hatita)",
+        "bishop_name_syr": "ܚܛܐ",
+        "rank": "Suffragan",
+        "see_name": "Captivity of Balashpar",
+        "see_name_syr": "ܫܒܝܬܐ ܕܒܠܫܦܪ",
+        "see_variants": [
+          "Sabyutā d-Balashpar",
+          "Deportation of Beth Lashpar",
+          "Balashpar",
+          "Ḥulwan",
+          "Holwan"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Media / Zagros Gates (later Metropolitanate of Ḥulwan)",
+        "modern_locality": "Sar-e Pol-e Zahab (ancient Ḥulwan / Balashpar), Kermanshah Province",
+        "country": "Iran",
+        "latitude_wgs84": 34.4589,
+        "longitude_wgs84": 45.8614,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Balashpar",
+        "dual_claim_type": "Loyalist vs. Rebel Rivalry (Deportee Community Bishop Ḥaṭṭa vs. Territorial Rebel Bar Yakwi, SYN424-48)",
+        "source_citation": "Synodicon Orientale, Chabot p. 43 (Syr.) / p. 285 (Fr.)",
+        "references": [
+          "Fiey, POCN, 93–94",
+          "Fiey, 'Médie chrétienne' (1970)",
+          "Barrington Atlas Map 92 B3 (Chala / Holwan)",
+          "Pleiades 903024"
+        ],
+        "alternative_localizations": [],
+        "notes": "Bishop specifically styled 'of the captivity (šabyūtā) of Balashpar'—i.e., the Roman Christian deportee community settled at the strategic Zagros Gates pass (modern Sar-e Pol-e Zahab). Directly juxtaposed with the excommunicated rebel Bar Yakwi 'of Balashpar' (SYN424-48), illustrating how deportee bishops aligned with the centralized Catholicosate against local/territorial rivals."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.6706,
+          31.3183
+        ]
+      },
+      "properties": {
+        "id": "SYN424-40",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Baṭi (Baṭai)",
+        "bishop_name_syr": "ܒܛܝ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Hormizd-Ardashir",
+        "see_name_syr": "ܗܘܪܡܝܙܕ ܐܪܕܫܝܪ",
+        "see_variants": [
+          "Hormizd-Ardasir",
+          "Suq al-Ahwaz",
+          "Ahvaz",
+          "Beth Huzaye (city)"
+        ],
+        "ecclesiastical_province": "Beth Huzaye / Elam",
+        "province_note": "Core suffragan see of Beth Huzaye / Elam (410 Canon XXI)",
+        "modern_locality": "Ahvaz, Khuzestan Province",
+        "country": "Iran",
+        "latitude_wgs84": 31.3183,
+        "longitude_wgs84": 48.6706,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, POCN, 91–92",
+          "Wood 2013, ch. 1",
+          "Barrington Atlas Map 93 D3",
+          "Pleiades 912867"
+        ],
+        "alternative_localizations": [],
+        "notes": "Named first among the eleven excommunicated rebels and widely recognized as the ringleader of the anti-Dadishoʿ opposition (possibly identical to the Baṭai earlier censured under Isaac in 410). Hormizd-Ardashir (modern Ahvaz) was a major commercial/administrative hub of Khuzestan and a recurring focal point of provincial resistance to patriarchal centralization."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.2578,
+          32.1892
+        ]
+      },
+      "properties": {
+        "id": "SYN424-41",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Barshabta (Barsabta)",
+        "bishop_name_syr": "ܒܪܫܒܬܐ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Susa",
+        "see_name_syr": "ܫܘܫ",
+        "see_variants": [
+          "Shush",
+          "Sus",
+          "Sūs"
+        ],
+        "ecclesiastical_province": "Beth Huzaye / Elam",
+        "province_note": "Core suffragan see of Beth Huzaye / Elam (410 Canon XXI)",
+        "modern_locality": "Shush (ancient Susa), Khuzestan Province",
+        "country": "Iran",
+        "latitude_wgs84": 32.1892,
+        "longitude_wgs84": 48.2578,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, POCN, 135–136",
+          "Barrington Atlas Map 93 D2",
+          "Pleiades 912964",
+          "Syriaca Place 192"
+        ],
+        "alternative_localizations": [],
+        "notes": "Rebel cleric of Susa (modern Shush), the ancient Elamite/Achaemenid capital and one of the four core suffragan sees of Beth Huzaye. Together with Baṭi of Hormizd-Ardashir, shows that half of Elam's four core 410 suffragan cities stood in open rebellion against Dadishoʿ."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.4128,
+          32.5569
+        ]
+      },
+      "properties": {
+        "id": "SYN424-42",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Zabida",
+        "bishop_name_syr": "ܙܒܝܕܐ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Zabe",
+        "see_name_syr": "ܙܒܐ",
+        "see_variants": [
+          "al-Zawabi",
+          "Zab",
+          "al-Nuʿmaniya / Dayr Ḥazqil (district)"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Suffragan of the Patriarchal Province (lower Tigris / Beth Aramaye)",
+        "modern_locality": "al-Nuʿmaniya / Upper & Lower Zab canal corridor (between Salman Pak and Kut), Wasit Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 32.5569,
+        "longitude_wgs84": 45.4128,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, AC III, 182–187",
+          "Fiey, POCN, 143–144",
+          "Barrington Atlas Map 91 F5"
+        ],
+        "alternative_localizations": [],
+        "notes": "Rebel bishop of Zabe (the fertile Tigris canal district between Ctesiphon and Kashkar centered on medieval al-Nuʿmaniya / Dayr Ḥazqil). Part of the striking cluster of four rebellious sees directly inside the Patriarchal Province of Beth Aramaye."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.06,
+          32.905
+        ]
+      },
+      "properties": {
+        "id": "SYN424-43",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Qaisa (Qaysha)",
+        "bishop_name_syr": "ܩܝܣܐ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Qona",
+        "see_name_syr": "ܩܘܢܐ",
+        "see_variants": [
+          "Qoni",
+          "Dayr Qunni",
+          "Dūr Qunnā",
+          "Qunna"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Suffragan of the Patriarchal Province (Tigris corridor southeast of Ctesiphon)",
+        "modern_locality": "Dayr Qunni / Dūr Qunnā corridor on the east bank of the Tigris (near al-Aziziyah / al-Suwayra), Wasit Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 32.905,
+        "longitude_wgs84": 45.06,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, AC III, 187–193",
+          "Fiey, POCN, 121",
+          "Syriaca Place 2343"
+        ],
+        "alternative_localizations": [],
+        "notes": "Rebel cleric of Qona (Dayr Qunni / Dūr Qunnā), situated along the east bank of the Tigris roughly 70–85 km southeast of Ctesiphon—famous in later tradition as the burial place of Mar Mari and a celebrated Abbasid-era monastic school. Placed at Tier B in the al-Aziziyah/Tigris riverine corridor without pinpoint excavation."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.8639,
+          33.9083
+        ]
+      },
+      "properties": {
+        "id": "SYN424-44",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Sharbil (Sarbil)",
+        "bishop_name_syr": "ܫܪܒܝܠ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Dasqarta d-Malka",
+        "see_name_syr": "ܕܣܩܪܬܐ ܕܡܠܟܐ",
+        "see_variants": [
+          "Dastgerd",
+          "Dastagird",
+          "Daskara",
+          "Artemita",
+          "Khosrow-shad-Kavadh",
+          "Eskī Baghdad / Zindan"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Suffragan of the Patriarchal Province (northern Beth Aramaye / Diyala corridor; not attested again as a bishopric after 424)",
+        "modern_locality": "Eskī Baghdad / Zindan ruins (~12 km SW of al-Muqdadiyah / Shahraban, Diyala River), Diyala Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 33.9083,
+        "longitude_wgs84": 44.8639,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, POCN, 74",
+          "Adams, Land Behind Baghdad (1965)",
+          "Barrington Atlas Map 91 F4 (Artemita / Dastagerd)",
+          "Pleiades 893944"
+        ],
+        "alternative_localizations": [],
+        "notes": "Rebel cleric of the Sasanian royal estate and fortress city of Dasqarta d-Malka ('Royal Estate' = Middle Persian Dastgerd, classical Artemita, modern Eskī Baghdad / Zindan in Diyala). Its proximity to royal patronage illustrates how bishops embedded in Sasanian court networks resisted the Catholicos's claim to exclusive political brokerage."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.2981,
+          32.1881
+        ]
+      },
+      "properties": {
+        "id": "SYN424-45",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "ʿAbnir (Abner)",
+        "bishop_name_syr": "ܥܒܢܝܪ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Kashkar",
+        "see_name_syr": "ܟܫܟܪ",
+        "see_variants": [
+          "Kaskar",
+          "Kaškar",
+          "Wasit (twin city)"
+        ],
+        "ecclesiastical_province": "Beth Aramaye",
+        "province_note": "Contested senior suffragan see of the Patriarchal Province",
+        "modern_locality": "Kaskar / Old Wasit archaeological site (east bank of old Tigris / Shatt al-Gharraf), Wasit Governorate",
+        "country": "Iraq",
+        "latitude_wgs84": 32.1881,
+        "longitude_wgs84": 46.2981,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Kashkar",
+        "dual_claim_type": "Loyalist vs. Rebel Rivalry (vs. Mari of Kashkar, SYN424-18)",
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, AC III, 151–187",
+          "Fiey, POCN, 102–103",
+          "Wood 2013, ch. 1",
+          "Pleiades 894025"
+        ],
+        "alternative_localizations": [],
+        "notes": "Excommunicated rival claimant to the prestigious see of Kashkar, directly contesting loyalist Mari of Kashkar (SYN424-18). Philip Wood identifies ʿAbnir as a prime example of a displaced 'dual-incumbent' driven into opposition by the centralizing hierarchy established under Isaac (410) and Yahballaha I (420)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.9885,
+          36.8667
+        ]
+      },
+      "properties": {
+        "id": "SYN424-46",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Shlemon (Solomon)",
+        "bishop_name_syr": "ܫܠܝܡܘܢ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Nuhadra",
+        "see_name_syr": "ܢܘܗܕܪܐ",
+        "see_variants": [
+          "Beth Nuhadra",
+          "Bēṯ Nūhadrā",
+          "Dohuk–Tel Hesh"
+        ],
+        "ecclesiastical_province": "Adiabene",
+        "province_note": "Suffragan of Adiabene (410 Canon XXI)",
+        "modern_locality": "Beth Nuhadra district (Dohuk–Alqosh–Tel Hesh plain), Dohuk Governorate, Kurdistan Region",
+        "country": "Iraq",
+        "latitude_wgs84": 36.8667,
+        "longitude_wgs84": 42.9885,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, AC II, 321–342",
+          "Fiey, POCN, 65–66",
+          "Barrington Atlas Map 89 F4"
+        ],
+        "alternative_localizations": [],
+        "notes": "Sole excommunicated rebel from the province of Adiabene. Beth Nuhadra covered the Tigris plain and piedmont around modern Dohuk and Alqosh (with later bishops seated at Tel Hesh), placed at Tier B as a well-bounded regional district."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.85,
+          34.95
+        ]
+      },
+      "properties": {
+        "id": "SYN424-47",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Bar Ḥayle (Bar Haile)",
+        "bishop_name_syr": "ܒܪ ܚܝܠܐ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Taḥal",
+        "see_name_syr": "ܬܚܠ",
+        "see_variants": [
+          "Tahal",
+          "Taḥāl"
+        ],
+        "ecclesiastical_province": "Beth Garmaï",
+        "province_note": "Suffragan of Beth Garmaï",
+        "modern_locality": "Taḥal micro-district in southern Beth Garmaï (between Daquq/Tuz Khurmatu and Kifri/Diyala foothills), Kirkuk / Diyala border",
+        "country": "Iraq",
+        "latitude_wgs84": 34.95,
+        "longitude_wgs84": 44.85,
+        "confidence_tier": "Tier B - Regional / Micro-District Placement",
+        "confidence_code": "B",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, AC III, 81–84",
+          "Fiey, POCN, 136–137"
+        ],
+        "alternative_localizations": [],
+        "notes": "Sole rebel cleric from Beth Garmaï. Taḥal—later renowned as the birthplace of Philoxenus of Mabbug (c. 440)—is consistently placed by Fiey in southeastern Beth Garmaï between Kirkuk/Daquq and the Diyala/Kifri corridor, without pinpoint archaeological excavation (Tier B)."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8614,
+          34.4589
+        ]
+      },
+      "properties": {
+        "id": "SYN424-48",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Bar Yakwi (Bar Yaqwi)",
+        "bishop_name_syr": "ܒܪ ܝܩܘܝ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Balashpar",
+        "see_name_syr": "ܒܠܫܦܪ",
+        "see_variants": [
+          "Beth Lashpar",
+          "Belashparr",
+          "Ḥulwan",
+          "Holwan"
+        ],
+        "ecclesiastical_province": "Exterior / Frontier",
+        "province_note": "Exterior Province of Media / Zagros Gates (sole rebel from the Exterior/Frontier tier)",
+        "modern_locality": "Sar-e Pol-e Zahab (ancient Ḥulwan / Balashpar), Kermanshah Province",
+        "country": "Iran",
+        "latitude_wgs84": 34.4589,
+        "longitude_wgs84": 45.8614,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Balashpar",
+        "dual_claim_type": "Loyalist vs. Rebel Rivalry (Territorial Rebel Bar Yakwi vs. Deportee Bishop Ḥaṭṭa, SYN424-39)",
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, POCN, 93–94",
+          "Barrington Atlas Map 92 B3",
+          "Pleiades 903024"
+        ],
+        "alternative_localizations": [],
+        "notes": "Excommunicated rebel claimant of Balashpar (Ḥulwan, modern Sar-e Pol-e Zahab), standing in direct jurisdictional conflict with loyalist Ḥaṭṭa, 'bishop of the captivity of Balashpar' (SYN424-39). Notably the ONLY rebel from the entire Exterior/Frontier group—and situated right at the Zagros Gate threshold of Beth Aramaye/Ctesiphon rather than the distant Iranian east."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.5325,
+          28.8528
+        ]
+      },
+      "properties": {
+        "id": "SYN424-49",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Farbokht (Parbokht / Pharabokht)",
+        "bishop_name_syr": "ܦܪܒܘܟܬ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Ardashir-Khurrah",
+        "see_name_syr": "ܐܪܕܫܝܪ ܟܘܪܗ",
+        "see_variants": [
+          "Ardasir-Koreh",
+          "Ardashir-Khwarrah",
+          "Gor / Gōr",
+          "Firuzabad"
+        ],
+        "ecclesiastical_province": "Fars",
+        "province_note": "Suffragan of Fars (Persis)",
+        "modern_locality": "Ancient circular city of Gor (3 km NW of modern Firuzabad), Fars Province",
+        "country": "Iran",
+        "latitude_wgs84": 28.8528,
+        "longitude_wgs84": 52.5325,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": "Seleucia-Ctesiphon (Historical Usurpation)",
+        "dual_claim_type": "Former Anti-Catholicos (421) from Fars contesting patriarchal supremacy",
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.); cf. Mari ibn Sulayman p. 31",
+        "references": [
+          "Fiey, POCN, 55–56",
+          "Wood 2013, ch. 1",
+          "Barrington Atlas Map 94 D4 (Gor / Ardashir-Khwarrah)",
+          "Pleiades 922670"
+        ],
+        "alternative_localizations": [],
+        "notes": "Notorious former usurper/anti-catholicos briefly imposed on Seleucia-Ctesiphon in 421 with Bahram V's court backing before being deposed by the bishops in favor of Dadishoʿ. Note that the 424 text cautiously avoids giving him an episcopal title ('Parbokht, who is from Ardashir-Khurrah'—ancient Gor/Firuzabad; Mari also links him with Bishapur/Fars). Embodies the deep autonomy and anti-centralist rivalry of Persis (Fars) against Seleucia-Ctesiphon."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SYN424-50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4783,
+          28.6911
+        ]
+      },
+      "properties": {
+        "id": "SYN424-50",
+        "category": "Rebel Cleric",
+        "allegiance": "Rebel",
+        "bishop_name_en": "Yazidbozid (Yazdbuzid)",
+        "bishop_name_syr": "ܝܙܝܕܒܘܙܝܕ",
+        "rank": "Excommunicated Rebel",
+        "see_name": "Darabgerd",
+        "see_name_syr": "ܕܪܒܓܪܕ",
+        "see_variants": [
+          "Darbgarad",
+          "Darabgard",
+          "Dārābgird"
+        ],
+        "ecclesiastical_province": "Fars",
+        "province_note": "Suffragan of Fars (Persis)",
+        "modern_locality": "Ancient circular city of Darabgerd (~8 km SW of modern Darab), Fars Province",
+        "country": "Iran",
+        "latitude_wgs84": 28.6911,
+        "longitude_wgs84": 54.4783,
+        "confidence_tier": "Tier A - Firmly Localized",
+        "confidence_code": "A",
+        "overlapping_claim_group": null,
+        "dual_claim_type": null,
+        "source_citation": "Synodicon Orientale, Chabot p. 44 (Syr.) / p. 287 (Fr.)",
+        "references": [
+          "Fiey, POCN, 73",
+          "Barrington Atlas Map 94 E4",
+          "Pleiades 922661"
+        ],
+        "alternative_localizations": [],
+        "notes": "Rebel cleric of Darabgerd, one of the five administrative divisions (kūra) of Sasanian Fars, centered on the iconic 1.9 km-diameter circular walled city southwest of modern Darab. Alongside Farbokht of Ardashir-Khurrah, demonstrates powerful dissident resistance in the inland Persian heartland of Fars."
+      }
+    }
+  ]
+}

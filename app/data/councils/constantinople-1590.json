@@ -8,7 +8,7 @@
  "story": {"study": "byzantine", "events": ["event:constantinople-1590"]},
  "lead": "The synod that confirmed the patriarchate of Moscow, from the signatures of the patriarchs and bishops of the Ottoman lands edited by W. Regel (1891).",
  "presided": "Patriarch Jeremias II of Constantinople.",
- "represented": "93 sees, from 99 signatures.",
+ "represented": "93 entries, from 99 signatures.",
  "list": "The names come from an open dataset by I. Lazaridis and have not yet been checked against the printed edition.",
  "basis": "Signatures of the synodal deed of May 1590, ed. W. Regel, Analecta Byzantino-Russica (St Petersburg 1891), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against Regel. Pleiades Gazetteer where an ancient place matches; otherwise the dataset coordinates.",
  "numbers": [["List number", "list.number"]],

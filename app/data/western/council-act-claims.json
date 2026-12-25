@@ -153,6 +153,23 @@
   ]
  },
  {
+  "id": "claim:act-carthage-256-10",
+  "entity": "event:carthage-256",
+  "attribute": "described",
+  "interpretation": "The canon was received as part of the tradition. That is not the same as a rule that every church must baptize converts again.",
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "Council in Trullo, canon 2",
+    "role": "supports",
+    "access": "read",
+    "says": "The Quinisext council of 691–692 listed the canon of St. Cyprian and his synod among those it received. It added that the canon had been kept only in the country of those bishops, by the custom handed down to them."
+   }
+  ]
+ },
+ {
   "id": "claim:act-arles-314-1",
   "entity": "event:arles-314",
   "attribute": "described",

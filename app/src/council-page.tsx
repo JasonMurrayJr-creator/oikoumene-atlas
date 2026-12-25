@@ -304,7 +304,7 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
   );
 }
 
-function About({ council: { config, records, unplaced }, stories }: { council: CouncilModel; stories: Story[] }) {
+function About({ council: { config, unplaced }, stories }: { council: CouncilModel; stories: Story[] }) {
   const entry = councilById.get(config.id)!;
   const at = councils.indexOf(entry);
   const [before, after] = [councils[at - 1], councils[at + 1]];
@@ -328,7 +328,7 @@ function About({ council: { config, records, unplaced }, stories }: { council: C
       {!stories.length && <p className="proof">This page shows who took part. What the council decided is not written up here yet.</p>}
       {presided && <section><h3>Who presided</h3><p>{presided}</p></section>}
       <section>
-        <h3>The {records.length} names on the map</h3>
+        <h3>The {entry.placed} entries on the map</h3>
         <p>{config.represented}</p>
         {config.list && <p className="gap">{config.list}</p>}
         {unplaced.length > 0 && (
@@ -362,7 +362,7 @@ function About({ council: { config, records, unplaced }, stories }: { council: C
 
 function Received({ id }: { id: string }) {
   const c = councilById.get(id)!;
-  return <p className="received"><span>{c.receivedLabel}</span>{c.received.map((r) => <b key={r}>{churchOf(r)}</b>)}</p>;
+  return <p className="received"><span>{c.receivedLabel}</span>{c.received.map((r) => <b key={r}>{churchOf(r)}</b>)}{c.note && <span className="but">{c.note[0]!.toUpperCase() + c.note.slice(1)}.</span>}</p>;
 }
 
 function RecordList({ council, rows, selected, onPick }: { council: CouncilModel; rows: CouncilRecord[]; selected: string | null; onPick: (id: string) => void }) {

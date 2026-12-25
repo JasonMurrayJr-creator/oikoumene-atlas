@@ -1,0 +1,1514 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Bishops at the Synod of Babai (AD 497)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 37,
+  "total_representatives": 37,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 18,
+   "Tier B - Probable Identification": 12,
+   "Tier C - Unidentified / Regional Placement": 7
+  },
+  "pleiades_verified": 24,
+  "party_counts": {
+   "presided": 1,
+   "proxy": 11,
+   "signed": 24,
+   "letter": 1
+  },
+  "primary_textual_basis": "Signatures of the synod, checked against the attendance lists, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, read name by name by this atlas. Places from the Pleiades Gazetteer where it has them; otherwise the points of this atlas's map of the synod of Dadisho (424) or a placement by this atlas, each explained in the notes. Sees whose site is not known are tier C and marked.",
+  "party_method": "Every bishop individually from his entry in the acts: presided, signed or present, signed through a cleric, adhered in writing, or adhered later.",
+  "unmapped_entries": [
+   {
+    "name": "Sila",
+    "see_as_written": "no see given",
+    "list_no": "39",
+    "note": "No see given."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "S497-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.521,
+     33.0952
+    ]
+   },
+   "properties": {
+    "id": "S497-001",
+    "list_number": "1",
+    "name_english": "Babai",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Catholicos",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Seleucia-Ctesiphon",
+    "see_variants": "Kokhe; Veh-Ardashir; Mahoze; al-Madaʾin",
+    "province_or_country": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 33.0952,
+    "longitude": 44.521,
+    "pleiades_id": "894178",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894178",
+    "barrington_ref": "BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 1; Pleiades 894178; BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’",
+    "notes": "Catholicos; signed through Sila, priest and archdeacon, who succeeded him. The see of the catholicos; the cathedral stood at Kokhe (Veh-Ardashir), on the west bank of the Tigris.",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: the catholicos, who presided."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5177,
+     32.2805
+    ]
+   },
+   "properties": {
+    "id": "S497-002",
+    "list_number": "2",
+    "name_english": "Marwai",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Beth Lapat",
+    "see_variants": "Gundeshapur; Veh-Andiyok-Shapur",
+    "province_or_country": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 32.2805,
+    "longitude": 48.5177,
+    "pleiades_id": "912873",
+    "pleiades_uri": "https://pleiades.stoa.org/places/912873",
+    "barrington_ref": "BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 2; Pleiades 912873; BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron",
+    "notes": "Metropolitan of Beth Huzaye; signed through the deacon Pusai. Seat of the metropolitan of Beth Huzaye.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.2154,
+     37.0675
+    ]
+   },
+   "properties": {
+    "id": "S497-003",
+    "list_number": "3",
+    "name_english": "Hosea",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Nisibis",
+    "see_variants": "Nṣibin; Nusaybin",
+    "province_or_country": "Beth ʿArbaye",
+    "region": "Upper Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.0675,
+    "longitude": 41.2154,
+    "pleiades_id": "874623",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874623",
+    "barrington_ref": "BAtlas 89 D3 Nisibis/Antiochia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 3; Pleiades 874623; BAtlas 89 D3 Nisibis/Antiochia",
+    "notes": "Metropolitan of Beth ʿArbaye; signed through the deacon and notary Elias. Seat of the metropolitan of Beth ʿArbaye.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7011,
+     30.7827
+    ]
+   },
+   "properties": {
+    "id": "S497-004",
+    "list_number": "4",
+    "name_english": "Akai",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Prat d-Maishan",
+    "see_variants": "Forat; Bahman-Ardashir",
+    "province_or_country": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 30.7827,
+    "longitude": 47.7011,
+    "pleiades_id": "912899",
+    "pleiades_uri": "https://pleiades.stoa.org/places/912899",
+    "barrington_ref": "BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 4; Pleiades 912899; BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?",
+    "notes": "Metropolitan of Maishan (read Anphai in one place, Akai or Abai in the attendance list). Seat of the metropolitan of Maishan. Its site, near later Basra, is not certain; Pleiades places it at Maghlub with a query.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.0094,
+     36.1913
+    ]
+   },
+   "properties": {
+    "id": "S497-005",
+    "list_number": "5",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Arbela",
+    "see_variants": "Arbil; Erbil",
+    "province_or_country": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 36.1913,
+    "longitude": 44.0094,
+    "pleiades_id": "874341",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874341",
+    "barrington_ref": "BAtlas 89 G4 Arbela/Arba-ilu",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 5; Pleiades 874341; BAtlas 89 G4 Arbela/Arba-ilu",
+    "notes": "Metropolitan of Adiabene. Seat of the metropolitan of Adiabene.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7011,
+     30.7827
+    ]
+   },
+   "properties": {
+    "id": "S497-006",
+    "list_number": "6",
+    "name_english": "Marai",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Prat d-Maishan",
+    "see_variants": "Forat; Bahman-Ardashir",
+    "province_or_country": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 30.7827,
+    "longitude": 47.7011,
+    "pleiades_id": "912899",
+    "pleiades_uri": "https://pleiades.stoa.org/places/912899",
+    "barrington_ref": "BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 6; Pleiades 912899; BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?",
+    "notes": "A second signature as metropolitan of Prat d-Maishan; Chabot thinks it a copyist error. Seat of the metropolitan of Maishan. Its site, near later Basra, is not certain; Pleiades places it at Maghlub with a query.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3956,
+     35.4694
+    ]
+   },
+   "properties": {
+    "id": "S497-007",
+    "list_number": "7",
+    "name_english": "Bokhtishoʿ",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Karka d-Beth Slokh",
+    "see_variants": "Kirkuk; Arrapha",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 35.4694,
+    "longitude": 44.3956,
+    "pleiades_id": "893941",
+    "pleiades_uri": "https://pleiades.stoa.org/places/893941",
+    "barrington_ref": "BAtlas 91 F2 Arrapha/Karkha de Beth Seluk",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 7; Pleiades 893941; BAtlas 91 F2 Arrapha/Karkha de Beth Seluk",
+    "notes": "Metropolitan of Beth Garmai; signed through the deacon and notary Hormizd. Seat of the metropolitan of Beth Garmai.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.0823,
+     32.4605
+    ]
+   },
+   "properties": {
+    "id": "S497-008",
+    "list_number": "8",
+    "name_english": "Emmanuel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Kashkar",
+    "see_variants": "Kaskar",
+    "province_or_country": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 32.4605,
+    "longitude": 46.0823,
+    "pleiades_id": "912880",
+    "pleiades_uri": "https://pleiades.stoa.org/places/912880",
+    "barrington_ref": "BAtlas 93 C1 Kas(h)kar",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 8; Pleiades 912880; BAtlas 93 C1 Kas(h)kar",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.4499,
+     31.8833
+    ]
+   },
+   "properties": {
+    "id": "S497-009",
+    "list_number": "9",
+    "name_english": "Elias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Hirta",
+    "see_variants": "al-Hira; Hirta of the Arabs",
+    "province_or_country": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 31.8833,
+    "longitude": 44.4499,
+    "pleiades_id": "912800",
+    "pleiades_uri": "https://pleiades.stoa.org/places/912800",
+    "barrington_ref": "BAtlas 93 A2 [(al-)Hir(t)a]/Ertha?",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 9; Pleiades 912800; BAtlas 93 A2 [(al-)Hir(t)a]/Ertha?",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.15,
+     32.35
+    ]
+   },
+   "properties": {
+    "id": "S497-010",
+    "list_number": "10",
+    "name_english": "Samuel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Karka d-Ledan",
+    "see_variants": "Eran-Khwarrah-Shapur; Eyvan-e Karkheh",
+    "province_or_country": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 32.35,
+    "longitude": 48.15,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 10",
+    "notes": "The attendance lists give Emmanuel or Salomon for Karka d-Ledan. Placed by this atlas at the ruins of Eyvan-e Karkheh, north-west of Susa, with which it is usually identified.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6844,
+     31.3167
+    ]
+   },
+   "properties": {
+    "id": "S497-011",
+    "list_number": "11",
+    "name_english": "Sila",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Adhered in writing",
+    "contested_or_dual_claim": "",
+    "see": "Hormizd-Ardashir",
+    "see_variants": "Suq al-Ahwaz; Ahvaz",
+    "province_or_country": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 31.3167,
+    "longitude": 48.6844,
+    "pleiades_id": "912865",
+    "pleiades_uri": "https://pleiades.stoa.org/places/912865",
+    "barrington_ref": "BAtlas 93 E2 Hurmizd Ardashir/[Suq al-Ahwaz]",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 11; Pleiades 912865; BAtlas 93 E2 Hurmizd Ardashir/[Suq al-Ahwaz]",
+    "notes": "Adhered by letter carried by the priests Abraham, Marai and Simeon; the priest Adurhormizd also signed for him (no. 35).",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present; he adhered in writing."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.9885,
+     36.8667
+    ]
+   },
+   "properties": {
+    "id": "S497-012",
+    "list_number": "12",
+    "name_english": "Samuel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Beth Nuhadra",
+    "see_variants": "Nuhadra; Dohuk",
+    "province_or_country": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 36.8667,
+    "longitude": 42.9885,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 12",
+    "notes": "The attendance lists give Salomon. A district around Dohuk; placed as on this atlas's map of 424.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     62.1908,
+     37.663
+    ]
+   },
+   "properties": {
+    "id": "S497-013",
+    "list_number": "13",
+    "name_english": "Yohannan",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Merv",
+    "see_variants": "Marw; Margiana",
+    "province_or_country": "Khorasan",
+    "region": "Khorasan and Segestan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Turkmenistan",
+    "latitude": 37.663,
+    "longitude": 62.1908,
+    "pleiades_id": "961934",
+    "pleiades_uri": "https://pleiades.stoa.org/places/961934",
+    "barrington_ref": "BAtlas 98 C1 Margiana/Margush/Merv",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 13; Pleiades 961934; BAtlas 98 C1 Margiana/Margush/Merv",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.55,
+     35.75
+    ]
+   },
+   "properties": {
+    "id": "S497-014",
+    "list_number": "14",
+    "name_english": "Paulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk.",
+    "see": "Seharqart",
+    "see_variants": "Shahrgard; Shahrqart",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 35.75,
+    "longitude": 44.55,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 14",
+    "notes": "A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.4141,
+     32.5508
+    ]
+   },
+   "properties": {
+    "id": "S497-015",
+    "list_number": "15",
+    "name_english": "Mihrnarseh",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Zabe",
+    "see_variants": "al-Zawabi; the Zab canals",
+    "province_or_country": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 32.5508,
+    "longitude": 45.4141,
+    "pleiades_id": "894053",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894053",
+    "barrington_ref": "BAtlas 91 G5 [Nu'maniya]",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 15; Pleiades 894053; BAtlas 91 G5 [Nu'maniya]",
+    "notes": "Signed through the priest and notary Siha. A district on the Zab canals; placed at al-Nuʿmaniya.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.9333,
+     33.1167
+    ]
+   },
+   "properties": {
+    "id": "S497-016",
+    "list_number": "16",
+    "name_english": "Berikhishoʿ",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Beth Daraye",
+    "see_variants": "Badaraya; Badra",
+    "province_or_country": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 33.1167,
+    "longitude": 45.9333,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 16",
+    "notes": "Signed through the notary Marcus. A district on the eastern edge of the plain; placed near Badra.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5164,
+     34.8056
+    ]
+   },
+   "properties": {
+    "id": "S497-017",
+    "list_number": "17",
+    "name_english": "Babai",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: The bishop of the Medes; his seat is not given, and this atlas places him at Hamadan (Ecbatana), the chief city of Media.",
+    "see": "Beth Madaye",
+    "see_variants": "Media",
+    "province_or_country": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 34.8056,
+    "longitude": 48.5164,
+    "pleiades_id": "903021",
+    "pleiades_uri": "https://pleiades.stoa.org/places/903021",
+    "barrington_ref": "BAtlas 92 D2 Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 17; Pleiades 903021; BAtlas 92 D2 Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan",
+    "notes": "Bishop of Beth Madaye (Media). The bishop of the Medes; his seat is not given, and this atlas places him at Hamadan (Ecbatana), the chief city of Media.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.8559,
+     34.4651
+    ]
+   },
+   "properties": {
+    "id": "S497-018",
+    "list_number": "18",
+    "name_english": "Ahron",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Balashpar",
+    "see_variants": "Hulwan; Beth Lashpar; Valashfarr",
+    "province_or_country": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 34.4651,
+    "longitude": 45.8559,
+    "pleiades_id": "903043",
+    "pleiades_uri": "https://pleiades.stoa.org/places/903043",
+    "barrington_ref": "BAtlas 92 A2 [Hulwan]/Valashfarr/Beth Lashpar/Chala/Albania",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 18; Pleiades 903043; BAtlas 92 A2 [Hulwan]/Valashfarr/Beth Lashpar/Chala/Albania",
+    "notes": "Signed through the priest and notary Abai. The same place as Hulwan.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4472,
+     35.5943
+    ]
+   },
+   "properties": {
+    "id": "S497-019",
+    "list_number": "19",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Ray",
+    "see_variants": "Rhagai; Beth Raziqaye",
+    "province_or_country": "Media",
+    "region": "Northern Iran and Adurbaigan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 35.5943,
+    "longitude": 51.4472,
+    "pleiades_id": "903104",
+    "pleiades_uri": "https://pleiades.stoa.org/places/903104",
+    "barrington_ref": "BAtlas 92 G1 Rhaga(i)/Europos/Arsakia/Ray",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 19; Pleiades 903104; BAtlas 92 G1 Rhaga(i)/Europos/Arsakia/Ray",
+    "notes": "Signed through the priest and notary Abai.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4439,
+     36.8427
+    ]
+   },
+   "properties": {
+    "id": "S497-020",
+    "list_number": "20",
+    "name_english": "Abraham",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: The see of the Christians settled in Gurgan; its seat is not known, and it is placed as on this atlas's map of 424.",
+    "see": "Gurgan",
+    "see_variants": "Gorgan; Hyrcania",
+    "province_or_country": "Gurgan",
+    "region": "Northern Iran and Adurbaigan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 36.8427,
+    "longitude": 54.4439,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 20",
+    "notes": "The see of the Christians settled in Gurgan; its seat is not known, and it is placed as on this atlas's map of 424.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6788,
+     32.6511
+    ]
+   },
+   "properties": {
+    "id": "S497-021",
+    "list_number": "21",
+    "name_english": "Abraham",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: A district joined with Ispahan in the signature; placed at Ispahan.",
+    "see": "Beth Mihraqaye",
+    "see_variants": "Mihraqaye",
+    "province_or_country": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 32.6511,
+    "longitude": 51.6788,
+    "pleiades_id": "902990",
+    "pleiades_uri": "https://pleiades.stoa.org/places/902990",
+    "barrington_ref": "BAtlas 92 G4 Aspadana/(I)Spahan/Gay/Gabai?",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 21; Pleiades 902990; BAtlas 92 G4 Aspadana/(I)Spahan/Gay/Gabai?",
+    "notes": "Bishop of Beth Mihraqaye and Ispahan. A district joined with Ispahan in the signature; placed at Ispahan.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.52,
+     36.48
+    ]
+   },
+   "properties": {
+    "id": "S497-022",
+    "list_number": "22",
+    "name_english": "Yohannis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tus",
+    "see_variants": "Tus and Abrashahr; Nishapur",
+    "province_or_country": "Khorasan",
+    "region": "Khorasan and Segestan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 36.48,
+    "longitude": 59.52,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 22",
+    "notes": "Bishop of Tus and Abrashahr. Placed by this atlas at the ruins of Tus; the see joined Tus and Abrashahr (Nishapur).",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.7408,
+     37.5744
+    ]
+   },
+   "properties": {
+    "id": "S497-023",
+    "list_number": "23",
+    "name_english": "Aphrahat",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "Identification: A mountain district of the upper Great Zab whose seat is not known; placed as on this atlas's map of 424.",
+    "see": "Beth Bagash",
+    "see_variants": "Beth Bgash",
+    "province_or_country": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.5744,
+    "longitude": 43.7408,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 23",
+    "notes": "Signed through the notary Hawah(?). A mountain district of the upper Great Zab whose seat is not known; placed as on this atlas's map of 424.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.58,
+     30.8
+    ]
+   },
+   "properties": {
+    "id": "S497-024",
+    "list_number": "24",
+    "name_english": "Marai",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Rima",
+    "see_variants": "Beth Rima; Nahr al-Dayr",
+    "province_or_country": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 30.8,
+    "longitude": 47.58,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 24",
+    "notes": "A district north of Basra; placed as on this atlas's map of 424.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.738,
+     36.5098
+    ]
+   },
+   "properties": {
+    "id": "S497-025",
+    "list_number": "25",
+    "name_english": "Hawah(?)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Balad",
+    "see_variants": "Shahrabadh; Eski Mosul",
+    "province_or_country": "Beth ʿArbaye",
+    "region": "Upper Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 36.5098,
+    "longitude": 42.738,
+    "pleiades_id": "874379",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874379",
+    "barrington_ref": "BAtlas 89 E4 Balad/Shahrabadh",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 25; Pleiades 874379; BAtlas 89 E4 Balad/Shahrabadh",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3,
+     31.25
+    ]
+   },
+   "properties": {
+    "id": "S497-026",
+    "list_number": "26",
+    "name_english": "Moses",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Nehargur",
+    "see_variants": "Nahargur; Nahr-Gur",
+    "province_or_country": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 31.25,
+    "longitude": 47.3,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 26",
+    "notes": "A district on the lower Tigris; placed as on this atlas's map of 424.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.0659,
+     37.4023
+    ]
+   },
+   "properties": {
+    "id": "S497-027",
+    "list_number": "27",
+    "name_english": "Yohannan",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Beth Zabdai",
+    "see_variants": "Bezabde; Zabdicene",
+    "province_or_country": "Beth ʿArbaye",
+    "region": "Upper Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.4023,
+    "longitude": 42.0659,
+    "pleiades_id": "874402",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874402",
+    "barrington_ref": "BAtlas 89 E3 Bezabde/Zabdaion Chorion",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 27; Pleiades 874402; BAtlas 89 E3 Bezabde/Zabdaion Chorion",
+    "notes": "Bishop of Beth Zabdai.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.7158,
+     33.3786
+    ]
+   },
+   "properties": {
+    "id": "S497-028",
+    "list_number": "28",
+    "name_english": "Sama",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Peroz-Shabur",
+    "see_variants": "Anbar; Pumbedita",
+    "province_or_country": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 33.3786,
+    "longitude": 43.7158,
+    "pleiades_id": "894043",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894043",
+    "barrington_ref": "BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 28; Pleiades 894043; BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+    "notes": "Signed through the priest Yohannan; the attendance list gives Moses.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.95,
+     36.83
+    ]
+   },
+   "properties": {
+    "id": "S497-029",
+    "list_number": "29",
+    "name_english": "Yohannan",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Maʿalta",
+    "see_variants": "Maltai",
+    "province_or_country": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 36.83,
+    "longitude": 42.95,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 29",
+    "notes": "Placed by this atlas at Maltai, south of Dohuk, with which it is usually identified.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.75,
+     35.65
+    ]
+   },
+   "properties": {
+    "id": "S497-030",
+    "list_number": "30",
+    "name_english": "Kodidad",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: The site is not known; placed as on this atlas's map of 424.",
+    "see": "Harbath Gelal",
+    "see_variants": "Ḥarbath Glal",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 35.65,
+    "longitude": 44.75,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 30",
+    "notes": "The site is not known; placed as on this atlas's map of 424.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3517,
+     35.0596
+    ]
+   },
+   "properties": {
+    "id": "S497-031",
+    "list_number": "31",
+    "name_english": "Abraham",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Lashom",
+    "see_variants": "Lasom",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 35.0596,
+    "longitude": 44.3517,
+    "pleiades_id": "894034",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894034",
+    "barrington_ref": "BAtlas 91 F2 Lashom",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 31; Pleiades 894034; BAtlas 91 F2 Lashom",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.85,
+     34.95
+    ]
+   },
+   "properties": {
+    "id": "S497-032",
+    "list_number": "32",
+    "name_english": "Abraham",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Tahal",
+    "see_variants": "Taḥal",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 34.95,
+    "longitude": 44.85,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 32",
+    "notes": "A district in southern Beth Garmai; placed as on this atlas's map of 424.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.4872,
+     37.0925
+    ]
+   },
+   "properties": {
+    "id": "S497-033",
+    "list_number": "33",
+    "name_english": "Marehrahmeh",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "Identification: A mountain district whose seat is not known; placed as on this atlas's map of 424.",
+    "see": "Beth Dasen",
+    "see_variants": "Dasen",
+    "province_or_country": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 37.0925,
+    "longitude": 43.4872,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 33",
+    "notes": "Bishop of Beth Dasen. A mountain district whose seat is not known; placed as on this atlas's map of 424.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.738,
+     36.5098
+    ]
+   },
+   "properties": {
+    "id": "S497-034",
+    "list_number": "34",
+    "name_english": "Sabrishoʿ(?)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Balad",
+    "see_variants": "Shahrabadh; Eski Mosul",
+    "province_or_country": "Beth ʿArbaye",
+    "region": "Upper Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 36.5098,
+    "longitude": 42.738,
+    "pleiades_id": "874379",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874379",
+    "barrington_ref": "BAtlas 89 E4 Balad/Shahrabadh",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 34; Pleiades 874379; BAtlas 89 E4 Balad/Shahrabadh",
+    "notes": "A second signature for Balad; name uncertain in the scan.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.677,
+     34.6067
+    ]
+   },
+   "properties": {
+    "id": "S497-035",
+    "list_number": "36",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Karme",
+    "see_variants": "Beth Karme; Tagrit",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 34.6067,
+    "longitude": 43.677,
+    "pleiades_id": "894099",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894099",
+    "barrington_ref": "BAtlas 91 E3 Takrit/Birta",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 36; Pleiades 894099; BAtlas 91 E3 Takrit/Birta",
+    "notes": "Signed through the priest and notary Aba; he had adhered by letter. The diocese of Karme had its seat at Tagrit (Tikrit).",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.85,
+     32.05
+    ]
+   },
+   "properties": {
+    "id": "S497-036",
+    "list_number": "37",
+    "name_english": "Yazdegerd",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signatory",
+    "contested_or_dual_claim": "",
+    "see": "Shushter",
+    "see_variants": "Shushtar; Tustar",
+    "province_or_country": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iran",
+    "latitude": 32.05,
+    "longitude": 48.85,
+    "pleiades_id": "912941",
+    "pleiades_uri": "https://pleiades.stoa.org/places/912941",
+    "barrington_ref": "BAtlas 93 E1 Sostrate/Shushtar",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 37; Pleiades 912941; BAtlas 93 E1 Sostrate/Shushtar",
+    "notes": "No further note on this see in the sources used for this map.",
+    "party": "signed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his signature stands in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S497-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.0094,
+     36.1913
+    ]
+   },
+   "properties": {
+    "id": "S497-037",
+    "list_number": "38",
+    "name_english": "Abushta",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed through a cleric",
+    "contested_or_dual_claim": "",
+    "see": "Arbela",
+    "see_variants": "Arbil; Erbil",
+    "province_or_country": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 36.1913,
+    "longitude": 44.0094,
+    "pleiades_id": "874341",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874341",
+    "barrington_ref": "BAtlas 89 G4 Arbela/Arba-ilu",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, no. 38; Pleiades 874341; BAtlas 89 G4 Arbela/Arba-ilu",
+    "notes": "Signed as metropolitan of Adiabene through the notary Sidura, beside Joseph (no. 5). Seat of the metropolitan of Adiabene.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: not present in person; a cleric signed for him."
+   }
+  }
+ ]
+}

@@ -176,7 +176,7 @@ export function Journey({ shade }: { shade: "dark" | "light" }) {
           <img src={palamas} width="760" height="890" alt="St. Gregory Palamas, a new picture in the style of an icon" />
           <p className="when">1319 to 1351</p>
           <h2>St. Gregory Palamas</h2>
-          <p>He left the imperial court for Mount Athos. When Barlaam of Calabria attacked the way its monks prayed, he defended them, and taught that God’s essence stays beyond us while his energies can be shared.</p>
+          <p>He left the imperial court for Mount Athos. He first wrote against Barlaam of Calabria over whether anything about God can be proved. When Barlaam went on to attack the way the monks of Athos prayed, he defended them, and taught that God’s essence stays beyond us while his energies can be shared.</p>
           <p>A council in Constantinople upheld his teaching in 1351.</p>
           <p><a href="./atlas.html#map">Follow his life on the map</a></p>
         </article>
