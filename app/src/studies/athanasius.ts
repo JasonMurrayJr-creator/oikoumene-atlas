@@ -49,7 +49,7 @@ export const athanasius = createStudy({
   },
   short: {
     "alexander-alexandria": "St. Alexander", antony: "St. Anthony", serapion: "St. Serapion", julius: "Pope St. Julius", hosius: "St. Hosius", marcellus: "Marcellus", "paul-constantinople": "St. Paul", constans: "Constans", "constantine-ii": "Constantine II", constantine: "St. Constantine",
-    constantius: "Constantius", julian: "Julian", jovian: "Jovian", "valens-emperor": "Valens", "eusebius-nicomedia": "Eusebius", "gregory-cappadocian": "Gregory", "george-cappadocian": "George", "valens-mursa": "Valens of Mursa",
+    constantius: "Constantius", julian: "Julian the Apostate", jovian: "Jovian", "valens-emperor": "Valens", "eusebius-nicomedia": "Eusebius", "gregory-cappadocian": "Gregory", "george-cappadocian": "George", "valens-mursa": "Valens of Mursa",
     "john-archaph": "John Archaph", liberius: "Pope St. Liberius", lucifer: "Lucifer", "eusebius-vercelli": "St. Eusebius of Vercelli", "paulinus-antioch": "Paulinus", basil: "St. Basil", "peter-ii": "St. Peter",
   },
   years: {
