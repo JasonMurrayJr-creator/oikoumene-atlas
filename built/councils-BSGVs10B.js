@@ -1,0 +1,1 @@
+export{t as default}from"./councils-BE1gRy-c.js";

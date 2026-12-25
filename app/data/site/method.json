@@ -1,22 +1,22 @@
 {
  "claims": {
-  "total": 1793,
+  "total": 1803,
   "status": {
-   "candidate": 1297,
+   "candidate": 1307,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1609,
-   "uncertain": 47,
-   "inferred": 57,
+   "attested": 1614,
+   "uncertain": 49,
+   "inferred": 60,
    "disputed": 65,
    "strongly_supported": 15
   }
  },
  "evidence": {
-  "total": 2093,
+  "total": 2110,
   "access": {
-   "read": 2069,
+   "read": 2086,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1

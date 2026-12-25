@@ -1,1 +1,0 @@
-export{t as default}from"./council-act-claims-BM09NcsW.js";
