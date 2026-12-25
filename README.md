@@ -53,4 +53,4 @@ To add a new council map later:
 
 ## How to Cite
 
-> Murray, Jason. *Oikoumene: A Historical Atlas of the Christian World*. University of Notre Dame, 2026. https://jasonmurrayjr-creator.github.io/oikoumene-atlas/.
+> Murray, Jason. *Oikoumene: A Historical Atlas of the Christian World*. Independent digital humanities research project, 2026. https://jasonmurrayjr-creator.github.io/oikoumene-atlas/.

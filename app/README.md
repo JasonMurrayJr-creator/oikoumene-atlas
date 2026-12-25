@@ -6,6 +6,7 @@ The home page, the unified map and the council pages, built with React, TypeScri
 - `nicaea-325.html` and 35 more, one for each council: who took part, where they came from and how sure the place is. All 36 share one design
 - `ephesus-431-acts.html`, `chalcedon-451-acts.html` and `lateran-649-acts.html`: the acts of these three councils, step by step
 - `atlas.html`: one map across time. It holds three saints so far: St. Maximus the Confessor, with six councils from 636 to 681 and his three exiles; St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
+- `method.html`: how the atlas is made, every work cited and every correction. Its lists are in `data/site/method.json`, written by `node scripts/make_method_data.mjs`; changes of wording are added by hand to `data/site/changes.json`
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
 
 ## Run it
@@ -54,7 +55,7 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 | `scripts/normalize.py` | Converts `../data/uncorrected`, then rebuilds every original file and compares it byte for byte |
 | `src/schema.ts` | The rules the data must pass |
 
-After a change in `corrections.json`: `python3 scripts/make_downloads.py`, then `node scripts/make_home_data.mjs`. To convert again after a change in `../data/uncorrected`, first run `python3 scripts/normalize.py ../data/uncorrected data/attestations`. It also writes `report.json`, which is not kept.
+After a change in `corrections.json`: `python3 scripts/make_downloads.py`, then `node scripts/make_home_data.mjs` and `node scripts/make_method_data.mjs`. To convert again after a change in `../data/uncorrected`, first run `python3 scripts/normalize.py ../data/uncorrected data/attestations`. It also writes `report.json`, which is not kept.
 
 ## The shared look
 

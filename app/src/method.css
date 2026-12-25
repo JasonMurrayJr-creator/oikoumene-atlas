@@ -1,0 +1,18 @@
+.method main { max-width: 780px; margin: 0 auto; padding: 56px 20px 90px; }
+.method h1 { font: 400 clamp(44px, 8vw, 68px)/1.02 var(--display); }
+.method main header > p { font: 20px/1.45 var(--serif); color: var(--soft); margin-top: 14px; }
+.method main header nav { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 22px; }
+.method main section { margin-top: 52px; padding-top: 26px; border-top: 1px solid var(--line); scroll-margin-top: 10px; }
+.method h2 { font-size: 28px; }
+.method h3 { font-size: 20px; margin-top: 30px; }
+.method main section > p { font: 17.5px/1.55 var(--serif); margin-top: 12px; }
+.method dl { display: grid; gap: 12px; margin-top: 16px; }
+.method dt { font-weight: 600; }
+.method dd, .method .from, .method .when { color: var(--soft); }
+.method .from, .method .when { font-size: 14px; }
+.method details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.method h2 ~ details:first-of-type { margin-top: 14px; }
+.method .site-bar details { border: 0; padding: 0; margin: 0; }
+.method main summary { cursor: pointer; font-weight: 600; }
+.method main summary span { color: var(--soft); font-weight: 400; margin-left: 4px; }
+.method main ul { display: grid; gap: 12px; margin-top: 14px; overflow-wrap: anywhere; }

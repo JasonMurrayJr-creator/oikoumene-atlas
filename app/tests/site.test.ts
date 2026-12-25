@@ -1,5 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { expect, test } from "vitest";
+// @ts-expect-error a plain script, without types
+import { methodData } from "../scripts/make_method_data.mjs";
 import { createCouncil, field, type CouncilConfig } from "../src/council-model";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
@@ -34,6 +36,10 @@ test("a download holds what the map shows, record by record", () => {
     expect(c.placed, c.id).toBe(shown.filter((r) => r.location.lat !== null).length);
   }
   expect(corrected).toBe(corrections.length);
+});
+
+test("the page on method lists what the data holds now", () => {
+  expect(json("site/method.json")).toEqual(methodData());
 });
 
 for (const id of ["nicaea-325"]) {

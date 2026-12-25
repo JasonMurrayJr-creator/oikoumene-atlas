@@ -12,6 +12,6 @@ export default defineConfig({
   build: {
     assetsDir: "built",
     chunkSizeWarningLimit: 1200,
-    rolldownOptions: { input: ["index.html", "atlas.html", "palamas-death-date.html", ...councils.map((c) => `${c.id}.html`), ...acts.map((f) => f.replace(".json", "-acts.html"))] },
+    rolldownOptions: { input: ["index.html", "atlas.html", "palamas-death-date.html", "method.html", ...councils.map((c) => `${c.id}.html`), ...acts.map((f) => f.replace(".json", "-acts.html"))] },
   },
 });

@@ -23,7 +23,7 @@ const total = councils.reduce((n, c) => n + c.count, 0);
 const undrawn = councils.reduce((n, c) => n + c.count - c.placed, 0);
 const unplaced = councils.reduce((n, c) => n + c.unplaced, 0);
 const REPO = "https://github.com/JasonMurrayJr-creator/oikoumene-atlas";
-const CITE = "Murray, Jason. Oikoumene: A Historical Atlas of the Christian World. University of Notre Dame, 2026.";
+const CITE = "Murray, Jason. Oikoumene: A Historical Atlas of the Christian World. Independent digital humanities research project, 2026.";
 
 const lives = [
   { id: "athanasius", name: "St. Athanasius", from: 325, to: 373, href: "./atlas.html#map--athanasius" },
@@ -58,6 +58,7 @@ function Home() {
       <footer>
         <p>Jason Murray, University of Notre Dame, 2026</p>
         <p><a href="https://github.com/JasonMurrayJr-creator/oikoumene-atlas">Source on GitHub</a></p>
+        <p><a href="./method.html">Method and sources</a></p>
         <p><a href={`${LIVE_SITE}archive/first-site/`}>The first version of this site</a></p>
         <p>Relief: Terrain Tiles on AWS (Mapzen and its data providers). Coasts and rivers: Natural Earth.</p>
       </footer>
@@ -306,9 +307,9 @@ function Data() {
   return (
     <section className="band" id="data" aria-labelledby="data-title">
       <h2 id="data-title">Use and cite the data</h2>
-      <p className="under">Every council’s list can be downloaded as GeoJSON from its entry above. The files hold the same corrections as the maps, and each corrected entry says what was changed and why. The <a href={`${REPO}/tree/main/data`}>data folder</a> explains the fields and keeps the lists as they were before correction. Each point gives the bishop, the province, the sources, how sure the place is, and its Pleiades and Barrington Atlas references where they exist.</p>
+      <p className="under">Every council’s list can be downloaded as GeoJSON from its entry above. The files hold the same corrections as the maps, and each corrected entry says what was changed and why. The <a href={`${REPO}/tree/main/data`}>data folder</a> explains the fields and keeps the lists as they were before correction. Each point gives the bishop, the province, the sources, how sure the place is, and its Pleiades and Barrington Atlas references where they exist. <a href="./method.html">Method and sources</a> explains how the atlas is made, and lists the works cited and every correction.</p>
       <div className="cite-box" id="cite">
-        <p>Murray, Jason. <cite>Oikoumene: A Historical Atlas of the Christian World</cite>. University of Notre Dame, 2026. <a href={LIVE_SITE}>{LIVE_SITE}</a></p>
+        <p>Murray, Jason. <cite>Oikoumene: A Historical Atlas of the Christian World</cite>. Independent digital humanities research project, 2026. <a href={LIVE_SITE}>{LIVE_SITE}</a></p>
         <button type="button" onClick={() => navigator.clipboard.writeText(`${CITE} ${LIVE_SITE}`).then(() => setCopied(true), () => setCopied(false))}>{copied ? "Copied" : "Copy citation"}</button>
       </div>
     </section>

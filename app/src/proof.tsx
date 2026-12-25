@@ -24,7 +24,7 @@ export function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean 
         {claim.evidence.map((e, i) => (
           <span key={i}><button type="button" className="cite" aria-expanded={cited} title="Show the full reference" onClick={() => setCited(!cited)}>{sources.get(e.source)!.short}{e.locator && `, ${e.locator}`}{e.via && `, as reported in ${sources.get(e.via.source)!.short}, ${e.via.locator}`}.</button> {ACCESS[e.access]} </span>
         ))}
-        <span className="review" title="How far this atlas has checked its own wording and references. It does not say how certain the event is.">{reviewOf(claim)}</span>
+        <a className="review" href="./method.html#review" title="How far this atlas has checked its own wording and references. It does not say how certain the event is.">{reviewOf(claim)}</a>
       </p>
       {cited && <ul className="citations">{[...new Set(claim.evidence.flatMap((e) => [e.source, ...(e.via ? [e.via.source] : [])]))].map((s) => <li key={s}>{sources.get(s)!.citation}</li>)}</ul>}
     </>
