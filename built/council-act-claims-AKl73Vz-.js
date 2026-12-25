@@ -1,0 +1,1 @@
+export{t as default}from"./council-act-claims-D_DcW40d.js";
