@@ -891,42 +891,52 @@
    "claim:act-florence-1439-1",
    "claim:act-florence-1439-2",
    "claim:act-florence-1439-3",
-   "claim:act-florence-1439-4"
+   "claim:act-florence-1439-4",
+   "claim:act-florence-1439-5",
+   "claim:act-florence-1439-6",
+   "claim:act-florence-1439-7",
+   "claim:act-florence-1439-8",
+   "claim:act-florence-1439-9",
+   "claim:act-florence-1439-10",
+   "claim:act-florence-1439-11",
+   "claim:act-florence-1439-12",
+   "claim:act-florence-1439-13",
+   "claim:act-florence-1439-14"
   ],
   "decisions": [
    {
     "name": "Union of the Greeks and Latins",
-    "claim": "claim:act-florence-1439-5"
+    "claim": "claim:act-florence-1439-15"
    },
    {
     "name": "Union with the Armenians",
-    "claim": "claim:act-florence-1439-6"
+    "claim": "claim:act-florence-1439-16"
    }
   ],
   "definitions": [
    {
     "name": "The procession of the Holy Spirit",
-    "claim": "claim:act-florence-1439-7"
+    "claim": "claim:act-florence-1439-17"
    },
    {
     "name": "The Filioque in the creed",
-    "claim": "claim:act-florence-1439-8"
+    "claim": "claim:act-florence-1439-18"
    },
    {
     "name": "The bread of the Eucharist",
-    "claim": "claim:act-florence-1439-9"
+    "claim": "claim:act-florence-1439-19"
    },
    {
     "name": "The dead",
-    "claim": "claim:act-florence-1439-10"
+    "claim": "claim:act-florence-1439-20"
    },
    {
     "name": "The primacy of the pope",
-    "claim": "claim:act-florence-1439-11"
+    "claim": "claim:act-florence-1439-21"
    },
    {
     "name": "The order of the patriarchs",
-    "claim": "claim:act-florence-1439-12"
+    "claim": "claim:act-florence-1439-22"
    }
   ],
   "definitionNote": null,

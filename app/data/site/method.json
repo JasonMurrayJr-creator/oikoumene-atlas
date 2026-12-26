@@ -1,12 +1,12 @@
 {
  "claims": {
-  "total": 1803,
+  "total": 1813,
   "status": {
-   "candidate": 1307,
+   "candidate": 1317,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1614,
+   "attested": 1624,
    "uncertain": 49,
    "inferred": 60,
    "disputed": 65,
@@ -14,9 +14,9 @@
   }
  },
  "evidence": {
-  "total": 2110,
+  "total": 2125,
   "access": {
-   "read": 2086,
+   "read": 2101,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1
@@ -185,6 +185,14 @@
   },
   {
    "kind": "scholarship",
+   "citation": "C. Kappes, \"A Latin Defense of Mark of Ephesus at the Council of Ferrara-Florence (1438-39)\", Greek Orthodox Theological Review 59:1-4 (2014), beginning at p. 161."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "C. Kappes, \"Mark of Ephesus, the Council of Florence, and the Roman Papacy\", in J. Chryssavgis, ed., Primacy in the Church, vol. 1 (Yonkers, NY: St Vladimir's Seminary Press, 2016), pp. 109-150."
+  },
+  {
+   "kind": "scholarship",
    "citation": "Charles Kannengiesser, “Arius and the Arians,” Theological Studies 44 (1983), pp. 456-475."
   },
   {
@@ -316,6 +324,10 @@
    "citation": "Kevin Douglas Hill, The Development of Athanasius’s Early Pneumatology, doctoral thesis, Durham University, 2015. https://etheses.durham.ac.uk/id/eprint/11300/"
   },
   {
+   "kind": "critical_edition",
+   "citation": "L. Petit, ed. and trans., Documents relatifs au concile de Florence, II: Œuvres anticonciliaires de Marc d'Éphèse, Patrologia Orientalis 17.2 (Paris, 1923). Greek text, read through the printed Latin translation; Petit's introduction is in French."
+  },
+  {
    "kind": "translation",
    "citation": "Letter of the council of Nicaea to the church of Alexandria, in Socrates, Historia ecclesiastica 1.9, trans. Zenos, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 2 (1890)."
   },
@@ -354,6 +366,10 @@
   {
    "kind": "scholarship",
    "citation": "N. Beïs, in the journal Athena 16 (1903)."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "N. Constas, \"Mark Eugenikos\", in C. G. Conticello and V. Conticello, eds., La théologie byzantine et sa tradition, vol. 2 (Turnhout: Brepols, 2002), pp. 411-464."
   },
   {
    "kind": "primary",
@@ -430,6 +446,10 @@
   {
    "kind": "translation",
    "citation": "S. G. F. Perry, The Second Synod of Ephesus, Together with Certain Extracts Relating to It, from Syriac MSS. Preserved in the British Museum (Dartford: Orient Press, 1881). Public domain."
+  },
+  {
+   "kind": "primary",
+   "citation": "S. Syropoulos, Vera historia unionis non verae inter Graecos et Latinos, ed. and trans. R. Creyghton (The Hague, 1660). Read in Creyghton's Latin, which is freer than the Greek beside it, on the pages cited. The modern critical edition is V. Laurent, Les Mémoires (Paris, 1971), not consulted."
   },
   {
    "kind": "scholarship",

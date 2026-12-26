@@ -100,5 +100,35 @@
   "kind": "primary",
   "short": "Orthodox and Oriental Orthodox Agreed Statements, 1989 and 1990",
   "citation": "Joint Commission of the Theological Dialogue between the Orthodox Church and the Oriental Orthodox Churches, First Agreed Statement (Anba Bishoy Monastery, 1989) and Second Agreed Statement and Recommendations to the Churches (Chambésy, 1990)."
+ },
+ {
+  "id": "source:constas-2002",
+  "kind": "scholarship",
+  "short": "Constas, Mark Eugenikos",
+  "citation": "N. Constas, \"Mark Eugenikos\", in C. G. Conticello and V. Conticello, eds., La théologie byzantine et sa tradition, vol. 2 (Turnhout: Brepols, 2002), pp. 411-464."
+ },
+ {
+  "id": "source:petit-1923",
+  "kind": "critical_edition",
+  "short": "St. Mark of Ephesus, anti-union writings (Petit)",
+  "citation": "L. Petit, ed. and trans., Documents relatifs au concile de Florence, II: Œuvres anticonciliaires de Marc d'Éphèse, Patrologia Orientalis 17.2 (Paris, 1923). Greek text, read through the printed Latin translation; Petit's introduction is in French."
+ },
+ {
+  "id": "source:syropoulos-1660",
+  "kind": "primary",
+  "short": "Syropoulos, history of the council (Creyghton)",
+  "citation": "S. Syropoulos, Vera historia unionis non verae inter Graecos et Latinos, ed. and trans. R. Creyghton (The Hague, 1660). Read in Creyghton's Latin, which is freer than the Greek beside it, on the pages cited. The modern critical edition is V. Laurent, Les Mémoires (Paris, 1971), not consulted."
+ },
+ {
+  "id": "source:kappes-2014",
+  "kind": "scholarship",
+  "short": "Kappes, A Latin Defense of Mark of Ephesus",
+  "citation": "C. Kappes, \"A Latin Defense of Mark of Ephesus at the Council of Ferrara-Florence (1438-39)\", Greek Orthodox Theological Review 59:1-4 (2014), beginning at p. 161."
+ },
+ {
+  "id": "source:kappes-2016",
+  "kind": "scholarship",
+  "short": "Kappes, Mark of Ephesus and the Roman Papacy",
+  "citation": "C. Kappes, \"Mark of Ephesus, the Council of Florence, and the Roman Papacy\", in J. Chryssavgis, ed., Primacy in the Church, vol. 1 (Yonkers, NY: St Vladimir's Seminary Press, 2016), pp. 109-150."
  }
 ]

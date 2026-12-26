@@ -3917,11 +3917,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:schroeder-1937",
-    "locator": "p. 470",
+    "source": "source:constas-2002",
+    "locator": "p. 417",
     "role": "supports",
     "access": "read",
-    "says": "Weeks of public debate on the Filioque led nowhere. The Greeks accepted the Latin teaching on the Holy Spirit on 8 June 1439, and the other points followed within weeks."
+    "says": "The talks opened at Ferrara with purgatory. St. Mark of Ephesus, one of the two Greek spokesmen, argued that to punish sinners who had already been pardoned set a limit on God’s forgiveness. Plague ended these meetings in July 1438 with nothing agreed."
    }
   ]
  },
@@ -3934,11 +3934,11 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:hefele-leclercq-7-2",
-    "locator": "p. 1037",
+    "source": "source:constas-2002",
+    "locator": "pp. 417–418",
     "role": "supports",
     "access": "read",
-    "says": "The decree carries 115 Latin and 33 Greek signatures."
+    "says": "From October to December 1438 St. Mark argued that nobody had the right to add the Filioque to the creed. He had the definitions of the earlier ecumenical councils read aloud, and leaned most on the ruling of Ephesus in 431 against any other creed."
    }
   ]
  },
@@ -3951,11 +3951,18 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:schroeder-1937",
-    "locator": "p. 470",
+    "source": "source:constas-2002",
+    "locator": "pp. 418–419",
     "role": "supports",
     "access": "read",
-    "says": "St. Mark of Ephesus held that union was impossible unless the Latins removed the Filioque from their creed."
+    "says": "When the debate reopened at Florence in March 1439, he argued that a procession “from the Son” gives the Spirit two causes, when the Father alone is the source of the other two persons."
+   },
+   {
+    "source": "source:petit-1923",
+    "locator": "pp. 436–439",
+    "role": "supports",
+    "access": "read",
+    "says": "In his own confession of faith he accepted that the Spirit comes from the Father “through the Son”, but only in the sense that the Spirit is made known through him and with him."
    }
   ]
  },
@@ -3968,11 +3975,18 @@
   "status": "candidate",
   "evidence": [
    {
-    "source": "source:hefele-leclercq-7-2",
-    "locator": "pp. 1033–1036",
+    "source": "source:constas-2002",
+    "locator": "p. 418",
     "role": "supports",
     "access": "read",
-    "says": "The decree “Laetentur caeli” was read out in the cathedral of Florence on 6 July 1439 and declared the wall between the churches taken away."
+    "says": "Much of the March debate went on the wording of a passage in St. Basil the Great. St. Mark rejected the Latin reading as a corruption, and Constas reports that modern scholars have since shown it to be an interpolation."
+   },
+   {
+    "source": "source:kappes-2016",
+    "locator": "p. 142",
+    "role": "supports",
+    "access": "read",
+    "says": "Christiaan Kappes adds that the same research clears the Latins of having tampered with the text themselves."
    }
   ]
  },
@@ -3989,12 +4003,203 @@
     "locator": "p. 470",
     "role": "supports",
     "access": "read",
-    "says": "Representatives of the Armenians accepted a decree of union on 22 November 1439, and one with the Jacobites followed in February 1442."
+    "says": "Weeks of public debate on the Filioque led nowhere. The Greeks accepted the Latin teaching on the Holy Spirit on 8 June 1439, and the other points followed within weeks."
    }
   ]
  },
  {
   "id": "claim:act-florence-1439-7",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:petit-1923",
+    "locator": "pp. 447–448",
+    "role": "supports",
+    "access": "read",
+    "says": "St. Mark later wrote that the allowances promised to the Greeks were held back so that want would wear them down, and that some were won over with promises and gifts."
+   },
+   {
+    "source": "source:syropoulos-1660",
+    "locator": "pp. 291–292",
+    "role": "supports",
+    "access": "read",
+    "says": "Silvester Syropoulos, an officer of the patriarch’s church, recalled that he signed because the emperor commanded it and not because he believed it. He says that five months of pay were owing at the time, but calls God to witness that nobody signed for the money."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-8",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-2",
+    "locator": "p. 1037",
+    "role": "supports",
+    "access": "read",
+    "says": "The decree carries 115 Latin and 33 Greek signatures."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-9",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:schroeder-1937",
+    "locator": "p. 470",
+    "role": "supports",
+    "access": "read",
+    "says": "St. Mark of Ephesus held that union was impossible unless the Latins removed the Filioque from their creed."
+   },
+   {
+    "source": "source:syropoulos-1660",
+    "locator": "pp. 292, 294",
+    "role": "supports",
+    "access": "read",
+    "says": "He did not sign. According to Syropoulos the pope asked whether Ephesus had signed, and on hearing that he had not, said that nothing had been achieved."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-10",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:petit-1923",
+    "locator": "pp. 450–452",
+    "role": "supports",
+    "access": "read",
+    "says": "In a letter to Orthodox Christians everywhere, St. Mark answered that the two sides still had different creeds, different bread for the Eucharist and different baptisms, so that there was no real union. He also held that the Latins had been cut off as heretics, and not only as schismatics."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-11",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:constas-2002",
+    "locator": "p. 420",
+    "role": "supports",
+    "access": "read",
+    "says": "Crowds welcomed him in Constantinople in February 1440 as the champion of Orthodoxy, and the emperor did nothing to put the decree into effect. The historian Doukas says that the other bishops disowned their signatures as soon as they landed, though Constas thinks his account exaggerated."
+   },
+   {
+    "source": "source:syropoulos-1660",
+    "locator": "pp. 330–331",
+    "role": "supports",
+    "access": "read",
+    "says": "Syropoulos remembered that clergy who had stayed at home would not celebrate the liturgy with those who had come back from the council."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-12",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:constas-2002",
+    "locator": "p. 421",
+    "role": "supports",
+    "access": "read",
+    "says": "St. Mark was arrested on Lemnos and held there for about two years. He died in 1445, or in 1444 by another reckoning, and was formally declared a saint at Constantinople in 1734. The Orthodox Church keeps his feast on 19 January."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-13",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:petit-1923",
+    "locator": "p. 309",
+    "role": "supports",
+    "access": "read",
+    "says": "Louis Petit, who edited St. Mark’s writings and judged him harshly, agreed that the union remained almost a dead letter in the East. He put this down mainly to the lower clergy and the monks, with St. Mark as their voice."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-14",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:kappes-2014",
+    "locator": "pp. 161–164, 189–190",
+    "role": "supports",
+    "access": "read",
+    "says": "Catholic historians long described St. Mark as a stubborn fanatic. Kappes, writing as a Latin himself, argued in 2014 that the sources show a learned and sincere man who wanted the churches united."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-15",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-2",
+    "locator": "pp. 1033–1036",
+    "role": "supports",
+    "access": "read",
+    "says": "The decree “Laetentur caeli” was read out in the cathedral of Florence on 6 July 1439 and declared the wall between the churches taken away."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-16",
+  "entity": "event:florence-1439",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:schroeder-1937",
+    "locator": "p. 470",
+    "role": "supports",
+    "access": "read",
+    "says": "Representatives of the Armenians accepted a decree of union on 22 November 1439, and one with the Jacobites followed in February 1442."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-florence-1439-17",
   "entity": "event:florence-1439",
   "attribute": "described",
   "interpretation": null,
@@ -4011,7 +4216,7 @@
   ]
  },
  {
-  "id": "claim:act-florence-1439-8",
+  "id": "claim:act-florence-1439-18",
   "entity": "event:florence-1439",
   "attribute": "described",
   "interpretation": null,
@@ -4028,7 +4233,7 @@
   ]
  },
  {
-  "id": "claim:act-florence-1439-9",
+  "id": "claim:act-florence-1439-19",
   "entity": "event:florence-1439",
   "attribute": "described",
   "interpretation": null,
@@ -4045,7 +4250,7 @@
   ]
  },
  {
-  "id": "claim:act-florence-1439-10",
+  "id": "claim:act-florence-1439-20",
   "entity": "event:florence-1439",
   "attribute": "described",
   "interpretation": null,
@@ -4062,7 +4267,7 @@
   ]
  },
  {
-  "id": "claim:act-florence-1439-11",
+  "id": "claim:act-florence-1439-21",
   "entity": "event:florence-1439",
   "attribute": "described",
   "interpretation": null,
@@ -4079,7 +4284,7 @@
   ]
  },
  {
-  "id": "claim:act-florence-1439-12",
+  "id": "claim:act-florence-1439-22",
   "entity": "event:florence-1439",
   "attribute": "described",
   "interpretation": null,
