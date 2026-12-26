@@ -530,6 +530,13 @@
     "role": "supports",
     "access": "read",
     "says": "Price and Gaddis count 158 statements. The bishops of Illyricum and Palestine said that they had doubted the letter until the legates assured them that Leo did not divide Christ."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 9–10",
+    "role": "supports",
+    "access": "read",
+    "says": "Patrick Gray stresses that the bishops measured the letter against St. Cyril of Alexandria. Almost every opinion in the minutes says that Leo agreed with him."
    }
   ]
  },
@@ -554,6 +561,13 @@
     "role": "supports",
     "access": "read",
     "says": "The minutes leave out the first draft. The complaint against it was that Dioscorus could have accepted it, because it did not say plainly that there are two natures in Christ."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 10–13",
+    "role": "supports",
+    "access": "read",
+    "says": "The draft seems to have said that Christ is “from two natures”, a phrase St. Cyril had used. Gray thinks the majority gave it up, with some reluctance, once they saw that it did not shut out the teaching of Eutyches."
    }
   ]
  },
@@ -674,6 +688,13 @@
     "role": "supports",
     "access": "read",
     "says": "The council forbade anyone to write or teach another creed."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 14–16",
+    "role": "supports",
+    "access": "read",
+    "says": "Scholars disagree about whose teaching this is. Many have called it a victory for Rome and Antioch, but Gray argues that most of the bishops meant it in the sense of St. Cyril, and that “one person and subsistence” protects his teaching that Christ is one."
    }
   ]
  },
@@ -1266,6 +1287,13 @@
     "role": "supports",
     "access": "read",
     "says": "The bishops would not let him explain his teaching at length. They took him back once he had condemned Nestorius."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "p. 8",
+    "role": "supports",
+    "access": "read",
+    "says": "Many bishops had protested when he was let into the first session, and the officials and the legates had to quiet them."
    }
   ]
  },
@@ -1321,6 +1349,23 @@
   ]
  },
  {
+  "id": "claim:act-chalcedon-451-46",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 73–74",
+    "role": "supports",
+    "access": "read",
+    "says": "The council left the Church divided. Within a few years Palestine, Egypt and part of the Syrian East were firmly against it. Gray holds that most of its opponents believed what St. Cyril had taught, as the majority at Chalcedon did, and that the real quarrel was over the words “in two natures”."
+   }
+  ]
+ },
+ {
   "id": "claim:act-constantinople-553-1",
   "entity": "event:constantinople-553",
   "attribute": "described",
@@ -1334,6 +1379,13 @@
     "role": "supports",
     "access": "read",
     "says": "Justinian wanted the Three Chapters condemned. These were Theodore of Mopsuestia and his writings, what Theodoret wrote against St. Cyril, and a letter of Ibas of Edessa. Others feared that this would weaken Chalcedon."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 64–65, 70",
+    "role": "supports",
+    "access": "read",
+    "says": "Opponents of Chalcedon had complained ever since 451 that it took back Theodoret and Ibas. Justinian told the council that he wanted to bring the divided churches together, and Gray sees the condemnation as a way to free Chalcedon from the charge of siding with Nestorius."
    }
   ]
  },
@@ -1351,6 +1403,13 @@
     "role": "supports",
     "access": "read",
     "says": "Pope Vigilius was in the city and was invited several times. He stayed away and published his own judgment instead."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 68–69, 72",
+    "role": "supports",
+    "access": "read",
+    "says": "He had wanted a council in Italy or Sicily with many Western bishops. At Justinian’s wish the council struck his name from the prayers, but it declared that it was not breaking with the see of Rome."
    }
   ]
  },
@@ -1368,6 +1427,13 @@
     "role": "supports",
     "access": "read",
     "says": "The council anathematized Theodore and his writings, the writings of Theodoret against St. Cyril and Ephesus, the letter of Ibas, and those who defend them."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "p. 69",
+    "role": "supports",
+    "access": "read",
+    "says": "The council held that the letter of Ibas could not be the one that had cleared him at Chalcedon, so that condemning it did not go against the earlier council."
    }
   ]
  },
@@ -1402,6 +1468,13 @@
     "role": "supports",
     "access": "read",
     "says": "Six months later he wrote to Patriarch Eutychius that he had been wrong to separate himself from his brothers, and condemned the Three Chapters."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 72–73",
+    "role": "supports",
+    "access": "read",
+    "says": "Gray puts this down to the pressure on him. A fuller statement followed on 23 February 554, and he died at Syracuse on the way home. Bishops from North Africa who refused to sign were sent into exile."
    }
   ]
  },
@@ -1419,6 +1492,57 @@
     "role": "supports",
     "access": "read",
     "says": "They teach that Christ is one person, God the Word made flesh, that the two natures are united without being confused, and that Mary is truly the Mother of God. The tenth says that the one crucified in the flesh is one of the Holy Trinity."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-553-7",
+  "entity": "event:constantinople-553",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 66–68",
+    "role": "supports",
+    "access": "read",
+    "says": "Pope Vigilius had been brought to Constantinople in January 547. He condemned the Three Chapters in 548, met with protests in North Africa and among his own staff, and was given the document back in 550."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-553-8",
+  "entity": "event:constantinople-553",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "uncertain",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 70–71",
+    "role": "supports",
+    "access": "read",
+    "says": "It is not certain that the council condemned the teachings of Origen. His name stands in a list of heretics in the eleventh anathema, but the fifteen anathemas against Origenism that are often credited to the council are missing from its minutes."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-553-9",
+  "entity": "event:constantinople-553",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "p. 79",
+    "role": "supports",
+    "access": "read",
+    "says": "The council came too late to win back the churches that had rejected Chalcedon, and they stayed separate."
    }
   ]
  },

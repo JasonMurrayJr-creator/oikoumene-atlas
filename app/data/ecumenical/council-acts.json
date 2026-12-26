@@ -137,7 +137,8 @@
    "claim:act-chalcedon-451-2",
    "claim:act-chalcedon-451-3",
    "claim:act-chalcedon-451-38",
-   "claim:act-chalcedon-451-39"
+   "claim:act-chalcedon-451-39",
+   "claim:act-chalcedon-451-46"
   ],
   "decisions": [
    {
@@ -311,7 +312,10 @@
   "event": "event:constantinople-553",
   "synopsis": [
    "claim:act-constantinople-553-1",
-   "claim:act-constantinople-553-2"
+   "claim:act-constantinople-553-7",
+   "claim:act-constantinople-553-2",
+   "claim:act-constantinople-553-8",
+   "claim:act-constantinople-553-9"
   ],
   "decisions": [
    {

@@ -1,22 +1,22 @@
 {
  "claims": {
-  "total": 1813,
+  "total": 1817,
   "status": {
-   "candidate": 1317,
+   "candidate": 1321,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1624,
-   "uncertain": 49,
+   "attested": 1627,
+   "uncertain": 50,
    "inferred": 60,
    "disputed": 65,
    "strongly_supported": 15
   }
  },
  "evidence": {
-  "total": 2125,
+  "total": 2137,
   "access": {
-   "read": 2101,
+   "read": 2113,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1
@@ -386,6 +386,10 @@
   {
    "kind": "scholarship",
    "citation": "P. F. Beatrice, La croix et les idoles d'après l'apologie d'Athanase Contre les païens, Antigüedad y Cristianismo 7 (1990), 159-177."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "P. T. R. Gray, The Defense of Chalcedon in the East (451-553), Studies in the History of Christian Thought 20 (Leiden: E. J. Brill, 1979)."
   },
   {
    "kind": "scholarship",
