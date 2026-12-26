@@ -116,6 +116,14 @@
 .find .none { padding: 11px 13px; color: var(--soft); }
 .layers { left: 16px; top: 72px; width: 268px; max-height: calc(100% - 88px); overflow: auto; padding: 14px 16px; display: grid; gap: 8px; font-size: 14px; }
 .layers h2 { font-size: 18px; display: flex; justify-content: space-between; align-items: baseline; }
+.layers .fold { flex: 1; display: flex; justify-content: space-between; align-items: center; min-height: 0; margin: -14px -16px -6px; padding: 14px 16px 6px; border: 0; border-radius: 10px; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.layers .fold:focus-visible { outline-offset: -3px; }
+.fold path { fill: none; stroke: var(--link); stroke-width: 2; }
+.layers.folded { overflow: hidden; }
+.layers.folded > :not(h2:first-child) { display: none; }
+.folded .fold { margin-bottom: -14px; padding-bottom: 14px; }
+.folded .fold svg { rotate: 180deg; }
+.layers.folded ~ .timeline { left: 16px; }
 .layers h2 .plain { font: 14px var(--sans); }
 .layers h2:not(:first-child) { margin-top: 6px; }
 .layers ul { display: grid; gap: 6px; }

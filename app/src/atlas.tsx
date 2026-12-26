@@ -65,6 +65,9 @@ function Atlas() {
   const tight = useMedia("(max-width: 1180px)");
   const low = useMedia("(max-height: 780px)");
   const [layersOpen, setLayersOpen] = useState(false);
+  /* On a wide screen the card on the left folds down to its heading, and stays so on the next visit. A phone has the Layers button instead. */
+  const [folded, setFolded] = useState(wasFolded);
+  const fold = () => { setFolded(!folded); try { localStorage.setItem("network", folded ? "open" : "folded"); } catch { /* Not kept, then. */ } };
   const [panelOpen, setPanelOpen] = useState(() => lost || (location.hash ? !!first.selection : !matchMedia("(max-width: 860px)").matches));
   const view = useRef<View | null>(null);
   const spot = () => (view.current ? spotOf(view.current) : undefined);
@@ -231,7 +234,7 @@ function Atlas() {
           <Search onPick={({ type, id, work, study }) => select({ type, id, work }, true, study)} />
           <button type="button" className="layers-button" aria-expanded={layersOpen} onClick={() => { setLayersOpen(!layersOpen); setPanelOpen(false); }}>Layers</button>
         </div>
-        <Layers open={layersOpen} t={t} shown={shown} setShown={setShown} current={selection} onSelect={select} onHome={() => setTarget(homeOf(study))} />
+        <Layers open={layersOpen} folded={!small && folded} onFold={small ? undefined : fold} t={t} shown={shown} setShown={setShown} current={selection} onSelect={select} onHome={() => setTarget(homeOf(study))} />
         {panelOpen && (
           <aside className="panel" aria-label="Details">
             <button type="button" className="close" aria-label="Close details" onClick={clear}>×</button>
@@ -323,17 +326,19 @@ function Search({ onPick }: { onPick: (s: Selection & { study: Study }) => void 
   );
 }
 
-interface LayersProps { open: boolean; t: number | null; shown: Shown; setShown: (f: (s: Shown) => Shown) => void; current: Selection | null; onSelect: (s: Selection) => void; onHome: () => void }
+const wasFolded = () => { try { return localStorage.getItem("network") === "folded"; } catch { return false; } };
 
-function Layers({ open, t, shown, setShown, current, onSelect, onHome }: LayersProps) {
+interface LayersProps { open: boolean; folded: boolean; onFold?: () => void; t: number | null; shown: Shown; setShown: (f: (s: Shown) => Shown) => void; current: Selection | null; onSelect: (s: Selection) => void; onHome: () => void }
+
+function Layers({ open, folded, onFold, t, shown, setShown, current, onSelect, onHome }: LayersProps) {
   const { words, councils, ideas, institutions, exiles, linger } = useStudy();
   const flip = <T,>(set: Set<T>, item: T) => { const next = new Set(set); if (!next.delete(item)) next.add(item); return next; };
   const byHand = shown.councils;
   const every = (on: boolean) => byHand.size === councils.length && councils.every((c) => byHand.get(c.id) === on);
   const setAll = (on?: boolean) => setShown((s) => ({ ...s, councils: new Map(on === undefined ? [] : councils.map((c) => [c.id, on])) }));
   return (
-    <section className={open ? "layers open" : "layers"} aria-label="Layers">
-      <h2>Saint network</h2>
+    <section className={`layers${open ? " open" : ""}${folded ? " folded" : ""}`} aria-label="Layers">
+      <h2>{onFold ? <button type="button" className="fold" aria-expanded={!folded} title={folded ? "Show the saint network" : "Hide the saint network"} onClick={onFold}>Saint network<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 9.5 7 4.5l5 5" /></svg></button> : "Saint network"}</h2>
       <ul>
         {kinds.map((k) => (
           <li key={k.id}>

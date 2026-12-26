@@ -118,6 +118,19 @@ async function walk(browser, name, width, height, theme, map) {
   await layers();
   await layers();
 
+  /* The card on the left folds to its heading and stays folded after a reload. A phone has the Layers button instead. */
+  const fold = page.getByRole("button", { name: "Saint network" });
+  expect((await fold.count()) === (small ? 0 : 1), `${name}: the saint network can be folded on a wide screen only`);
+  if (!small) {
+    await fold.click();
+    expect(!(await page.locator(".council-list").isVisible()) && (await page.locator(".layers").boundingBox()).height < 60, `${name}: the saint network folds to its heading`);
+    await page.reload();
+    await page.locator(".face.self").waitFor();
+    expect((await fold.getAttribute("aria-expanded")) === "false", `${name}: it stays folded after a reload`);
+    await fold.click();
+    expect(await page.locator(".council-list").isVisible(), `${name}: it opens again`);
+  }
+
   await page.getByRole("searchbox").fill("zzyzx");
   expect((await page.locator(".find .none").count()) === 1, `${name}: says so when nothing matches`);
   await page.getByRole("searchbox").fill("dusan");
