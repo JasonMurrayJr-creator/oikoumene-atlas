@@ -1,4 +1,4 @@
-import { applyCorrections, type Correction } from "./corrections";
+import { afterCheck, applyCorrections, checkUnplaced, type Correction, type EditionCheck, type Unplaced } from "./corrections";
 
 /* A council page is made from three things: the converted records, what has been corrected in them since,
    and a file in data/councils that says how to show them. Nothing here belongs to one council. */
@@ -96,11 +96,9 @@ export function fits(record: CouncilRecord, when?: When): boolean {
 /* Search ignores accents and case, so "Iznik" finds İznik. */
 const plain = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").replace(/ı/g, "i").toLowerCase();
 
-/* A name in the lists whose see nobody can place. */
-export interface Unplaced { name: string; see_as_written: string; list_no: string; note: string }
-
-export function createCouncil(config: CouncilConfig, rows: readonly { id: string }[], corrections: readonly Correction[], unplaced: Unplaced[] = []) {
-  const records = (applyCorrections(rows, corrections) as unknown as CouncilRecord[]).map(inOneShape);
+export function createCouncil(config: CouncilConfig, rows: readonly { id: string }[], corrections: readonly Correction[], entries: Unplaced[] = [], edition?: EditionCheck) {
+  const records = (applyCorrections(rows, corrections) as unknown as CouncilRecord[]).map(inOneShape).map((r) => (edition ? { ...r, sources: { ...r.sources, text: afterCheck(r.sources.text) } } : r));
+  const unplaced = checkUnplaced(entries, edition);
   const byId = new Map(records.map((r) => [r.id, r]));
   const weigh = (r: CouncilRecord) => (r.id === config.host ? 100 : config.foremost.includes(r.id) ? 88 : config.weights.find((w) => fits(r, w.when))?.weight ?? 25);
   const weights = new Map(records.map((r) => [r.id, weigh(r)]));

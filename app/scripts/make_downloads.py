@@ -6,7 +6,7 @@ usage: python3 scripts/make_downloads.py          (from the app folder)
 
 The lists as they were before any correction are in ../data/uncorrected, which normalize.py converts.
 """
-import collections, json, pathlib, sys
+import collections, json, pathlib, re, sys
 
 from normalize import backward, dump
 
@@ -38,7 +38,17 @@ def corrected(record, correction, fields, reference):
     return {"type": "Feature", "id": record["id"], "geometry": point, "properties": props}
 
 
+CHECKED = "compared with the edition in December 2026"
+
+
+def after_check(text):
+    """The same rule as afterCheck in src/corrections.ts, and for the basis of the whole list."""
+    text = text.replace("not yet checked against the edition", CHECKED)
+    return re.sub("Not yet checked against (the edition|Regel)", CHECKED.capitalize().replace("december", "December"), text)
+
+
 def main(check):
+    checks = read(DATA / "attestations" / "edition-checks.json")
     corrections = {c["record"]: c for c in read(DATA / "attestations" / "corrections.json")}
     sources = {s["id"]: s["short"] for f in [*DATA.glob("**/sources.json"), DATA / "council-sources.json"] for s in read(f)}
     stale, used = [], set()
@@ -52,6 +62,19 @@ def main(check):
         changed = [f["id"] for f in features if "correction" in f["properties"]]
         used.update(changed)
         header = dict(council["header"])
+        done = checks.get(path.name)
+        if done:
+            for f in features:
+                key = "sources" if "sources" in f["properties"] else "source_citation"
+                f["properties"][key] = after_check(f["properties"][key])
+            meta = {k: after_check(v) if isinstance(v, str) else v for k, v in header["metadata"].items()}
+            if done["unplaced"]:
+                entries = [dict(e) for e in meta["unmapped_entries"]]
+                for u in done["unplaced"]:
+                    assert entries[u["entry"]]["see_as_written"] == u["was"], (path.name, u)
+                    entries[u["entry"]].update(u["set"])
+                meta["unmapped_entries"] = entries
+            header["metadata"] = meta
         if changed:
             meta = dict(header["metadata"])
             tiers = collections.Counter(f["properties"]["confidence_tier"] for f in features)

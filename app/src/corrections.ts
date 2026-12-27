@@ -17,3 +17,15 @@ export function applyCorrections(records: readonly { id: string }[], corrections
   const sets = new Map(corrections.map((c) => [c.record, c.set]));
   return records.map((r) => merge(r as unknown as Row, sets.get(r.id) ?? {}));
 }
+
+/* A name in the lists whose see nobody can place. */
+export interface Unplaced { name: string; see_as_written: string; list_no: string; note: string }
+/* A list that has been compared with its printed edition, and what that changed in the names that cannot be placed.
+   These have no id, so `entry` counts them from 0 and `was` holds the see as the first list had it. */
+export interface EditionCheck { edition: string; compared: string; unplaced: { entry: number; was: string; set: Partial<Unplaced> }[] }
+
+export const afterCheck = (text: string) => text.replace(/not yet checked against the edition/, "compared with the edition in December 2026");
+export function checkUnplaced(entries: Unplaced[], check?: EditionCheck): Unplaced[] {
+  const sets = new Map(check?.unplaced.map((u) => [u.entry, u.set]));
+  return entries.map((e, i) => ({ ...e, ...sets.get(i) }));
+}

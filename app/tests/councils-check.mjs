@@ -9,6 +9,7 @@ const base = process.env.SITE_URL ?? "http://localhost:4173/";
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const { councils } = read("../data/site/councils.json");
 const corrections = read("../data/attestations/corrections.json");
+const editionChecks = read("../data/attestations/edition-checks.json");
 const wanted = process.argv.slice(2);
 const queue = councils.filter((c) => (wanted.length ? wanted.includes(c.id) : c.id !== "nicaea-325"));
 const browser = await chromium.launch({ executablePath: process.env.CHROME, args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
@@ -52,7 +53,7 @@ async function compare({ id, data }) {
   const old = await context.newPage();
   await old.goto(new URL(`../../archive/first-site/${id}.html`, import.meta.url).href, { waitUntil: "domcontentloaded" });
   const file = read(`../../data/uncorrected/${data}`).features.map((f) => f.properties);
-  await old.evaluate(([rows, all]) => {
+  await old.evaluate(([rows, all, compared]) => {
     /* Records added to the file since the old page was made. */
     for (const p of all) if (p.party && !SEES.some((x) => x.id === p.id)) SEES.push({
       id: p.id, bishop_en: p.name_english, bishop_orig: p.name_original, rank: p.rank, status: p.council_role, contested: p.contested_or_dual_claim, see: p.see, variants: p.see_variants,
@@ -64,12 +65,13 @@ async function compare({ id, data }) {
       if (!s) continue;
       const { see = {}, location: at = {}, person = {}, dispute = {} } = set;
       const next = {
-        see: see.name, variants: see.variants, prov: see.province, diocese: see.region, bishop_en: person.name, notes: set.notes, sources: set.sources?.text, contested: dispute.note,
+        see: see.name, variants: see.variants, prov: see.province, diocese: see.region, bishop_en: person.name, rank: set.rank, ghc: set.list?.number, notes: set.notes, sources: set.sources?.text, contested: dispute.note,
         locality: at.modern_locality, country: at.modern_country, lat: at.lat, lon: at.lon, pid: at.pleiades_id, batlas: at.barrington_ref, tier: at.tier,
       };
       for (const [key, value] of Object.entries(next)) if (value !== undefined) s[key] = value ?? (key === "lat" || key === "lon" ? null : "");
     }
-  }, [corrections, file]);
+    if (compared) for (const s of SEES) s.sources = s.sources.replace("not yet checked against the edition", "compared with the edition in December 2026");
+  }, [corrections, file, data.replace("_sees.geojson", ".json") in editionChecks]);
   const sees = await old.evaluate(() => SEES.map((s) => ({
     ...s,
     partyLabel: PARTY_LABELS[s.party] || "Not assigned",

@@ -19,11 +19,15 @@ test("the home page counts every record of every council", () => {
 
 test("a download holds what the map shows, record by record", () => {
   const corrections = json("attestations/corrections.json");
+  const checks = json("attestations/edition-checks.json");
   const councils = Object.fromEntries(readdirSync(new URL("../data/attestations/councils", import.meta.url)).map((f) => { const d = json(`attestations/councils/${f}`); return [d.source_file, d]; }));
   let corrected = 0;
   for (const c of site.councils) {
     const file = json(`../../data/${c.data}`);
-    const shown = createCouncil(json(`councils/${c.id}.json`), councils[c.data].records, corrections).records;
+    const { records, header } = councils[c.data];
+    const council = createCouncil(json(`councils/${c.id}.json`), records, corrections, header.metadata?.unmapped_entries, checks[c.data.replace("_sees.geojson", ".json")]);
+    const shown = council.records;
+    if (header.metadata?.unmapped_entries) expect(file.metadata.unmapped_entries, c.id).toEqual(council.unplaced);
     expect(file.features.map((f: { id: string }) => f.id), c.id).toEqual(shown.map((r) => r.id));
     file.features.forEach((f: { geometry: { coordinates: number[] } | null; properties: Record<string, unknown> }, i: number) => {
       const r = shown[i]!;

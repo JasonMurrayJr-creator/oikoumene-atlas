@@ -1,5 +1,5 @@
 {
-"tiers": {"A":3262,"B":667,"C":447},
+"tiers": {"A":3265,"B":665,"C":446},
 "councils": [
   {"id":"carthage-256","year":256,"name":"Council of Carthage","where":"Carthage · 1 September 256","text":"Cyprian’s council on the baptism of heretics, from the opinions of its 87 bishops, each given in turn.","count":60,"placed":60,"unplaced":27,"host":[10.32,36.85],"receivedLabel":"Its canon named among those received by","received":["eo"],"note":"canon 2 of the Quinisext council says it was kept only in Africa, by local custom; Rome rejected its ruling on rebaptism","data":"carthage_256_sees.geojson"},
   {"id":"ancyra-314","year":314,"name":"Council of Ancyra","where":"Ancyra · 314","text":"A council of bishops of Asia Minor and Syria after the persecution, from the 13 names of the oldest list of its members.","count":13,"placed":13,"unplaced":0,"host":[32.86,39.94],"receivedLabel":"Canons received by","received":["eo","cath"],"note":null,"data":"ancyra_314_sees.geojson"},

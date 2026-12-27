@@ -5,8 +5,10 @@ import "./look.css";
 import "./atlas.css";
 import "./council-page.css";
 import corrections from "../data/attestations/corrections.json";
+import editionChecks from "../data/attestations/edition-checks.json";
 import { resolveActs } from "./acts";
-import { createCouncil, type CouncilConfig, type Unplaced } from "./council-model";
+import { createCouncil, type CouncilConfig } from "./council-model";
+import type { EditionCheck, Unplaced } from "./corrections";
 import { CouncilPage, type Story } from "./council-page";
 import type { Claim, CouncilActs } from "./schema";
 import { councilById } from "./site";
@@ -46,7 +48,7 @@ const [config, { header, records }] = await Promise.all([
   open<CouncilConfig>(configs, `../data/councils/${id}.json`),
   open<RecordFile>(recordFiles, `../data/attestations/councils/${file}`),
 ]);
-const council = createCouncil(config, records, corrections, header.metadata?.unmapped_entries ?? header.metadata?.unmapped_signatories);
+const council = createCouncil(config, records, corrections, header.metadata?.unmapped_entries ?? header.metadata?.unmapped_signatories, (editionChecks as Record<string, EditionCheck>)[file]);
 const stories = await storiesOf(config.story);
 
 createRoot(document.getElementById("root")!).render(<StrictMode><CouncilPage council={council} stories={stories} /></StrictMode>);

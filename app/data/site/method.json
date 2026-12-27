@@ -308,6 +308,18 @@
    "citation": "Index to the Festal Letters of Athanasius (Syriac), trans. Burgess, rev. Payne Smith, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 4, ed. A. Robertson (1892). Critical edition: Martin and Albert, SC 317 (1985), not read."
   },
   {
+   "kind": "critical_edition",
+   "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio XVII (Venice 1772), cols. 373-378, the attendance list of the first session of 879. Public domain; archive.org/details/bub_gb_q2Irw03kEt8C."
+  },
+  {
+   "kind": "critical_edition",
+   "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio XXXI (Venice 1798), cols. 1033-1040, the signatures of the decree of union of 1439. Public domain; archive.org/details/sacrorumconcilio0031jonn."
+  },
+  {
+   "kind": "critical_edition",
+   "citation": "J. Werner, \"Nachlese aus Zürcher Handschriften I. Die Teilnehmerliste des Laterankonzils vom Jahre 1215\", Neues Archiv 31 (1906), pp. 577-593. Public domain; archive.org/details/neuesarchiv31geseuoft."
+  },
+  {
    "kind": "translation",
    "citation": "J.-B. Chabot, ed. and trans., Synodicon orientale, ou recueil de synodes nestoriens (Paris: Imprimerie nationale, 1902). Read in the French translation, not the Syriac."
   },
@@ -542,6 +554,10 @@
   {
    "kind": "primary",
    "citation": "Vita ac certamen of St. Maximus (Greek Life), in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), Greek with Latin translation; read in the Latin. Critical edition: Allen and Neil, CCSG 39 (1999), not read. Modern studies place its account of his youth in the eighth or ninth century or later."
+  },
+  {
+   "kind": "critical_edition",
+   "citation": "W. Regel, Analecta Byzantino-Russica (St Petersburg 1891), pp. 85-91, the synodal deed of May 1590. Public domain; digitale-sammlungen.de, bsb11613931."
   }
  ],
  "lists": [
@@ -729,13 +745,13 @@
    "id": "constantinople-879",
    "name": "Council of Constantinople",
    "year": 879,
-   "basis": "Attendance list of the first session, Mansi XVII, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against the edition. Pleiades Gazetteer and Barrington Atlas (Talbert 2000)."
+   "basis": "Attendance list of the first session, Mansi XVII, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Pleiades Gazetteer and Barrington Atlas (Talbert 2000)."
   },
   {
    "id": "lateran-1215",
    "name": "Fourth Council of the Lateran",
    "year": 1215,
-   "basis": "Attendance list of the prelates, ed. J. Werner, Neues Archiv 31 (1906), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against the edition. Coordinates follow the dataset."
+   "basis": "Attendance list of the prelates, ed. J. Werner, Neues Archiv 31 (1906), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset."
   },
   {
    "id": "blachernae-1285",
@@ -753,13 +769,13 @@
    "id": "florence-1439",
    "name": "Council of Ferrara-Florence",
    "year": 1439,
-   "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI, bishops only, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against the edition. Coordinates follow the dataset."
+   "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI, bishops only, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset."
   },
   {
    "id": "constantinople-1590",
    "name": "Synod of Constantinople",
    "year": 1590,
-   "basis": "Signatures of the synodal deed of May 1590, ed. W. Regel, Analecta Byzantino-Russica (St Petersburg 1891), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Not yet checked against Regel. Pleiades Gazetteer where an ancient place matches; otherwise the dataset coordinates."
+   "basis": "Signatures of the synodal deed of May 1590, ed. W. Regel, Analecta Byzantino-Russica (St Petersburg 1891), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with Regel in December 2026. Pleiades Gazetteer where an ancient place matches; otherwise the dataset coordinates."
   }
  ],
  "corrections": [
@@ -1138,6 +1154,1110 @@
    "source": "Price 2014, pp. 387, 420, 424",
    "person": "Joannes",
    "see": "Vicohabentia"
+  },
+  {
+   "record": "C879-232",
+   "council": "constantinople-879",
+   "why": "Mansi prints Tlos, not Tios.",
+   "source": "Mansi XVII, cols. 373–378, no. 278",
+   "person": "Andrew",
+   "see": "Tlos"
+  },
+  {
+   "record": "C879-230",
+   "council": "constantinople-879",
+   "why": "Mansi prints Τυράου, Tyrai, which is not Lyrbe.",
+   "source": "Mansi XVII, cols. 373–378, no. 276",
+   "person": "Anastasius",
+   "see": "Tyriaion"
+  },
+  {
+   "record": "C879-235",
+   "council": "constantinople-879",
+   "why": "The Greek column has Akmonia. The first list followed the Latin, which is corrupt here.",
+   "source": "Mansi XVII, cols. 373–378, no. 282",
+   "person": "Eustathius",
+   "see": "Akmonia"
+  },
+  {
+   "record": "C879-290",
+   "council": "constantinople-879",
+   "why": "Mansi prints Tios plainly, and he is the only bishop of Tios in the list.",
+   "source": "Mansi XVII, cols. 373–378, no. 354",
+   "person": "Constantine",
+   "see": "Tios"
+  },
+  {
+   "record": "C879-258",
+   "council": "constantinople-879",
+   "why": "Mansi prints Κλεπῶν, Cleporum. Kleroi is a conjecture.",
+   "source": "Mansi XVII, cols. 373–378, no. 311",
+   "person": "Methodius",
+   "see": "“Cleporum” (Kleroi?)"
+  },
+  {
+   "record": "C879-045",
+   "council": "constantinople-879",
+   "why": "Mansi has Eudocimus in the Greek column.",
+   "source": "Mansi XVII, cols. 373–378, no. 45",
+   "person": "Eudocimus",
+   "see": "Amastris"
+  },
+  {
+   "record": "C879-131",
+   "council": "constantinople-879",
+   "why": "Mansi has Theoctistus in both columns.",
+   "source": "Mansi XVII, cols. 373–378, no. 146",
+   "person": "Theoctistus",
+   "see": "Tiberiopolis"
+  },
+  {
+   "record": "C879-180",
+   "council": "constantinople-879",
+   "why": "The Greek column has Theopistus.",
+   "source": "Mansi XVII, cols. 373–378, no. 209",
+   "person": "Theopistus",
+   "see": "Tralles"
+  },
+  {
+   "record": "C879-202",
+   "council": "constantinople-879",
+   "why": "The Greek column has Theopistus.",
+   "source": "Mansi XVII, cols. 373–378, no. 239",
+   "person": "Theopistus",
+   "see": "Caesarea in Bithynia"
+  },
+  {
+   "record": "C879-228",
+   "council": "constantinople-879",
+   "why": "The Greek column has Constantine.",
+   "source": "Mansi XVII, cols. 373–378, no. 274",
+   "person": "Constantine",
+   "see": "Mosyna"
+  },
+  {
+   "record": "C879-034",
+   "council": "constantinople-879",
+   "why": "The Greek column has Achilas.",
+   "source": "Mansi XVII, cols. 373–378, no. 34",
+   "person": "Achilas",
+   "see": "Nacolea"
+  },
+  {
+   "record": "C879-118",
+   "council": "constantinople-879",
+   "why": "Mansi has Κηρύκου, Ceryco.",
+   "source": "Mansi XVII, cols. 373–378, no. 130",
+   "person": "Cerycus",
+   "see": "Neapolis in Pisidia"
+  },
+  {
+   "record": "C879-006",
+   "council": "constantinople-879",
+   "why": "Mansi says “another John of Heraclea”, so this is not one man listed twice.",
+   "source": "Mansi XVII, cols. 373–378, no. 6",
+   "person": "John",
+   "see": "Heraclea in Thrace"
+  },
+  {
+   "record": "C879-141",
+   "council": "constantinople-879",
+   "why": "Mansi’s Latin reads Synnai, not Syanai.",
+   "source": "Mansi XVII, cols. 373–378, no. 161",
+   "person": "Sisinnius",
+   "see": "Synaos"
+  },
+  {
+   "record": "C879-309",
+   "council": "constantinople-879",
+   "why": "He is not in the numbered list. The acts bring him in after it.",
+   "source": "Mansi XVII, cols. 377–378",
+   "person": "Peter",
+   "see": "Rome"
+  },
+  {
+   "record": "C879-120",
+   "council": "constantinople-879",
+   "why": "The Greek names Kos plainly.",
+   "source": "Mansi XVII, cols. 373–378, no. 132",
+   "person": "Constantine",
+   "see": "Cos"
+  },
+  {
+   "record": "C879-075",
+   "council": "constantinople-879",
+   "why": "The Greek reading is plain in the edition.",
+   "source": "Mansi XVII, cols. 373–378, no. 77",
+   "person": "Leontius",
+   "see": "Tyana"
+  },
+  {
+   "record": "C879-077",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 80",
+   "person": "Macarius",
+   "see": "Derkos"
+  },
+  {
+   "record": "C879-089",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 94",
+   "person": "Ignatius",
+   "see": "Sozopolis"
+  },
+  {
+   "record": "C879-121",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 133",
+   "person": "Antony",
+   "see": "Naupactus"
+  },
+  {
+   "record": "C879-133",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 150",
+   "person": "Stephen",
+   "see": "Gangra"
+  },
+  {
+   "record": "C879-135",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 152",
+   "person": "Nicetas",
+   "see": "Attouda"
+  },
+  {
+   "record": "C879-138",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 155",
+   "person": "Agathon",
+   "see": "Kerasa"
+  },
+  {
+   "record": "C879-148",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 172",
+   "person": "Theodore",
+   "see": "Arykanda"
+  },
+  {
+   "record": "C879-162",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 187",
+   "person": "Ignatius",
+   "see": "Nyssa"
+  },
+  {
+   "record": "C879-204",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 241",
+   "person": "Nicholas",
+   "see": "Makre"
+  },
+  {
+   "record": "C879-212",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 253",
+   "person": "Constantine",
+   "see": "Tyriaion"
+  },
+  {
+   "record": "C879-229",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 275",
+   "person": "Nicephorus",
+   "see": "Kleroi"
+  },
+  {
+   "record": "C879-246",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 297",
+   "person": "Epiphanius",
+   "see": "Eumeneia"
+  },
+  {
+   "record": "C879-255",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 307",
+   "person": "Michael",
+   "see": "Nysa"
+  },
+  {
+   "record": "C879-260",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 314",
+   "person": "Basil",
+   "see": "Lagina"
+  },
+  {
+   "record": "C879-267",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 325",
+   "person": "Paul",
+   "see": "Binda"
+  },
+  {
+   "record": "C879-269",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 327",
+   "person": "Cyril",
+   "see": "Linoe"
+  },
+  {
+   "record": "C879-270",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 328",
+   "person": "Antony",
+   "see": "Daphnusia"
+  },
+  {
+   "record": "C879-280",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 341",
+   "person": "Macarius",
+   "see": "Cotenna"
+  },
+  {
+   "record": "C879-281",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 342",
+   "person": "Nicholas",
+   "see": "Nicopolis"
+  },
+  {
+   "record": "C879-283",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 347",
+   "person": "Demetrius",
+   "see": "Polystylon"
+  },
+  {
+   "record": "C879-291",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 356",
+   "person": "Michael",
+   "see": "Ancyra Sidera"
+  },
+  {
+   "record": "C879-299",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 369",
+   "person": "Theophilus",
+   "see": "Magnesia on the Maeander"
+  },
+  {
+   "record": "C879-302",
+   "council": "constantinople-879",
+   "why": "The note pointed to the wrong entry. Its list numbers were two too low.",
+   "source": "Mansi XVII, cols. 373–378, no. 373",
+   "person": "Symeon",
+   "see": "Ceramus"
+  },
+  {
+   "record": "LAT4-085",
+   "council": "lateran-1215",
+   "why": "Werner’s list has the patriarch’s vicar, not a bishop.",
+   "source": "Werner 1906, p. 585, no. 86",
+   "person": "Vicar of the patriarch of Antioch (Vicarius patriarche Antiocensis)",
+   "see": "Antioch"
+  },
+  {
+   "record": "LAT4-066",
+   "council": "lateran-1215",
+   "why": "The name of the see was left untranslated.",
+   "source": "Werner 1906, p. 585, no. 66",
+   "person": "Bishop of Estonia (de Hestia)",
+   "see": "Estonia"
+  },
+  {
+   "record": "LAT4-112",
+   "council": "lateran-1215",
+   "why": "The name of the see was left untranslated.",
+   "source": "Werner 1906, p. 586, no. 113",
+   "person": "Bishop from Denmark (de Datia)",
+   "see": "Denmark (see not named)"
+  },
+  {
+   "record": "LAT4-086",
+   "council": "lateran-1215",
+   "why": "The Latin adjective was used as the name of a place.",
+   "source": "Werner 1906, p. 586, no. 87",
+   "person": "Patriarch of the Maronites (Marronitanensis)",
+   "see": "Maronites (Mount Lebanon)"
+  },
+  {
+   "record": "LAT4-083",
+   "council": "lateran-1215",
+   "why": "Werner numbers the line before this entry.",
+   "source": "Werner 1906, p. 585, no. 84",
+   "person": "Bishop of Gardiki (Cardicensis)",
+   "see": "Gardiki"
+  },
+  {
+   "record": "LAT4-182",
+   "council": "lateran-1215",
+   "why": "Werner prints Waltefordensis, not Walteferdensis.",
+   "source": "Werner 1906, p. 588, no. 183",
+   "person": "Bishop of Waterford (Waltefordensis)",
+   "see": "Waterford"
+  },
+  {
+   "record": "LAT4-201",
+   "council": "lateran-1215",
+   "why": "Werner prints Barchinanensis, not Barchinonensis.",
+   "source": "Werner 1906, p. 588, no. 202",
+   "person": "Bishop of Barcelona (Barchinanensis)",
+   "see": "Barcelona"
+  },
+  {
+   "record": "LAT4-205",
+   "council": "lateran-1215",
+   "why": "Werner prints Bracaricensis, not Bracarensis.",
+   "source": "Werner 1906, p. 588, no. 206",
+   "person": "Archbishop of Braga (Bracaricensis)",
+   "see": "Braga"
+  },
+  {
+   "record": "LAT4-252",
+   "council": "lateran-1215",
+   "why": "Werner prints Vesprimiensis, not Vespremiensis.",
+   "source": "Werner 1906, p. 589, no. 253",
+   "person": "Bishop of Veszprém (Vesprimiensis)",
+   "see": "Veszprém"
+  },
+  {
+   "record": "LAT4-318",
+   "council": "lateran-1215",
+   "why": "Werner prints Sanctagathanensis, not Sanctagathensis.",
+   "source": "Werner 1906, p. 590, no. 319",
+   "person": "Bishop of Sant’Agata de’ Goti (Sanctagathanensis)",
+   "see": "Sant’Agata de’ Goti"
+  },
+  {
+   "record": "LAT4-356",
+   "council": "lateran-1215",
+   "why": "Werner prints Acherotinus, not Acherontinus.",
+   "source": "Werner 1906, p. 591, no. 357",
+   "person": "Archbishop of Acerenza (Acherotinus)",
+   "see": "Acerenza"
+  },
+  {
+   "record": "FLO-053",
+   "council": "florence-1439",
+   "why": "He signed as bishop, not archbishop.",
+   "source": "Mansi XXXI, col. 1035",
+   "person": "Gregory",
+   "see": "Granada"
+  },
+  {
+   "record": "FLO-010",
+   "council": "florence-1439",
+   "why": "The edition’s name for him is probably a mistake for Blasius.",
+   "source": "Mansi XXXI, col. 1035",
+   "person": "Basil",
+   "see": "Jerusalem"
+  },
+  {
+   "record": "FLO-004",
+   "council": "florence-1439",
+   "why": "The cardinal can probably be named.",
+   "source": "Mansi XXXI, col. 1033",
+   "person": "A., cardinal of San Marco",
+   "see": "Rome"
+  },
+  {
+   "record": "FLO-074",
+   "council": "florence-1439",
+   "why": "He also signed for Nicomedia.",
+   "source": "Mansi XXXI, col. 1035",
+   "person": "Ignatius",
+   "see": "Tirnovo"
+  },
+  {
+   "record": "FLO-040",
+   "council": "florence-1439",
+   "why": "The signature says bishop. The rank follows Mansi’s margin.",
+   "source": "Mansi XXXI, col. 1035",
+   "person": "Angelo",
+   "see": "Bari"
+  },
+  {
+   "record": "FLO-044",
+   "council": "florence-1439",
+   "why": "The signature says bishop. The rank follows Mansi’s margin.",
+   "source": "Mansi XXXI, col. 1035",
+   "person": "Peter",
+   "see": "Messina"
+  },
+  {
+   "record": "FLO-062",
+   "council": "florence-1439",
+   "why": "The signature says bishop. The rank follows Mansi’s margin.",
+   "source": "Mansi XXXI, col. 1037",
+   "person": "Lawrence",
+   "see": "Acerenza"
+  },
+  {
+   "record": "FLO-014",
+   "council": "florence-1439",
+   "why": "The signature gives no title.",
+   "source": "Mansi XXXI, col. 1035",
+   "person": "Bartholomew",
+   "see": "Split"
+  },
+  {
+   "record": "FLO-084",
+   "council": "florence-1439",
+   "why": "The signatures were cited for a man who did not sign.",
+   "source": "Mansi XXXI, cols. 1033–1040",
+   "person": "St Mark Eugenikos",
+   "see": "Ephesus"
+  },
+  {
+   "record": "FLO-085",
+   "council": "florence-1439",
+   "why": "The signatures were cited for a man who did not sign.",
+   "source": "Mansi XXXI, cols. 1033–1040",
+   "person": "Isaias",
+   "see": "Stauropolis"
+  },
+  {
+   "record": "FLO-086",
+   "council": "florence-1439",
+   "why": "The signatures were cited for a man who did not sign.",
+   "source": "Mansi XXXI, cols. 1033–1040",
+   "person": "Gregory",
+   "see": "Iberia"
+  },
+  {
+   "record": "C1590-006",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Gerasimus",
+   "see": "Heraclea"
+  },
+  {
+   "record": "C1590-007",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Achilleus",
+   "see": "Cyzicus"
+  },
+  {
+   "record": "C1590-009",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Matthew",
+   "see": "Ioannina"
+  },
+  {
+   "record": "C1590-010",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Cyril",
+   "see": "Nicaea"
+  },
+  {
+   "record": "C1590-011",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Dionysius",
+   "see": "Tarnovo"
+  },
+  {
+   "record": "C1590-012",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Metrophanes",
+   "see": "Thessalonica"
+  },
+  {
+   "record": "C1590-013",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Callistus",
+   "see": "Adrianople"
+  },
+  {
+   "record": "C1590-014",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Parthenius",
+   "see": "Philadelphia"
+  },
+  {
+   "record": "C1590-015",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Dorotheus",
+   "see": "Chalcedon"
+  },
+  {
+   "record": "C1590-016",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Matthew",
+   "see": "Ancyra"
+  },
+  {
+   "record": "C1590-017",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Hierotheus",
+   "see": "Monemvasia"
+  },
+  {
+   "record": "C1590-018",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Ioasaph",
+   "see": "Larissa"
+  },
+  {
+   "record": "C1590-020",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Callistus",
+   "see": "Rhodes"
+  },
+  {
+   "record": "C1590-021",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied. Regel’s doubt about the reading was left out.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Theophanes",
+   "see": "Trebizond"
+  },
+  {
+   "record": "C1590-022",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Arsenius",
+   "see": "Iberia"
+  },
+  {
+   "record": "C1590-023",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Nicanor",
+   "see": "Athens"
+  },
+  {
+   "record": "C1590-024",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Nectarius",
+   "see": "Philippi"
+  },
+  {
+   "record": "C1590-025",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Macarius",
+   "see": "Arta"
+  },
+  {
+   "record": "C1590-027",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Theodosius",
+   "see": "Lacedaemon"
+  },
+  {
+   "record": "C1590-028",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Theoleptus",
+   "see": "Christianoupolis"
+  },
+  {
+   "record": "C1590-029",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Cyril",
+   "see": "Neocaesarea"
+  },
+  {
+   "record": "C1590-032",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Paphnutius",
+   "see": "Didymoteicho"
+  },
+  {
+   "record": "C1590-033",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Athanasius",
+   "see": "Selymbria"
+  },
+  {
+   "record": "C1590-036",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Gregory",
+   "see": "Dristra"
+  },
+  {
+   "record": "C1590-037",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Dionysius",
+   "see": "Nauplion"
+  },
+  {
+   "record": "C1590-038",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Gabriel",
+   "see": "Elasson"
+  },
+  {
+   "record": "C1590-039",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Maximus",
+   "see": "Laodicea"
+  },
+  {
+   "record": "C1590-040",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Nectarius",
+   "see": "Pisidia"
+  },
+  {
+   "record": "C1590-041",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Gregory",
+   "see": "Mytilene"
+  },
+  {
+   "record": "C1590-042",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Nectarius",
+   "see": "Methymna"
+  },
+  {
+   "record": "C1590-043",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Anthimus",
+   "see": "Amasea"
+  },
+  {
+   "record": "C1590-044",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Laurentius",
+   "see": "Thebes"
+  },
+  {
+   "record": "C1590-047",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Theoleptus",
+   "see": "Anchialos"
+  },
+  {
+   "record": "C1590-048",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Acacius",
+   "see": "Varna"
+  },
+  {
+   "record": "C1590-049",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Macarius",
+   "see": "Smyrna"
+  },
+  {
+   "record": "C1590-051",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Methodius",
+   "see": "Kamachos"
+  },
+  {
+   "record": "C1590-052",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Parthenius",
+   "see": "Peritheorion"
+  },
+  {
+   "record": "C1590-053",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Cyril",
+   "see": "Ganos"
+  },
+  {
+   "record": "C1590-054",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Theodulus",
+   "see": "Karpathos"
+  },
+  {
+   "record": "C1590-055",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Paphnutius",
+   "see": "Side"
+  },
+  {
+   "record": "C1590-056",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Ioasaph",
+   "see": "Kaffa"
+  },
+  {
+   "record": "C1590-057",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Antony",
+   "see": "Vrysis"
+  },
+  {
+   "record": "C1590-058",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Anthimus",
+   "see": "Proilavon"
+  },
+  {
+   "record": "C1590-059",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Daniel",
+   "see": "Nevrokop"
+  },
+  {
+   "record": "C1590-060",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Metrophanes",
+   "see": "Chios"
+  },
+  {
+   "record": "C1590-062",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Neophytus",
+   "see": "Leucas"
+  },
+  {
+   "record": "C1590-063",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Anthimus",
+   "see": "Vidin"
+  },
+  {
+   "record": "C1590-064",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied. Regel’s doubt about the reading was left out.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Methodius",
+   "see": "Rhizaeum"
+  },
+  {
+   "record": "C1590-065",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Dorotheus",
+   "see": "Medeia"
+  },
+  {
+   "record": "C1590-066",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Arsenius",
+   "see": "Ischanion"
+  },
+  {
+   "record": "C1590-067",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Pachomius",
+   "see": "Alania"
+  },
+  {
+   "record": "C1590-068",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Ioasaph",
+   "see": "Naxos"
+  },
+  {
+   "record": "C1590-069",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Metrophanes",
+   "see": "Lemnos"
+  },
+  {
+   "record": "C1590-070",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Dionysius",
+   "see": "Kos"
+  },
+  {
+   "record": "C1590-071",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Pachomius",
+   "see": "Ainos"
+  },
+  {
+   "record": "C1590-072",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Gabriel",
+   "see": "Neopatras"
+  },
+  {
+   "record": "C1590-073",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Arsenius",
+   "see": "Pogoniani"
+  },
+  {
+   "record": "C1590-074",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Euthymius",
+   "see": "Kerasous"
+  },
+  {
+   "record": "C1590-075",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Ignatius",
+   "see": "Phanarion"
+  },
+  {
+   "record": "C1590-076",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Laurentius",
+   "see": "Corinth"
+  },
+  {
+   "record": "C1590-078",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Laurentius",
+   "see": "Euripus"
+  },
+  {
+   "record": "C1590-079",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Maximus",
+   "see": "Kythera"
+  },
+  {
+   "record": "C1590-080",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Spyridon",
+   "see": "Preslav"
+  },
+  {
+   "record": "C1590-081",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Jeremias",
+   "see": "Cherven"
+  },
+  {
+   "record": "C1590-082",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Theophanes",
+   "see": "Lovech"
+  },
+  {
+   "record": "C1590-083",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Antony",
+   "see": "Agathopolis"
+  },
+  {
+   "record": "C1590-084",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Macarius",
+   "see": "Ierissos"
+  },
+  {
+   "record": "C1590-085",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Theonas",
+   "see": "Metrae"
+  },
+  {
+   "record": "C1590-086",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Ignatius",
+   "see": "Rhaedestus"
+  },
+  {
+   "record": "C1590-087",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Euthymius",
+   "see": "Myriophyton"
+  },
+  {
+   "record": "C1590-088",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Silvester",
+   "see": "Damala"
+  },
+  {
+   "record": "C1590-089",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Arsenius",
+   "see": "Methone"
+  },
+  {
+   "record": "C1590-090",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied. Regel’s doubt about the reading was left out.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Zosimas",
+   "see": "Kitros"
+  },
+  {
+   "record": "C1590-091",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Acacius",
+   "see": "Kampania"
+  },
+  {
+   "record": "C1590-092",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied. Regel’s doubt about the reading was left out.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "Sophronius",
+   "see": "Daulia"
+  },
+  {
+   "record": "C1590-093",
+   "council": "constantinople-1590",
+   "why": "He signed with see and name only. The title was supplied.",
+   "source": "Regel 1891, pp. 87–91",
+   "person": "George",
+   "see": "Suceava"
   }
  ]
 }

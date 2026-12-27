@@ -1,0 +1,193 @@
+{
+ "constantinople_879.json": {
+  "edition": "source:mansi-17",
+  "compared": "2026-12",
+  "unplaced": [
+   {
+    "entry": 0,
+    "was": "(unclear)",
+    "set": {
+     "see_as_written": "“Patriarcha”",
+     "note": "Printed Φωτίου πατριάρχου, Photio Patriarcha: Patriarch Photius’s own name, standing inside the list."
+    }
+   },
+   {
+    "entry": 2,
+    "was": "Ilium?",
+    "set": {
+     "see_as_written": "“Iliados”",
+     "note": "Printed “Iliados”. Perhaps Ilium (Hellespont)."
+    }
+   },
+   {
+    "entry": 3,
+    "was": "“Pisiae”",
+    "set": {
+     "note": "Printed “Pisiae”. Not identified."
+    }
+   },
+   {
+    "entry": 4,
+    "was": "“Baz”",
+    "set": {
+     "see_as_written": "“Baae”",
+     "note": "Greek Βαῆς. Not identified."
+    }
+   },
+   {
+    "entry": 5,
+    "was": "“Baz”",
+    "set": {
+     "see_as_written": "“Baae”",
+     "note": "Greek Βαῆς, a second one (cf. no. 91). Not identified."
+    }
+   },
+   {
+    "entry": 7,
+    "was": "“Tracyla”",
+    "set": {
+     "note": "“Tracylorum?” not identified; cf. no. 208 (same Constantine) and “Traculensium” in 787."
+    }
+   },
+   {
+    "entry": 9,
+    "was": "“Selenazi”",
+    "set": {
+     "see_as_written": "“Selenaeorum”",
+     "note": "Greek Σεληναίων, Latin Selenaeorum. Not identified."
+    }
+   },
+   {
+    "entry": 11,
+    "was": "“Daphnoution”",
+    "set": {
+     "note": "“Daphnoutii” not identified (cf. Daphnusia, nos. 93, 328)."
+    }
+   },
+   {
+    "entry": 12,
+    "was": "“Pora”",
+    "set": {
+     "see_as_written": "“Porensi”",
+     "note": "Greek Πορῶν, Latin Porensi. Not identified."
+    }
+   },
+   {
+    "entry": 28,
+    "was": "“Tracyla”",
+    "set": {
+     "note": "“Traculorum?” not identified; same Constantine as no. 110."
+    }
+   },
+   {
+    "entry": 29,
+    "was": "“Probanda”",
+    "set": {
+     "note": "“Probandensi?” not identified (cf. Probaton, no. 234?)."
+    }
+   },
+   {
+    "entry": 31,
+    "was": "Basiliopolis?",
+    "set": {
+     "see_as_written": "“Basiliopolis”",
+     "note": "Printed plainly. Not identified (or Basilinopolis, cf. no. 249)."
+    }
+   },
+   {
+    "entry": 41,
+    "was": "“Dadalis”",
+    "set": {
+     "see_as_written": "“Dadaliae”",
+     "note": "Greek Δαδαλείας, Latin Dadaliae. Not identified."
+    }
+   },
+   {
+    "entry": 50,
+    "was": "“Calumna”",
+    "set": {
+     "see_as_written": "“Calumnae”",
+     "note": "Greek Καλύμνης, Latin Calumnae: probably Kalymnos, not yet placed on the map."
+    }
+   },
+   {
+    "entry": 53,
+    "was": "“Hagiopolis”",
+    "set": {
+     "note": "“Hagiopoleos?” not identified (cf. no. 355)."
+    }
+   },
+   {
+    "entry": 56,
+    "was": "“sancti …”",
+    "set": {
+     "see_as_written": "“St. Cornelius”",
+     "note": "Greek τοῦ ἁγίου Κορνηλίου, Latin sancti Cornelii. Not identified."
+    }
+   },
+   {
+    "entry": 59,
+    "was": "Basiliopolis?",
+    "set": {
+     "see_as_written": "“Basiliopolis”",
+     "note": "Printed plainly, a second one (cf. no. 213). Not identified."
+    }
+   },
+   {
+    "entry": 64,
+    "was": "“Hagiopolis”",
+    "set": {
+     "note": "“Hagiupoleos?” not identified (cf. no. 313)."
+    }
+   },
+   {
+    "entry": 67,
+    "was": "“Phlogenitum”",
+    "set": {
+     "see_as_written": "“Phlogensi”",
+     "note": "Greek Φλογῶν, Latin Phlogensi. Not identified."
+    }
+   },
+   {
+    "entry": 71,
+    "was": "“Rhea”",
+    "set": {
+     "see_as_written": "“Rhoeorum”",
+     "note": "Greek Ῥοιῶν, Latin Rhoeorum. Not identified."
+    }
+   },
+   {
+    "entry": 73,
+    "was": "“Es…”",
+    "set": {
+     "see_as_written": "“Esbuntis”",
+     "note": "Greek Ἐσβῶν, Latin Esbuntis. Not identified."
+    }
+   }
+  ]
+ },
+ "lateran_1215.json": {
+  "edition": "source:werner-1906",
+  "compared": "2026-12",
+  "unplaced": []
+ },
+ "florence_1439.json": {
+  "edition": "source:mansi-31",
+  "compared": "2026-12",
+  "unplaced": []
+ },
+ "constantinople_1590.json": {
+  "edition": "source:regel-1891",
+  "compared": "2026-12",
+  "unplaced": [
+   {
+    "entry": 5,
+    "was": "“…ramsko…”",
+    "set": {
+     "see_as_written": "“[+ за д]рамского”",
+     "note": "Slavonic: an archbishop Michael. Regel supplies the letters in brackets, which would make it Drama, and marks the reading as doubtful."
+    }
+   }
+  ]
+ }
+}
