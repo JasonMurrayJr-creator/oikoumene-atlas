@@ -5,7 +5,7 @@ import { BaseMap, onScreen, type Padding, type Target, type View } from "./BaseM
 import { field, fits, isPlaced, type Bounds, type Coloring, type CouncilModel, type CouncilRecord, type Group, type PlacedRecord } from "./council-model";
 import { Edges } from "./Edges";
 import { CouncilStrip } from "./CouncilStrip";
-import { Proof, WhatItDid } from "./proof";
+import { HowReceived, Proof, WhatItDid } from "./proof";
 import type { Claim } from "./schema";
 import { churchOf, councilById, councils, LIVE_SITE, pageOf } from "./site";
 import { SiteBar } from "./SiteBar";
@@ -309,6 +309,10 @@ function About({ council: { config, unplaced }, stories }: { council: CouncilMod
   const at = councils.indexOf(entry);
   const [before, after] = [councils[at - 1], councils[at + 1]];
   const presided = config.presided ?? stories[0]?.presided;
+  const received = stories.some((s) => s.acts.reception);
+  const toReception = () => document.getElementById("reception")?.scrollIntoView();
+  /* An address that ends in #reception opens the page there. */
+  useEffect(() => { if (location.hash === "#reception") toReception(); }, []);
   return (
     <article>
       <header>
@@ -317,11 +321,13 @@ function About({ council: { config, unplaced }, stories }: { council: CouncilMod
       </header>
       <p className="lead">{config.lead ?? stories[0]?.outcome}</p>
       <Received id={config.id} />
+      {received && <p><button type="button" className="plain" onClick={toReception}>How it was received, as each side told it</button></p>}
       {stories.map((s, i) => (
         <div key={s.name} className="story">
           {stories.length > 1 && <h3 className="assembly">{s.name}</h3>}
           {i > 0 && <p className="gap">{s.outcome}</p>}
           <WhatItDid acts={s.acts} open={i === 0} />
+          {s.acts.reception && <HowReceived reception={s.acts.reception} />}
           {s.date && <section><h3>When it met</h3><Proof claim={{ ...s.date, evidence: s.date.evidence.slice(-1) }} /></section>}
         </div>
       ))}

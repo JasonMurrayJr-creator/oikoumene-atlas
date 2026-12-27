@@ -16,5 +16,53 @@
   "kind": "translation",
   "short": "Price and Gaddis 2005",
   "citation": "Richard Price and Michael Gaddis, The Acts of the Council of Chalcedon, 3 vols, Translated Texts for Historians 45 (Liverpool, 2005)."
+ },
+ {
+  "id": "source:evagrius-walford-1846",
+  "kind": "translation",
+  "short": "Evagrius, Ecclesiastical History, trans. Walford",
+  "citation": "Evagrius Scholasticus, Ecclesiastical History, written in the 590s by a supporter of the council. Translated by E. Walford (London, 1846). Read in the electronic text of the Christian Classics Ethereal Library."
+ },
+ {
+  "id": "source:zachariah-hamilton-brooks-1899",
+  "kind": "translation",
+  "short": "Zachariah, Syriac Chronicle, trans. Hamilton and Brooks",
+  "citation": "The Syriac Chronicle Known as That of Zachariah of Mitylene, translated by F. J. Hamilton and E. W. Brooks (London, 1899). Books 3 to 6 shorten a lost Greek history by Zachariah, an opponent of the council. Read in the electronic text of the Christian Classics Ethereal Library."
+ },
+ {
+  "id": "source:john-ephesus-po18",
+  "kind": "translation",
+  "short": "John of Ephesus, Lives of the Eastern Saints, PO 18",
+  "citation": "John of Ephesus, Lives of the Eastern Saints, ch. 49, edited and translated by E. W. Brooks, Patrologia Orientalis 18 (Paris, 1924). John was a bishop of Jacob’s party."
+ },
+ {
+  "id": "source:john-ephesus-po19",
+  "kind": "translation",
+  "short": "John of Ephesus, Lives of the Eastern Saints, PO 19",
+  "citation": "John of Ephesus, Lives of the Eastern Saints, ch. 50, edited and translated by E. W. Brooks, Patrologia Orientalis 19 (Paris, 1926). John was a bishop of Jacob’s party."
+ },
+ {
+  "id": "source:booth-2025",
+  "kind": "scholarship",
+  "short": "Booth 2025",
+  "citation": "Phil Booth, “John of Ephesus: Historian on the Edge”, Millennium (2025), https://doi.org/10.1515/mill-2025-0008."
+ },
+ {
+  "id": "source:brock-gedsh-jacob",
+  "kind": "reference",
+  "short": "Brock, “Yaʿqub Burdʿoyo”",
+  "citation": "Sebastian P. Brock, “Yaʿqub Burdʿoyo”, Gorgias Encyclopedic Dictionary of the Syriac Heritage, electronic edition, https://gedsh.bethmardutho.org/Yaqub-Burdoyo."
+ },
+ {
+  "id": "source:oca-28-february",
+  "kind": "reference",
+  "short": "Orthodox Church in America, 28 February",
+  "citation": "“Hieromartyr Proterius, the Patriarch of Alexandria”, Lives of the Saints, Orthodox Church in America, https://oca.org/saints/lives/2017/02/28/100617-hieromartyr-proterius-the-patriarch-of-alexandria."
+ },
+ {
+  "id": "source:coptic-synaxarium",
+  "kind": "reference",
+  "short": "Coptic Synaxarium",
+  "citation": "Coptic Synaxarium, commemorations for 7 Tout and 7 Mesra, https://copticchurch.net/synaxarium/1_7.html and https://copticchurch.net/synaxarium/12_7.html."
  }
 ]

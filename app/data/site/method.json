@@ -1,12 +1,12 @@
 {
  "claims": {
-  "total": 1821,
+  "total": 1846,
   "status": {
-   "candidate": 1325,
+   "candidate": 1350,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1631,
+   "attested": 1656,
    "uncertain": 50,
    "inferred": 59,
    "disputed": 66,
@@ -14,15 +14,19 @@
   }
  },
  "evidence": {
-  "total": 2155,
+  "total": 2192,
   "access": {
-   "read": 2131,
+   "read": 2168,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1
   }
  },
  "works": [
+  {
+   "kind": "reference",
+   "citation": "“Hieromartyr Proterius, the Patriarch of Alexandria”, Lives of the Saints, Orthodox Church in America, https://oca.org/saints/lives/2017/02/28/100617-hieromartyr-proterius-the-patriarch-of-alexandria."
+  },
   {
    "kind": "scholarship",
    "citation": "A. F. Basson, review of the paperback of Barnes 1993, Scholia Reviews ns 11 (2002), no. 30."
@@ -208,6 +212,10 @@
    "citation": "Constantius II Chart (PDF), fourthcentury.com, compiled mainly from Barnes 1993."
   },
   {
+   "kind": "reference",
+   "citation": "Coptic Synaxarium, commemorations for 7 Tout and 7 Mesra, https://copticchurch.net/synaxarium/1_7.html and https://copticchurch.net/synaxarium/12_7.html."
+  },
+  {
    "kind": "scholarship",
    "citation": "D. Brakke, The Greek and Syriac Versions of the Life of Antony, Le Muséon 107 (1994), 29-53. Not held."
   },
@@ -234,6 +242,10 @@
   {
    "kind": "scholarship",
    "citation": "Eric Leigh Lopez, Maximus the Confessor and the Trinity: The Early Works (PhD thesis, Durham University, 2014)."
+  },
+  {
+   "kind": "translation",
+   "citation": "Evagrius Scholasticus, Ecclesiastical History, written in the 590s by a supporter of the council. Translated by E. Walford (London, 1846). Read in the electronic text of the Christian Classics Ethereal Library."
   },
   {
    "kind": "scholarship",
@@ -310,6 +322,14 @@
   {
    "kind": "scholarship",
    "citation": "John Meyendorff, A Study of Gregory Palamas, trans. George Lawrence (Faith Press, 1964; French original 1959)."
+  },
+  {
+   "kind": "translation",
+   "citation": "John of Ephesus, Lives of the Eastern Saints, ch. 49, edited and translated by E. W. Brooks, Patrologia Orientalis 18 (Paris, 1924). John was a bishop of Jacob’s party."
+  },
+  {
+   "kind": "translation",
+   "citation": "John of Ephesus, Lives of the Eastern Saints, ch. 50, edited and translated by E. W. Brooks, Patrologia Orientalis 19 (Paris, 1926). John was a bishop of Jacob’s party."
   },
   {
    "kind": "primary",
@@ -405,6 +425,10 @@
   },
   {
    "kind": "scholarship",
+   "citation": "Phil Booth, “John of Ephesus: Historian on the Edge”, Millennium (2025), https://doi.org/10.1515/mill-2025-0008."
+  },
+  {
+   "kind": "scholarship",
    "citation": "Phil Booth, Crisis of Empire: Doctrine and Dissent at the End of Late Antiquity (Berkeley, 2013). The parts on Maximus were read, not the whole book."
   },
   {
@@ -464,6 +488,10 @@
    "citation": "S. Syropoulos, Vera historia unionis non verae inter Graecos et Latinos, ed. and trans. R. Creyghton (The Hague, 1660). Read in Creyghton's Latin, which is freer than the Greek beside it, on the pages cited. The modern critical edition is V. Laurent, Les Mémoires (Paris, 1971), not consulted."
   },
   {
+   "kind": "reference",
+   "citation": "Sebastian P. Brock, “Yaʿqub Burdʿoyo”, Gorgias Encyclopedic Dictionary of the Syriac Heritage, electronic edition, https://gedsh.bethmardutho.org/Yaqub-Burdoyo."
+  },
+  {
    "kind": "scholarship",
    "citation": "Serhiy (Cyril) Hovorun, Theological Controversy in the Seventh Century concerning Activities and Wills in Christ (PhD thesis, Durham University, 2003)."
   },
@@ -486,6 +514,10 @@
   {
    "kind": "scholarship",
    "citation": "T. D. Barnes, Athanasius and Constantius: Theology and Politics in the Constantinian Empire (Harvard, 1993). Not held."
+  },
+  {
+   "kind": "translation",
+   "citation": "The Syriac Chronicle Known as That of Zachariah of Mitylene, translated by F. J. Hamilton and E. W. Brooks (London, 1899). Books 3 to 6 shorten a lost Greek history by Zachariah, an opponent of the council. Read in the electronic text of the Christian Classics Ethereal Library."
   },
   {
    "kind": "primary",

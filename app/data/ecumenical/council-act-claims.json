@@ -2021,5 +2021,514 @@
     "says": "Monks and clergy are not to eat alone with women, except where a journey makes it necessary."
    }
   ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-1",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, pp. 52, 189",
+    "role": "supports",
+    "access": "read",
+    "says": "Dioscorus was sent into exile at Gangra. Proterius, one of his leading priests, was made bishop in his place by four Egyptian bishops who had gone over to the council."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-2",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "2.5, trans. pp. 63–64",
+    "role": "supports",
+    "access": "read",
+    "says": "Evagrius says that Proterius was chosen by a general vote of the synod, and that some of the people wanted Dioscorus back while others stood firmly by Proterius. He repeats what Priscus saw there. A crowd drove the soldiers into the old temple of Serapis and burned them alive, and the troops sent afterwards abused the wives and daughters of the citizens."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-3",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:zachariah-hamilton-brooks-1899",
+    "locator": "3.2, trans. p. 48",
+    "role": "supports",
+    "access": "read",
+    "says": "Zachariah calls Proterius a Judas, who had spoken against the council until he saw a chance of the see. He says that Proterius banished those who would not join him and took their property, and that he paid the soldiers who killed people beside the altar."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-4",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "p. 20",
+    "role": "supports",
+    "access": "read",
+    "says": "Patrick Gray finds that he had a party in Alexandria, but that only ten or twelve bishops supported him in the rest of Egypt."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-5",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "2.8, trans. pp. 69–71",
+    "role": "supports",
+    "access": "read",
+    "says": "The emperor Marcian died early in 457. While the general Dionysius was away from Alexandria, the opponents of the council had Timothy, called Aelurus, consecrated in the great church, although Proterius was alive and in office."
+   },
+   {
+    "source": "source:zachariah-hamilton-brooks-1899",
+    "locator": "4.1–2, trans. pp. 64–66",
+    "role": "supports",
+    "access": "read",
+    "says": "Zachariah tells it in the same order. Both writers say that Proterius was killed soon after, and that his body was dragged through the city and burned."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-6",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "2.8, trans. pp. 71–74",
+    "role": "supports",
+    "access": "read",
+    "says": "The Egyptian bishops and clergy who had been with Proterius wrote to the new emperor, Leo I. In their account he fled to the baptistery at Easter and was butchered there with six others by men who were carrying out Timothy’s design."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-7",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:zachariah-hamilton-brooks-1899",
+    "locator": "4.2, trans. p. 66",
+    "role": "supports",
+    "access": "read",
+    "says": "In Zachariah’s account a Roman soldier stabbed him. Proterius had been raging at the soldiers for taking his gold without killing his enemies. The people only found the body afterwards, and burned it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-8",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "2.8, trans. pp. 70, 74",
+    "role": "supports",
+    "access": "read",
+    "says": "The two accounts were already in conflict in the sixth century. Evagrius reports both, and notes that Zachariah relied on a letter from Timothy himself. A Life of Peter the Iberian, who helped to consecrate Timothy, also blamed a soldier."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, p. 52",
+    "role": "supports",
+    "access": "read",
+    "says": "Price and Gaddis write that supporters of Dioscorus lynched him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-9",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "2.9, trans. pp. 75–77",
+    "role": "supports",
+    "access": "read",
+    "says": "Leo I sent the petitions of both parties to the bishops of the empire, and to monks such as St. Simeon the Stylite. He asked what they thought of Timothy and of Chalcedon, and told them to answer “without any fear of man, and apart from all favour or dislike”."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, p. 56",
+    "role": "supports",
+    "access": "read",
+    "says": "According to Photius, 470 bishops signed the replies. They were overwhelmingly against Timothy and in favour of the council."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-10",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "2.10, trans. pp. 77–79",
+    "role": "supports",
+    "access": "read",
+    "says": "Evagrius says that the bishops held to Chalcedon and condemned Timothy’s ordination with one voice, apart from Amphilochius of Side, who condemned the ordination and the council together. St. Simeon wrote that he would keep the faith of Chalcedon, since the Holy Spirit must have been among so many fathers."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-11",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:zachariah-hamilton-brooks-1899",
+    "locator": "4.5, 4.7–8, trans. pp. 69, 73–75",
+    "role": "supports",
+    "access": "read",
+    "says": "Zachariah agrees that all but Amphilochius approved the council, but he does not think that they answered freely. He says that Leo wanted a new council, and that Anatolius of Constantinople talked him out of it to protect the privileges of his own see and then told the bishops what to write."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-12",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 22, 76",
+    "role": "supports",
+    "access": "read",
+    "says": "Gray counts three more bishops who had reservations. He thinks the result was never in doubt, because the bishops had been purged a few years before."
+   },
+   {
+    "source": "source:price-gaddis-2005",
+    "locator": "vol. 1, pp. 56–57",
+    "role": "supports",
+    "access": "read",
+    "says": "Price and Gaddis think the replies are perhaps the clearest sign of how most bishops understood the council. They approved it because, in their eyes, it followed the creed of Nicaea."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-13",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "p. 22",
+    "role": "supports",
+    "access": "read",
+    "says": "The emperor sent him a new letter from Pope St. Leo and questioned him twice. Timothy rejected the teaching of Eutyches, but he would not accept Leo’s Tome or Chalcedon. He was exiled about the beginning of 460."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-14",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "2.8, trans. pp. 72–73",
+    "role": "supports",
+    "access": "read",
+    "says": "The clergy of Proterius said that Timothy held the errors of Apollinaris, and that he had left the Church with only four or five bishops and a few monks. They called his ordination void, because it was the work of two deposed bishops while the rightful bishop was still in his see."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-15",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:zachariah-hamilton-brooks-1899",
+    "locator": "4.6, trans. pp. 70–73",
+    "role": "supports",
+    "access": "read",
+    "says": "Timothy wrote to the emperor that the creed of Nicaea was enough. He condemned Apollinaris, Nestorius and those who said that Christ’s body came from heaven. He refused Chalcedon, he said, “because I find in them divisions and cleavage of the dispensation”, meaning that its acts divided the one Christ who became man."
+   },
+   {
+    "source": "source:zachariah-hamilton-brooks-1899",
+    "locator": "4.9, trans. p. 76",
+    "role": "supports",
+    "access": "read",
+    "says": "Zachariah says that Timothy too was dragged from a baptistery by armed men, and that many Alexandrians were killed when he was taken."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-16",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "3.4–7, trans. pp. 121–130",
+    "role": "supports",
+    "access": "read",
+    "says": "In 475 the usurper Basiliscus called Timothy back from exile and ordered every bishop to condemn Chalcedon and Leo’s Tome. When Constantinople turned against him he withdrew the order."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 28–31",
+    "role": "supports",
+    "access": "read",
+    "says": "In 482 the emperor Zeno issued the Henotikon, which appealed to Nicaea, Constantinople and Ephesus and passed over Leo’s Tome. Most of the East accepted it. Rome did not."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-17",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "3.9, trans. pp. 132–133",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops of Asia later swore that they had signed against Chalcedon under force, “with letters and words, not with the heart”."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-18",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:zachariah-hamilton-brooks-1899",
+    "locator": "5.2, trans. p. 107",
+    "role": "supports",
+    "access": "read",
+    "says": "Zachariah puts the number who signed against Chalcedon at about seven hundred."
+   },
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "3.5, trans. pp. 126–127",
+    "role": "supports",
+    "access": "read",
+    "says": "Evagrius, who also drew on Zachariah, gives about five hundred. He quotes the same bishops of Asia telling Basiliscus that they had signed “with all joy and readiness”."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-19",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": "The two letters of these bishops are a reason for care with the number of signatures on either side, including those of 458.",
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:evagrius-walford-1846",
+    "locator": "3.9, trans. p. 133",
+    "role": "supports",
+    "access": "read",
+    "says": "Evagrius could not decide whether Zachariah had slandered these bishops or they had lied."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-20",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:john-ephesus-po19",
+    "locator": "pp. 153–154",
+    "role": "supports",
+    "access": "read",
+    "says": "In 542 al-Harith, the king of the Arabs allied to Rome, asked the empress Theodora for bishops who rejected Chalcedon. Jacob was made bishop of Edessa, and Theodore bishop for the Arabs."
+   },
+   {
+    "source": "source:brock-gedsh-jacob",
+    "locator": "the entry",
+    "role": "supports",
+    "access": "read",
+    "says": "Sebastian Brock says that Theodosius of Alexandria consecrated them in secret, in 542 or 543."
+   },
+   {
+    "source": "source:gray-1979",
+    "locator": "p. 60",
+    "role": "supports",
+    "access": "read",
+    "says": "Theodosius had been deposed as patriarch for refusing the council. He lived in Constantinople under Theodora’s protection."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-21",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": "No account of Jacob by a supporter of the council has been read for this page, so this part rests on a modern historian and on his friend John.",
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "p. 60",
+    "role": "supports",
+    "access": "read",
+    "says": "Patrick Gray describes a Church that already had its bishops. After 536 Constantinople, Antioch, Jerusalem and officially Alexandria were all held by men in communion with Rome."
+   },
+   {
+    "source": "source:john-ephesus-po18",
+    "locator": "p. 693",
+    "role": "supports",
+    "access": "read",
+    "says": "John of Ephesus says that the bishops who upheld the council hunted Jacob and threatened to tear him in pieces."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-22",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:john-ephesus-po18",
+    "locator": "pp. 692–694",
+    "role": "supports",
+    "access": "read",
+    "says": "John, who belonged to Jacob’s party, says that his Church had been left short of priests. Jacob went on foot from the Persian frontier to Constantinople, finishing his work in a place within a night and a day and moving on before he could be arrested."
+   },
+   {
+    "source": "source:john-ephesus-po19",
+    "locator": "p. 155",
+    "role": "supports",
+    "access": "read",
+    "says": "He adds that Jacob kept the canon that asks for three bishops to make a bishop. With the leave of Theodosius, he took two monks to Alexandria to be consecrated first, so that they could act with him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-23",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:gray-1979",
+    "locator": "pp. 53–54, 60",
+    "role": "supports",
+    "access": "read",
+    "says": "Jacob was not the first. John of Tella had travelled about ordaining clergy a generation earlier. Gray dates the separate church from the work of Theodosius and Jacob after 538."
+   },
+   {
+    "source": "source:booth-2025",
+    "locator": "pp. 213–216",
+    "role": "supports",
+    "access": "read",
+    "says": "Phil Booth warns that John of Ephesus had his own position to defend. John credits Jacob and his companions with 27 bishops and two patriarchs, and Booth doubts the twelve of these who were meant for Egypt."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-24",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:oca-28-february",
+    "locator": "the entry",
+    "role": "supports",
+    "access": "read",
+    "says": "The Eastern Orthodox keep the feast of St. Proterius, as a martyr, on 28 February."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-chalcedon-451-reception-25",
+  "entity": "event:chalcedon-451",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:coptic-synaxarium",
+    "locator": "the entry",
+    "role": "supports",
+    "access": "read",
+    "says": "The Coptic Orthodox keep the feasts of St. Dioscorus on 7 Tout and of St. Timothy on 7 Mesra."
+   }
+  ]
  }
 ]

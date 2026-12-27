@@ -218,6 +218,16 @@ export const CouncilCard = z.strictObject({
 /* What a council did, for any council of any century. Every line is a claim with a source.
    A council with no definitions or canons must say why, so that a gap is never mistaken for an oversight. */
 const Titled = z.strictObject({ name: z.string().min(1), claim: id("claim") });
+/* How a council was received. Each episode says what happened, then how each side told it, and whose voice each account is. */
+const Reception = z.strictObject({
+  title: z.string().min(1),
+  lead: z.string().min(1),
+  episodes: z.array(z.strictObject({
+    name: z.string().min(1),
+    when: z.string().min(1),
+    accounts: z.array(z.strictObject({ voice: z.enum(["agreed", "upheld", "refused", "historians"]), claim: id("claim") })).min(1),
+  }).refine((e) => ["upheld", "refused"].every((v) => e.accounts.some((a) => a.voice === v)), "an episode needs the account of both sides")).min(1),
+});
 export const CouncilActs = z
   .strictObject({
     event: id("event"),
@@ -228,6 +238,7 @@ export const CouncilActs = z
     /* `issued` are the council's own canons. `cited` are older ones it relied on. */
     canons: z.strictObject({ issued: z.array(Titled), cited: z.array(Titled) }),
     canonNote: z.string().min(1).nullable(),
+    reception: Reception.optional(),
   })
   .refine((a) => a.definitions.length || a.definitionNote, "a council with no definitions needs a note saying why")
   .refine((a) => a.canons.issued.length || a.canonNote, "a council that issued no canons needs a note saying so");
@@ -421,7 +432,7 @@ export function check(data: Dataset): string[] {
   for (const c of councils) if (!acts.some((a) => a.event === c.event)) problems.push(`${c.event}: nothing says what it did`);
   for (const a of acts) {
     if (!claims.some((c) => c.entity === a.event && c.attribute === "took_place")) problems.push(`council acts: unknown council ${a.event}`);
-    for (const c of [...a.synopsis, ...[...a.decisions, ...a.definitions, ...a.canons.issued, ...a.canons.cited].map((x) => x.claim)])
+    for (const c of [...a.synopsis, ...[...a.decisions, ...a.definitions, ...a.canons.issued, ...a.canons.cited].map((x) => x.claim), ...(a.reception?.episodes.flatMap((e) => e.accounts.map((x) => x.claim)) ?? [])])
       if (!claims.some((x) => x.id === c && x.entity === a.event && x.attribute === "described")) problems.push(`${a.event}: no statement called ${c}`);
   }
   for (const w of works) {

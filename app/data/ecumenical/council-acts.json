@@ -306,7 +306,155 @@
    ],
    "cited": []
   },
-  "canonNote": "Price and Gaddis think that Anatolius of Constantinople issued Canons 1 to 27 in the council’s name after it had ended, since no session records a vote on them (vol. 3, pp. 92–93). Many collections print two more, numbered 29 and 30. They are passages from the minutes of the council and not canons of their own (Percival, pp. 290-291)."
+  "canonNote": "Price and Gaddis think that Anatolius of Constantinople issued Canons 1 to 27 in the council’s name after it had ended, since no session records a vote on them (vol. 3, pp. 92–93). Many collections print two more, numbered 29 and 30. They are passages from the minutes of the council and not canons of their own (Percival, pp. 290-291).",
+  "reception": {
+   "title": "How Chalcedon was received",
+   "lead": "Rome and Constantinople upheld the council, while most of Egypt refused it. Syria was divided, and Palestine came round to it in the end (Price and Gaddis, vol. 1, pp. 52–53). Each part below says what happened, and then how each side told it. Almost every ancient writer here belonged to one side or the other.",
+   "episodes": [
+    {
+     "name": "Proterius becomes bishop of Alexandria",
+     "when": "451–457",
+     "accounts": [
+      {
+       "voice": "agreed",
+       "claim": "claim:act-chalcedon-451-reception-1"
+      },
+      {
+       "voice": "upheld",
+       "claim": "claim:act-chalcedon-451-reception-2"
+      },
+      {
+       "voice": "refused",
+       "claim": "claim:act-chalcedon-451-reception-3"
+      },
+      {
+       "voice": "historians",
+       "claim": "claim:act-chalcedon-451-reception-4"
+      }
+     ]
+    },
+    {
+     "name": "Two bishops in one city, and the killing of Proterius",
+     "when": "457",
+     "accounts": [
+      {
+       "voice": "agreed",
+       "claim": "claim:act-chalcedon-451-reception-5"
+      },
+      {
+       "voice": "upheld",
+       "claim": "claim:act-chalcedon-451-reception-6"
+      },
+      {
+       "voice": "refused",
+       "claim": "claim:act-chalcedon-451-reception-7"
+      },
+      {
+       "voice": "historians",
+       "claim": "claim:act-chalcedon-451-reception-8"
+      }
+     ]
+    },
+    {
+     "name": "The emperor Leo asks the bishops",
+     "when": "457–458",
+     "accounts": [
+      {
+       "voice": "agreed",
+       "claim": "claim:act-chalcedon-451-reception-9"
+      },
+      {
+       "voice": "upheld",
+       "claim": "claim:act-chalcedon-451-reception-10"
+      },
+      {
+       "voice": "refused",
+       "claim": "claim:act-chalcedon-451-reception-11"
+      },
+      {
+       "voice": "historians",
+       "claim": "claim:act-chalcedon-451-reception-12"
+      }
+     ]
+    },
+    {
+     "name": "Why Timothy refused the council",
+     "when": "458–460",
+     "accounts": [
+      {
+       "voice": "agreed",
+       "claim": "claim:act-chalcedon-451-reception-13"
+      },
+      {
+       "voice": "upheld",
+       "claim": "claim:act-chalcedon-451-reception-14"
+      },
+      {
+       "voice": "refused",
+       "claim": "claim:act-chalcedon-451-reception-15"
+      }
+     ]
+    },
+    {
+     "name": "Two emperors change course",
+     "when": "475–482",
+     "accounts": [
+      {
+       "voice": "agreed",
+       "claim": "claim:act-chalcedon-451-reception-16"
+      },
+      {
+       "voice": "upheld",
+       "claim": "claim:act-chalcedon-451-reception-17"
+      },
+      {
+       "voice": "refused",
+       "claim": "claim:act-chalcedon-451-reception-18"
+      },
+      {
+       "voice": "historians",
+       "claim": "claim:act-chalcedon-451-reception-19"
+      }
+     ]
+    },
+    {
+     "name": "Jacob Baradaeus and a separate church",
+     "when": "from 542",
+     "accounts": [
+      {
+       "voice": "agreed",
+       "claim": "claim:act-chalcedon-451-reception-20"
+      },
+      {
+       "voice": "upheld",
+       "claim": "claim:act-chalcedon-451-reception-21"
+      },
+      {
+       "voice": "refused",
+       "claim": "claim:act-chalcedon-451-reception-22"
+      },
+      {
+       "voice": "historians",
+       "claim": "claim:act-chalcedon-451-reception-23"
+      }
+     ]
+    },
+    {
+     "name": "How each side remembers them",
+     "when": "today",
+     "accounts": [
+      {
+       "voice": "upheld",
+       "claim": "claim:act-chalcedon-451-reception-24"
+      },
+      {
+       "voice": "refused",
+       "claim": "claim:act-chalcedon-451-reception-25"
+      }
+     ]
+    }
+   ]
+  }
  },
  {
   "event": "event:constantinople-553",

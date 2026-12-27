@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from "react";
-import type { Acts, Titled } from "./acts";
+import type { Acts, Reception, Titled, Voice } from "./acts";
 import type { Claim, Evidence } from "./schema";
 import { sources } from "./sources";
 
@@ -53,6 +53,27 @@ export function WhatItDid({ acts, open = false }: { acts: Acts; open?: boolean }
             {acts.issued.length > 0 && acts.cited.length > 0 && <h4 className="older">Older canons and rulings it relied on</h4>}
             {list(acts.cited)}
           </>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+const VOICES: Record<Voice, string> = {
+  agreed: "What happened", upheld: "On the side of the council", refused: "On the side of those who refused it", historians: "Weighing the accounts",
+};
+
+export function HowReceived({ reception: r }: { reception: Reception }) {
+  return (
+    <section className="acts reception" id="reception">
+      <h3>{r.title}</h3>
+      <p className="reasoning">{r.lead}</p>
+      <div className="parts">
+        {r.episodes.map((e, i) => (
+          <details key={e.name} className="part" open={i === 0}>
+            <summary>{e.name} <span>{e.when}</span></summary>
+            {e.accounts.map((a) => <div key={a.claim.id} className={`statement ${a.voice}`}><h4>{VOICES[a.voice]}</h4><Proof claim={a.claim} /></div>)}
+          </details>
         ))}
       </div>
     </section>

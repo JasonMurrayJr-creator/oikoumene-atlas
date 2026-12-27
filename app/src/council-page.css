@@ -92,3 +92,9 @@ main:not(.with-panel) .roll { right: 180px; }
 .unplaced li span { display: block; color: var(--soft); }
 .other-place path { fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 3 3; }
 .other-place path + path { fill: var(--halo); stroke-dasharray: none; }
+
+/* The two sides of a reception are set apart by a line of their own colour and by their headings. */
+.reception { scroll-margin-top: 14px; }
+.reception .upheld, .reception .refused { padding-left: 12px; border-left: 2px solid var(--gold); }
+.reception .refused { border-left-color: var(--crimson); }
+.reception .statement > p + p:not(.proof, .reasoning) { margin-top: 7px; }
