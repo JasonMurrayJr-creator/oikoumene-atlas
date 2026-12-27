@@ -343,5 +343,28 @@
     "says": "Sessions were held on 7 May, 18 May, 7 June, 6 July, 16 July and 17 July 1274."
    }
   ]
+ },
+ {
+  "id": "claim:constance-1414-took-place",
+  "entity": "event:constance-1414",
+  "attribute": "took_place",
+  "place": "place:constance",
+  "time": {
+   "from": 1414.84,
+   "to": 1418.31,
+   "label": "5 November 1414 to 22 April 1418"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 167–567",
+    "role": "supports",
+    "access": "read",
+    "says": "Sessions ran from 16 November 1414 to 22 April 1418, after the opening on 5 November 1414."
+   }
+  ]
  }
 ]

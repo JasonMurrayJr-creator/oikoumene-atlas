@@ -230,5 +230,23 @@
   "note": null,
   "data": "jerusalem_1672_sees.geojson",
   "group": "byzantine"
+ },
+ {
+  "id": "constance-1414",
+  "year": 1414,
+  "name": "Council of Constance",
+  "where": "Constance · 1414–1418",
+  "text": "The council that ended the Great Western Schism, when three men claimed to be pope. It elected Martin V, and it sent Jan Hus and Jerome of Prague to the stake. The map shows the electors and others known to have been there.",
+  "host": [
+   9.18,
+   47.66
+  ],
+  "receivedLabel": "Counted by",
+  "received": [
+   "cath"
+  ],
+  "note": "counted as the sixteenth ecumenical council by the Catholic Church, which does not accept its decree that a council stands above the pope; the Orthodox do not receive it",
+  "data": "constance_1414_sees.geojson",
+  "group": "latin"
  }
 ]

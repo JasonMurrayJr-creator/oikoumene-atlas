@@ -88,5 +88,11 @@
   "category": "event",
   "subtype": "council",
   "name": "Second Council of Lyons, 1274"
+ },
+ {
+  "id": "event:constance-1414",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Constance, 1414–1418"
  }
 ]

@@ -162,6 +162,24 @@
   "citation": "C. J. Hefele, Histoire des conciles, vol. VI, part 1, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1914). In French. Public domain."
  },
  {
+  "id": "source:hefele-leclercq-7-1",
+  "kind": "scholarship",
+  "short": "Hefele and Leclercq, Histoire des conciles VII.1",
+  "citation": "C. J. Hefele, Histoire des conciles, vol. VII, part 1, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1916). In French. Public domain."
+ },
+ {
+  "id": "source:mansi-27",
+  "kind": "primary",
+  "short": "Mansi XXVII",
+  "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 27 (Venice, 1784). Latin text."
+ },
+ {
+  "id": "source:finke-2",
+  "kind": "critical_edition",
+  "short": "Finke, Acta concilii Constanciensis 2",
+  "citation": "H. Finke, ed., Acta concilii Constanciensis, vol. 2 (Münster: Regensberg, 1923). It holds the diary of Cardinal Fillastre. Latin text."
+ },
+ {
   "id": "source:eusebius-he",
   "kind": "translation",
   "short": "Eusebius, Church History",

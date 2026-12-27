@@ -25,7 +25,8 @@
    "A341-001",
    "SE359-027",
    "L1274-007",
-   "M1666-003"
+   "M1666-003",
+   "K1414-031"
   ]
  },
  "pleiades:619103": {
@@ -278,7 +279,8 @@
    "AR314-002",
    "L649-042",
    "S343-013",
-   "R680-013"
+   "R680-013",
+   "K1414-064"
   ]
  },
  "pleiades:442476": {
@@ -324,7 +326,29 @@
    "N787-001",
    "N787-002",
    "R680-001",
-   "L1274-001"
+   "L1274-001",
+   "K1414-001",
+   "K1414-009",
+   "K1414-010",
+   "K1414-011",
+   "K1414-012",
+   "K1414-013",
+   "K1414-014",
+   "K1414-015",
+   "K1414-016",
+   "K1414-017",
+   "K1414-018",
+   "K1414-019",
+   "K1414-020",
+   "K1414-021",
+   "K1414-022",
+   "K1414-023",
+   "K1414-024",
+   "K1414-025",
+   "K1414-026",
+   "K1414-027",
+   "K1414-028",
+   "K1414-029"
   ]
  },
  "pleiades:383706": {
@@ -339,7 +363,8 @@
    "S343-042",
    "AR359-005",
    "R680-054",
-   "F794-004"
+   "F794-004",
+   "K1414-034"
   ]
  },
  "pleiades:148127": {
@@ -376,7 +401,8 @@
    "E517-001",
    "O549-003",
    "P614-003",
-   "F794-005"
+   "F794-005",
+   "K1414-089"
   ]
  },
  "pleiades:148228": {
@@ -433,7 +459,8 @@
    "AR314-014",
    "C627-006",
    "O549-068",
-   "P614-010"
+   "P614-010",
+   "K1414-075"
   ]
  },
  "pleiades:109287": {
@@ -484,7 +511,8 @@
    "AR314-018",
    "C627-039",
    "P614-006",
-   "F794-009"
+   "F794-009",
+   "K1414-122"
   ]
  },
  "pleiades:167645": {
@@ -543,7 +571,9 @@
   ],
   "records": [
    "AR314-023",
-   "R680-050"
+   "R680-050",
+   "K1414-154",
+   "K1414-155"
   ]
  },
  "pleiades:79574": {
@@ -552,7 +582,8 @@
    "London"
   ],
   "records": [
-   "AR314-024"
+   "AR314-024",
+   "K1414-149"
   ]
  },
  "pleiades:79395": {
@@ -708,7 +739,8 @@
    "C681-005",
    "L649-056",
    "R680-028",
-   "L1274-005"
+   "L1274-005",
+   "K1414-008"
   ]
  },
  "pleiades:413076": {
@@ -732,7 +764,8 @@
    "C869-001",
    "L649-055",
    "R680-002",
-   "L1274-002"
+   "L1274-002",
+   "K1414-004"
   ]
  },
  "pleiades:520998": {
@@ -8452,7 +8485,8 @@
    "C627-002",
    "O511-001",
    "O549-005",
-   "P614-007"
+   "P614-007",
+   "K1414-094"
   ]
  },
  "pleiades:108729": {
@@ -8473,7 +8507,8 @@
   ],
   "records": [
    "C627-005",
-   "O511-027"
+   "O511-027",
+   "K1414-081"
   ]
  },
  "pleiades:138169": {
@@ -8497,7 +8532,8 @@
    "C627-009",
    "E517-008",
    "O549-011",
-   "P614-028"
+   "P614-028",
+   "K1414-088"
   ]
  },
  "pleiades:109101": {
@@ -8680,7 +8716,8 @@
    "C627-027",
    "O511-019",
    "O549-014",
-   "P614-067"
+   "P614-067",
+   "K1414-079"
   ]
  },
  "pleiades:138458": {
@@ -8692,7 +8729,8 @@
    "C627-028",
    "O511-009",
    "O549-021",
-   "P614-014"
+   "P614-014",
+   "K1414-098"
   ]
  },
  "pleiades:246694": {
@@ -8769,7 +8807,8 @@
   "records": [
    "C627-036",
    "O511-018",
-   "O549-047"
+   "O549-047",
+   "K1414-077"
   ]
  },
  "pleiades:246155": {
@@ -8788,7 +8827,8 @@
    "Metz"
   ],
   "records": [
-   "C627-038"
+   "C627-038",
+   "K1414-120"
   ]
  },
  "pleiades:177441": {
@@ -10230,7 +10270,8 @@
    "EPH-018",
    "E449-020",
    "NIC-185",
-   "N787-156"
+   "N787-156",
+   "K1414-032"
   ]
  },
  "local:C553-047": {
@@ -10758,7 +10799,8 @@
   ],
   "records": [
    "C681-004",
-   "R680-111"
+   "R680-111",
+   "K1414-056"
   ]
  },
  "pleiades:452469": {
@@ -13190,7 +13232,8 @@
   ],
   "records": [
    "E517-014",
-   "O549-055"
+   "O549-055",
+   "K1414-091"
   ]
  },
  "pleiades:177661": {
@@ -13266,7 +13309,8 @@
   "records": [
    "E517-022",
    "O549-053",
-   "P614-025"
+   "P614-025",
+   "K1414-093"
   ]
  },
  "pleiades:177495": {
@@ -13290,7 +13334,8 @@
    "A341-014",
    "SE359-008",
    "L1274-006",
-   "L1274-008"
+   "L1274-008",
+   "K1414-030"
   ]
  },
  "pleiades:391966942": {
@@ -18821,7 +18866,8 @@
   "records": [
    "L649-007",
    "R680-025",
-   "L1274-003"
+   "L1274-003",
+   "K1414-007"
   ]
  },
  "local:L649-008": {
@@ -18902,7 +18948,8 @@
   ],
   "records": [
    "L649-015",
-   "R680-029"
+   "R680-029",
+   "K1414-005"
   ]
  },
  "pleiades:413228": {
@@ -18923,7 +18970,8 @@
   ],
   "records": [
    "L649-017",
-   "R680-101"
+   "R680-101",
+   "K1414-060"
   ]
  },
  "pleiades:413125": {
@@ -18996,7 +19044,8 @@
   ],
   "records": [
    "L649-025",
-   "R680-082"
+   "R680-082",
+   "K1414-053"
   ]
  },
  "pleiades:403292": {
@@ -19007,7 +19056,8 @@
   ],
   "records": [
    "L649-026",
-   "R680-079"
+   "R680-079",
+   "K1414-054"
   ]
  },
  "pleiades:403212": {
@@ -19069,7 +19119,8 @@
   ],
   "records": [
    "L649-032",
-   "R680-030"
+   "R680-030",
+   "K1414-057"
   ]
  },
  "pleiades:442733": {
@@ -19175,7 +19226,8 @@
   ],
   "records": [
    "L649-045",
-   "R680-100"
+   "R680-100",
+   "K1414-062"
   ]
  },
  "local:L649-046": {
@@ -19294,10 +19346,12 @@
  "pleiades:413037": {
   "pleiades_id": "413037",
   "attested_as": [
-   "Asisium"
+   "Asisium",
+   "Assisi"
   ],
   "records": [
-   "L649-061"
+   "L649-061",
+   "K1414-058"
   ]
  },
  "pleiades:432705": {
@@ -19336,7 +19390,8 @@
   "records": [
    "L649-066",
    "S343-007",
-   "R680-072"
+   "R680-072",
+   "K1414-052"
   ]
  },
  "pleiades:413288": {
@@ -19381,7 +19436,8 @@
   "records": [
    "L649-071",
    "R680-102",
-   "F794-001"
+   "F794-001",
+   "K1414-059"
   ]
  },
  "pleiades:462254": {
@@ -19458,10 +19514,12 @@
  "pleiades:413135": {
   "pleiades_id": "413135",
   "attested_as": [
-   "Firmum Picenum"
+   "Firmum Picenum",
+   "Fermo"
   ],
   "records": [
-   "L649-080"
+   "L649-080",
+   "K1414-063"
   ]
  },
  "pleiades:413225": {
@@ -19584,7 +19642,8 @@
   ],
   "records": [
    "L649-094",
-   "R680-114"
+   "R680-114",
+   "K1414-055"
   ]
  },
  "pleiades:393427": {
@@ -20182,7 +20241,8 @@
   ],
   "records": [
    "N787-008",
-   "R680-045"
+   "R680-045",
+   "K1414-071"
   ]
  },
  "local:N787-013": {
@@ -21154,7 +21214,8 @@
   "records": [
    "O511-023",
    "O549-042",
-   "P614-053"
+   "P614-053",
+   "K1414-080"
   ]
  },
  "pleiades:69538": {
@@ -21231,7 +21292,8 @@
    "Vence"
   ],
   "records": [
-   "O549-026"
+   "O549-026",
+   "K1414-107"
   ]
  },
  "pleiades:69494": {
@@ -21259,7 +21321,8 @@
   ],
   "records": [
    "O549-034",
-   "R680-053"
+   "R680-053",
+   "K1414-104"
   ]
  },
  "pleiades:157861": {
@@ -21307,7 +21370,8 @@
    "Dax"
   ],
   "records": [
-   "O549-044"
+   "O549-044",
+   "K1414-103"
   ]
  },
  "pleiades:246477": {
@@ -21344,7 +21408,8 @@
    "Riez"
   ],
   "records": [
-   "O549-057"
+   "O549-057",
+   "K1414-105"
   ]
  },
  "pleiades:157836": {
@@ -21418,7 +21483,8 @@
    "Cambrai"
   ],
   "records": [
-   "P614-036"
+   "P614-036",
+   "K1414-078"
   ]
  },
  "pleiades:187357": {
@@ -21427,7 +21493,8 @@
    "Chur"
   ],
   "records": [
-   "P614-051"
+   "P614-051",
+   "K1414-117"
   ]
  },
  "pleiades:157923": {
@@ -21436,7 +21503,8 @@
    "Senez"
   ],
   "records": [
-   "P614-057"
+   "P614-057",
+   "K1414-106"
   ]
  },
  "pleiades:109386": {
@@ -21463,7 +21531,8 @@
    "Speyer"
   ],
   "records": [
-   "P614-069"
+   "P614-069",
+   "K1414-114"
   ]
  },
  "pleiades:79433": {
@@ -22349,7 +22418,8 @@
   ],
   "records": [
    "S343-006",
-   "T589-006"
+   "T589-006",
+   "K1414-161"
   ]
  },
  "pleiades:491687": {
@@ -24998,7 +25068,8 @@
    "Jesi"
   ],
   "records": [
-   "R680-031"
+   "R680-031",
+   "K1414-061"
   ]
  },
  "pleiades:413151": {
@@ -25061,7 +25132,8 @@
    "Lodi"
   ],
   "records": [
-   "R680-056"
+   "R680-056",
+   "K1414-035"
   ]
  },
  "local:R680-057": {
@@ -25719,6 +25791,809 @@
   ],
   "records": [
    "J1672-042"
+  ]
+ },
+ "local:K1414-002": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Recanati"
+  ],
+  "records": [
+   "K1414-002"
+  ]
+ },
+ "local:K1414-003": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Peñíscola"
+  ],
+  "records": [
+   "K1414-003"
+  ]
+ },
+ "pleiades:413291": {
+  "pleiades_id": "413291",
+  "attested_as": [
+   "Sabina"
+  ],
+  "records": [
+   "K1414-006"
+  ]
+ },
+ "local:K1414-033": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Kiev"
+  ],
+  "records": [
+   "K1414-033"
+  ]
+ },
+ "local:K1414-036": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Genoa"
+  ],
+  "records": [
+   "K1414-036"
+  ]
+ },
+ "local:K1414-037": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Asti"
+  ],
+  "records": [
+   "K1414-037"
+  ]
+ },
+ "pleiades:383564": {
+  "pleiades_id": "383564",
+  "attested_as": [
+   "Alba"
+  ],
+  "records": [
+   "K1414-038"
+  ]
+ },
+ "local:K1414-039": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Acqui"
+  ],
+  "records": [
+   "K1414-039"
+  ]
+ },
+ "pleiades:383627": {
+  "pleiades_id": "383627",
+  "attested_as": [
+   "Como"
+  ],
+  "records": [
+   "K1414-040"
+  ]
+ },
+ "local:K1414-041": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Noli"
+  ],
+  "records": [
+   "K1414-041"
+  ]
+ },
+ "local:K1414-042": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Grado"
+  ],
+  "records": [
+   "K1414-042"
+  ]
+ },
+ "local:K1414-043": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Concordia"
+  ],
+  "records": [
+   "K1414-043"
+  ]
+ },
+ "pleiades:187377": {
+  "pleiades_id": "187377",
+  "attested_as": [
+   "Feltre and Belluno"
+  ],
+  "records": [
+   "K1414-044"
+  ]
+ },
+ "local:K1414-045": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Treviso"
+  ],
+  "records": [
+   "K1414-045"
+  ]
+ },
+ "local:K1414-046": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Adria"
+  ],
+  "records": [
+   "K1414-046"
+  ]
+ },
+ "local:K1414-047": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Trent"
+  ],
+  "records": [
+   "K1414-047"
+  ]
+ },
+ "local:K1414-048": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Brixen"
+  ],
+  "records": [
+   "K1414-048"
+  ]
+ },
+ "pleiades:197403": {
+  "pleiades_id": "197403",
+  "attested_as": [
+   "Cittanova"
+  ],
+  "records": [
+   "K1414-049"
+  ]
+ },
+ "local:K1414-050": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Florence"
+  ],
+  "records": [
+   "K1414-050"
+  ]
+ },
+ "local:K1414-051": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Arezzo"
+  ],
+  "records": [
+   "K1414-051"
+  ]
+ },
+ "local:K1414-065": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Cosenza"
+  ],
+  "records": [
+   "K1414-065"
+  ]
+ },
+ "local:K1414-066": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Melfi"
+  ],
+  "records": [
+   "K1414-066"
+  ]
+ },
+ "local:K1414-067": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Penne"
+  ],
+  "records": [
+   "K1414-067"
+  ]
+ },
+ "pleiades:413179": {
+  "pleiades_id": "413179",
+  "attested_as": [
+   "Teramo"
+  ],
+  "records": [
+   "K1414-068"
+  ]
+ },
+ "local:K1414-069": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Nola"
+  ],
+  "records": [
+   "K1414-069"
+  ]
+ },
+ "local:K1414-070": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Mileto"
+  ],
+  "records": [
+   "K1414-070"
+  ]
+ },
+ "local:K1414-072": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ragusa"
+  ],
+  "records": [
+   "K1414-072"
+  ]
+ },
+ "pleiades:197555": {
+  "pleiades_id": "197555",
+  "attested_as": [
+   "Trogir"
+  ],
+  "records": [
+   "K1414-073"
+  ]
+ },
+ "local:K1414-074": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Split"
+  ],
+  "records": [
+   "K1414-074"
+  ]
+ },
+ "local:K1414-076": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Arras"
+  ],
+  "records": [
+   "K1414-076"
+  ]
+ },
+ "pleiades:69556": {
+  "pleiades_id": "69556",
+  "attested_as": [
+   "Saint-Malo"
+  ],
+  "records": [
+   "K1414-082"
+  ]
+ },
+ "local:K1414-083": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Dol"
+  ],
+  "records": [
+   "K1414-083"
+  ]
+ },
+ "local:K1414-084": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Saint-Pol-de-Léon"
+  ],
+  "records": [
+   "K1414-084"
+  ]
+ },
+ "local:K1414-085": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Cluny"
+  ],
+  "records": [
+   "K1414-085"
+  ]
+ },
+ "local:K1414-086": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Cîteaux"
+  ],
+  "records": [
+   "K1414-086"
+  ]
+ },
+ "local:K1414-087": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Clairvaux"
+  ],
+  "records": [
+   "K1414-087"
+  ]
+ },
+ "local:K1414-090": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Saint-Jean-de-Maurienne"
+  ],
+  "records": [
+   "K1414-090"
+  ]
+ },
+ "local:K1414-092": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Aosta"
+  ],
+  "records": [
+   "K1414-092"
+  ]
+ },
+ "local:K1414-095": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Le Puy"
+  ],
+  "records": [
+   "K1414-095"
+  ]
+ },
+ "local:K1414-096": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Saint-Flour"
+  ],
+  "records": [
+   "K1414-096"
+  ]
+ },
+ "local:K1414-097": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Tulle"
+  ],
+  "records": [
+   "K1414-097"
+  ]
+ },
+ "local:K1414-099": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Narbonne"
+  ],
+  "records": [
+   "K1414-099"
+  ]
+ },
+ "local:K1414-100": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Lavaur"
+  ],
+  "records": [
+   "K1414-100"
+  ]
+ },
+ "local:K1414-101": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Carcassonne"
+  ],
+  "records": [
+   "K1414-101"
+  ]
+ },
+ "local:K1414-102": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Oloron"
+  ],
+  "records": [
+   "K1414-102"
+  ]
+ },
+ "local:K1414-108": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Avignon"
+  ],
+  "records": [
+   "K1414-108"
+  ]
+ },
+ "local:K1414-109": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Constance"
+  ],
+  "records": [
+   "K1414-109"
+  ]
+ },
+ "local:K1414-110": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Mainz"
+  ],
+  "records": [
+   "K1414-110"
+  ]
+ },
+ "pleiades:118580": {
+  "pleiades_id": "118580",
+  "attested_as": [
+   "Augsburg"
+  ],
+  "records": [
+   "K1414-111",
+   "K1414-112"
+  ]
+ },
+ "local:K1414-113": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Würzburg"
+  ],
+  "records": [
+   "K1414-113"
+  ]
+ },
+ "pleiades:108820": {
+  "pleiades_id": "108820",
+  "attested_as": [
+   "Worms"
+  ],
+  "records": [
+   "K1414-115"
+  ]
+ },
+ "local:K1414-116": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Neuhausen near Worms"
+  ],
+  "records": [
+   "K1414-116"
+  ]
+ },
+ "local:K1414-118": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Verden"
+  ],
+  "records": [
+   "K1414-118"
+  ]
+ },
+ "local:K1414-119": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Banz"
+  ],
+  "records": [
+   "K1414-119"
+  ]
+ },
+ "local:K1414-121": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Basel"
+  ],
+  "records": [
+   "K1414-121"
+  ]
+ },
+ "local:K1414-123": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bertrée"
+  ],
+  "records": [
+   "K1414-123"
+  ]
+ },
+ "local:K1414-124": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Salzburg"
+  ],
+  "records": [
+   "K1414-124"
+  ]
+ },
+ "pleiades:118929": {
+  "pleiades_id": "118929",
+  "attested_as": [
+   "Regensburg"
+  ],
+  "records": [
+   "K1414-125"
+  ]
+ },
+ "local:K1414-126": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Passau"
+  ],
+  "records": [
+   "K1414-126"
+  ]
+ },
+ "local:K1414-127": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Chiemsee"
+  ],
+  "records": [
+   "K1414-127"
+  ]
+ },
+ "local:K1414-128": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bamberg"
+  ],
+  "records": [
+   "K1414-128"
+  ]
+ },
+ "pleiades:128537": {
+  "pleiades_id": "128537",
+  "attested_as": [
+   "Vienna"
+  ],
+  "records": [
+   "K1414-129",
+   "K1414-130"
+  ]
+ },
+ "local:K1414-131": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Merseburg"
+  ],
+  "records": [
+   "K1414-131"
+  ]
+ },
+ "local:K1414-132": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Litomyšl"
+  ],
+  "records": [
+   "K1414-132"
+  ]
+ },
+ "local:K1414-133": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Prague"
+  ],
+  "records": [
+   "K1414-133"
+  ]
+ },
+ "local:K1414-134": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Prague"
+  ],
+  "records": [
+   "K1414-134"
+  ]
+ },
+ "local:K1414-135": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Prague"
+  ],
+  "records": [
+   "K1414-135"
+  ]
+ },
+ "local:K1414-136": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Gniezno"
+  ],
+  "records": [
+   "K1414-136"
+  ]
+ },
+ "local:K1414-137": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Płock"
+  ],
+  "records": [
+   "K1414-137"
+  ]
+ },
+ "local:K1414-138": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Poznań"
+  ],
+  "records": [
+   "K1414-138"
+  ]
+ },
+ "local:K1414-139": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Włocławek"
+  ],
+  "records": [
+   "K1414-139"
+  ]
+ },
+ "local:K1414-140": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Lubusz"
+  ],
+  "records": [
+   "K1414-140"
+  ]
+ },
+ "local:K1414-141": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Kraków"
+  ],
+  "records": [
+   "K1414-141"
+  ]
+ },
+ "local:K1414-142": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Kalocsa"
+  ],
+  "records": [
+   "K1414-142"
+  ]
+ },
+ "local:K1414-143": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Riga"
+  ],
+  "records": [
+   "K1414-143"
+  ]
+ },
+ "pleiades:20462": {
+  "pleiades_id": "20462",
+  "attested_as": [
+   "Warmia"
+  ],
+  "records": [
+   "K1414-144"
+  ]
+ },
+ "local:K1414-145": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Schleswig"
+  ],
+  "records": [
+   "K1414-145"
+  ]
+ },
+ "local:K1414-146": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ribe"
+  ],
+  "records": [
+   "K1414-146"
+  ]
+ },
+ "pleiades:79688": {
+  "pleiades_id": "79688",
+  "attested_as": [
+   "Salisbury"
+  ],
+  "records": [
+   "K1414-147"
+  ]
+ },
+ "local:K1414-148": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bath and Wells"
+  ],
+  "records": [
+   "K1414-148"
+  ]
+ },
+ "local:K1414-150": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Lichfield and Coventry"
+  ],
+  "records": [
+   "K1414-150"
+  ]
+ },
+ "local:K1414-151": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Norwich"
+  ],
+  "records": [
+   "K1414-151"
+  ]
+ },
+ "local:K1414-152": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bangor"
+  ],
+  "records": [
+   "K1414-152"
+  ]
+ },
+ "local:K1414-153": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Oxford"
+  ],
+  "records": [
+   "K1414-153"
+  ]
+ },
+ "local:K1414-156": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Cork"
+  ],
+  "records": [
+   "K1414-156"
+  ]
+ },
+ "local:K1414-157": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Cuenca"
+  ],
+  "records": [
+   "K1414-157"
+  ]
+ },
+ "pleiades:931117398": {
+  "pleiades_id": "931117398",
+  "attested_as": [
+   "Badajoz"
+  ],
+  "records": [
+   "K1414-158"
+  ]
+ },
+ "local:K1414-159": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Zamora"
+  ],
+  "records": [
+   "K1414-159"
+  ]
+ },
+ "local:K1414-160": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Burgos"
+  ],
+  "records": [
+   "K1414-160"
   ]
  }
 }

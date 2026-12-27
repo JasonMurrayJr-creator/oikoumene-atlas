@@ -10,7 +10,7 @@ const points = json("site/points.json");
 const converted = readdirSync(new URL("../data/attestations/councils", import.meta.url)).flatMap((f) => json(`attestations/councils/${f}`).records);
 
 test("the home page counts every record of every council", () => {
-  expect(site.councils).toHaveLength(49);
+  expect(site.councils).toHaveLength(50);
   expect(site.tiers.A + site.tiers.B + site.tiers.C).toBe(converted.length);
   const shown = site.collections.flatMap((c: { groups: { councils: string[] }[] }) => c.groups.flatMap((g) => g.councils)).sort();
   expect(shown).toEqual(site.councils.map((c: { id: string }) => c.id).sort());

@@ -148,5 +148,15 @@
   "tier": "A",
   "pleiades": "167717",
   "basis": "Coordinates of atlas record C627-001."
+ },
+ {
+  "id": "place:constance",
+  "name": "Constance",
+  "modern": "Konstanz, Germany",
+  "lat": 47.6633,
+  "lon": 9.1757,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Position of the minster, where the general sessions were held."
  }
 ]

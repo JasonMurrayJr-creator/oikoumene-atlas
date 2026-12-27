@@ -6630,5 +6630,434 @@
     "says": "Those who allow harm to be done to clergy for passing a sentence of excommunication are excommunicated themselves."
    }
   ]
+ },
+ {
+  "id": "claim:act-constance-1414-1",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 167–168, 446",
+    "role": "supports",
+    "access": "read",
+    "says": "The three rivals were John XXIII, Gregory XII and Benedict XIII. King Sigismund pressed John to call a council at Constance, and John opened it on 5 November 1414. The first general session followed on 16 November."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-2",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "p. 195",
+    "role": "supports",
+    "access": "read",
+    "says": "At its fullest the council had three patriarchs, twenty-nine cardinals, thirty-three archbishops, about 150 bishops, more than 100 abbots and some 300 doctors."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-3",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 187, 419",
+    "role": "supports",
+    "access": "read",
+    "says": "In February 1415 it was agreed to vote by nations and not by heads. The Italians were about half of those present and would otherwise have outvoted the rest. The nations were the Italian, French, German and English, and a Spanish nation joined them on 15 October 1416."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-4",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 196, 198",
+    "role": "supports",
+    "access": "read",
+    "says": "John XXIII slipped out of the city in disguise on the evening of 20 March 1415, while a tournament was being held. Sigismund kept the council from breaking up."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-5",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 173, 331",
+    "role": "supports",
+    "access": "read",
+    "says": "Jan Hus, a priest and teacher from Prague, came under a promise of safety from Sigismund. He was arrested on 28 November 1414, heard in June 1415 and burned on 6 July."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-6",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 296–298, 439–440",
+    "role": "supports",
+    "access": "read",
+    "says": "Gregory XII’s envoys called the council again in his name on 4 July 1415 and read out his resignation. Benedict XIII refused to resign, and was deposed on 26 July 1417."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-7",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 477–479",
+    "role": "supports",
+    "access": "read",
+    "says": "Fifty-three electors, 23 cardinals and 30 deputies of the nations, went into conclave on 8 November 1417. On 11 November they chose Oddone Colonna, who took the name Martin V."
+   },
+   {
+    "source": "source:mansi-27",
+    "locator": "cols. 1169–1170",
+    "role": "supports",
+    "access": "read",
+    "says": "The names of the electors."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-8",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "p. 505",
+    "role": "supports",
+    "access": "read",
+    "says": "Gregory, the Orthodox metropolitan of Kiev, was received by Martin V on 25 February 1418. He asked for union with Rome to be worked out in a council where both sides would be present. Nothing came of the talks."
+   },
+   {
+    "source": "source:finke-2",
+    "locator": "pp. 164–167",
+    "role": "supports",
+    "access": "read",
+    "says": "The diary of Cardinal Fillastre on his arrival, with the text of his address."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-9",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 565–567",
+    "role": "supports",
+    "access": "read",
+    "says": "Martin V presided over the last sessions and closed the council on 22 April 1418."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-10",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 209–211",
+    "role": "supports",
+    "access": "read",
+    "says": "The decree Haec sancta, passed at the fifth session on 6 April 1415, says that the council has its power directly from Christ. Everyone, even a pope, must obey it in matters of faith, the ending of the schism and the reform of the Church."
+   },
+   {
+    "source": "source:mansi-27",
+    "locator": "col. 590",
+    "role": "supports",
+    "access": "read",
+    "says": "The text read by the bishop of Poznań."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-11",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 248–250",
+    "role": "supports",
+    "access": "read",
+    "says": "The twelfth session, on 29 May 1415, removed him for his secret flight, for selling Church offices and for a scandalous life. He accepted the sentence two days later."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-12",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 296–298",
+    "role": "supports",
+    "access": "read",
+    "says": "The council joined his followers to the rest, kept his cardinals in their rank and made him cardinal bishop of Porto."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-13",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 325–328, 331",
+    "role": "supports",
+    "access": "read",
+    "says": "The fifteenth session called him an open heretic, ordered his books to be burned and took away his priesthood. He was handed to the secular power and burned the same day."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-14",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 400–401",
+    "role": "supports",
+    "access": "read",
+    "says": "The twenty-first session, on 30 May 1416, condemned him as a relapsed heretic, because he had withdrawn his earlier retraction. He was burned that day."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-15",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 439–441",
+    "role": "supports",
+    "access": "read",
+    "says": "The thirty-seventh session, on 26 July 1417, declared him a perjurer, a schismatic and a heretic, and released everyone from obedience to him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-16",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 459, 460–461",
+    "role": "supports",
+    "access": "read",
+    "says": "The decree Frequens, passed on 9 October 1417, called for another council after five years, a third seven years later, and then one every ten years."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-17",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 469–470",
+    "role": "supports",
+    "access": "read",
+    "says": "The fortieth session, on 30 October 1417, listed eighteen matters that the new pope was to reform with the council or with deputies of the nations."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-18",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 473–475",
+    "role": "supports",
+    "access": "read",
+    "says": "For this one election, six deputies of each nation joined the cardinals. The winner needed two thirds of the cardinals and two thirds of each nation."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-19",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 529–531",
+    "role": "supports",
+    "access": "read",
+    "says": "On 21 March 1418 Martin V, with the council’s approval, ended many exemptions from the rule of bishops, gave up the income of vacant benefices, forbade the sale of offices, limited papal taxes on the clergy and laid down how clergy should dress. Other matters were left to agreements with each nation."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-20",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "p. 566",
+    "role": "supports",
+    "access": "read",
+    "says": "The forty-fourth session, on 19 April 1418, chose Pavia. The French did not attend, because they disliked the choice."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-21",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 223–224",
+    "role": "supports",
+    "access": "read",
+    "says": "The eighth session, on 4 May 1415, condemned 45 statements taken from Wyclif. Among them were his denial that the bread and wine cease to exist at the Eucharist, and his teaching that a bishop or priest in mortal sin does not ordain, consecrate or baptize."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-22",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 325, 328",
+    "role": "supports",
+    "access": "read",
+    "says": "The council judged thirty statements from his books false, scandalous or rash, and some of them heretical. Many concern the Church as the body of the predestined and the standing of an unworthy pope. Hus protested that he had never taught some of what was charged against him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-23",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "pp. 283–285",
+    "role": "supports",
+    "access": "read",
+    "says": "The thirteenth session, on 15 June 1415, taught that the whole body and blood of Christ are present under either form. It granted that the faithful in the early Church received both, and still made communion in bread alone a law for lay people that no one might change on his own authority."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constance-1414-24",
+  "entity": "event:constance-1414",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-7-1",
+    "locator": "p. 296",
+    "role": "supports",
+    "access": "read",
+    "says": "On 6 July 1415, just after the sentence on Hus, the council condemned the statement that any subject may lawfully kill a tyrant, by plot or flattery and against an oath. It did not name Jean Petit, whose defence of such a murder had raised the matter."
+   }
+  ]
  }
 ]

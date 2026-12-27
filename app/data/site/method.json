@@ -1,12 +1,12 @@
 {
  "claims": {
-  "total": 2054,
+  "total": 2079,
   "status": {
-   "candidate": 1558,
+   "candidate": 1583,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1861,
+   "attested": 1886,
    "uncertain": 53,
    "inferred": 59,
    "disputed": 66,
@@ -14,9 +14,9 @@
   }
  },
  "evidence": {
-  "total": 2427,
+  "total": 2455,
   "access": {
-   "read": 2403,
+   "read": 2431,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1
@@ -205,6 +205,10 @@
   },
   {
    "kind": "scholarship",
+   "citation": "C. J. Hefele, Histoire des conciles, vol. VII, part 1, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1916). In French. Public domain."
+  },
+  {
+   "kind": "scholarship",
    "citation": "C. J. Hefele, Histoire des conciles, vol. VII, part 2, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1916). In French. Public domain."
   },
   {
@@ -321,6 +325,10 @@
   },
   {
    "kind": "critical_edition",
+   "citation": "H. Finke, ed., Acta concilii Constanciensis, vol. 2 (Münster: Regensberg, 1923). It holds the diary of Cardinal Fillastre. Latin text."
+  },
+  {
+   "kind": "critical_edition",
    "citation": "H. I. Bell, Jews and Christians in Egypt (London, 1924); contains P. Lond. VI 1914."
   },
   {
@@ -358,6 +366,10 @@
   {
    "kind": "primary",
    "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 24 (Venice, 1780). The letter of the Greek bishops is given there in Latin only."
+  },
+  {
+   "kind": "primary",
+   "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 27 (Venice, 1784). Latin text."
   },
   {
    "kind": "translation",
@@ -894,6 +906,12 @@
    "name": "Palamite Councils of Constantinople",
    "year": 1351,
    "basis": "Signatures of the Tome of 1351 (PG 151, 761-763) and of the copy of the Tome of 1341 (PG 151, 691), read by this atlas from the Migne text. Not yet checked against the critical edition (H. Hunger and O. Kresten, Das Register des Patriarchats von Konstantinopel). The 1341 list is partial: only the signatures in the copy are given. Pleiades Gazetteer and Barrington Atlas (Talbert 2000)."
+  },
+  {
+   "id": "constance-1414",
+   "name": "Council of Constance",
+   "year": 1414,
+   "basis": "J. D. Mansi, Sacrorum conciliorum collectio 27 (Venice 1784), cols. 818–822 for the oath of 4 February 1416 and cols. 1169–1170 for the electors. H. von der Hardt, Magnum oecumenicum Constantiense concilium 5, cols. 11–18, for those who came in 1414 and 1415. Checked against C. Eubel, Hierarchia catholica medii aevi 1 (Münster 1913), and the index of H. Finke, Acta concilii Constanciensis 4 (Münster 1928). Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "florence-1439",

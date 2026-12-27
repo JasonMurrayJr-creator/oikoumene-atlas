@@ -1634,5 +1634,89 @@
    "cited": []
   },
   "canonNote": null
+ },
+ {
+  "event": "event:constance-1414",
+  "synopsis": [
+   "claim:act-constance-1414-1",
+   "claim:act-constance-1414-2",
+   "claim:act-constance-1414-3",
+   "claim:act-constance-1414-4",
+   "claim:act-constance-1414-5",
+   "claim:act-constance-1414-6",
+   "claim:act-constance-1414-7",
+   "claim:act-constance-1414-8",
+   "claim:act-constance-1414-9"
+  ],
+  "decisions": [
+   {
+    "name": "A general council stands above the pope",
+    "claim": "claim:act-constance-1414-10"
+   },
+   {
+    "name": "Pope John XXIII is deposed",
+    "claim": "claim:act-constance-1414-11"
+   },
+   {
+    "name": "The resignation of Gregory XII is accepted",
+    "claim": "claim:act-constance-1414-12"
+   },
+   {
+    "name": "Jan Hus is condemned",
+    "claim": "claim:act-constance-1414-13"
+   },
+   {
+    "name": "Jerome of Prague is condemned",
+    "claim": "claim:act-constance-1414-14"
+   },
+   {
+    "name": "Benedict XIII is deposed",
+    "claim": "claim:act-constance-1414-15"
+   },
+   {
+    "name": "Councils are to meet regularly",
+    "claim": "claim:act-constance-1414-16"
+   },
+   {
+    "name": "The next pope must reform the papal court",
+    "claim": "claim:act-constance-1414-17"
+   },
+   {
+    "name": "How the new pope was to be chosen",
+    "claim": "claim:act-constance-1414-18"
+   },
+   {
+    "name": "Seven reform decrees",
+    "claim": "claim:act-constance-1414-19"
+   },
+   {
+    "name": "Pavia is named for the next council",
+    "claim": "claim:act-constance-1414-20"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "Against John Wyclif",
+    "claim": "claim:act-constance-1414-21"
+   },
+   {
+    "name": "Thirty statements of Jan Hus",
+    "claim": "claim:act-constance-1414-22"
+   },
+   {
+    "name": "Communion under the form of bread alone",
+    "claim": "claim:act-constance-1414-23"
+   },
+   {
+    "name": "No one may kill a tyrant on his own judgement",
+    "claim": "claim:act-constance-1414-24"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "The council gave its rules the form of decrees and did not number them as canons. The reform decrees of 1417 and 1418 are listed with the decisions."
  }
 ]
