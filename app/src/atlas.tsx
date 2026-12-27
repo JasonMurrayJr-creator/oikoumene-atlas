@@ -15,6 +15,7 @@ import { strength } from "./meetings";
 import { ring } from "./standing";
 import { palamas, studies, StudyProvider, useStudy } from "./studies";
 import { Centuries } from "./Centuries";
+import { cardOnMap, EventCard } from "./EventCard";
 import { linksFrom } from "./saint-links";
 import type { Claim } from "./schema";
 import { SPEEDS } from "./playback";
@@ -44,6 +45,13 @@ const originOf = () => (history.state as { from?: Origin } | null)?.from;
 
 /* The part of a wide screen that the card with his whereabouts can cover. */
 const CARD = { right: 695, bottom: 370 };
+/* The nearest point that a moved card leaves in sight, with room for his face and name. */
+function beside(card: Padding, x: number, y: number, room: Padding): [number, number] {
+  const [l, r, t, b] = [card.left - 60, card.right + 60, card.top - 100, card.bottom + 45];
+  if (x <= l || x >= r || y <= t || y >= b) return [x, y];
+  const ways = ([[l, y], [r, y], [x, t], [x, b]] as [number, number][]).filter(([a, c]) => a >= room.left && a <= room.right && c >= room.top && c <= room.bottom);
+  return ways.sort((p, q) => Math.hypot(p[0] - x, p[1] - y) - Math.hypot(q[0] - x, q[1] - y))[0] ?? [x, y];
+}
 const NEAR = 512 * 2 ** 3.55;
 
 function Atlas() {
@@ -184,8 +192,8 @@ function Atlas() {
     return () => window.removeEventListener("keydown", key);
   }, [clear]);
 
-  /* When his next stop is off the screen or under a card, the map moves just far enough to show it. */
-  const stop = t === null || !study.follow ? -1 : study.route.findLastIndex((s) => s.time.from <= t);
+  /* When his next stop is off the screen or under a card, the map moves just far enough to show it. For a saint whose whole road fits on the screen, only a card the reader has moved can hide it. */
+  const stop = t === null ? -1 : study.route.findLastIndex((s) => s.time.from <= t);
   const clearOfCards = useRef(padding);
   clearOfCards.current = padding;
   useEffect(() => {
@@ -196,15 +204,18 @@ function Atlas() {
       const seen = view.current;
       if (!seen?.width) return void (frame = requestAnimationFrame(look));
       /* A phone cannot show the whole empire at a readable size, so it comes closer. */
-      const closer = small ? Math.max(1, NEAR / seen.k) : 1;
+      const closer = small && study.follow ? Math.max(1, NEAR / seen.k) : 1;
       const v = { ...seen, k: seen.k * closer, left: seen.left * closer, top: seen.top * closer };
       const { place } = study.route[stop]!;
       const [x, y] = onScreen(v, (place.region ?? place) as { lon: number; lat: number });
       const { left, right, top, bottom } = clearOfCards.current;
       const within = (n: number, low: number, high: number) => Math.max(low, Math.min(Math.max(low, high), n));
-      const down = within(y, top + 30, v.height - bottom - 60);
-      const underCard = !small && x < CARD.right && down < CARD.bottom;
-      const across = within(x, underCard ? CARD.right : left + 40, v.width - right - 50);
+      const card = cardOnMap();
+      if (!study.follow && !card) return;
+      let down = !study.follow ? y : within(y, (card && small ? 64 : top) + 30, v.height - bottom - 60);
+      const underCard = !card && !small && x < CARD.right && down < CARD.bottom;
+      let across = !study.follow ? x : within(x, underCard ? CARD.right : left + 40, v.width - right - 50);
+      if (card) [across, down] = beside(card, across, down, { left: left + 40, right: v.width - right - 50, top: (small ? 64 : top) + 30, bottom: v.height - bottom - 60 });
       if (closer > 1 || Math.hypot(across - x, down - y) > 2) setTarget({ spot: spotOf({ ...v, left: v.left + across - x, top: v.top + down - y }) });
     };
     look();
@@ -440,18 +451,18 @@ function Timeline({ t, beginning, onBeginning, playing, speed, onSpeed, onTime, 
   return (
     <>
       {t !== null && (
-        <div className="chapter" aria-live={playing ? "off" : "polite"}>
-          <div key={`${title}${start}`} className="words">
+        <EventCard>
+          <div aria-live={playing ? "off" : "polite"}><div key={`${title}${start}`} className="words">
             <p className="when">{here ? here.time.label : after ? words.after.when : still ? "Between two records" : "On the road"}</p>
             <h2>{title}</h2>
             {exile && <p className="exile">{exile.name}, under {nameOf(exile.by)}</p>}
             {here && <p>{here.claim.evidence[0]!.says}</p>}
             {after && <p>{words.after.text}</p>}
             {here && <p className="proof">{ASSESSMENT[here.claim.assessment] && <em>{ASSESSMENT[here.claim.assessment]}</em>}{sources.get(here.claim.evidence[0]!.source)!.short}, {here.claim.evidence[0]!.locator}</p>}
-          </div>
+          </div></div>
           {meeting && <button key={meeting.id} type="button" className={`meeting ${meeting.side}`} onClick={() => onCouncil(meeting.id)}><i aria-hidden="true" />{meeting.name}</button>}
           <i className="passed" aria-hidden="true" style={{ transform: `scaleX(${Math.min(1, Math.max(0, (t - start) / (end - start)))})` }} />
-        </div>
+        </EventCard>
       )}
       <section className="timeline" aria-label="Timeline">
         <Centuries onStudy={onStudy} />

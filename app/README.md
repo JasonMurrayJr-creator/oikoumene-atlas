@@ -92,6 +92,10 @@ The address always names what is on the screen, for example `atlas.html#person-a
 
 On a wide screen a press on "Saint network" folds the card on the left down to its heading, and the timeline takes the free width. The browser remembers the choice for all three saints. On a phone the Layers button opens and closes the card.
 
+## The card of the moment
+
+The card that says where the saint is (`src/EventCard.tsx`) can be dragged anywhere above the timeline, with a mouse, a finger, or the arrow keys on its six dots. On a phone too short for that, it may stand over the timeline. One button makes it smaller with every word kept, and another, shown once it has been moved, puts it back. The browser remembers place and size for all three saints. When the saint would arrive under a card that has been moved, the map shifts to show him. `node tests/card-check.mjs` checks all this at four sizes.
+
 ## Councils by date
 
 A council and the cities of its bishops come onto the map shortly before it meets and fade some while after (`src/meetings.ts`). With all years shown there are none. A switch in the layers sets one by hand, which a link keeps as `on-` or `off-` and its name; "By date" gives them all back to the timeline. The council or see that is open is always drawn.
