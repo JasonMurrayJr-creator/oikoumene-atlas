@@ -46,5 +46,17 @@
   "category": "event",
   "subtype": "council",
   "name": "Synod of Mar Gregory I, 605"
+ },
+ {
+  "id": "event:dvin-506",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Dvin, 506"
+ },
+ {
+  "id": "event:dvin-607",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Dvin, 607"
  }
 ]

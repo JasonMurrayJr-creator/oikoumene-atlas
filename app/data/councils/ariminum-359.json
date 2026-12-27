@@ -1,0 +1,223 @@
+{
+ "id": "ariminum-359",
+ "event": "event:ariminum-359",
+ "title": "Council of Ariminum",
+ "when": "May to December 359",
+ "where": "Ariminum (Rimini)",
+ "seat": {
+  "name": "Ariminum",
+  "lon": 12.57,
+  "lat": 44.06
+ },
+ "story": {
+  "study": "western",
+  "events": [
+   "event:ariminum-359"
+  ]
+ },
+ "lead": "More than 400 western bishops upheld Nicaea at Ariminum in July 359. By the end of the year they had been worn down into signing a creed that set its key word aside.",
+ "presided": "Probably Restitutus of Carthage, whose name stands first in the documents.",
+ "represented": "Nine bishops, out of more than 400. No list of those present survives, and these are the ones whom the ancient writers name with a town.",
+ "list": "The star marks Ariminum itself. No bishop of the city is named in the accounts used here.",
+ "basis": "C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 246–261, from Sulpicius Severus, St. Hilary and St. Athanasius. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+ "numbers": [
+  [
+   "Number in this list",
+   "list.number"
+  ]
+ ],
+ "facts": [
+  [
+   "Region",
+   "see.region"
+  ],
+  [
+   "Province or church",
+   "see.province"
+  ],
+  [
+   "Language",
+   "primary_language"
+  ]
+ ],
+ "regions": {
+  "label": "Region",
+  "field": "see.region"
+ },
+ "standing": "council_role",
+ "party": {
+  "label": "Side at the council",
+  "names": {
+   "nicene": "Upheld Nicaea",
+   "arian": "Party of Ursacius and Valens"
+  },
+  "method": "Each bishop by the side he took in July 359. By the end of the year all of them had signed the creed of Nike."
+ },
+ "badges": [],
+ "filters": [
+  {
+   "id": "nicene",
+   "label": "Upheld Nicaea",
+   "when": {
+    "field": "stance.party",
+    "is": "nicene"
+   }
+  },
+  {
+   "id": "arian",
+   "label": "Party of Ursacius and Valens",
+   "when": {
+    "field": "stance.party",
+    "is": "arian"
+   }
+  }
+ ],
+ "colorings": [
+  {
+   "id": "standing",
+   "label": "Side at the council",
+   "groups": [
+    {
+     "label": "Upheld Nicaea",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "stance.party",
+      "is": "nicene"
+     }
+    },
+    {
+     "label": "Party of Ursacius and Valens",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {
+      "field": "stance.party",
+      "is": "arian"
+     }
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "label": "Region",
+   "groups": [
+    {
+     "label": "Africa",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {
+      "field": "see.region",
+      "is": "Africa"
+     }
+    },
+    {
+     "label": "Gaul and Britain",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "see.region",
+      "is": "Gaul and Britain"
+     }
+    },
+    {
+     "label": "Italy",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "see.region",
+      "is": "Italy"
+     }
+    },
+    {
+     "label": "The Balkans",
+     "dark": "#82aef5",
+     "light": "#2b569c",
+     "when": {
+      "field": "see.region",
+      "is": "The Balkans"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {
+     "label": "Firmly placed",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "location.tier",
+      "is": "A"
+     }
+    },
+    {
+     "label": "Placed within its district",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "location.tier",
+      "is": "B"
+     }
+    }
+   ]
+  }
+ ],
+ "rings": [],
+ "weights": [
+  {
+   "weight": 80,
+   "when": {
+    "field": "id",
+    "any": true
+   }
+  }
+ ],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [
+  {
+   "text": "The eastern half of the same council, at Seleucia",
+   "href": "./seleucia-359.html"
+  }
+ ],
+ "views": [
+  {
+   "id": "full",
+   "label": "Whole council",
+   "bounds": [
+    -1.17,
+    35.6,
+    22.24,
+    52.03
+   ]
+  }
+ ],
+ "mapNames": [
+  {
+   "text": "Mediterranean Sea",
+   "at": [
+    6,
+    38.6
+   ],
+   "sea": true
+  },
+  {
+   "text": "Atlantic Ocean",
+   "at": [
+    -6,
+    46
+   ],
+   "sea": true
+  },
+  {
+   "text": "Western Empire",
+   "at": [
+    7.5,
+    48
+   ]
+  }
+ ]
+}

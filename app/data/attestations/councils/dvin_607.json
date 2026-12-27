@@ -1,0 +1,1440 @@
+{
+ "source_file": "dvin_607_sees.geojson",
+ "province_as_of_year": null,
+ "header": {
+  "type": "FeatureCollection",
+  "metadata": {
+   "title": "Council of Dvin (607) (Spring 607)",
+   "crs": "WGS 84 (EPSG:4326)",
+   "total_features": 25,
+   "total_representatives": 25,
+   "tier_breakdown": {
+    "Tier A - Firmly Localized": 13,
+    "Tier B - Probable Identification": 12,
+    "Tier C - Unidentified / Regional Placement": 0
+   },
+   "pleiades_verified": 5,
+   "party_counts": {
+    "primate": 1,
+    "bishop": 6,
+    "received": 4,
+    "receivedabbot": 14
+   },
+   "primary_textual_basis": "Bishop Ukhtanes of Sebastia, History of Armenia, part II, trans. Z. Arzoumanian (Fort Lauderdale 1985), pp. 77–84 and the notes on p. 151, with G. Garitte, La Narratio de rebus Armeniae (Louvain 1952), pp. 255–260. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+   "party_method": "Ukhtanes gives two lists. The first is of the bishops who signed the statement of faith. The second is of the bishops and abbots who later came to Abraham with a statement of their own.",
+   "unmapped_entries": [
+    {
+     "name": "Aharon",
+     "see_as_written": "Mehnunik",
+     "list_no": "Ukhtanes",
+     "note": "A district not placed here."
+    },
+    {
+     "name": "John",
+     "see_as_written": "Kayel",
+     "list_no": "Ukhtanes",
+     "note": "A place not identified."
+    },
+    {
+     "name": "Thaddeus",
+     "see_as_written": "Arrn, or Arnoyotn",
+     "list_no": "Ukhtanes",
+     "note": "A district not placed here."
+    },
+    {
+     "name": "Theodos",
+     "see_as_written": "Mardpetakan",
+     "list_no": "Ukhtanes",
+     "note": "His district lay east of Lake Van and shifted over time. It is not placed here."
+    },
+    {
+     "name": "Theodore",
+     "see_as_written": "the Sephakan regiment",
+     "list_no": "Ukhtanes",
+     "note": "One of the bishops from the lands that had been under Byzantine rule. His title is not that of a town."
+    },
+    {
+     "name": "Babylas",
+     "see_as_written": "St. John",
+     "list_no": "Ukhtanes",
+     "note": "An abbot. The place of the monastery is not given."
+    },
+    {
+     "name": "Yohanik",
+     "see_as_written": "Artavazd’s Aparank",
+     "list_no": "Ukhtanes",
+     "note": "An abbot. The place is not identified here."
+    },
+    {
+     "name": "Abas",
+     "see_as_written": "not given",
+     "list_no": "Ukhtanes",
+     "note": "An abbot."
+    },
+    {
+     "name": "Ordeak",
+     "see_as_written": "not given",
+     "list_no": "Ukhtanes",
+     "note": "An abbot."
+    },
+    {
+     "name": "Mikael",
+     "see_as_written": "Alts",
+     "list_no": "Ukhtanes",
+     "note": "An abbot. The place is not identified here."
+    },
+    {
+     "name": "Kolmaz",
+     "see_as_written": "Urd",
+     "list_no": "Ukhtanes",
+     "note": "An abbot. The place is not identified here."
+    },
+    {
+     "name": "Yohanik",
+     "see_as_written": "Artsap",
+     "list_no": "Ukhtanes",
+     "note": "An abbot. The place is not identified here."
+    }
+   ],
+   "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+  }
+ },
+ "original_layout": {
+  "fields": [
+   "id",
+   "list_number",
+   "name_english",
+   "name_original",
+   "delegate_count",
+   "rank",
+   "council_role",
+   "contested_or_dual_claim",
+   "see",
+   "see_variants",
+   "province_or_country",
+   "region",
+   "region_macro",
+   "primary_language",
+   "modern_locality",
+   "modern_country",
+   "latitude",
+   "longitude",
+   "pleiades_id",
+   "pleiades_uri",
+   "barrington_ref",
+   "confidence_tier",
+   "sources",
+   "notes",
+   "party",
+   "party_certainty",
+   "party_basis"
+  ],
+  "indent": 1,
+  "end": ""
+ },
+ "records": [
+  {
+   "id": "DV607-001",
+   "list": {
+    "number": "1"
+   },
+   "person": {
+    "name": "Abraham of Albatank",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop, elected Catholicos",
+   "council_role": "Elected catholicos",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Dvin",
+    "variants": "bishop of Rshtunik",
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.01186,
+    "lon": 44.58079,
+    "pleiades_id": "863780",
+    "barrington_ref": "BAtlas 88 C4 Doubios",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84; Pleiades 863780; BAtlas 88 C4 Doubios"
+   },
+   "notes": "Bishop of Rshtunik on Lake Van. The second meeting chose him as catholicos.",
+   "stance": {
+    "party": "primate",
+    "certainty": "Documented",
+    "basis": "Documented: elected catholicos."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:863780"
+  },
+  {
+   "id": "DV607-002",
+   "list": {
+    "number": "2"
+   },
+   "person": {
+    "name": "Manaseh",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the statement of faith",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Basean",
+    "variants": "Phasiane",
+    "province": "Basean",
+    "region": "The west and Lake Van",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.92801,
+    "lon": 41.76223,
+    "pleiades_id": "874643",
+    "barrington_ref": "BAtlas 89 D1 Phasiane/Bassiane",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84; Pleiades 874643; BAtlas 89 D1 Phasiane/Bassiane"
+   },
+   "notes": "No further note on this signer in the sources used for this map.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: bishop who signed the first statement."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:874643"
+  },
+  {
+   "id": "DV607-003",
+   "list": {
+    "number": "3"
+   },
+   "person": {
+    "name": "Kristapor",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the statement of faith",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Siunik",
+    "variants": null,
+    "province": "Siunik",
+    "region": "The east",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 39.4,
+    "lon": 46.1,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this signer in the sources used for this map.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: bishop who signed the first statement."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-003"
+  },
+  {
+   "id": "DV607-004",
+   "list": {
+    "number": "4"
+   },
+   "person": {
+    "name": "John",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the statement of faith",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Amatunik",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.4,
+    "lon": 44.2,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "The Amatuni had their seat at Oshakan.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: bishop who signed the first statement."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-004"
+  },
+  {
+   "id": "DV607-005",
+   "list": {
+    "number": "5"
+   },
+   "person": {
+    "name": "Gregory",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the statement of faith",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Andzevatsik",
+    "variants": null,
+    "province": "Vaspurakan",
+    "region": "The west and Lake Van",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 38.1,
+    "lon": 43.1,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this signer in the sources used for this map.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: bishop who signed the first statement."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-005"
+  },
+  {
+   "id": "DV607-006",
+   "list": {
+    "number": "6"
+   },
+   "person": {
+    "name": "Sion",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the statement of faith",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Goghtn",
+    "variants": null,
+    "province": "Siunik",
+    "region": "The east",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Azerbaijan",
+    "lat": 38.95,
+    "lon": 45.95,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "The district lies around Ordubad.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: bishop who signed the first statement."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-006"
+  },
+  {
+   "id": "DV607-007",
+   "list": {
+    "number": "7"
+   },
+   "person": {
+    "name": "Nerses",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the statement of faith",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Bznunik",
+    "variants": null,
+    "province": "Vaspurakan",
+    "region": "The west and Lake Van",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 38.75,
+    "lon": 42.4,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this signer in the sources used for this map.",
+   "stance": {
+    "party": "bishop",
+    "certainty": "Documented",
+    "basis": "Documented: bishop who signed the first statement."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-007"
+  },
+  {
+   "id": "DV607-008",
+   "list": {
+    "number": "8"
+   },
+   "person": {
+    "name": "Movses",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Khorkhorunik",
+    "variants": null,
+    "province": "Turuberan",
+    "region": "The west and Lake Van",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.0,
+    "lon": 42.7,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "One of the bishops from the lands that had been under Byzantine rule. They gave a written statement and were received.",
+   "stance": {
+    "party": "received",
+    "certainty": "Documented",
+    "basis": "Documented: bishop received from the Byzantine side."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-008"
+  },
+  {
+   "id": "DV607-009",
+   "list": {
+    "number": "9"
+   },
+   "person": {
+    "name": "Christopher",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Apahunik",
+    "variants": null,
+    "province": "Turuberan",
+    "region": "The west and Lake Van",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.2,
+    "lon": 42.6,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "One of the bishops from the lands that had been under Byzantine rule. They gave a written statement and were received.",
+   "stance": {
+    "party": "received",
+    "certainty": "Documented",
+    "basis": "Documented: bishop received from the Byzantine side."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-009"
+  },
+  {
+   "id": "DV607-010",
+   "list": {
+    "number": "10"
+   },
+   "person": {
+    "name": "Stephen",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Bagrevand",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.75,
+    "lon": 43.0,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "One of the bishops from the lands that had been under Byzantine rule. They gave a written statement and were received.",
+   "stance": {
+    "party": "received",
+    "certainty": "Documented",
+    "basis": "Documented: bishop received from the Byzantine side."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-010"
+  },
+  {
+   "id": "DV607-011",
+   "list": {
+    "number": "11"
+   },
+   "person": {
+    "name": "Nerses",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Vanand",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.6,
+    "lon": 43.1,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "One of the bishops from the lands that had been under Byzantine rule. They gave a written statement and were received.",
+   "stance": {
+    "party": "received",
+    "certainty": "Documented",
+    "basis": "Documented: bishop received from the Byzantine side."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-011"
+  },
+  {
+   "id": "DV607-012",
+   "list": {
+    "number": "12"
+   },
+   "person": {
+    "name": "Abraham",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Vagharshapat",
+    "variants": "the Cathedral",
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.16,
+    "lon": 44.29,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "Abbot of the cathedral.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-012"
+  },
+  {
+   "id": "DV607-013",
+   "list": {
+    "number": "13"
+   },
+   "person": {
+    "name": "Samuel",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Vagharshapat",
+    "variants": "St. Hripsime",
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.165,
+    "lon": 44.31,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "Abbot of St. Hripsime.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-013"
+  },
+  {
+   "id": "DV607-014",
+   "list": {
+    "number": "14"
+   },
+   "person": {
+    "name": "Khosrov",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Oshakan",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.26,
+    "lon": 44.31,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-014"
+  },
+  {
+   "id": "DV607-015",
+   "list": {
+    "number": "15"
+   },
+   "person": {
+    "name": "Yavitean",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Yeghvard",
+    "variants": "Elivard",
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.32,
+    "lon": 44.48,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-015"
+  },
+  {
+   "id": "DV607-016",
+   "list": {
+    "number": "16"
+   },
+   "person": {
+    "name": "David",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Yerevan",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.18521,
+    "lon": 44.51676,
+    "pleiades_id": "863922",
+    "barrington_ref": "BAtlas 88 C4 Yerevan",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84; Pleiades 863922; BAtlas 88 C4 Yerevan"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded"
+   },
+   "place": "pleiades:863922"
+  },
+  {
+   "id": "DV607-017",
+   "list": {
+    "number": "17"
+   },
+   "person": {
+    "name": "Ishmael",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Garni",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.11286,
+    "lon": 44.72965,
+    "pleiades_id": "863795",
+    "barrington_ref": "BAtlas 88 C4 Gorneae",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84; Pleiades 863795; BAtlas 88 C4 Gorneae"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded"
+   },
+   "place": "pleiades:863795"
+  },
+  {
+   "id": "DV607-018",
+   "list": {
+    "number": "18"
+   },
+   "person": {
+    "name": "Jojik",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Aramus",
+    "variants": "Aramonk",
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.25,
+    "lon": 44.66,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-018"
+  },
+  {
+   "id": "DV607-019",
+   "list": {
+    "number": "19"
+   },
+   "person": {
+    "name": "Abraham",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Parpi",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.33,
+    "lon": 44.31,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-019"
+  },
+  {
+   "id": "DV607-020",
+   "list": {
+    "number": "20"
+   },
+   "person": {
+    "name": "Gregory",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Aruch",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.41,
+    "lon": 44.08,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-020"
+  },
+  {
+   "id": "DV607-021",
+   "list": {
+    "number": "21"
+   },
+   "person": {
+    "name": "Mayen",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Aruch",
+    "variants": "the other Aruch",
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.41,
+    "lon": 44.08,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "He signs for “the other Aruch”.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-021"
+  },
+  {
+   "id": "DV607-022",
+   "list": {
+    "number": "22"
+   },
+   "person": {
+    "name": "Simon",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Dariunk",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 39.52,
+    "lon": 44.13,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "The fortress stood near modern Doğubayazıt.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-022"
+  },
+  {
+   "id": "DV607-023",
+   "list": {
+    "number": "23"
+   },
+   "person": {
+    "name": "Mamas",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Bagaran",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 40.2,
+    "lon": 43.65,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-023"
+  },
+  {
+   "id": "DV607-024",
+   "list": {
+    "number": "24"
+   },
+   "person": {
+    "name": "Yusanes",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Avan",
+    "variants": null,
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.22,
+    "lon": 44.57,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84"
+   },
+   "notes": "Avan had been the seat of John of Bagaran, the rival catholicos set up by the emperor Maurice.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "see_variants": "No variant recorded",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:DV607-024"
+  },
+  {
+   "id": "DV607-025",
+   "list": {
+    "number": "25"
+   },
+   "person": {
+    "name": "Iwl",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Abbot",
+   "council_role": "Received after a written statement",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ptghni",
+    "variants": "Ptghunk",
+    "province": "Ayrarat",
+    "region": "Ayrarat and the monasteries",
+    "region_macro": "East"
+   },
+   "primary_language": "Armenian",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Armenia",
+    "lat": 40.25498,
+    "lon": 44.58407,
+    "pleiades_id": "955155101",
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Ukhtanes, History of Armenia II, trans. Arzoumanian (1985), pp. 77–84; Pleiades 955155101"
+   },
+   "notes": "No further note on this person in the sources used for this map.",
+   "stance": {
+    "party": "receivedabbot",
+    "certainty": "Documented",
+    "basis": "Documented: Abbot received with them."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "barrington_ref": ""
+   },
+   "place": "pleiades:955155101"
+  }
+ ]
+}

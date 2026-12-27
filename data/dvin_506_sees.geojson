@@ -1,0 +1,451 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "First Council of Dvin (505 or 506)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 10,
+  "total_representatives": 10,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 2,
+   "Tier B - Probable Identification": 7,
+   "Tier C - Unidentified / Regional Placement": 1
+  },
+  "pleiades_verified": 4,
+  "party_counts": {
+   "primate": 1,
+   "bishop": 7,
+   "persia": 2
+  },
+  "primary_textual_basis": "Letter of the catholicos Babgen in the Armenian Book of Letters, as translated by E. Ter-Minassiantz, Die armenische Kirche in ihren Beziehungen zu den syrischen Kirchen (Leipzig 1904), pp. 152–157, with K. Sarkissian, The Council of Chalcedon and the Armenian Church (London 1965), pp. 196–213. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each person by the way the letter of Babgen names him.",
+  "unmapped_entries": [
+   {
+    "name": "Nerses",
+    "see_as_written": "Mardpetakan",
+    "list_no": "letter of Babgen",
+    "note": "His district lay east of Lake Van and shifted over time. It is not placed here."
+   },
+   {
+    "name": "Samuel",
+    "see_as_written": "monastery of Maharjan in Beth Garmai",
+    "list_no": "letter of Babgen",
+    "note": "A priest in the group from Persia. The monastery is not placed here."
+   },
+   {
+    "name": "Mara",
+    "see_as_written": "not given",
+    "list_no": "letter of Babgen",
+    "note": "A scribe in the group from Persia."
+   },
+   {
+    "name": "The other bishops of the twenty",
+    "see_as_written": "not named in the translation read",
+    "list_no": "letter of Babgen",
+    "note": "The Armenian letter names twenty bishops with their dioceses. The German translation read for this map prints only some of the names, and those are given here."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "DV506-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.58079,
+     40.01186
+    ]
+   },
+   "properties": {
+    "id": "DV506-001",
+    "list_number": "1",
+    "name_english": "Babgen of Othmus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Catholicos",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Dvin",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Ayrarat",
+    "region": "Ayrarat",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Armenia",
+    "latitude": 40.01186,
+    "longitude": 44.58079,
+    "pleiades_id": "863780",
+    "pleiades_uri": "https://pleiades.stoa.org/places/863780",
+    "barrington_ref": "BAtlas 88 C4 Doubios",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213; Pleiades 863780; BAtlas 88 C4 Doubios",
+    "notes": "Catholicos of the Armenians. He presided and wrote the letter to the Christians of Persia.",
+    "party": "primate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: catholicos."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.5,
+     38.75
+    ]
+   },
+   "properties": {
+    "id": "DV506-002",
+    "list_number": "2",
+    "name_english": "Mershapuh",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the letter",
+    "contested_or_dual_claim": "",
+    "see": "Tarawn",
+    "see_variants": "Taron, and the Mamikonians",
+    "province_or_country": "Tarawn",
+    "region": "The west and Lake Van",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.75,
+    "longitude": 41.5,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213",
+    "notes": "Bishop of Tarawn and of the house of the Mamikonians.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Armenian bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.2,
+     39.05
+    ]
+   },
+   "properties": {
+    "id": "DV506-003",
+    "list_number": "3",
+    "name_english": "Tiranatur",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the letter",
+    "contested_or_dual_claim": "",
+    "see": "Hark",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Tarawn",
+    "region": "The west and Lake Van",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.05,
+    "longitude": 42.2,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Armenian bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.4,
+     38.75
+    ]
+   },
+   "properties": {
+    "id": "DV506-004",
+    "list_number": "4",
+    "name_english": "Samuel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the letter",
+    "contested_or_dual_claim": "",
+    "see": "Bznunik",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Tarawn",
+    "region": "The west and Lake Van",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.75,
+    "longitude": 42.4,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Armenian bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     42.7,
+     39.0
+    ]
+   },
+   "properties": {
+    "id": "DV506-005",
+    "list_number": "5",
+    "name_english": "Alan",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the letter",
+    "contested_or_dual_claim": "",
+    "see": "Khorkhorunik",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Tarawn",
+    "region": "The west and Lake Van",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.0,
+    "longitude": 42.7,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Armenian bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.76223,
+     39.92801
+    ]
+   },
+   "properties": {
+    "id": "DV506-006",
+    "list_number": "6",
+    "name_english": "Pokas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the letter",
+    "contested_or_dual_claim": "",
+    "see": "Basean",
+    "see_variants": "Phasiane",
+    "province_or_country": "Basean",
+    "region": "Ayrarat",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.92801,
+    "longitude": 41.76223,
+    "pleiades_id": "874643",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874643",
+    "barrington_ref": "BAtlas 89 D1 Phasiane/Bassiane",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213; Pleiades 874643; BAtlas 89 D1 Phasiane/Bassiane",
+    "notes": "Two bishops of Basean are named.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Armenian bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     41.76223,
+     39.92801
+    ]
+   },
+   "properties": {
+    "id": "DV506-007",
+    "list_number": "7",
+    "name_english": "Samuel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the letter",
+    "contested_or_dual_claim": "",
+    "see": "Basean",
+    "see_variants": "Phasiane",
+    "province_or_country": "Basean",
+    "region": "Ayrarat",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.92801,
+    "longitude": 41.76223,
+    "pleiades_id": "874643",
+    "pleiades_uri": "https://pleiades.stoa.org/places/874643",
+    "barrington_ref": "BAtlas 89 D1 Phasiane/Bassiane",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213; Pleiades 874643; BAtlas 89 D1 Phasiane/Bassiane",
+    "notes": "Two bishops of Basean are named.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Armenian bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.4,
+     40.1
+    ]
+   },
+   "properties": {
+    "id": "DV506-008",
+    "list_number": "8",
+    "name_english": "Tatul",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the letter",
+    "contested_or_dual_claim": "",
+    "see": "Arsharunik",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Ayrarat",
+    "region": "Ayrarat",
+    "region_macro": "East",
+    "primary_language": "Armenian",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.1,
+    "longitude": 43.4,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Armenian bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.6,
+     33.2
+    ]
+   },
+   "properties": {
+    "id": "DV506-009",
+    "list_number": "9",
+    "name_english": "Simeon of Beth Arsham",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Asked for the council’s judgement",
+    "contested_or_dual_claim": "",
+    "see": "Beth Arsham",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Beth Aramaye",
+    "region": "Persia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 33.2,
+    "longitude": 44.6,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213",
+    "notes": "One of the Christians from Persia who asked for the council’s judgement. He was later bishop of Beth Arsham and a well-known opponent of the Church of the East. The town lay near Seleucia-Ctesiphon, and its site is not known.",
+    "party": "persia",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Christian from Persia."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DV506-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.71583,
+     33.37861
+    ]
+   },
+   "properties": {
+    "id": "DV506-010",
+    "list_number": "10",
+    "name_english": "Acha",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Asked for the council’s judgement",
+    "contested_or_dual_claim": "",
+    "see": "Peroz-Shapur",
+    "see_variants": "Anbar",
+    "province_or_country": "Beth Aramaye",
+    "region": "Persia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 33.37861,
+    "longitude": 43.71583,
+    "pleiades_id": "894043",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894043",
+    "barrington_ref": "BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Letter of Babgen, trans. Ter-Minassiantz (1904), pp. 152–157; Sarkissian (1965), pp. 196–213; Pleiades 894043; BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+    "notes": "One of the Christians from Persia who asked for the council’s judgement.",
+    "party": "persia",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Christian from Persia."
+   }
+  }
+ ]
+}

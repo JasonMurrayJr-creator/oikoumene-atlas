@@ -5,7 +5,8 @@
    "claim:act-carthage-256-1",
    "claim:act-carthage-256-2",
    "claim:act-carthage-256-3",
-   "claim:act-carthage-256-4", "claim:act-carthage-256-10"
+   "claim:act-carthage-256-4",
+   "claim:act-carthage-256-10"
   ],
   "decisions": [
    {
@@ -1192,6 +1193,442 @@
     {
      "name": "Canon 70",
      "claim": "claim:act-lateran-1215-78"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:ariminum-359",
+  "synopsis": [
+   "claim:act-ariminum-359-1",
+   "claim:act-ariminum-359-2",
+   "claim:act-ariminum-359-3"
+  ],
+  "decisions": [
+   {
+    "name": "Nicaea is upheld",
+    "claim": "claim:act-ariminum-359-4"
+   },
+   {
+    "name": "Ursacius, Valens and others are deposed",
+    "claim": "claim:act-ariminum-359-5"
+   },
+   {
+    "name": "The council accepts the emperor’s creed",
+    "claim": "claim:act-ariminum-359-6"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The faith of Nicaea, in July",
+    "claim": "claim:act-ariminum-359-7"
+   },
+   {
+    "name": "The creed of Nike, by the end of the year",
+    "claim": "claim:act-ariminum-359-8"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "No canons are recorded. Hefele mentions a request to the emperor that the clergy be freed from public burdens."
+ },
+ {
+  "event": "event:toledo-589",
+  "synopsis": [
+   "claim:act-toledo-589-1",
+   "claim:act-toledo-589-2",
+   "claim:act-toledo-589-3"
+  ],
+  "decisions": [
+   {
+    "name": "The Goths’ conversion is received",
+    "claim": "claim:act-toledo-589-4"
+   },
+   {
+    "name": "Arian books and baptism are rejected",
+    "claim": "claim:act-toledo-589-5"
+   },
+   {
+    "name": "The king’s edict",
+    "claim": "claim:act-toledo-589-6"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The Holy Spirit proceeds from the Father and the Son",
+    "claim": "claim:act-toledo-589-7"
+   },
+   {
+    "name": "The four councils",
+    "claim": "claim:act-toledo-589-8"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1",
+     "claim": "claim:act-toledo-589-9"
+    },
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-toledo-589-10"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-toledo-589-11"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-toledo-589-12"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-toledo-589-13"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-toledo-589-14"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-toledo-589-15"
+    },
+    {
+     "name": "Canon 8",
+     "claim": "claim:act-toledo-589-16"
+    },
+    {
+     "name": "Canon 9",
+     "claim": "claim:act-toledo-589-17"
+    },
+    {
+     "name": "Canon 10",
+     "claim": "claim:act-toledo-589-18"
+    },
+    {
+     "name": "Canon 11",
+     "claim": "claim:act-toledo-589-19"
+    },
+    {
+     "name": "Canon 12",
+     "claim": "claim:act-toledo-589-20"
+    },
+    {
+     "name": "Canon 13",
+     "claim": "claim:act-toledo-589-21"
+    },
+    {
+     "name": "Canon 14",
+     "claim": "claim:act-toledo-589-22"
+    },
+    {
+     "name": "Canon 15",
+     "claim": "claim:act-toledo-589-23"
+    },
+    {
+     "name": "Canon 16",
+     "claim": "claim:act-toledo-589-24"
+    },
+    {
+     "name": "Canon 17",
+     "claim": "claim:act-toledo-589-25"
+    },
+    {
+     "name": "Canon 18",
+     "claim": "claim:act-toledo-589-26"
+    },
+    {
+     "name": "Canon 19",
+     "claim": "claim:act-toledo-589-27"
+    },
+    {
+     "name": "Canon 20",
+     "claim": "claim:act-toledo-589-28"
+    },
+    {
+     "name": "Canon 21",
+     "claim": "claim:act-toledo-589-29"
+    },
+    {
+     "name": "Canon 22",
+     "claim": "claim:act-toledo-589-30"
+    },
+    {
+     "name": "Canon 23",
+     "claim": "claim:act-toledo-589-31"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:rome-680",
+  "synopsis": [
+   "claim:act-rome-680-1",
+   "claim:act-rome-680-2",
+   "claim:act-rome-680-3"
+  ],
+  "decisions": [
+   {
+    "name": "The West speaks with one voice",
+    "claim": "claim:act-rome-680-4"
+   },
+   {
+    "name": "The teachers of one will are condemned",
+    "claim": "claim:act-rome-680-5"
+   },
+   {
+    "name": "Envoys to Constantinople",
+    "claim": "claim:act-rome-680-6"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "Two wills and two operations",
+    "claim": "claim:act-rome-680-7"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "No canons are recorded."
+ },
+ {
+  "event": "event:frankfurt-794",
+  "synopsis": [
+   "claim:act-frankfurt-794-1",
+   "claim:act-frankfurt-794-2",
+   "claim:act-frankfurt-794-3"
+  ],
+  "decisions": [
+   {
+    "name": "Adoptionism is condemned",
+    "claim": "claim:act-frankfurt-794-4"
+   },
+   {
+    "name": "The eastern council on images is rejected",
+    "claim": "claim:act-frankfurt-794-5"
+   },
+   {
+    "name": "Tassilo of Bavaria renounces his duchy",
+    "claim": "claim:act-frankfurt-794-6"
+   },
+   {
+    "name": "Grain and bread prices",
+    "claim": "claim:act-frankfurt-794-7"
+   },
+   {
+    "name": "New coins",
+    "claim": "claim:act-frankfurt-794-8"
+   },
+   {
+    "name": "Bishops’ courts and boundaries",
+    "claim": "claim:act-frankfurt-794-9"
+   },
+   {
+    "name": "Monks and abbots",
+    "claim": "claim:act-frankfurt-794-10"
+   },
+   {
+    "name": "The clergy",
+    "claim": "claim:act-frankfurt-794-11"
+   },
+   {
+    "name": "Teaching the people",
+    "claim": "claim:act-frankfurt-794-12"
+   },
+   {
+    "name": "Saints, groves and oaths",
+    "claim": "claim:act-frankfurt-794-13"
+   },
+   {
+    "name": "Prayer in any language",
+    "claim": "claim:act-frankfurt-794-14"
+   },
+   {
+    "name": "Alcuin and Hildebold",
+    "claim": "claim:act-frankfurt-794-15"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "Christ is the true Son, not an adopted one",
+    "claim": "claim:act-frankfurt-794-16"
+   },
+   {
+    "name": "The creed in the king’s letter",
+    "claim": "claim:act-frankfurt-794-17"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "The 56 chapters come from the king and council together. They are given here among the decisions, since the edition calls them a capitulary and not canons."
+ },
+ {
+  "event": "event:lyons-1274",
+  "synopsis": [
+   "claim:act-lyons-1274-1",
+   "claim:act-lyons-1274-2",
+   "claim:act-lyons-1274-3"
+  ],
+  "decisions": [
+   {
+    "name": "Union with the Greek Church",
+    "claim": "claim:act-lyons-1274-4"
+   },
+   {
+    "name": "Six years of tithes for the Holy Land",
+    "claim": "claim:act-lyons-1274-5"
+   },
+   {
+    "name": "Rudolf of Habsburg is favoured as king",
+    "claim": "claim:act-lyons-1274-6"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The Holy Spirit proceeds from the Father and the Son",
+    "claim": "claim:act-lyons-1274-7"
+   },
+   {
+    "name": "The emperor’s confession of faith",
+    "claim": "claim:act-lyons-1274-8"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-lyons-1274-9"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-lyons-1274-10"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-lyons-1274-11"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-lyons-1274-12"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-lyons-1274-13"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-lyons-1274-14"
+    },
+    {
+     "name": "Canon 8",
+     "claim": "claim:act-lyons-1274-15"
+    },
+    {
+     "name": "Canon 9",
+     "claim": "claim:act-lyons-1274-16"
+    },
+    {
+     "name": "Canon 10",
+     "claim": "claim:act-lyons-1274-17"
+    },
+    {
+     "name": "Canon 11",
+     "claim": "claim:act-lyons-1274-18"
+    },
+    {
+     "name": "Canon 12",
+     "claim": "claim:act-lyons-1274-19"
+    },
+    {
+     "name": "Canon 13",
+     "claim": "claim:act-lyons-1274-20"
+    },
+    {
+     "name": "Canon 14",
+     "claim": "claim:act-lyons-1274-21"
+    },
+    {
+     "name": "Canon 15",
+     "claim": "claim:act-lyons-1274-22"
+    },
+    {
+     "name": "Canon 16",
+     "claim": "claim:act-lyons-1274-23"
+    },
+    {
+     "name": "Canon 17",
+     "claim": "claim:act-lyons-1274-24"
+    },
+    {
+     "name": "Canon 18",
+     "claim": "claim:act-lyons-1274-25"
+    },
+    {
+     "name": "Canon 19",
+     "claim": "claim:act-lyons-1274-26"
+    },
+    {
+     "name": "Canon 20",
+     "claim": "claim:act-lyons-1274-27"
+    },
+    {
+     "name": "Canon 21",
+     "claim": "claim:act-lyons-1274-28"
+    },
+    {
+     "name": "Canon 22",
+     "claim": "claim:act-lyons-1274-29"
+    },
+    {
+     "name": "Canon 23",
+     "claim": "claim:act-lyons-1274-30"
+    },
+    {
+     "name": "Canon 24",
+     "claim": "claim:act-lyons-1274-31"
+    },
+    {
+     "name": "Canon 25",
+     "claim": "claim:act-lyons-1274-32"
+    },
+    {
+     "name": "Canon 26",
+     "claim": "claim:act-lyons-1274-33"
+    },
+    {
+     "name": "Canon 27",
+     "claim": "claim:act-lyons-1274-34"
+    },
+    {
+     "name": "Canon 28",
+     "claim": "claim:act-lyons-1274-35"
+    },
+    {
+     "name": "Canon 29",
+     "claim": "claim:act-lyons-1274-36"
+    },
+    {
+     "name": "Canon 30",
+     "claim": "claim:act-lyons-1274-37"
+    },
+    {
+     "name": "Canon 31",
+     "claim": "claim:act-lyons-1274-38"
     }
    ],
    "cited": []

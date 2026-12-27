@@ -1,6 +1,6 @@
 import data from "../data/site/councils.json";
 
-/* The 36 councils of the atlas, in order of time, and where the page of each one is. */
+/* The 49 councils of the atlas, in order of time, and where the page of each one is. */
 export const LIVE_SITE = "https://jasonmurrayjr-creator.github.io/oikoumene-atlas/";
 export interface CouncilEntry { id: string; year: number; name: string; where: string; text: string; count: number; placed: number; unplaced: number; host: [number, number]; receivedLabel: string; received: string[]; note: string | null; data: string }
 export const councils = data.councils as unknown as CouncilEntry[];

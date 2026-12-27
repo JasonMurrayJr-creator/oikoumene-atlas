@@ -1,0 +1,2156 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Synod of Jerusalem (March 1672)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 50,
+  "total_representatives": 50,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 42,
+   "Tier B - Probable Identification": 5,
+   "Tier C - Unidentified / Regional Placement": 3
+  },
+  "pleiades_verified": 39,
+  "party_counts": {
+   "primate": 1,
+   "bishop": 7,
+   "clergy": 29,
+   "visitor": 5,
+   "abbot": 7,
+   "former": 1
+  },
+  "primary_textual_basis": "J. N. W. B. Robertson, trans., The Acts and Decrees of the Synod of Jerusalem (London 1899), pp. 173–181, read signature by signature by this atlas. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each signer by the title in his own signature.",
+  "unmapped_entries": [
+   {
+    "name": "Callinicus",
+    "see_as_written": "spiritual director of the nuns",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Macarius",
+    "see_as_written": "abbot of the Forerunner",
+    "list_no": "signature",
+    "note": "The monastery of the Forerunner is not described closely enough to place."
+   },
+   {
+    "name": "Michael",
+    "see_as_written": "great steward; signed in Arabic",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Isaac",
+    "see_as_written": "great skeuophylax; signed in Arabic",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Michael",
+    "see_as_written": "great sacellarius; signed in Arabic",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Moses",
+    "see_as_written": "sacellarius",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Sourour",
+    "see_as_written": "archpriest; signed in Arabic",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "George",
+    "see_as_written": "priest of the Holy Grotto",
+    "list_no": "signature",
+    "note": "The text does not say which grotto is meant."
+   },
+   {
+    "name": "Isas",
+    "see_as_written": "priest of the Holy Grotto",
+    "list_no": "signature",
+    "note": "The text does not say which grotto is meant."
+   },
+   {
+    "name": "Germanus",
+    "see_as_written": "Gabao and Ramala",
+    "list_no": "signature",
+    "note": "Exarch or procurator of two places not placed here with certainty."
+   },
+   {
+    "name": "Galaction",
+    "see_as_written": "monk and skeuophylax",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Joseph",
+    "see_as_written": "deacon",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Jacob",
+    "see_as_written": "deacon",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Athanasius",
+    "see_as_written": "deacon",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Joachim",
+    "see_as_written": "great ecclesiarch",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Joachim",
+    "see_as_written": "legate to the faithful at Catochris",
+    "list_no": "signature",
+    "note": "The place is not identified."
+   },
+   {
+    "name": "Chaleles, son of Peter",
+    "see_as_written": "great protonotary; signed in Arabic",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Naseer",
+    "see_as_written": "primicerius",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Antony",
+    "see_as_written": "lampadarius",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Athiteles",
+    "see_as_written": "referendary",
+    "list_no": "signature",
+    "note": "He names no place."
+   },
+   {
+    "name": "Cyril",
+    "see_as_written": "abbot of Neochorion",
+    "list_no": "signature",
+    "note": "The place is not identified."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "J1672-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-001",
+    "list_number": "1",
+    "name_english": "Dositheus II",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "He called the synod, presided over it, and entered its acts in the codex of the patriarchate.",
+    "party": "primate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: patriarch of Jerusalem."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.38268,
+     30.34504
+    ]
+   },
+   "properties": {
+    "id": "J1672-002",
+    "list_number": "2",
+    "name_english": "Dorotheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Petra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Petra",
+    "region": "East of the Jordan",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Jordan",
+    "latitude": 30.34504,
+    "longitude": 35.38268,
+    "pleiades_id": "697725",
+    "pleiades_uri": "https://pleiades.stoa.org/places/697725",
+    "barrington_ref": "BAtlas 71 A5 Petra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 697725; BAtlas 71 A5 Petra",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan or archbishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.30015,
+     32.70103
+    ]
+   },
+   "properties": {
+    "id": "J1672-003",
+    "list_number": "3",
+    "name_english": "Parthenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Nazareth",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Nazareth",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.70103,
+    "longitude": 35.30015,
+    "pleiades_id": "678299",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678299",
+    "barrington_ref": "BAtlas 69 B4 Nazareth",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678299; BAtlas 69 B4 Nazareth",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan or archbishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.07984,
+     32.92129
+    ]
+   },
+   "properties": {
+    "id": "J1672-004",
+    "list_number": "4",
+    "name_english": "Joasaph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Ptolemais",
+    "see_variants": "Acre",
+    "province_or_country": "Ptolemais",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.92129,
+    "longitude": 35.07984,
+    "pleiades_id": "678010",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678010",
+    "barrington_ref": "BAtlas 69 B4 Ake/Ptolemais",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678010; BAtlas 69 B4 Ake/Ptolemais",
+    "notes": "He signs also as acting head of the church of Caesarea in Palestine.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan or archbishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.202,
+     31.705
+    ]
+   },
+   "properties": {
+    "id": "J1672-005",
+    "list_number": "5",
+    "name_english": "Neophytus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Bethlehem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bethlehem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.705,
+    "longitude": 35.202,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "His name is blurred in the copy used.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan or archbishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.45172,
+     31.52021
+    ]
+   },
+   "properties": {
+    "id": "J1672-006",
+    "list_number": "6",
+    "name_english": "Christodulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Gaza",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Gaza",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Gaza Strip",
+    "latitude": 31.52021,
+    "longitude": 34.45172,
+    "pleiades_id": "687902",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687902",
+    "barrington_ref": "BAtlas 70 E2 Gaza",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 687902; BAtlas 70 E2 Gaza",
+    "notes": "He signed also in the place of Joannicus, whom the English translation calls archbishop “of the Holy Grotto”.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan or archbishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89238,
+     31.95825
+    ]
+   },
+   "properties": {
+    "id": "J1672-007",
+    "list_number": "7",
+    "name_english": "Antony",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Lydda",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydda",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.95825,
+    "longitude": 34.89238,
+    "pleiades_id": "687953",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687953",
+    "barrington_ref": "BAtlas 70 F2 Lydda/Diospolis/Georgioupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 687953; BAtlas 70 F2 Lydda/Diospolis/Georgioupolis",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan or archbishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.262911,
+     32.218685
+    ]
+   },
+   "properties": {
+    "id": "J1672-008",
+    "list_number": "8",
+    "name_english": "Christopher",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Nablus",
+    "see_variants": "Neapolis",
+    "province_or_country": "Neapolis",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.218685,
+    "longitude": 35.262911,
+    "pleiades_id": "678301",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678301",
+    "barrington_ref": "BAtlas 69 B5 Neapolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678301; BAtlas 69 B5 Neapolis",
+    "notes": "He signs also as acting head of the church of Sebaste.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan or archbishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-009",
+    "list_number": "9",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archimandrite",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Holy Sepulchre",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Great archimandrite of the Holy Sepulchre.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.72331,
+     41.00427
+    ]
+   },
+   "properties": {
+    "id": "J1672-010",
+    "list_number": "10",
+    "name_english": "Cyril",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Protosyncellus",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Trebizond",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Trebizond",
+    "region": "Other churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.00427,
+    "longitude": 39.72331,
+    "pleiades_id": "857359",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857359",
+    "barrington_ref": "BAtlas 87 E4 Trapezus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 857359; BAtlas 87 E4 Trapezus",
+    "notes": "Great protosyncellus of Jerusalem and former abbot of the Holy Sepulchre’s monastery at Trebizond.",
+    "party": "visitor",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: from another land."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-011",
+    "list_number": "11",
+    "name_english": "Meletius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archimandrite",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Holy Sepulchre",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Envoy of the Holy Sepulchre to the Georgian king, whom the text calls Pagratius, and to the rulers of western Georgia.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-012",
+    "list_number": "12",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Monastery of the Iberians",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Abbot of the monastery of the Iberians at Jerusalem.",
+    "party": "abbot",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Abbot."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.202,
+     31.705
+    ]
+   },
+   "properties": {
+    "id": "J1672-013",
+    "list_number": "13",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Bethlehem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bethlehem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.705,
+    "longitude": 35.202,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "Abbot at Bethlehem.",
+    "party": "abbot",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Abbot."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-014",
+    "list_number": "14",
+    "name_english": "Azpernius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Monastery of the Archangel",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Abbot of the royal monastery of the Archangel. The signature does not say where it stood, and it is placed at Jerusalem.",
+    "party": "abbot",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Abbot."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.33115,
+     31.70494
+    ]
+   },
+   "properties": {
+    "id": "J1672-015",
+    "list_number": "15",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Mar Saba",
+    "see_variants": "Lavra of St. Sabas",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.70494,
+    "longitude": 35.33115,
+    "pleiades_id": "687969",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687969",
+    "barrington_ref": "BAtlas 70 G2 Megiste Laura Saba",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 687969; BAtlas 70 G2 Megiste Laura Saba",
+    "notes": "Abbot of the Lavra of St. Sabas.",
+    "party": "abbot",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Abbot."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.21,
+     31.73
+    ]
+   },
+   "properties": {
+    "id": "J1672-016",
+    "list_number": "16",
+    "name_english": "Dionysius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "St. Elias",
+    "see_variants": "Mar Elias",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.73,
+    "longitude": 35.21,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "Taken here as the monastery of Mar Elias, between Jerusalem and Bethlehem.",
+    "party": "abbot",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Abbot."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.19,
+     31.72
+    ]
+   },
+   "properties": {
+    "id": "J1672-017",
+    "list_number": "17",
+    "name_english": "Arsenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Beit Jala",
+    "see_variants": "Pezala",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.72,
+    "longitude": 35.19,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "Abbot of St. George at Pezala, taken here as Beit Jala.",
+    "party": "abbot",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Abbot."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-018",
+    "list_number": "18",
+    "name_english": "Neophytus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Monastery of St. Thecla",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Abbot of St. Thecla. The signature does not say where it stood, and it is placed at Jerusalem.",
+    "party": "abbot",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Abbot."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-019",
+    "list_number": "19",
+    "name_english": "Germanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Holy Sepulchre",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Priest on duty at the Holy Sepulchre.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-020",
+    "list_number": "20",
+    "name_english": "Azarias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archdeacon",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Great archdeacon of Jerusalem. He signed with the other deacons.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-021",
+    "list_number": "21",
+    "name_english": "Assakum",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Skeuophylax",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Holy Sepulchre",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Keeper of the vessels of the Holy Sepulchre.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-022",
+    "list_number": "22",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Syncellus",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Syncellus of Jerusalem.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.62,
+     55.75
+    ]
+   },
+   "properties": {
+    "id": "J1672-023",
+    "list_number": "23",
+    "name_english": "Timothy",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Monk",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Russia",
+    "see_variants": "Great Russia",
+    "province_or_country": "Moscow",
+    "region": "Other churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 55.75,
+    "longitude": 37.62,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "He signs only as “from Great Russia”. The mark stands at Moscow for want of anything closer.",
+    "party": "visitor",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: from another land."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89238,
+     31.95825
+    ]
+   },
+   "properties": {
+    "id": "J1672-024",
+    "list_number": "24",
+    "name_english": "Elias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Lydda",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydda",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.95825,
+    "longitude": 34.89238,
+    "pleiades_id": "687953",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687953",
+    "barrington_ref": "BAtlas 70 F2 Lydda/Diospolis/Georgioupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 687953; BAtlas 70 F2 Lydda/Diospolis/Georgioupolis",
+    "notes": "Steward of the church of Lydda.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.87,
+     31.93
+    ]
+   },
+   "properties": {
+    "id": "J1672-025",
+    "list_number": "25",
+    "name_english": "Suleyman",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Ramla",
+    "see_variants": "Ramplius",
+    "province_or_country": "Lydda",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.93,
+    "longitude": 34.87,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "Steward of the church of Ramla.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89238,
+     31.95825
+    ]
+   },
+   "properties": {
+    "id": "J1672-026",
+    "list_number": "26",
+    "name_english": "Akabius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archpriest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Lydda",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydda",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Arabic",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.95825,
+    "longitude": 34.89238,
+    "pleiades_id": "687953",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687953",
+    "barrington_ref": "BAtlas 70 F2 Lydda/Diospolis/Georgioupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 687953; BAtlas 70 F2 Lydda/Diospolis/Georgioupolis",
+    "notes": "He signed in Arabic, with the priests who were with him.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.74993,
+     32.05308
+    ]
+   },
+   "properties": {
+    "id": "J1672-027",
+    "list_number": "27",
+    "name_english": "Germanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Exarch",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jaffa",
+    "see_variants": "Joppa",
+    "province_or_country": "Lydda",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.05308,
+    "longitude": 34.74993,
+    "pleiades_id": "687931",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687931",
+    "barrington_ref": "BAtlas 70 F1 Ioppe",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 687931; BAtlas 70 F1 Ioppe",
+    "notes": "Exarch of the archbishop of Joppa.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89245,
+     32.50184
+    ]
+   },
+   "properties": {
+    "id": "J1672-028",
+    "list_number": "28",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea in Palestine",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Caesarea",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Arabic",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.50184,
+    "longitude": 34.89245,
+    "pleiades_id": "678401",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678401",
+    "barrington_ref": "BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678401; BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "notes": "Steward of the church of Caesarea. He signed in Arabic.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.05005,
+     32.7303
+    ]
+   },
+   "properties": {
+    "id": "J1672-029",
+    "list_number": "29",
+    "name_english": "Symeon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Mount Carmel",
+    "see_variants": "St. Elias",
+    "province_or_country": "Ptolemais",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Arabic",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.7303,
+    "longitude": 35.05005,
+    "pleiades_id": "678084",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678084",
+    "barrington_ref": "BAtlas 69 B4 Carmel M.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678084; BAtlas 69 B4 Carmel M.",
+    "notes": "Priest of St. Elias on Mount Carmel. He signed in Arabic.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.59,
+     47.16
+    ]
+   },
+   "properties": {
+    "id": "J1672-030",
+    "list_number": "30",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Protosyncellus",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Moldavia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Moldavia",
+    "region": "Other churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Romania",
+    "latitude": 47.16,
+    "longitude": 27.59,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "Protosyncellus of Moldavia. The mark stands at Iași, its capital at the time.",
+    "party": "visitor",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: from another land."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.27881,
+     37.53046
+    ]
+   },
+   "properties": {
+    "id": "J1672-031",
+    "list_number": "31",
+    "name_english": "Seraphim",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Deacon",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Miletus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Miletus",
+    "region": "Other churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.53046,
+    "longitude": 27.27881,
+    "pleiades_id": "599799",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599799",
+    "barrington_ref": "BAtlas 61 E2 Miletus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 599799; BAtlas 61 E2 Miletus",
+    "notes": "A deacon and monk from Miletus.",
+    "party": "visitor",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: from another land."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-032",
+    "list_number": "32",
+    "name_english": "Gennadius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Syncellus",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Syncellus of Jerusalem.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.262911,
+     32.218685
+    ]
+   },
+   "properties": {
+    "id": "J1672-033",
+    "list_number": "33",
+    "name_english": "Moses",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Nablus",
+    "see_variants": "Neapolis",
+    "province_or_country": "Neapolis",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Arabic",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.218685,
+    "longitude": 35.262911,
+    "pleiades_id": "678301",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678301",
+    "barrington_ref": "BAtlas 69 B5 Neapolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678301; BAtlas 69 B5 Neapolis",
+    "notes": "Steward of the church of Neapolis. He signed in Arabic.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.4813,
+     32.52045
+    ]
+   },
+   "properties": {
+    "id": "J1672-034",
+    "list_number": "34",
+    "name_english": "Philemon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archimandrite",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Bostra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bostra",
+    "region": "East of the Jordan",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 32.52045,
+    "longitude": 36.4813,
+    "pleiades_id": "678073",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678073",
+    "barrington_ref": "BAtlas 69 D4 Bostra/Col. Nova Traiana Alexandriana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678073; BAtlas 69 D4 Bostra/Col. Nova Traiana Alexandriana",
+    "notes": "Procurator of the metropolis of Bostra.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.134,
+     35.34
+    ]
+   },
+   "properties": {
+    "id": "J1672-035",
+    "list_number": "35",
+    "name_english": "Macarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Monk",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Crete",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Crete",
+    "region": "Other churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 35.34,
+    "longitude": 25.134,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "A preacher from Crete and legate of the Holy Sepulchre in Macedonia, Achaia and Asia. The mark stands at Candia (Heraklion), since he names only the island.",
+    "party": "visitor",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: from another land."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.202,
+     31.705
+    ]
+   },
+   "properties": {
+    "id": "J1672-036",
+    "list_number": "36",
+    "name_english": "Jesus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Bethlehem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bethlehem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.705,
+    "longitude": 35.202,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "Steward of the church of Bethlehem.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.19,
+     31.72
+    ]
+   },
+   "properties": {
+    "id": "J1672-037",
+    "list_number": "37",
+    "name_english": "Jeremias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Beit Jala",
+    "see_variants": "Pezala",
+    "province_or_country": "Bethlehem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.72,
+    "longitude": 35.19,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "Steward of the church at Pezala, taken here as Beit Jala.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.38268,
+     30.34504
+    ]
+   },
+   "properties": {
+    "id": "J1672-038",
+    "list_number": "38",
+    "name_english": "Chores",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Petra",
+    "see_variants": "Campempa and Petra",
+    "province_or_country": "Petra",
+    "region": "East of the Jordan",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Jordan",
+    "latitude": 30.34504,
+    "longitude": 35.38268,
+    "pleiades_id": "697725",
+    "pleiades_uri": "https://pleiades.stoa.org/places/697725",
+    "barrington_ref": "BAtlas 71 A5 Petra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 697725; BAtlas 71 A5 Petra",
+    "notes": "Priest of Campempa, a place not identified, and steward of the church of Petra.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.38962,
+     32.68711
+    ]
+   },
+   "properties": {
+    "id": "J1672-039",
+    "list_number": "39",
+    "name_english": "Pascales",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Mount Tabor",
+    "see_variants": "Mount Tabor and Nain",
+    "province_or_country": "Nazareth",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.68711,
+    "longitude": 35.38962,
+    "pleiades_id": "678419",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678419",
+    "barrington_ref": "BAtlas 69 B4 Thabor M.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678419; BAtlas 69 B4 Thabor M.",
+    "notes": "Priest of Mount Tabor, and procurator for its village and for Nain.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.50309,
+     32.5037
+    ]
+   },
+   "properties": {
+    "id": "J1672-040",
+    "list_number": "40",
+    "name_english": "Leontius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Exarch",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Scythopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Scythopolis",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.5037,
+    "longitude": 35.50309,
+    "pleiades_id": "678378",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678378",
+    "barrington_ref": "BAtlas 69 C4 Scythopolis/Nysa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678378; BAtlas 69 C4 Scythopolis/Nysa",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.45172,
+     31.52021
+    ]
+   },
+   "properties": {
+    "id": "J1672-041",
+    "list_number": "41",
+    "name_english": "Acacius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Gaza",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Gaza",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Gaza Strip",
+    "latitude": 31.52021,
+    "longitude": 34.45172,
+    "pleiades_id": "687902",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687902",
+    "barrington_ref": "BAtlas 70 E2 Gaza",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 687902; BAtlas 70 E2 Gaza",
+    "notes": "Steward of the church of Gaza. He signed with the priests and deacons who were with him.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.87,
+     31.93
+    ]
+   },
+   "properties": {
+    "id": "J1672-042",
+    "list_number": "42",
+    "name_english": "Atithelas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Logothete",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Ramla",
+    "see_variants": "Remlius",
+    "province_or_country": "Lydda",
+    "region": "The coast and its plain",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.93,
+    "longitude": 34.87,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.07984,
+     32.92129
+    ]
+   },
+   "properties": {
+    "id": "J1672-043",
+    "list_number": "43",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Ptolemais",
+    "see_variants": "Acre",
+    "province_or_country": "Ptolemais",
+    "region": "Galilee and Samaria",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.92129,
+    "longitude": 35.07984,
+    "pleiades_id": "678010",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678010",
+    "barrington_ref": "BAtlas 69 B4 Ake/Ptolemais",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 678010; BAtlas 69 B4 Ake/Ptolemais",
+    "notes": "Steward of the church of Ptolemais.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-044",
+    "list_number": "44",
+    "name_english": "Gabriel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Protosyncellus",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Protosyncellus and first cantor of Jerusalem.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-045",
+    "list_number": "45",
+    "name_english": "Justin",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Deacon",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Second of the deacons and domesticus of Jerusalem.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-046",
+    "list_number": "46",
+    "name_english": "Lucian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Syncellus",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Syncellus of Jerusalem.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-047",
+    "list_number": "47",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Logothete",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Church of the Resurrection",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Arabic",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Great logothete of the Church of the Resurrection. He signed in Arabic.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-048",
+    "list_number": "48",
+    "name_english": "Joasaph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archimandrite",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Holy Sepulchre",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Archimandrite of the Holy Sepulchre and envoy to Tsar Alexis.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-049",
+    "list_number": "49",
+    "name_english": "Nectarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Former patriarch",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Patriarch before Dositheus. His signature stands after that of Dositheus.",
+    "party": "former",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: former patriarch."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "J1672-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "J1672-050",
+    "list_number": "50",
+    "name_english": "Nectarius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Secretary",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Church of the Resurrection",
+    "province_or_country": "Jerusalem",
+    "region": "Jerusalem and Bethlehem",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures in Robertson, Acts and Decrees of the Synod of Jerusalem (1899), pp. 173–181; Pleiades 811589743",
+    "notes": "Monk and secretary of the Church of the Resurrection.",
+    "party": "clergy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: priest, deacon or office holder."
+   }
+  }
+ ]
+}

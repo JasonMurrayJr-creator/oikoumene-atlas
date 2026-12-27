@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { councils, pageOf, type CouncilEntry } from "./site";
 
 const FROM = 235;
-const TO = 1610;
+const TO = 1695;
 const share = (year: number) => (year - FROM) / (TO - FROM);
 const CENTURIES = [300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600];
 

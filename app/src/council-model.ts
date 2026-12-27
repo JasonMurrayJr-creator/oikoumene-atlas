@@ -14,7 +14,9 @@ export interface Ring extends Shade { dashed?: boolean; when: When }
 export type Bounds = [west: number, south: number, east: number, north: number];
 
 export interface CouncilConfig {
-  id: string; event: string; title: string; when: string; where: string; host: string;
+  id: string; event: string; title: string; when: string; where: string;
+  /* Where the council met: the record of the bishop of that place, or the place itself when no bishop of it is on the map. */
+  host?: string; seat?: { name: string; lon: number; lat: number };
   represented: string; list: string; basis: string;
   /* Where the map does not follow the edition it is based on, and why. */
   differs?: { title: string; items: { name: string; text: string }[] };
@@ -102,9 +104,11 @@ export function createCouncil(config: CouncilConfig, rows: readonly { id: string
   const byId = new Map(records.map((r) => [r.id, r]));
   const weigh = (r: CouncilRecord) => (r.id === config.host ? 100 : config.foremost.includes(r.id) ? 88 : config.weights.find((w) => fits(r, w.when))?.weight ?? 25);
   const weights = new Map(records.map((r) => [r.id, weigh(r)]));
+  const host = config.host ? (byId.get(config.host) as PlacedRecord) : undefined;
   return {
-    config, records, byId, unplaced,
-    host: byId.get(config.host) as PlacedRecord,
+    config, records, byId, unplaced, host,
+    /* The point where the lines meet. */
+    centre: config.seat ?? { name: host!.see.name, lon: host!.location.lon, lat: host!.location.lat },
     weight: (r: CouncilRecord) => weights.get(r.id)!,
     /* The first group that fits. The order in the config file matters, and the last may take all the rest. */
     groupOf: (r: CouncilRecord, c: Coloring) => c.groups.find((g) => fits(r, g.when))!,

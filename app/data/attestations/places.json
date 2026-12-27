@@ -19,7 +19,13 @@
    "NIC-050",
    "N787-004",
    "Q692-004",
-   "S343-049"
+   "S343-049",
+   "A268-001",
+   "A268-002",
+   "A341-001",
+   "SE359-027",
+   "L1274-007",
+   "M1666-003"
   ]
  },
  "pleiades:619103": {
@@ -42,7 +48,8 @@
    "N787-276",
    "Q692-148",
    "S343-010",
-   "S343-066"
+   "S343-066",
+   "SE359-006"
   ]
  },
  "pleiades:629035": {
@@ -50,7 +57,8 @@
   "attested_as": [
    "Caesarea",
    "Caesarea (Mazaca)",
-   "Caesarea in Cappadocia (Mazaca)"
+   "Caesarea in Cappadocia (Mazaca)",
+   "Caesarea in Cappadocia"
   ],
   "records": [
    "A314-003",
@@ -66,7 +74,9 @@
    "NIC-109",
    "N787-275",
    "Q692-147",
-   "S343-062"
+   "S343-062",
+   "A268-008",
+   "A341-010"
   ]
  },
  "pleiades:648789": {
@@ -81,7 +91,9 @@
    "C681-155",
    "EPH-254",
    "E449-021",
-   "NIC-082"
+   "NIC-082",
+   "A268-003",
+   "SE359-003"
   ]
  },
  "pleiades:857018": {
@@ -102,7 +114,8 @@
    "NIC-121",
    "N787-079",
    "Q692-176",
-   "S343-052"
+   "S343-052",
+   "M1666-007"
   ]
  },
  "pleiades:844935": {
@@ -172,7 +185,10 @@
    "E449-104",
    "NIC-166",
    "N787-225",
-   "Q692-067"
+   "Q692-067",
+   "A268-007",
+   "L1274-014",
+   "M1666-008"
   ]
  },
  "pleiades:638955": {
@@ -201,7 +217,8 @@
   "records": [
    "A314-011",
    "B1285-014",
-   "CON-104"
+   "CON-104",
+   "H754-004"
   ]
  },
  "pleiades:639048": {
@@ -220,7 +237,8 @@
    "NIC-178",
    "N787-227",
    "Q692-069",
-   "S343-092"
+   "S343-092",
+   "H754-002"
   ]
  },
  "pleiades:658458": {
@@ -236,7 +254,8 @@
    "EPH-214",
    "E449-042",
    "NIC-084",
-   "S343-089"
+   "S343-089",
+   "A341-012"
   ]
  },
  "pleiades:462503": {
@@ -246,7 +265,8 @@
   ],
   "records": [
    "AR314-001",
-   "N787-010"
+   "N787-010",
+   "R680-040"
   ]
  },
  "pleiades:432754": {
@@ -257,7 +277,8 @@
   "records": [
    "AR314-002",
    "L649-042",
-   "S343-013"
+   "S343-013",
+   "R680-013"
   ]
  },
  "pleiades:442476": {
@@ -277,7 +298,9 @@
   "records": [
    "AR314-004",
    "L649-002",
-   "S343-034"
+   "S343-034",
+   "R680-087",
+   "F794-003"
   ]
  },
  "pleiades:423025": {
@@ -299,7 +322,9 @@
    "L649-001",
    "NIC-002",
    "N787-001",
-   "N787-002"
+   "N787-002",
+   "R680-001",
+   "L1274-001"
   ]
  },
  "pleiades:383706": {
@@ -311,7 +336,10 @@
   "records": [
    "AR314-006",
    "L649-101",
-   "S343-042"
+   "S343-042",
+   "AR359-005",
+   "R680-054",
+   "F794-004"
   ]
  },
  "pleiades:148127": {
@@ -332,7 +360,9 @@
   "records": [
    "AR314-008",
    "O549-002",
-   "P614-002"
+   "P614-002",
+   "R680-052",
+   "F794-006"
   ]
  },
  "pleiades:167719": {
@@ -345,7 +375,8 @@
    "C627-003",
    "E517-001",
    "O549-003",
-   "P614-003"
+   "P614-003",
+   "F794-005"
   ]
  },
  "pleiades:148228": {
@@ -413,7 +444,8 @@
   "records": [
    "AR314-015",
    "O511-022",
-   "P614-004"
+   "P614-004",
+   "F794-008"
   ]
  },
  "pleiades:177460": {
@@ -451,7 +483,8 @@
   "records": [
    "AR314-018",
    "C627-039",
-   "P614-006"
+   "P614-006",
+   "F794-009"
   ]
  },
  "pleiades:167645": {
@@ -509,7 +542,8 @@
    "York"
   ],
   "records": [
-   "AR314-023"
+   "AR314-023",
+   "R680-050"
   ]
  },
  "pleiades:79574": {
@@ -537,7 +571,8 @@
   ],
   "records": [
    "AR314-026",
-   "S343-003"
+   "S343-003",
+   "T589-002"
   ]
  },
  "pleiades:256503": {
@@ -565,7 +600,8 @@
   ],
   "records": [
    "AR314-029",
-   "S343-005"
+   "S343-005",
+   "T589-025"
   ]
  },
  "pleiades:265823": {
@@ -574,7 +610,8 @@
    "Baza"
   ],
   "records": [
-   "AR314-030"
+   "AR314-030",
+   "T589-043"
   ]
  },
  "pleiades:295279": {
@@ -618,7 +655,8 @@
    "C411-115",
    "C484-001",
    "EPH-004",
-   "NIC-203"
+   "NIC-203",
+   "AR359-001"
   ]
  },
  "pleiades:315247": {
@@ -662,12 +700,15 @@
  "pleiades:423012": {
   "pleiades_id": "423012",
   "attested_as": [
-   "Portus"
+   "Portus",
+   "Porto"
   ],
   "records": [
    "AR314-037",
    "C681-005",
-   "L649-056"
+   "L649-056",
+   "R680-028",
+   "L1274-005"
   ]
  },
  "pleiades:413076": {
@@ -677,7 +718,8 @@
   ],
   "records": [
    "AR314-038",
-   "L649-063"
+   "L649-063",
+   "AR359-006"
   ]
  },
  "pleiades:422995": {
@@ -688,7 +730,9 @@
   "records": [
    "AR314-039",
    "C869-001",
-   "L649-055"
+   "L649-055",
+   "R680-002",
+   "L1274-002"
   ]
  },
  "pleiades:520998": {
@@ -730,7 +774,9 @@
    "NIC-146",
    "N787-094",
    "Q692-020",
-   "S343-051"
+   "S343-051",
+   "H754-001",
+   "L1274-010"
   ]
  },
  "pleiades:511357": {
@@ -753,7 +799,9 @@
    "E449-146",
    "NIC-192",
    "N787-051",
-   "S343-056"
+   "S343-056",
+   "A341-015",
+   "L1274-011"
   ]
  },
  "pleiades:511218": {
@@ -774,7 +822,8 @@
    "EPH-188",
    "E449-018",
    "NIC-145",
-   "N787-095"
+   "N787-095",
+   "SE359-004"
   ]
  },
  "pleiades:550867": {
@@ -811,7 +860,9 @@
    "C879-008",
    "NIC-135",
    "N787-251",
-   "Q692-124"
+   "Q692-124",
+   "L1274-009",
+   "M1666-005"
   ]
  },
  "pleiades:491741": {
@@ -878,7 +929,8 @@
    "C681-114",
    "C869-074",
    "EPH-112",
-   "N787-270"
+   "N787-270",
+   "L1274-016"
   ]
  },
  "pleiades:648801": {
@@ -896,7 +948,9 @@
    "EPH-265",
    "E449-132",
    "NIC-110",
-   "Q692-149"
+   "Q692-149",
+   "A341-011",
+   "L1274-013"
   ]
  },
  "pleiades:589796": {
@@ -939,7 +993,8 @@
    "C681-055",
    "C879-051",
    "N787-158",
-   "Q692-047"
+   "Q692-047",
+   "SE359-035"
   ]
  },
  "pleiades:874322": {
@@ -963,7 +1018,8 @@
    "PAL-018",
    "C1590-071",
    "C553-006",
-   "Q692-018"
+   "Q692-018",
+   "L1274-032"
   ]
  },
  "pleiades:501489": {
@@ -978,7 +1034,8 @@
    "C553-008",
    "C869-037",
    "C879-053",
-   "N787-056"
+   "N787-056",
+   "L1274-037"
   ]
  },
  "pleiades:511384": {
@@ -995,7 +1052,8 @@
    "C879-199",
    "EPH-242",
    "NIC-138",
-   "N787-264"
+   "N787-264",
+   "L1274-025"
   ]
  },
  "local:B1285-021": {
@@ -1018,7 +1076,8 @@
    "B1285-022",
    "PAL-027",
    "C1590-032",
-   "N787-076"
+   "N787-076",
+   "L1274-034"
   ]
  },
  "pleiades:501325": {
@@ -1031,7 +1090,8 @@
    "B1285-023",
    "CHA-195",
    "C681-049",
-   "N787-131"
+   "N787-131",
+   "L1274-027"
   ]
  },
  "pleiades:511378": {
@@ -1045,7 +1105,8 @@
    "CHA-395",
    "C879-069",
    "EPH-032",
-   "N787-098"
+   "N787-098",
+   "L1274-039"
   ]
  },
  "pleiades:511153": {
@@ -1054,16 +1115,19 @@
    "Apros"
   ],
   "records": [
-   "B1285-025"
+   "B1285-025",
+   "L1274-031"
   ]
  },
  "pleiades:501348": {
   "pleiades_id": "501348",
   "attested_as": [
-   "Anastasioupolis (Peritheorion)"
+   "Anastasioupolis (Peritheorion)",
+   "Anastasioupolis"
   ],
   "records": [
-   "B1285-026"
+   "B1285-026",
+   "L1274-035"
   ]
  },
  "pleiades:619174": {
@@ -1111,7 +1175,8 @@
    "C681-025",
    "C879-061",
    "N787-058",
-   "Q692-019"
+   "Q692-019",
+   "L1274-030"
   ]
  },
  "pleiades:501507": {
@@ -1132,7 +1197,8 @@
   "pleiades_id": "550822",
   "attested_as": [
    "Philadelphia",
-   "Philadelphia (Lydia)"
+   "Philadelphia (Lydia)",
+   "Philadelphia in Lydia"
   ],
   "records": [
    "B1285-032",
@@ -1141,7 +1207,8 @@
    "EPH-238",
    "NIC-153",
    "N787-137",
-   "S343-078"
+   "S343-078",
+   "SE359-031"
   ]
  },
  "pleiades:629040": {
@@ -1173,7 +1240,8 @@
    "E449-082",
    "NIC-148",
    "N787-096",
-   "Q692-021"
+   "Q692-021",
+   "L1274-022"
   ]
  },
  "pleiades:857283": {
@@ -1205,7 +1273,8 @@
    "B1285-037",
    "PAL-020",
    "PAL-043",
-   "C879-126"
+   "C879-126",
+   "L1274-026"
   ]
  },
  "pleiades:511232": {
@@ -1217,7 +1286,8 @@
    "B1285-038",
    "C879-046",
    "C879-077",
-   "N787-059"
+   "N787-059",
+   "L1274-038"
   ]
  },
  "pleiades:491546": {
@@ -1225,13 +1295,15 @@
   "attested_as": [
    "Berroia (Veria)",
    "Berrhoia",
-   "Beroea"
+   "Beroea",
+   "Beroea in Macedonia"
   ],
   "records": [
    "B1285-039",
    "PAL-011",
    "E449-063",
-   "S343-047"
+   "S343-047",
+   "L1274-018"
   ]
  },
  "pleiades:874467": {
@@ -3319,10 +3391,12 @@
  "pleiades:413036": {
   "pleiades_id": "413036",
   "attested_as": [
-   "Asculum"
+   "Asculum",
+   "Ascoli"
   ],
   "records": [
-   "CHA-002"
+   "CHA-002",
+   "R680-036"
   ]
  },
  "local:CHA-003": {
@@ -3381,7 +3455,8 @@
    "C879-078",
    "EPH-176",
    "N787-053",
-   "Q692-015"
+   "Q692-015",
+   "L1274-036"
   ]
  },
  "pleiades:570182": {
@@ -3427,7 +3502,9 @@
    "NIC-136",
    "N787-252",
    "Q692-125",
-   "S343-054"
+   "S343-054",
+   "A341-013",
+   "L1274-012"
   ]
  },
  "pleiades:648771": {
@@ -3445,7 +3522,8 @@
    "EPH-248",
    "E449-019",
    "NIC-095",
-   "N787-229"
+   "N787-229",
+   "SE359-001"
   ]
  },
  "pleiades:668292": {
@@ -3453,7 +3531,8 @@
   "attested_as": [
    "Larissa",
    "Larissa (Shaizar)",
-   "Larisa ad Orontem (Sizara)"
+   "Larisa ad Orontem (Sizara)",
+   "Larissa in Syria"
   ],
   "records": [
    "CHA-020",
@@ -3461,7 +3540,8 @@
    "EPH-219",
    "EPH-220",
    "E449-015",
-   "NIC-063"
+   "NIC-063",
+   "SE359-016"
   ]
  },
  "pleiades:639105": {
@@ -3516,7 +3596,9 @@
    "C553-129",
    "EPH-177",
    "E449-029",
-   "NIC-072"
+   "NIC-072",
+   "A268-006",
+   "J1672-034"
   ]
  },
  "pleiades:678437": {
@@ -3533,7 +3615,8 @@
    "EPH-266",
    "E449-023",
    "NIC-041",
-   "S343-063"
+   "S343-063",
+   "SE359-014"
   ]
  },
  "pleiades:678106": {
@@ -3601,7 +3684,8 @@
   "attested_as": [
    "Sebasteia",
    "Sebastea",
-   "Sebastea (Sebastia)"
+   "Sebastea (Sebastia)",
+   "Sebaste in Armenia"
   ],
   "records": [
    "CHA-030",
@@ -3609,7 +3693,8 @@
    "C681-154",
    "E449-009",
    "NIC-116",
-   "Q692-175"
+   "Q692-175",
+   "SE359-007"
   ]
  },
  "pleiades:844879": {
@@ -3663,7 +3748,8 @@
    "E449-010",
    "NIC-188",
    "N787-155",
-   "Q692-046"
+   "Q692-046",
+   "L1274-017"
   ]
  },
  "pleiades:609538": {
@@ -3781,7 +3867,8 @@
    "CHA-050",
    "C1590-060",
    "C681-069",
-   "N787-191"
+   "N787-191",
+   "M1666-014"
   ]
  },
  "pleiades:658409": {
@@ -3799,14 +3886,16 @@
   "pleiades_id": "658483",
   "attested_as": [
    "Seleucia",
-   "Seleucia Pieria"
+   "Seleucia Pieria",
+   "Seleucia in Syria"
   ],
   "records": [
    "CHA-052",
    "CON-026",
    "C553-101",
    "E449-040",
-   "NIC-051"
+   "NIC-051",
+   "SE359-021"
   ]
  },
  "pleiades:609367": {
@@ -4032,7 +4121,10 @@
    "E449-143",
    "NIC-038",
    "S343-011",
-   "S343-057"
+   "S343-057",
+   "M1666-013",
+   "J1672-006",
+   "J1672-041"
   ]
  },
  "pleiades:687996": {
@@ -4078,7 +4170,10 @@
    "CHA-075",
    "CON-007",
    "E449-070",
-   "NIC-035"
+   "NIC-035",
+   "J1672-007",
+   "J1672-024",
+   "J1672-026"
   ]
  },
  "pleiades:687838": {
@@ -4090,7 +4185,8 @@
   "records": [
    "CHA-076",
    "E449-077",
-   "NIC-036"
+   "NIC-036",
+   "SE359-045"
   ]
  },
  "local:CHA-077": {
@@ -4136,7 +4232,8 @@
    "C1590-033",
    "C681-023",
    "C879-064",
-   "Q692-016"
+   "Q692-016",
+   "L1274-029"
   ]
  },
  "pleiades:648723": {
@@ -4245,7 +4342,8 @@
   "records": [
    "CHA-091",
    "NIC-065",
-   "S343-058"
+   "S343-058",
+   "A341-003"
   ]
  },
  "pleiades:668206": {
@@ -4280,14 +4378,16 @@
    "Epiphaneia",
    "Epiphania (Hama)",
    "Epiphania (Syria / Hamath)",
-   "Epiphania"
+   "Epiphania",
+   "Epiphania in Syria"
   ],
   "records": [
    "CHA-094",
    "CON-027",
    "EPH-199",
    "NIC-064",
-   "S343-068"
+   "S343-068",
+   "SE359-019"
   ]
  },
  "pleiades:668308": {
@@ -4425,7 +4525,8 @@
   "records": [
    "CHA-107",
    "CON-036",
-   "C553-137"
+   "C553-137",
+   "SE359-044"
   ]
  },
  "pleiades:678082": {
@@ -4462,11 +4563,13 @@
   "pleiades_id": "668394",
   "attested_as": [
    "Tripolis",
-   "Tripolis (Phoenice)"
+   "Tripolis (Phoenice)",
+   "Tripolis in Phoenicia"
   ],
   "records": [
    "CHA-111",
-   "NIC-046"
+   "NIC-046",
+   "SE359-020"
   ]
  },
  "pleiades:678324": {
@@ -4492,7 +4595,9 @@
    "CHA-113",
    "CON-015",
    "EPH-243",
-   "NIC-043"
+   "NIC-043",
+   "J1672-004",
+   "J1672-043"
   ]
  },
  "pleiades:668197": {
@@ -4528,7 +4633,9 @@
    "CHA-116",
    "CHA-331",
    "EPH-198",
-   "NIC-049"
+   "NIC-049",
+   "A341-005",
+   "SE359-018"
   ]
  },
  "pleiades:678179": {
@@ -4578,7 +4685,8 @@
    "CON-047",
    "EPH-187",
    "E449-152",
-   "NIC-067"
+   "NIC-067",
+   "SE359-042"
   ]
  },
  "pleiades:658587": {
@@ -4601,7 +4709,8 @@
   "records": [
    "CHA-123",
    "NIC-055",
-   "S343-064"
+   "S343-064",
+   "A341-004"
   ]
  },
  "pleiades:658455": {
@@ -4613,7 +4722,8 @@
    "CHA-124",
    "CON-049",
    "NIC-057",
-   "S343-050"
+   "S343-050",
+   "SE359-036"
   ]
  },
  "pleiades:658636": {
@@ -4733,7 +4843,9 @@
    "C1590-021",
    "C681-153",
    "NIC-125",
-   "N787-081"
+   "N787-081",
+   "M1666-010",
+   "J1672-010"
   ]
  },
  "pleiades:857285": {
@@ -5022,7 +5134,8 @@
    "EPH-241",
    "NIC-127",
    "N787-255",
-   "Q692-128"
+   "Q692-128",
+   "SE359-005"
   ]
  },
  "pleiades:844856": {
@@ -5037,7 +5150,8 @@
    "C869-034",
    "C879-045",
    "NIC-129",
-   "Q692-141"
+   "Q692-141",
+   "L1274-024"
   ]
  },
  "pleiades:844991": {
@@ -5498,14 +5612,16 @@
   "pleiades_id": "639152",
   "attested_as": [
    "Tripolis",
-   "Tripolis ad Maeandrum"
+   "Tripolis ad Maeandrum",
+   "Tripolis in Lydia"
   ],
   "records": [
    "CHA-203",
    "EPH-264",
    "E449-102",
    "NIC-155",
-   "N787-146"
+   "N787-146",
+   "SE359-030"
   ]
  },
  "pleiades:609517": {
@@ -5632,7 +5748,8 @@
    "Caunus"
   ],
   "records": [
-   "CHA-215"
+   "CHA-215",
+   "SE359-024"
   ]
  },
  "pleiades:639147": {
@@ -6496,7 +6613,8 @@
    "CHA-294",
    "C879-055",
    "C879-121",
-   "EPH-048"
+   "EPH-048",
+   "L1274-015"
   ]
  },
  "pleiades:590063": {
@@ -6578,7 +6696,8 @@
    "EPH-010",
    "E449-059",
    "Q692-008",
-   "S343-009"
+   "S343-009",
+   "L1274-021"
   ]
  },
  "pleiades:491573": {
@@ -6600,7 +6719,8 @@
   "records": [
    "CHA-303",
    "C1590-030",
-   "E449-061"
+   "E449-061",
+   "L1274-023"
   ]
  },
  "pleiades:491731": {
@@ -6657,12 +6777,14 @@
  "pleiades:639109": {
   "pleiades_id": "639109",
   "attested_as": [
-   "Sillyum"
+   "Sillyum",
+   "Syllaeum"
   ],
   "records": [
    "CHA-309",
    "CON-089",
-   "C681-093"
+   "C681-093",
+   "H754-003"
   ]
  },
  "pleiades:638973": {
@@ -6849,7 +6971,11 @@
    "NIC-003",
    "N787-005",
    "Q692-002",
-   "S343-028"
+   "S343-028",
+   "A268-010",
+   "A341-009",
+   "SE359-012",
+   "M1666-002"
   ]
  },
  "pleiades:707624": {
@@ -7142,7 +7268,8 @@
    "Gerasa"
   ],
   "records": [
-   "CHA-360"
+   "CHA-360",
+   "SE359-043"
   ]
  },
  "local:CHA-361": {
@@ -7194,14 +7321,19 @@
   "pleiades_id": "678401",
   "attested_as": [
    "Caesarea",
-   "Caesarea Maritima"
+   "Caesarea Maritima",
+   "Caesarea in Palestine"
   ],
   "records": [
    "CHA-366",
    "CON-005",
    "C553-128",
    "NIC-027",
-   "S343-055"
+   "S343-055",
+   "A268-005",
+   "A341-006",
+   "SE359-013",
+   "J1672-028"
   ]
  },
  "pleiades:678378": {
@@ -7213,7 +7345,10 @@
   "records": [
    "CHA-367",
    "CON-009",
-   "NIC-037"
+   "NIC-037",
+   "A341-007",
+   "SE359-011",
+   "J1672-040"
   ]
  },
  "pleiades:530843": {
@@ -7292,7 +7427,8 @@
   "pleiades_id": "857177",
   "attested_as": [
    "Neocaesarea",
-   "Neocaesarea (Pontus)"
+   "Neocaesarea (Pontus)",
+   "Neocaesarea in Pontus"
   ],
   "records": [
    "CHA-376",
@@ -7304,7 +7440,9 @@
    "E449-131",
    "NIC-124",
    "N787-080",
-   "S343-085"
+   "S343-085",
+   "A268-009",
+   "H754-005"
   ]
  },
  "pleiades:857024": {
@@ -7367,7 +7505,8 @@
    "CHA-381",
    "CON-121",
    "C879-151",
-   "NIC-177"
+   "NIC-177",
+   "SE359-022"
   ]
  },
  "local:CHA-382": {
@@ -7406,7 +7545,8 @@
   "records": [
    "CHA-386",
    "C1590-068",
-   "C681-070"
+   "C681-070",
+   "L1274-020"
   ]
  },
  "pleiades:206960": {
@@ -7882,7 +8022,8 @@
  "pleiades:550812": {
   "pleiades_id": "550812",
   "attested_as": [
-   "Pergamum"
+   "Pergamum",
+   "Pergamon"
   ],
   "records": [
    "CHA-435",
@@ -7891,7 +8032,8 @@
    "EPH-074",
    "E449-095",
    "N787-112",
-   "S343-070"
+   "S343-070",
+   "L1274-041"
   ]
  },
  "pleiades:550403": {
@@ -8342,7 +8484,8 @@
   "records": [
    "C627-008",
    "O549-024",
-   "P614-059"
+   "P614-059",
+   "AR359-002"
   ]
  },
  "pleiades:177657": {
@@ -8570,7 +8713,8 @@
   "records": [
    "C627-031",
    "O511-012",
-   "P614-017"
+   "P614-017",
+   "SE359-002"
   ]
  },
  "pleiades:109218": {
@@ -8613,7 +8757,8 @@
   "records": [
    "C627-035",
    "O549-017",
-   "P614-064"
+   "P614-064",
+   "F794-007"
   ]
  },
  "pleiades:108776": {
@@ -8855,7 +9000,28 @@
    "Jerusalem"
   ],
   "records": [
-   "C1590-003"
+   "C1590-003",
+   "A268-004",
+   "A341-008",
+   "SE359-010",
+   "J1672-001",
+   "J1672-009",
+   "J1672-011",
+   "J1672-012",
+   "J1672-014",
+   "J1672-018",
+   "J1672-019",
+   "J1672-020",
+   "J1672-021",
+   "J1672-022",
+   "J1672-032",
+   "J1672-044",
+   "J1672-045",
+   "J1672-046",
+   "J1672-047",
+   "J1672-048",
+   "J1672-049",
+   "J1672-050"
   ]
  },
  "pleiades:530900": {
@@ -8927,7 +9093,8 @@
    "C681-016",
    "C869-021",
    "C879-054",
-   "NIC-198"
+   "NIC-198",
+   "L1274-019"
   ]
  },
  "pleiades:530794": {
@@ -9075,7 +9242,8 @@
    "Varna"
   ],
   "records": [
-   "C1590-048"
+   "C1590-048",
+   "M1666-012"
   ]
  },
  "pleiades:599667": {
@@ -9421,7 +9589,8 @@
   ],
   "records": [
    "CON-003",
-   "EPH-129"
+   "EPH-129",
+   "SE359-028"
   ]
  },
  "pleiades:687917": {
@@ -9440,14 +9609,16 @@
   "attested_as": [
    "Sebaste (Samaria)",
    "Sebaste",
-   "Sebaste [contested / corrupted Palestinian see]"
+   "Sebaste [contested / corrupted Palestinian see]",
+   "Sebaste in Palestine"
   ],
   "records": [
    "CON-008",
    "C553-165",
    "E449-083",
    "NIC-025",
-   "NIC-026"
+   "NIC-026",
+   "SE359-039"
   ]
  },
  "pleiades:687891": {
@@ -9465,14 +9636,17 @@
   "attested_as": [
    "Laodicea ad Mare",
    "Laodicea",
-   "Laodicea Major"
+   "Laodicea Major",
+   "Laodicea in Syria"
   ],
   "records": [
    "CON-023",
    "C553-098",
    "EPH-217",
    "NIC-052",
-   "S343-090"
+   "S343-090",
+   "A341-002",
+   "SE359-009"
   ]
  },
  "pleiades:668335": {
@@ -10453,7 +10627,8 @@
   ],
   "records": [
    "C553-143",
-   "NIC-020"
+   "NIC-020",
+   "SE359-038"
   ]
  },
  "pleiades:727235": {
@@ -10470,12 +10645,14 @@
   "pleiades_id": "373879",
   "attested_as": [
    "Ptolemais",
-   "Ptolemais (Cyrenaica)"
+   "Ptolemais (Cyrenaica)",
+   "Ptolemais in Libya"
   ],
   "records": [
    "C553-145",
    "EPH-115",
-   "NIC-019"
+   "NIC-019",
+   "SE359-026"
   ]
  },
  "pleiades:785975": {
@@ -10580,7 +10757,8 @@
    "Ravenna"
   ],
   "records": [
-   "C681-004"
+   "C681-004",
+   "R680-111"
   ]
  },
  "pleiades:452469": {
@@ -10590,18 +10768,21 @@
   ],
   "records": [
    "C681-006",
-   "L649-006"
+   "L649-006",
+   "R680-022"
   ]
  },
  "pleiades:452416": {
   "pleiades_id": "452416",
   "attested_as": [
-   "Rhegium"
+   "Rhegium",
+   "Reggio Calabria"
   ],
   "records": [
    "C681-007",
    "L649-075",
-   "N787-007"
+   "N787-007",
+   "R680-048"
   ]
  },
  "pleiades:570406": {
@@ -11344,12 +11525,14 @@
  "pleiades:452317": {
   "pleiades_id": "452317",
   "attested_as": [
-   "Croton"
+   "Croton",
+   "Crotone"
   ],
   "records": [
    "C869-094",
    "L649-058",
-   "N787-018"
+   "N787-018",
+   "R680-018"
   ]
  },
  "pleiades:531154": {
@@ -11381,7 +11564,8 @@
    "C869-097",
    "C879-036",
    "L649-021",
-   "N787-011"
+   "N787-011",
+   "R680-041"
   ]
  },
  "local:C869-098": {
@@ -11405,12 +11589,14 @@
  "pleiades:452466": {
   "pleiades_id": "452466",
   "attested_as": [
-   "Taurianum"
+   "Taurianum",
+   "Tauriana"
   ],
   "records": [
    "C869-102",
    "L649-035",
-   "N787-015"
+   "N787-015",
+   "R680-020"
   ]
  },
  "local:C879-018": {
@@ -11551,11 +11737,13 @@
  "pleiades:442615": {
   "pleiades_id": "442615",
   "attested_as": [
-   "Hydruntum"
+   "Hydruntum",
+   "Otranto"
   ],
   "records": [
    "C879-058",
-   "L649-068"
+   "L649-068",
+   "R680-015"
   ]
  },
  "local:C879-060": {
@@ -11612,7 +11800,8 @@
    "C879-076",
    "NIC-191",
    "N787-293",
-   "Q692-048"
+   "Q692-048",
+   "J1672-031"
   ]
  },
  "pleiades:609420": {
@@ -12705,7 +12894,8 @@
   "records": [
    "C879-271",
    "N787-164",
-   "Q692-055"
+   "Q692-055",
+   "SE359-023"
   ]
  },
  "local:C879-273": {
@@ -13096,7 +13286,11 @@
   ],
   "records": [
    "EPH-008",
-   "E449-005"
+   "E449-005",
+   "A341-014",
+   "SE359-008",
+   "L1274-006",
+   "L1274-008"
   ]
  },
  "pleiades:391966942": {
@@ -13125,7 +13319,8 @@
   ],
   "records": [
    "EPH-023",
-   "N787-208"
+   "N787-208",
+   "SE359-033"
   ]
  },
  "pleiades:481986": {
@@ -13149,10 +13344,12 @@
  "pleiades:687931": {
   "pleiades_id": "687931",
   "attested_as": [
-   "Joppa"
+   "Joppa",
+   "Jaffa"
   ],
   "records": [
-   "EPH-037"
+   "EPH-037",
+   "J1672-027"
   ]
  },
  "local:EPH-038": {
@@ -13384,7 +13581,8 @@
   "records": [
    "EPH-116",
    "NIC-010",
-   "S343-081"
+   "S343-081",
+   "SE359-037"
   ]
  },
  "pleiades:727244": {
@@ -13503,7 +13701,8 @@
   ],
   "records": [
    "EPH-134",
-   "NIC-011"
+   "NIC-011",
+   "SE359-041"
   ]
  },
  "pleiades:687872": {
@@ -13634,7 +13833,8 @@
    "Ostracine"
   ],
   "records": [
-   "EPH-149"
+   "EPH-149",
+   "SE359-029"
   ]
  },
  "local:EPH-150": {
@@ -13916,10 +14116,12 @@
  "pleiades:432815": {
   "pleiades_id": "432815",
   "attested_as": [
-   "Puteoli"
+   "Puteoli",
+   "Pozzuoli"
   ],
   "records": [
-   "E449-002"
+   "E449-002",
+   "R680-008"
   ]
  },
  "local:E449-017": {
@@ -14081,10 +14283,12 @@
  "pleiades:373732": {
   "pleiades_id": "373732",
   "attested_as": [
-   "Sozusa"
+   "Sozusa",
+   "Sozusa in Libya"
   ],
   "records": [
-   "E449-121"
+   "E449-121",
+   "SE359-040"
   ]
  },
  "local:E449-122": {
@@ -18590,10 +18794,12 @@
  "pleiades:393397": {
   "pleiades_id": "393397",
   "attested_as": [
-   "Caesena"
+   "Caesena",
+   "Cesena"
   ],
   "records": [
-   "L649-004"
+   "L649-004",
+   "R680-115"
   ]
  },
  "pleiades:393480": {
@@ -18609,10 +18815,13 @@
  "pleiades:422885": {
   "pleiades_id": "422885",
   "attested_as": [
-   "Albanum"
+   "Albanum",
+   "Albano"
   ],
   "records": [
-   "L649-007"
+   "L649-007",
+   "R680-025",
+   "L1274-003"
   ]
  },
  "local:L649-008": {
@@ -18636,19 +18845,23 @@
  "pleiades:452337": {
   "pleiades_id": "452337",
   "attested_as": [
-   "Vibo"
+   "Vibo",
+   "Vibo Valentia"
   ],
   "records": [
-   "L649-010"
+   "L649-010",
+   "R680-039"
   ]
  },
  "pleiades:413256": {
   "pleiades_id": "413256",
   "attested_as": [
-   "Pisaurum"
+   "Pisaurum",
+   "Pesaro"
   ],
   "records": [
-   "L649-011"
+   "L649-011",
+   "R680-096"
   ]
  },
  "pleiades:462279": {
@@ -18673,19 +18886,23 @@
  "pleiades:432839": {
   "pleiades_id": "432839",
   "attested_as": [
-   "Formiae"
+   "Formiae",
+   "Formia"
   ],
   "records": [
-   "L649-014"
+   "L649-014",
+   "R680-005"
   ]
  },
  "pleiades:423013": {
   "pleiades_id": "423013",
   "attested_as": [
-   "Praeneste"
+   "Praeneste",
+   "Palestrina"
   ],
   "records": [
-   "L649-015"
+   "L649-015",
+   "R680-029"
   ]
  },
  "pleiades:413228": {
@@ -18694,16 +18911,19 @@
    "Numana"
   ],
   "records": [
-   "L649-016"
+   "L649-016",
+   "R680-098"
   ]
  },
  "pleiades:413248": {
   "pleiades_id": "413248",
   "attested_as": [
-   "Perusia"
+   "Perusia",
+   "Perugia"
   ],
   "records": [
-   "L649-017"
+   "L649-017",
+   "R680-101"
   ]
  },
  "pleiades:413125": {
@@ -18712,25 +18932,30 @@
    "Falerii"
   ],
   "records": [
-   "L649-018"
+   "L649-018",
+   "R680-108"
   ]
  },
  "pleiades:413200": {
   "pleiades_id": "413200",
   "attested_as": [
-   "Mevania"
+   "Mevania",
+   "Bevagna"
   ],
   "records": [
-   "L649-019"
+   "L649-019",
+   "R680-103"
   ]
  },
  "pleiades:413328": {
   "pleiades_id": "413328",
   "attested_as": [
-   "Sutrium"
+   "Sutrium",
+   "Sutri"
   ],
   "records": [
-   "L649-020"
+   "L649-020",
+   "R680-106"
   ]
  },
  "pleiades:452296": {
@@ -18748,43 +18973,52 @@
    "Locri"
   ],
   "records": [
-   "L649-023"
+   "L649-023",
+   "R680-009"
   ]
  },
  "pleiades:462086": {
   "pleiades_id": "462086",
   "attested_as": [
-   "Agrigentum"
+   "Agrigentum",
+   "Agrigento"
   ],
   "records": [
-   "L649-024"
+   "L649-024",
+   "R680-047"
   ]
  },
  "pleiades:413096": {
   "pleiades_id": "413096",
   "attested_as": [
-   "Clusium"
+   "Clusium",
+   "Chiusi"
   ],
   "records": [
-   "L649-025"
+   "L649-025",
+   "R680-082"
   ]
  },
  "pleiades:403292": {
   "pleiades_id": "403292",
   "attested_as": [
-   "Volaterrae"
+   "Volaterrae",
+   "Volterra"
   ],
   "records": [
-   "L649-026"
+   "L649-026",
+   "R680-079"
   ]
  },
  "pleiades:403212": {
   "pleiades_id": "403212",
   "attested_as": [
-   "Populonium"
+   "Populonium",
+   "Populonia"
   ],
   "records": [
-   "L649-027"
+   "L649-027",
+   "R680-074"
   ]
  },
  "pleiades:413339": {
@@ -18799,19 +19033,23 @@
  "pleiades:423117": {
   "pleiades_id": "423117",
   "attested_as": [
-   "Velitrae"
+   "Velitrae",
+   "Velletri"
   ],
   "records": [
-   "L649-029"
+   "L649-029",
+   "R680-024"
   ]
  },
  "pleiades:413356": {
   "pleiades_id": "413356",
   "attested_as": [
-   "Tuscana"
+   "Tuscana",
+   "Tuscania"
   ],
   "records": [
-   "L649-030"
+   "L649-030",
+   "R680-083"
   ]
  },
  "pleiades:422932": {
@@ -18826,10 +19064,12 @@
  "pleiades:413320": {
   "pleiades_id": "413320",
   "attested_as": [
-   "Spoletium"
+   "Spoletium",
+   "Spoleto"
   ],
   "records": [
-   "L649-032"
+   "L649-032",
+   "R680-030"
   ]
  },
  "pleiades:442733": {
@@ -18844,10 +19084,12 @@
  "pleiades:413283": {
   "pleiades_id": "413283",
   "attested_as": [
-   "Reate"
+   "Reate",
+   "Rieti"
   ],
   "records": [
-   "L649-034"
+   "L649-034",
+   "R680-037"
   ]
  },
  "local:L649-036": {
@@ -18880,10 +19122,12 @@
  "pleiades:442810": {
   "pleiades_id": "442810",
   "attested_as": [
-   "Tarentum"
+   "Tarentum",
+   "Taranto"
   ],
   "records": [
-   "L649-039"
+   "L649-039",
+   "R680-016"
   ]
  },
  "pleiades:442797": {
@@ -18898,10 +19142,12 @@
  "pleiades:413012": {
   "pleiades_id": "413012",
   "attested_as": [
-   "Ameria"
+   "Ameria",
+   "Amelia"
   ],
   "records": [
-   "L649-041"
+   "L649-041",
+   "R680-109"
   ]
  },
  "pleiades:432830": {
@@ -18928,7 +19174,8 @@
    "Ancona"
   ],
   "records": [
-   "L649-045"
+   "L649-045",
+   "R680-100"
   ]
  },
  "local:L649-046": {
@@ -18943,19 +19190,23 @@
  "pleiades:413045": {
   "pleiades_id": "413045",
   "attested_as": [
-   "Auximum"
+   "Auximum",
+   "Osimo"
   ],
   "records": [
-   "L649-047"
+   "L649-047",
+   "R680-099"
   ]
  },
  "pleiades:403235": {
   "pleiades_id": "403235",
   "attested_as": [
-   "Luna"
+   "Luna",
+   "Luni"
   ],
   "records": [
-   "L649-048"
+   "L649-048",
+   "R680-071"
   ]
  },
  "pleiades:413132": {
@@ -18974,7 +19225,8 @@
   ],
   "records": [
    "L649-050",
-   "N787-021"
+   "N787-021",
+   "R680-046"
   ]
  },
  "pleiades:452274": {
@@ -18998,37 +19250,45 @@
  "pleiades:413060": {
   "pleiades_id": "413060",
   "attested_as": [
-   "Camerinum"
+   "Camerinum",
+   "Camerino"
   ],
   "records": [
-   "L649-053"
+   "L649-053",
+   "R680-032"
   ]
  },
  "pleiades:423081": {
   "pleiades_id": "423081",
   "attested_as": [
-   "Tibur"
+   "Tibur",
+   "Tivoli"
   ],
   "records": [
-   "L649-054"
+   "L649-054",
+   "R680-051"
   ]
  },
  "pleiades:432855": {
   "pleiades_id": "432855",
   "attested_as": [
-   "Fundi"
+   "Fundi",
+   "Fondi"
   ],
   "records": [
-   "L649-057"
+   "L649-057",
+   "R680-004"
   ]
  },
  "pleiades:413129": {
   "pleiades_id": "413129",
   "attested_as": [
-   "Fanum Fortunae"
+   "Fanum Fortunae",
+   "Fano"
   ],
   "records": [
-   "L649-059"
+   "L649-059",
+   "R680-097"
   ]
  },
  "pleiades:413037": {
@@ -19070,30 +19330,36 @@
  "pleiades:403234": {
   "pleiades_id": "403234",
   "attested_as": [
-   "Luca"
+   "Luca",
+   "Lucca"
   ],
   "records": [
    "L649-066",
-   "S343-007"
+   "S343-007",
+   "R680-072"
   ]
  },
  "pleiades:413288": {
   "pleiades_id": "413288",
   "attested_as": [
-   "Rusellae"
+   "Rusellae",
+   "Roselle"
   ],
   "records": [
-   "L649-067"
+   "L649-067",
+   "R680-076"
   ]
  },
  "pleiades:462506": {
   "pleiades_id": "462506",
   "attested_as": [
-   "Tauromenium"
+   "Tauromenium",
+   "Taormina"
   ],
   "records": [
    "L649-069",
-   "N787-009"
+   "N787-009",
+   "R680-044"
   ]
  },
  "pleiades:462410": {
@@ -19109,10 +19375,13 @@
  "pleiades:413354": {
   "pleiades_id": "413354",
   "attested_as": [
-   "Tuder"
+   "Tuder",
+   "Todi"
   ],
   "records": [
-   "L649-071"
+   "L649-071",
+   "R680-102",
+   "F794-001"
   ]
  },
  "pleiades:462254": {
@@ -19127,10 +19396,12 @@
  "pleiades:423072": {
   "pleiades_id": "423072",
   "attested_as": [
-   "Signia"
+   "Signia",
+   "Segni"
   ],
   "records": [
-   "L649-073"
+   "L649-073",
+   "R680-086"
   ]
  },
  "pleiades:452439": {
@@ -19148,25 +19419,30 @@
    "Cumae"
   ],
   "records": [
-   "L649-076"
+   "L649-076",
+   "R680-006"
   ]
  },
  "pleiades:433143": {
   "pleiades_id": "433143",
   "attested_as": [
-   "Tarracina"
+   "Tarracina",
+   "Terracina"
   ],
   "records": [
-   "L649-077"
+   "L649-077",
+   "R680-003"
   ]
  },
  "pleiades:422833": {
   "pleiades_id": "422833",
   "attested_as": [
-   "Anagnia"
+   "Anagnia",
+   "Anagni"
   ],
   "records": [
-   "L649-078"
+   "L649-078",
+   "R680-084"
   ]
  },
  "pleiades:413054": {
@@ -19175,7 +19451,8 @@
    "Blera"
   ],
   "records": [
-   "L649-079"
+   "L649-079",
+   "R680-104"
   ]
  },
  "pleiades:413135": {
@@ -19190,10 +19467,12 @@
  "pleiades:413225": {
   "pleiades_id": "413225",
   "attested_as": [
-   "Narnia"
+   "Narnia",
+   "Narni"
   ],
   "records": [
-   "L649-081"
+   "L649-081",
+   "R680-105"
   ]
  },
  "pleiades:462527": {
@@ -19211,7 +19490,8 @@
    "Nomentum"
   ],
   "records": [
-   "L649-083"
+   "L649-083",
+   "R680-027"
   ]
  },
  "pleiades:432941": {
@@ -19220,43 +19500,53 @@
    "Misenum"
   ],
   "records": [
-   "L649-084"
+   "L649-084",
+   "R680-007"
   ]
  },
  "pleiades:413224": {
   "pleiades_id": "413224",
   "attested_as": [
-   "Nepet"
+   "Nepet",
+   "Nepi"
   ],
   "records": [
-   "L649-085"
+   "L649-085",
+   "R680-107"
   ]
  },
  "pleiades:433014": {
   "pleiades_id": "433014",
   "attested_as": [
-   "Neapolis"
+   "Neapolis",
+   "Naples"
   ],
   "records": [
-   "L649-086"
+   "L649-086",
+   "R680-010",
+   "F794-002"
   ]
  },
  "pleiades:462513": {
   "pleiades_id": "462513",
   "attested_as": [
-   "Thermae Himeraeae"
+   "Thermae Himeraeae",
+   "Termini Imerese"
   ],
   "records": [
-   "L649-087"
+   "L649-087",
+   "R680-042"
   ]
  },
  "pleiades:403253": {
   "pleiades_id": "403253",
   "attested_as": [
-   "Pisae"
+   "Pisae",
+   "Pisa"
   ],
   "records": [
-   "L649-088"
+   "L649-088",
+   "R680-073"
   ]
  },
  "pleiades:472096": {
@@ -19289,46 +19579,56 @@
  "pleiades:393421": {
   "pleiades_id": "393421",
   "attested_as": [
-   "Bononia"
+   "Bononia",
+   "Bologna"
   ],
   "records": [
-   "L649-094"
+   "L649-094",
+   "R680-114"
   ]
  },
  "pleiades:393427": {
   "pleiades_id": "393427",
   "attested_as": [
-   "Forum Popilii"
+   "Forum Popilii",
+   "Forlimpopoli"
   ],
   "records": [
-   "L649-095"
+   "L649-095",
+   "R680-123"
   ]
  },
  "pleiades:197448": {
   "pleiades_id": "197448",
   "attested_as": [
-   "Pola"
+   "Pola",
+   "Pula"
   ],
   "records": [
-   "L649-096"
+   "L649-096",
+   "R680-088"
   ]
  },
  "pleiades:393420": {
   "pleiades_id": "393420",
   "attested_as": [
-   "Faventia"
+   "Faventia",
+   "Faenza"
   ],
   "records": [
-   "L649-097"
+   "L649-097",
+   "R680-116"
   ]
  },
  "pleiades:413306": {
   "pleiades_id": "413306",
   "attested_as": [
-   "Sassina"
+   "Sassina",
+   "Sarsina"
   ],
   "records": [
-   "L649-098"
+   "L649-098",
+   "R680-112"
   ]
  },
  "pleiades:678121": {
@@ -19343,10 +19643,12 @@
  "pleiades:383633": {
   "pleiades_id": "383633",
   "attested_as": [
-   "Dertona"
+   "Dertona",
+   "Tortona"
   ],
   "records": [
-   "L649-103"
+   "L649-103",
+   "R680-064"
   ]
  },
  "pleiades:413213": {
@@ -19370,10 +19672,12 @@
  "pleiades:393426": {
   "pleiades_id": "393426",
   "attested_as": [
-   "Forum Livii"
+   "Forum Livii",
+   "Forlì"
   ],
   "records": [
-   "L649-106"
+   "L649-106",
+   "R680-118"
   ]
  },
  "pleiades:413163": {
@@ -19402,7 +19706,8 @@
   ],
   "records": [
    "NIC-001",
-   "S343-001"
+   "S343-001",
+   "T589-029"
   ]
  },
  "pleiades:442518": {
@@ -19417,10 +19722,12 @@
  "pleiades:207447": {
   "pleiades_id": "207447",
   "attested_as": [
-   "Pannonia (Sirmium / Stridon)"
+   "Pannonia (Sirmium / Stridon)",
+   "Sirmium"
   ],
   "records": [
-   "NIC-201"
+   "NIC-201",
+   "AR359-009"
   ]
  },
  "pleiades:481987": {
@@ -19649,7 +19956,8 @@
    "Paraetonium"
   ],
   "records": [
-   "NIC-021"
+   "NIC-021",
+   "SE359-017"
   ]
  },
  "pleiades:716595": {
@@ -19664,19 +19972,24 @@
  "pleiades:678301": {
   "pleiades_id": "678301",
   "attested_as": [
-   "Flavia Neapolis"
+   "Flavia Neapolis",
+   "Nablus"
   ],
   "records": [
-   "NIC-024"
+   "NIC-024",
+   "J1672-008",
+   "J1672-033"
   ]
  },
  "pleiades:687854": {
   "pleiades_id": "687854",
   "attested_as": [
-   "Eleutheropolis (Betogabris)"
+   "Eleutheropolis (Betogabris)",
+   "Eleutheropolis"
   ],
   "records": [
-   "NIC-032"
+   "NIC-032",
+   "SE359-015"
   ]
  },
  "pleiades:678266": {
@@ -19868,7 +20181,8 @@
    "Catania"
   ],
   "records": [
-   "N787-008"
+   "N787-008",
+   "R680-045"
   ]
  },
  "local:N787-013": {
@@ -20907,7 +21221,8 @@
    "Tongeren"
   ],
   "records": [
-   "O549-015"
+   "O549-015",
+   "AR359-003"
   ]
  },
  "pleiades:157952": {
@@ -20943,7 +21258,8 @@
    "Toulon"
   ],
   "records": [
-   "O549-034"
+   "O549-034",
+   "R680-053"
   ]
  },
  "pleiades:157861": {
@@ -20981,7 +21297,8 @@
   ],
   "records": [
    "O549-041",
-   "P614-056"
+   "P614-056",
+   "R680-049"
   ]
  },
  "pleiades:246173": {
@@ -22007,10 +22324,12 @@
  "pleiades:265855": {
   "pleiades_id": "265855",
   "attested_as": [
-   "Castulo"
+   "Castulo",
+   "Cástulo"
   ],
   "records": [
-   "S343-002"
+   "S343-002",
+   "T589-052"
   ]
  },
  "pleiades:236352": {
@@ -22019,7 +22338,8 @@
    "Astorga"
   ],
   "records": [
-   "S343-004"
+   "S343-004",
+   "T589-058"
   ]
  },
  "pleiades:246343": {
@@ -22028,7 +22348,8 @@
    "Barcelona"
   ],
   "records": [
-   "S343-006"
+   "S343-006",
+   "T589-006"
   ]
  },
  "pleiades:491687": {
@@ -22043,10 +22364,12 @@
  "pleiades:432721": {
   "pleiades_id": "432721",
   "attested_as": [
-   "Beneventum"
+   "Beneventum",
+   "Benevento"
   ],
   "records": [
-   "S343-014"
+   "S343-014",
+   "R680-012"
   ]
  },
  "pleiades:383816": {
@@ -22124,10 +22447,12 @@
  "pleiades:383603": {
   "pleiades_id": "383603",
   "attested_as": [
-   "Brixia"
+   "Brixia",
+   "Brescia"
   ],
   "records": [
-   "S343-041"
+   "S343-041",
+   "R680-063"
   ]
  },
  "pleiades:197504": {
@@ -22208,7 +22533,8 @@
    "Mursa"
   ],
   "records": [
-   "S343-097"
+   "S343-097",
+   "AR359-008"
   ]
  },
  "pleiades:894178": {
@@ -22464,14 +22790,16 @@
  "pleiades:894043": {
   "pleiades_id": "894043",
   "attested_as": [
-   "Peroz-Shabur"
+   "Peroz-Shabur",
+   "Peroz-Shapur"
   ],
   "records": [
    "S486-021",
    "S497-028",
    "S576-014",
    "S605-017",
-   "S554-007"
+   "S554-007",
+   "DV506-010"
   ]
  },
  "pleiades:894099": {
@@ -23761,6 +24089,1636 @@
   ],
   "records": [
    "S554-036"
+  ]
+ },
+ "pleiades:413058": {
+  "pleiades_id": "413058",
+  "attested_as": [
+   "Cagli"
+  ],
+  "records": [
+   "AR359-004"
+  ]
+ },
+ "pleiades:207443": {
+  "pleiades_id": "207443",
+  "attested_as": [
+   "Singidunum"
+  ],
+  "records": [
+   "AR359-007"
+  ]
+ },
+ "pleiades:678185": {
+  "pleiades_id": "678185",
+  "attested_as": [
+   "Hippos"
+  ],
+  "records": [
+   "SE359-025"
+  ]
+ },
+ "local:SE359-032": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Polychalanda"
+  ],
+  "records": [
+   "SE359-032"
+  ]
+ },
+ "local:SE359-034": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Themisonium"
+  ],
+  "records": [
+   "SE359-034"
+  ]
+ },
+ "local:SE359-046": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Diocletianopolis in Palestine"
+  ],
+  "records": [
+   "SE359-046"
+  ]
+ },
+ "pleiades:697725": {
+  "pleiades_id": "697725",
+  "attested_as": [
+   "Petra"
+  ],
+  "records": [
+   "SE359-047",
+   "J1672-002",
+   "J1672-038"
+  ]
+ },
+ "pleiades:863780": {
+  "pleiades_id": "863780",
+  "attested_as": [
+   "Dvin"
+  ],
+  "records": [
+   "DV506-001",
+   "DV607-001"
+  ]
+ },
+ "local:DV506-002": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Tarawn"
+  ],
+  "records": [
+   "DV506-002"
+  ]
+ },
+ "local:DV506-003": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Hark"
+  ],
+  "records": [
+   "DV506-003"
+  ]
+ },
+ "local:DV506-004": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bznunik"
+  ],
+  "records": [
+   "DV506-004"
+  ]
+ },
+ "local:DV506-005": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Khorkhorunik"
+  ],
+  "records": [
+   "DV506-005"
+  ]
+ },
+ "pleiades:874643": {
+  "pleiades_id": "874643",
+  "attested_as": [
+   "Basean"
+  ],
+  "records": [
+   "DV506-006",
+   "DV506-007",
+   "DV607-002"
+  ]
+ },
+ "local:DV506-008": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Arsharunik"
+  ],
+  "records": [
+   "DV506-008"
+  ]
+ },
+ "local:DV506-009": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Beth Arsham"
+  ],
+  "records": [
+   "DV506-009"
+  ]
+ },
+ "local:T589-001": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Toledo"
+  ],
+  "records": [
+   "T589-001"
+  ]
+ },
+ "pleiades:256210": {
+  "pleiades_id": "256210",
+  "attested_as": [
+   "Seville"
+  ],
+  "records": [
+   "T589-003"
+  ]
+ },
+ "local:T589-004": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Narbonne"
+  ],
+  "records": [
+   "T589-004"
+  ]
+ },
+ "local:T589-005": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Braga"
+  ],
+  "records": [
+   "T589-005"
+  ]
+ },
+ "pleiades:266090": {
+  "pleiades_id": "266090",
+  "attested_as": [
+   "Valencia"
+  ],
+  "records": [
+   "T589-007",
+   "T589-032",
+   "T589-051"
+  ]
+ },
+ "pleiades:265990": {
+  "pleiades_id": "265990",
+  "attested_as": [
+   "Oretum"
+  ],
+  "records": [
+   "T589-008"
+  ]
+ },
+ "local:T589-009": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Béziers"
+  ],
+  "records": [
+   "T589-009"
+  ]
+ },
+ "pleiades:256358": {
+  "pleiades_id": "256358",
+  "attested_as": [
+   "Beja"
+  ],
+  "records": [
+   "T589-010"
+  ]
+ },
+ "pleiades:265970": {
+  "pleiades_id": "265970",
+  "attested_as": [
+   "Mentesa"
+  ],
+  "records": [
+   "T589-011"
+  ]
+ },
+ "pleiades:266018": {
+  "pleiades_id": "266018",
+  "attested_as": [
+   "Játiva"
+  ],
+  "records": [
+   "T589-012"
+  ]
+ },
+ "pleiades:256345": {
+  "pleiades_id": "256345",
+  "attested_as": [
+   "Faro"
+  ],
+  "records": [
+   "T589-013"
+  ]
+ },
+ "pleiades:246712": {
+  "pleiades_id": "246712",
+  "attested_as": [
+   "Tarazona"
+  ],
+  "records": [
+   "T589-014"
+  ]
+ },
+ "pleiades:246539": {
+  "pleiades_id": "246539",
+  "attested_as": [
+   "Huesca"
+  ],
+  "records": [
+   "T589-015"
+  ]
+ },
+ "pleiades:236692": {
+  "pleiades_id": "236692",
+  "attested_as": [
+   "Tuy"
+  ],
+  "records": [
+   "T589-016",
+   "T589-047"
+  ]
+ },
+ "local:T589-017": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Lisbon"
+  ],
+  "records": [
+   "T589-017"
+  ]
+ },
+ "pleiades:246377": {
+  "pleiades_id": "246377",
+  "attested_as": [
+   "Egara"
+  ],
+  "records": [
+   "T589-018"
+  ]
+ },
+ "pleiades:265919": {
+  "pleiades_id": "265919",
+  "attested_as": [
+   "Cabra"
+  ],
+  "records": [
+   "T589-019"
+  ]
+ },
+ "local:T589-020": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Elne"
+  ],
+  "records": [
+   "T589-020"
+  ]
+ },
+ "pleiades:246431": {
+  "pleiades_id": "246431",
+  "attested_as": [
+   "Lleida"
+  ],
+  "records": [
+   "T589-021"
+  ]
+ },
+ "pleiades:236454": {
+  "pleiades_id": "236454",
+  "attested_as": [
+   "Dume"
+  ],
+  "records": [
+   "T589-022"
+  ]
+ },
+ "pleiades:266036": {
+  "pleiades_id": "266036",
+  "attested_as": [
+   "Segorbe"
+  ],
+  "records": [
+   "T589-023"
+  ]
+ },
+ "pleiades:236384": {
+  "pleiades_id": "236384",
+  "attested_as": [
+   "Britonia"
+  ],
+  "records": [
+   "T589-024"
+  ]
+ },
+ "local:T589-026": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Porto"
+  ],
+  "records": [
+   "T589-026"
+  ]
+ },
+ "local:T589-027": {
+  "pleiades_id": null,
+  "attested_as": [
+   "La Seu d’Urgell"
+  ],
+  "records": [
+   "T589-027"
+  ]
+ },
+ "pleiades:246206": {
+  "pleiades_id": "246206",
+  "attested_as": [
+   "Oca"
+  ],
+  "records": [
+   "T589-028"
+  ]
+ },
+ "pleiades:265921": {
+  "pleiades_id": "265921",
+  "attested_as": [
+   "Elvira"
+  ],
+  "records": [
+   "T589-030",
+   "T589-044"
+  ]
+ },
+ "pleiades:246384": {
+  "pleiades_id": "246384",
+  "attested_as": [
+   "Arcavica"
+  ],
+  "records": [
+   "T589-031"
+  ]
+ },
+ "pleiades:236722": {
+  "pleiades_id": "236722",
+  "attested_as": [
+   "Viseu"
+  ],
+  "records": [
+   "T589-033"
+  ]
+ },
+ "pleiades:236504": {
+  "pleiades_id": "236504",
+  "attested_as": [
+   "Lamego"
+  ],
+  "records": [
+   "T589-034"
+  ]
+ },
+ "pleiades:246212": {
+  "pleiades_id": "246212",
+  "attested_as": [
+   "Vic"
+  ],
+  "records": [
+   "T589-035"
+  ]
+ },
+ "pleiades:236491": {
+  "pleiades_id": "236491",
+  "attested_as": [
+   "Iria Flavia"
+  ],
+  "records": [
+   "T589-036"
+  ]
+ },
+ "local:T589-037": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Carcassonne"
+  ],
+  "records": [
+   "T589-037"
+  ]
+ },
+ "pleiades:256221": {
+  "pleiades_id": "256221",
+  "attested_as": [
+   "Niebla"
+  ],
+  "records": [
+   "T589-038"
+  ]
+ },
+ "local:T589-039": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Salamanca"
+  ],
+  "records": [
+   "T589-039"
+  ]
+ },
+ "pleiades:256231": {
+  "pleiades_id": "256231",
+  "attested_as": [
+   "Itálica"
+  ],
+  "records": [
+   "T589-040"
+  ]
+ },
+ "pleiades:246369": {
+  "pleiades_id": "246369",
+  "attested_as": [
+   "Tortosa"
+  ],
+  "records": [
+   "T589-041",
+   "T589-042"
+  ]
+ },
+ "pleiades:236525": {
+  "pleiades_id": "236525",
+  "attested_as": [
+   "Lugo"
+  ],
+  "records": [
+   "T589-045"
+  ]
+ },
+ "local:T589-046": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Segovia"
+  ],
+  "records": [
+   "T589-046"
+  ]
+ },
+ "local:T589-048": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Agde"
+  ],
+  "records": [
+   "T589-048"
+  ]
+ },
+ "local:T589-049": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Porto"
+  ],
+  "records": [
+   "T589-049"
+  ]
+ },
+ "pleiades:265765": {
+  "pleiades_id": "265765",
+  "attested_as": [
+   "Guadix"
+  ],
+  "records": [
+   "T589-050"
+  ]
+ },
+ "pleiades:266070": {
+  "pleiades_id": "266070",
+  "attested_as": [
+   "Martos"
+  ],
+  "records": [
+   "T589-053"
+  ]
+ },
+ "pleiades:246639": {
+  "pleiades_id": "246639",
+  "attested_as": [
+   "Sigüenza"
+  ],
+  "records": [
+   "T589-054"
+  ]
+ },
+ "local:T589-055": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Calahorra"
+  ],
+  "records": [
+   "T589-055"
+  ]
+ },
+ "local:T589-056": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Girona"
+  ],
+  "records": [
+   "T589-056"
+  ]
+ },
+ "local:T589-057": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Coimbra"
+  ],
+  "records": [
+   "T589-057"
+  ]
+ },
+ "local:T589-059": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Lodève"
+  ],
+  "records": [
+   "T589-059"
+  ]
+ },
+ "pleiades:246567": {
+  "pleiades_id": "246567",
+  "attested_as": [
+   "Pamplona"
+  ],
+  "records": [
+   "T589-060"
+  ]
+ },
+ "pleiades:256087": {
+  "pleiades_id": "256087",
+  "attested_as": [
+   "Coria"
+  ],
+  "records": [
+   "T589-061"
+  ]
+ },
+ "pleiades:246382": {
+  "pleiades_id": "246382",
+  "attested_as": [
+   "Ampurias"
+  ],
+  "records": [
+   "T589-062"
+  ]
+ },
+ "pleiades:255996": {
+  "pleiades_id": "255996",
+  "attested_as": [
+   "Écija"
+  ],
+  "records": [
+   "T589-063"
+  ]
+ },
+ "local:T589-064": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ourense"
+  ],
+  "records": [
+   "T589-064"
+  ]
+ },
+ "local:T589-065": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Maguelone"
+  ],
+  "records": [
+   "T589-065"
+  ]
+ },
+ "local:T589-066": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Nîmes"
+  ],
+  "records": [
+   "T589-066"
+  ]
+ },
+ "local:DV607-003": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Siunik"
+  ],
+  "records": [
+   "DV607-003"
+  ]
+ },
+ "local:DV607-004": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Amatunik"
+  ],
+  "records": [
+   "DV607-004"
+  ]
+ },
+ "local:DV607-005": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Andzevatsik"
+  ],
+  "records": [
+   "DV607-005"
+  ]
+ },
+ "local:DV607-006": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Goghtn"
+  ],
+  "records": [
+   "DV607-006"
+  ]
+ },
+ "local:DV607-007": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bznunik"
+  ],
+  "records": [
+   "DV607-007"
+  ]
+ },
+ "local:DV607-008": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Khorkhorunik"
+  ],
+  "records": [
+   "DV607-008"
+  ]
+ },
+ "local:DV607-009": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Apahunik"
+  ],
+  "records": [
+   "DV607-009"
+  ]
+ },
+ "local:DV607-010": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bagrevand"
+  ],
+  "records": [
+   "DV607-010"
+  ]
+ },
+ "local:DV607-011": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Vanand"
+  ],
+  "records": [
+   "DV607-011"
+  ]
+ },
+ "local:DV607-012": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Vagharshapat"
+  ],
+  "records": [
+   "DV607-012"
+  ]
+ },
+ "local:DV607-013": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Vagharshapat"
+  ],
+  "records": [
+   "DV607-013"
+  ]
+ },
+ "local:DV607-014": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Oshakan"
+  ],
+  "records": [
+   "DV607-014"
+  ]
+ },
+ "local:DV607-015": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Yeghvard"
+  ],
+  "records": [
+   "DV607-015"
+  ]
+ },
+ "pleiades:863922": {
+  "pleiades_id": "863922",
+  "attested_as": [
+   "Yerevan"
+  ],
+  "records": [
+   "DV607-016"
+  ]
+ },
+ "pleiades:863795": {
+  "pleiades_id": "863795",
+  "attested_as": [
+   "Garni"
+  ],
+  "records": [
+   "DV607-017"
+  ]
+ },
+ "local:DV607-018": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Aramus"
+  ],
+  "records": [
+   "DV607-018"
+  ]
+ },
+ "local:DV607-019": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Parpi"
+  ],
+  "records": [
+   "DV607-019"
+  ]
+ },
+ "local:DV607-020": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Aruch"
+  ],
+  "records": [
+   "DV607-020"
+  ]
+ },
+ "local:DV607-021": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Aruch"
+  ],
+  "records": [
+   "DV607-021"
+  ]
+ },
+ "local:DV607-022": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Dariunk"
+  ],
+  "records": [
+   "DV607-022"
+  ]
+ },
+ "local:DV607-023": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bagaran"
+  ],
+  "records": [
+   "DV607-023"
+  ]
+ },
+ "local:DV607-024": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Avan"
+  ],
+  "records": [
+   "DV607-024"
+  ]
+ },
+ "pleiades:955155101": {
+  "pleiades_id": "955155101",
+  "attested_as": [
+   "Ptghni"
+  ],
+  "records": [
+   "DV607-025"
+  ]
+ },
+ "local:R680-011": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Nola"
+  ],
+  "records": [
+   "R680-011"
+  ]
+ },
+ "local:R680-014": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Cosenza"
+  ],
+  "records": [
+   "R680-014"
+  ]
+ },
+ "pleiades:452457": {
+  "pleiades_id": "452457",
+  "attested_as": [
+   "Thurii"
+  ],
+  "records": [
+   "R680-017"
+  ]
+ },
+ "local:R680-019": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Squillace"
+  ],
+  "records": [
+   "R680-019"
+  ]
+ },
+ "local:R680-021": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Tropea"
+  ],
+  "records": [
+   "R680-021"
+  ]
+ },
+ "local:R680-023": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Sorrento"
+  ],
+  "records": [
+   "R680-023"
+  ]
+ },
+ "pleiades:423054": {
+  "pleiades_id": "423054",
+  "attested_as": [
+   "Silva Candida"
+  ],
+  "records": [
+   "R680-026"
+  ]
+ },
+ "pleiades:413002": {
+  "pleiades_id": "413002",
+  "attested_as": [
+   "Jesi"
+  ],
+  "records": [
+   "R680-031"
+  ]
+ },
+ "pleiades:413151": {
+  "pleiades_id": "413151",
+  "attested_as": [
+   "Foligno"
+  ],
+  "records": [
+   "R680-033"
+  ]
+ },
+ "pleiades:413147": {
+  "pleiades_id": "413147",
+  "attested_as": [
+   "Forum Flaminii"
+  ],
+  "records": [
+   "R680-034"
+  ]
+ },
+ "pleiades:413229": {
+  "pleiades_id": "413229",
+  "attested_as": [
+   "Norcia"
+  ],
+  "records": [
+   "R680-035"
+  ]
+ },
+ "pleiades:413046": {
+  "pleiades_id": "413046",
+  "attested_as": [
+   "Furconium"
+  ],
+  "records": [
+   "R680-038"
+  ]
+ },
+ "pleiades:462379": {
+  "pleiades_id": "462379",
+  "attested_as": [
+   "Milazzo"
+  ],
+  "records": [
+   "R680-043"
+  ]
+ },
+ "local:R680-055": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bergamo"
+  ],
+  "records": [
+   "R680-055"
+  ]
+ },
+ "pleiades:383691": {
+  "pleiades_id": "383691",
+  "attested_as": [
+   "Lodi"
+  ],
+  "records": [
+   "R680-056"
+  ]
+ },
+ "local:R680-057": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Pavia"
+  ],
+  "records": [
+   "R680-057"
+  ]
+ },
+ "local:R680-058": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Acqui"
+  ],
+  "records": [
+   "R680-058"
+  ]
+ },
+ "pleiades:383628": {
+  "pleiades_id": "383628",
+  "attested_as": [
+   "Cremona"
+  ],
+  "records": [
+   "R680-059"
+  ]
+ },
+ "local:R680-060": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Novara"
+  ],
+  "records": [
+   "R680-060"
+  ]
+ },
+ "local:R680-061": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ivrea"
+  ],
+  "records": [
+   "R680-061"
+  ]
+ },
+ "local:R680-062": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Genoa"
+  ],
+  "records": [
+   "R680-062"
+  ]
+ },
+ "local:R680-065": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Asti"
+  ],
+  "records": [
+   "R680-065"
+  ]
+ },
+ "local:R680-066": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Valva"
+  ],
+  "records": [
+   "R680-066"
+  ]
+ },
+ "local:R680-067": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Albenga"
+  ],
+  "records": [
+   "R680-067"
+  ]
+ },
+ "local:R680-068": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Vercelli"
+  ],
+  "records": [
+   "R680-068"
+  ]
+ },
+ "local:R680-069": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Turin"
+  ],
+  "records": [
+   "R680-069"
+  ]
+ },
+ "local:R680-070": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ventimiglia"
+  ],
+  "records": [
+   "R680-070"
+  ]
+ },
+ "local:R680-075": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Florence"
+  ],
+  "records": [
+   "R680-075"
+  ]
+ },
+ "local:R680-077": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Arezzo"
+  ],
+  "records": [
+   "R680-077"
+  ]
+ },
+ "local:R680-078": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Siena"
+  ],
+  "records": [
+   "R680-078"
+  ]
+ },
+ "local:R680-080": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Sovana"
+  ],
+  "records": [
+   "R680-080"
+  ]
+ },
+ "pleiades:413389": {
+  "pleiades_id": "413389",
+  "attested_as": [
+   "Bolsena"
+  ],
+  "records": [
+   "R680-081"
+  ]
+ },
+ "pleiades:432664": {
+  "pleiades_id": "432664",
+  "attested_as": [
+   "Alatri"
+  ],
+  "records": [
+   "R680-085"
+  ]
+ },
+ "pleiades:197427": {
+  "pleiades_id": "197427",
+  "attested_as": [
+   "Poreč"
+  ],
+  "records": [
+   "R680-089"
+  ]
+ },
+ "local:R680-090": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ceneda"
+  ],
+  "records": [
+   "R680-090"
+  ]
+ },
+ "local:R680-091": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Trieste"
+  ],
+  "records": [
+   "R680-091"
+  ]
+ },
+ "pleiades:393459": {
+  "pleiades_id": "393459",
+  "attested_as": [
+   "Oderzo"
+  ],
+  "records": [
+   "R680-092"
+  ]
+ },
+ "local:R680-093": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Padua"
+  ],
+  "records": [
+   "R680-093"
+  ]
+ },
+ "pleiades:393374": {
+  "pleiades_id": "393374",
+  "attested_as": [
+   "Altino"
+  ],
+  "records": [
+   "R680-094"
+  ]
+ },
+ "local:R680-095": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Rimini"
+  ],
+  "records": [
+   "R680-095"
+  ]
+ },
+ "pleiades:413268": {
+  "pleiades_id": "413268",
+  "attested_as": [
+   "Bomarzo"
+  ],
+  "records": [
+   "R680-110"
+  ]
+ },
+ "local:R680-113": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Imola"
+  ],
+  "records": [
+   "R680-113"
+  ]
+ },
+ "local:R680-117": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Voghenza"
+  ],
+  "records": [
+   "R680-117"
+  ]
+ },
+ "local:R680-119": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Piacenza"
+  ],
+  "records": [
+   "R680-119"
+  ]
+ },
+ "local:R680-120": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Reggio Emilia"
+  ],
+  "records": [
+   "R680-120"
+  ]
+ },
+ "local:R680-121": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Modena"
+  ],
+  "records": [
+   "R680-121"
+  ]
+ },
+ "local:R680-122": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Parma"
+  ],
+  "records": [
+   "R680-122"
+  ]
+ },
+ "local:F794-010": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Urgell"
+  ],
+  "records": [
+   "F794-010"
+  ]
+ },
+ "local:F794-011": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Toledo"
+  ],
+  "records": [
+   "F794-011"
+  ]
+ },
+ "pleiades:423108": {
+  "pleiades_id": "423108",
+  "attested_as": [
+   "Tusculum"
+  ],
+  "records": [
+   "L1274-004"
+  ]
+ },
+ "local:L1274-028": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Christianoupolis"
+  ],
+  "records": [
+   "L1274-028"
+  ]
+ },
+ "local:L1274-033": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Parion"
+  ],
+  "records": [
+   "L1274-033"
+  ]
+ },
+ "local:L1274-040": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Lopadion"
+  ],
+  "records": [
+   "L1274-040"
+  ]
+ },
+ "local:M1666-001": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Moscow"
+  ],
+  "records": [
+   "M1666-001"
+  ]
+ },
+ "local:M1666-004": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Novgorod"
+  ],
+  "records": [
+   "M1666-004"
+  ]
+ },
+ "local:M1666-006": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Kazan"
+  ],
+  "records": [
+   "M1666-006"
+  ]
+ },
+ "local:M1666-009": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Rostov"
+  ],
+  "records": [
+   "M1666-009"
+  ]
+ },
+ "local:M1666-011": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Krutitsy"
+  ],
+  "records": [
+   "M1666-011"
+  ]
+ },
+ "local:M1666-015": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Vologda"
+  ],
+  "records": [
+   "M1666-015"
+  ]
+ },
+ "local:M1666-016": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Astrakhan"
+  ],
+  "records": [
+   "M1666-016"
+  ]
+ },
+ "pleiades:746815": {
+  "pleiades_id": "746815",
+  "attested_as": [
+   "Sinai"
+  ],
+  "records": [
+   "M1666-017"
+  ]
+ },
+ "local:M1666-018": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Smolensk"
+  ],
+  "records": [
+   "M1666-018"
+  ]
+ },
+ "local:M1666-019": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Suzdal"
+  ],
+  "records": [
+   "M1666-019"
+  ]
+ },
+ "local:M1666-020": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ryazan"
+  ],
+  "records": [
+   "M1666-020"
+  ]
+ },
+ "local:M1666-021": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Tver"
+  ],
+  "records": [
+   "M1666-021"
+  ]
+ },
+ "local:M1666-022": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Pskov"
+  ],
+  "records": [
+   "M1666-022"
+  ]
+ },
+ "local:M1666-023": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Pogoniani"
+  ],
+  "records": [
+   "M1666-023"
+  ]
+ },
+ "local:M1666-024": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Kolomna"
+  ],
+  "records": [
+   "M1666-024"
+  ]
+ },
+ "local:M1666-025": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Chernihiv"
+  ],
+  "records": [
+   "M1666-025"
+  ]
+ },
+ "local:M1666-026": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Vyatka"
+  ],
+  "records": [
+   "M1666-026"
+  ]
+ },
+ "local:M1666-027": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Mstislavl"
+  ],
+  "records": [
+   "M1666-027"
+  ]
+ },
+ "local:M1666-028": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Belgorod"
+  ],
+  "records": [
+   "M1666-028"
+  ]
+ },
+ "local:M1666-029": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Moscow"
+  ],
+  "records": [
+   "M1666-029"
+  ]
+ },
+ "pleiades:678299": {
+  "pleiades_id": "678299",
+  "attested_as": [
+   "Nazareth"
+  ],
+  "records": [
+   "J1672-003"
+  ]
+ },
+ "local:J1672-005": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bethlehem"
+  ],
+  "records": [
+   "J1672-005"
+  ]
+ },
+ "local:J1672-013": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bethlehem"
+  ],
+  "records": [
+   "J1672-013"
+  ]
+ },
+ "pleiades:687969": {
+  "pleiades_id": "687969",
+  "attested_as": [
+   "Mar Saba"
+  ],
+  "records": [
+   "J1672-015"
+  ]
+ },
+ "local:J1672-016": {
+  "pleiades_id": null,
+  "attested_as": [
+   "St. Elias"
+  ],
+  "records": [
+   "J1672-016"
+  ]
+ },
+ "local:J1672-017": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Beit Jala"
+  ],
+  "records": [
+   "J1672-017"
+  ]
+ },
+ "local:J1672-023": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Russia"
+  ],
+  "records": [
+   "J1672-023"
+  ]
+ },
+ "local:J1672-025": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ramla"
+  ],
+  "records": [
+   "J1672-025"
+  ]
+ },
+ "pleiades:678084": {
+  "pleiades_id": "678084",
+  "attested_as": [
+   "Mount Carmel"
+  ],
+  "records": [
+   "J1672-029"
+  ]
+ },
+ "local:J1672-030": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Moldavia"
+  ],
+  "records": [
+   "J1672-030"
+  ]
+ },
+ "local:J1672-035": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Crete"
+  ],
+  "records": [
+   "J1672-035"
+  ]
+ },
+ "local:J1672-036": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Bethlehem"
+  ],
+  "records": [
+   "J1672-036"
+  ]
+ },
+ "local:J1672-037": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Beit Jala"
+  ],
+  "records": [
+   "J1672-037"
+  ]
+ },
+ "pleiades:678419": {
+  "pleiades_id": "678419",
+  "attested_as": [
+   "Mount Tabor"
+  ],
+  "records": [
+   "J1672-039"
+  ]
+ },
+ "local:J1672-042": {
+  "pleiades_id": null,
+  "attested_as": [
+   "Ramla"
+  ],
+  "records": [
+   "J1672-042"
   ]
  }
 }

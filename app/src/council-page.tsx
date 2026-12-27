@@ -223,7 +223,7 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
   const { config, host, weight, labelOf } = council;
   const [tip, setTip] = useState<string | null>(null);
   const put = (lon: number, lat: number) => onScreen(view, { lon, lat });
-  const centre = put(host.location.lon, host.location.lat);
+  const centre = put(council.centre.lon, council.centre.lat);
   /* A record that is open stays on the map even when the filter leaves it out. */
   const shown = selected && !rows.includes(selected) ? [...rows, selected] : rows;
   const dots = shown.filter(isPlaced).map((r) => {
@@ -236,16 +236,23 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
   /* Names, the weightiest first, where there is room. Closer in, more of them. */
   const zoom = Math.log2(view.k / 512);
   const least = zoom < 3.4 ? 80 : zoom < 5.1 ? 55 : zoom < 6 ? 25 : 0;
-  const taken: [number, number, number, number][] = [];
+  /* A council that met where no bishop on the map had his see still gets its star and the name of the place. */
+  const seat = config.seat && { ...config.seat, x: centre[0], y: centre[1] };
+  const taken: [number, number, number, number][] = seat ? [[seat.x - 12, seat.y - 12, seat.x + 20 + seat.name.length * 7.4, seat.y + 12]] : [];
+  const named = new Set<string>();
   const names = !layers.names ? [] : [...inside].reverse().sort((a, b) => Number(b.r === selected) - Number(a.r === selected) || b.w - a.w).flatMap((d) => {
     if (d.r !== selected && d.w < least) return [];
     const text = labelOf(d.r);
+    /* Two bishops of one town need its name once. */
+    const spot = `${text} ${Math.round(d.x)} ${Math.round(d.y)}`;
+    if (named.has(spot)) return [];
     const w = text.length * 6.8 + 6;
     for (const side of [1, -1]) {
       const x0 = side > 0 ? d.x + d.size + 5 : d.x - d.size - 5 - w;
       const b: [number, number, number, number] = [x0, d.y - 8, x0 + w, d.y + 8];
       if (taken.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) continue;
       taken.push(b);
+      named.add(spot);
       return [{ ...d, text, side }];
     }
     return [];
@@ -291,6 +298,7 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
             );
           })}
         </g>
+        {seat && <g className="see-names"><path className="host" d={STAR} transform={`translate(${seat.x.toFixed(1)} ${seat.y.toFixed(1)})`} /><text x={seat.x + 15} y={seat.y + 4} className="strong">{seat.name}</text></g>}
         <g className="see-names">{names.map(({ r, x, y, size, text, side }) => <text key={r.id} x={x + side * (size + 6)} y={y + 4} textAnchor={side > 0 ? "start" : "end"} className={r === host || r === selected ? "strong" : undefined}>{text}</text>)}</g>
       </svg>
       {hovered && (

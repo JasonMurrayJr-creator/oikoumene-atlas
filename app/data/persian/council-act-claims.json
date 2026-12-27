@@ -2786,5 +2786,376 @@
     "says": "The bishops accept the creed of Nicaea and Constantinople. They confess Christ as perfect God and perfect man, two natures united in one prosopon, the word they use for person. His divinity did not suffer."
    }
   ]
+ },
+ {
+  "id": "claim:act-dvin-506-1",
+  "entity": "event:dvin-506",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ter-minassiantz-1904",
+    "locator": "pp. 31–33",
+    "role": "supports",
+    "access": "read",
+    "says": "The Armenian bishops met under the catholicos Babgen in the 18th year of the Persian king Kavadh. Fourteen nobles are named with them, among them Vard Mamikonian. Christians from Persia, among them the priest Simeon of Beth Arsham, asked them to say whether the teaching pressed on them by the Church of the East was the faith of the Church."
+   },
+   {
+    "source": "source:sarkissian-1965",
+    "locator": "pp. 196–199",
+    "role": "supports",
+    "access": "read",
+    "says": "Sarkissian sets out the date from the letter itself."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-506-2",
+  "entity": "event:dvin-506",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ter-minassiantz-1904",
+    "locator": "pp. 152–157",
+    "role": "supports",
+    "access": "read",
+    "says": "Babgen answered with a letter to the orthodox Christians of Persia, sealed in Armenian and Persian. It says that Armenians, Iberians and Albanians hold one faith. Ter-Minassiantz prints it in German translation."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-506-3",
+  "entity": "event:dvin-506",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:sarkissian-1965",
+    "locator": "pp. 203–208",
+    "role": "supports",
+    "access": "read",
+    "says": "Simeon came back a few years later, about 508. A second letter of Babgen then rejected the Council of Chalcedon by name."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-506-4",
+  "entity": "event:dvin-506",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ter-minassiantz-1904",
+    "locator": "pp. 152–157",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter condemns Nestorius, Diodore and Theodore, and the bishops of Persia who follow them, among them Acacius and Barsauma."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-506-5",
+  "entity": "event:dvin-506",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "uncertain",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:sarkissian-1965",
+    "locator": "pp. 208–213",
+    "role": "supports",
+    "access": "read",
+    "says": "The first letter does not name Chalcedon. The second letter, from about 508, rejects it. Sarkissian sees in it the first formal Armenian rejection of the council. Other scholars place the formal break at the later council of Dvin in 554 or 555."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-506-6",
+  "entity": "event:dvin-506",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ter-minassiantz-1904",
+    "locator": "pp. 152–157",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter professes the faith of Nicaea, confirmed by the 150 fathers at Constantinople, and wants nothing added to it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-506-7",
+  "entity": "event:dvin-506",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:sarkissian-1965",
+    "locator": "pp. 203–208",
+    "role": "supports",
+    "access": "read",
+    "says": "The second letter follows the Henotikon of the emperor Zeno and the twelve anathemas of St. Cyril of Alexandria, and speaks of one Christ, God made flesh."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-1",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "pp. 77–80",
+    "role": "supports",
+    "access": "read",
+    "says": "The Armenian church had been without a catholicos since 604. Vrtanes, a teacher of the patriarchal house, governed it in the meantime. Smbat Bagratuni, governor of Hyrcania for the Persian king Khosrov II, called the bishops to Dvin. They signed a statement of faith at his demand but could not yet agree to elect anyone, since some of them had gone over to the Greek side."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-2",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "pp. 81–82",
+    "role": "supports",
+    "access": "read",
+    "says": "A second meeting chose Abraham, bishop of Rshtunik, by casting lots with the Gospels. He was consecrated on the Sunday after Easter. The Georgian catholicos Kyrion was not invited, and the catholicos of Albania did not come."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-3",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "pp. 83–84",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops and abbots from the lands that had been under Byzantine rule then gave Abraham a statement of their own, and were received after repenting."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-4",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "uncertain",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:garitte-1952",
+    "locator": "pp. 255–260",
+    "role": "supports",
+    "access": "read",
+    "says": "The Georgian catholicos Kyrion stayed with Chalcedon. After an exchange of letters Abraham broke communion with him, in 608 or 609. Garitte sets out how the sources differ on these years."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-5",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "pp. 79–80",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops anathematized the Council of Chalcedon and the Tome of Pope St. Leo in writing."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-6",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 82",
+    "role": "supports",
+    "access": "read",
+    "says": "Abraham, from the village of Albatank in Rshtunik, was elected and consecrated, which ended a gap of three years."
+   },
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "A note gives the date of the election as 30 April 607."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-7",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "pp. 79–80",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops anathematize Arius, Macedonius, Nestorius and Eutyches, the Council of Chalcedon and the Tome of Leo, and hold to the faith of their fathers. The bishops and abbots from the Byzantine side repeated this (pp. 83–84)."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-8",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop who left the true faith without knowing it, or under pressure, may be received back once he rejects his error publicly and in writing."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-9",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop who did so of his own will may be received by Vrtanes after repentance. His final return is left to the catholicos and the bishops."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-10",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop who has fallen away a second time must do penance before his case goes to the college of bishops."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-11",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops and priests who were outside this communion and wish to join may be accepted as lay members."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-12",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "A priest may return only through his own bishop."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-13",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "Priests who keep these canons are blessed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-dvin-607-14",
+  "entity": "event:dvin-607",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "All who disobey them are excommunicated."
+   }
+  ]
  }
 ]

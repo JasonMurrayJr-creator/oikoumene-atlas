@@ -1,0 +1,243 @@
+{
+ "id": "dvin-506",
+ "event": "event:dvin-506",
+ "title": "First Council of Dvin",
+ "when": "505 or 506",
+ "where": "Dvin in Armenia",
+ "host": "DV506-001",
+ "story": {
+  "study": "persian",
+  "events": [
+   "event:dvin-506"
+  ]
+ },
+ "lead": "The bishops and nobles of Armenia answered a call for help from Christians in Persia and condemned the teaching ascribed to Nestorius. A second letter soon afterwards rejected the Council of Chalcedon.",
+ "presided": "The catholicos Babgen.",
+ "represented": "Ten people: the catholicos, seven Armenian bishops and two priests from Persia. The Armenian letter names twenty bishops.",
+ "list": "Armenian bishops of this time belonged to a princely house or a district and not to a town. Their marks stand within the district.",
+ "basis": "Letter of the catholicos Babgen in the Armenian Book of Letters, as translated by E. Ter-Minassiantz, Die armenische Kirche in ihren Beziehungen zu den syrischen Kirchen (Leipzig 1904), pp. 152–157, with K. Sarkissian, The Council of Chalcedon and the Armenian Church (London 1965), pp. 196–213. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+ "numbers": [
+  [
+   "Number in this list",
+   "list.number"
+  ]
+ ],
+ "facts": [
+  [
+   "Region",
+   "see.region"
+  ],
+  [
+   "Province or church",
+   "see.province"
+  ],
+  [
+   "Language",
+   "primary_language"
+  ]
+ ],
+ "regions": {
+  "label": "Region",
+  "field": "see.region"
+ },
+ "standing": "council_role",
+ "party": {
+  "label": "Part in the council",
+  "names": {
+   "primate": "Catholicos",
+   "bishop": "Armenian bishop",
+   "persia": "Christian from Persia"
+  },
+  "method": "Each person by the way the letter of Babgen names him."
+ },
+ "badges": [],
+ "filters": [
+  {
+   "id": "bishop",
+   "label": "Armenian bishop",
+   "when": {
+    "field": "stance.party",
+    "is": "bishop"
+   }
+  },
+  {
+   "id": "persia",
+   "label": "Christian from Persia",
+   "when": {
+    "field": "stance.party",
+    "is": "persia"
+   }
+  }
+ ],
+ "colorings": [
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {
+     "label": "Catholicos",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "stance.party",
+      "is": "primate"
+     }
+    },
+    {
+     "label": "Armenian bishop",
+     "dark": "#82aef5",
+     "light": "#2b569c",
+     "when": {
+      "field": "stance.party",
+      "is": "bishop"
+     }
+    },
+    {
+     "label": "Christian from Persia",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "stance.party",
+      "is": "persia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "label": "Region",
+   "groups": [
+    {
+     "label": "Ayrarat",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {
+      "field": "see.region",
+      "is": "Ayrarat"
+     }
+    },
+    {
+     "label": "The west and Lake Van",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "see.region",
+      "is": "The west and Lake Van"
+     }
+    },
+    {
+     "label": "Persia",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "see.region",
+      "is": "Persia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {
+     "label": "Firmly placed",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "location.tier",
+      "is": "A"
+     }
+    },
+    {
+     "label": "Placed within its district",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "location.tier",
+      "is": "B"
+     }
+    },
+    {
+     "label": "Uncertain place",
+     "dark": "#93a1ac",
+     "light": "#75684f",
+     "when": {
+      "field": "location.tier",
+      "is": "C"
+     }
+    }
+   ]
+  }
+ ],
+ "rings": [],
+ "weights": [
+  {
+   "weight": 80,
+   "when": {
+    "field": "id",
+    "any": true
+   }
+  }
+ ],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [],
+ "views": [
+  {
+   "id": "full",
+   "label": "Whole council",
+   "bounds": [
+    40.3,
+    32.36,
+    45.8,
+    40.94
+   ]
+  },
+  {
+   "id": "area0",
+   "label": "Ayrarat",
+   "bounds": [
+    40.56,
+    39.09,
+    45.78,
+    40.94
+   ]
+  },
+  {
+   "id": "area1",
+   "label": "The west and Lake Van",
+   "bounds": [
+    40.3,
+    37.91,
+    43.9,
+    39.89
+   ]
+  }
+ ],
+ "mapNames": [
+  {
+   "text": "Black Sea",
+   "at": [
+    39,
+    42.2
+   ],
+   "sea": true
+  },
+  {
+   "text": "Persian Empire",
+   "at": [
+    46.6,
+    36.4
+   ]
+  },
+  {
+   "text": "Roman Empire",
+   "at": [
+    39.3,
+    38.6
+   ]
+  }
+ ]
+}

@@ -68,5 +68,85 @@
   "tier": null,
   "pleiades": null,
   "basis": "No atlas record holds coordinates for the city itself."
+ },
+ {
+  "id": "place:seleucia-isauria",
+  "name": "Seleucia in Isauria",
+  "modern": "Silifke, Turkey",
+  "lat": 36.37927,
+  "lon": 33.92146,
+  "tier": "A",
+  "pleiades": "648771",
+  "basis": "Coordinates of atlas record SE359-001."
+ },
+ {
+  "id": "place:dvin",
+  "name": "Dvin",
+  "modern": "Dvin, Armenia",
+  "lat": 40.01186,
+  "lon": 44.58079,
+  "tier": "A",
+  "pleiades": "863780",
+  "basis": "Coordinates of atlas record DV506-001."
+ },
+ {
+  "id": "place:toledo",
+  "name": "Toledo",
+  "modern": "Toledo, Spain",
+  "lat": 39.858,
+  "lon": -4.023,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Coordinates of atlas record T589-001."
+ },
+ {
+  "id": "place:ariminum",
+  "name": "Ariminum",
+  "modern": "Rimini, Italy",
+  "lat": 44.06,
+  "lon": 12.568,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Coordinates of atlas record R680-095."
+ },
+ {
+  "id": "place:moscow",
+  "name": "Moscow",
+  "modern": "Moscow, Russia",
+  "lat": 55.75,
+  "lon": 37.62,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Coordinates of atlas record M1666-001."
+ },
+ {
+  "id": "place:hieria",
+  "name": "Hieria",
+  "modern": "Fenerbahçe, Istanbul, Turkey",
+  "lat": 40.969,
+  "lon": 29.036,
+  "tier": "B",
+  "pleiades": null,
+  "basis": "The palace stood on the headland of Fenerbahçe. Position of the modern headland."
+ },
+ {
+  "id": "place:frankfurt",
+  "name": "Frankfurt",
+  "modern": "Frankfurt am Main, Germany",
+  "lat": 50.11,
+  "lon": 8.683,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Position of the old town, where the royal palace stood."
+ },
+ {
+  "id": "place:lyons",
+  "name": "Lyons",
+  "modern": "Lyon, France",
+  "lat": 45.75887,
+  "lon": 4.81948,
+  "tier": "A",
+  "pleiades": "167717",
+  "basis": "Coordinates of atlas record C627-001."
  }
 ]

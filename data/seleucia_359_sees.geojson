@@ -1,0 +1,1945 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Seleucia (September 359)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 47,
+  "total_representatives": 47,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 43,
+   "Tier B - Probable Identification": 3,
+   "Tier C - Unidentified / Regional Placement": 1
+  },
+  "pleiades_verified": 44,
+  "party_counts": {
+   "named": 1,
+   "homo": 9,
+   "deposed": 9,
+   "excom": 7,
+   "acac": 21
+  },
+  "primary_textual_basis": "St. Epiphanius, Panarion 73.26 (ed. Holl, GCS 37, pp. 299–301; trans. F. Williams), for the signers of the creed of Acacius. Socrates, Church History 2.39–42, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 261–271, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each bishop by the creed he signed and by what the majority decided about him.",
+  "unmapped_entries": [
+   {
+    "name": "Augustus",
+    "see_as_written": "Euphrates",
+    "list_no": "signatures in Epiphanius",
+    "note": "Signed the creed of Acacius. The text gives “of Euphrates”, probably the province of Euphratensis."
+   },
+   {
+    "name": "Polydeuces",
+    "see_as_written": "a see in Libya Secunda",
+    "list_no": "signatures in Epiphanius",
+    "note": "Signed the creed of Acacius. His town is not given."
+   },
+   {
+    "name": "Philicadus",
+    "see_as_written": "Augustada in Phrygia",
+    "list_no": "signatures in Epiphanius",
+    "note": "Signed the creed of Acacius. The town is not identified."
+   },
+   {
+    "name": "Barochius",
+    "see_as_written": "Arabia",
+    "list_no": "signatures in Epiphanius",
+    "note": "Signed the creed of Acacius. Only the province is given."
+   },
+   {
+    "name": "Asterius",
+    "see_as_written": "not given",
+    "list_no": "suspended by the majority",
+    "note": "Socrates names him without a see."
+   },
+   {
+    "name": "Fidelis",
+    "see_as_written": "not given",
+    "list_no": "suspended by the majority",
+    "note": "Socrates names him without a see."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "SE359-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.92146,
+     36.37927
+    ]
+   },
+   "properties": {
+    "id": "SE359-001",
+    "list_number": "1",
+    "name_english": "Neonas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Bishop of the city",
+    "contested_or_dual_claim": "",
+    "see": "Seleucia in Isauria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Isauria",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.37927,
+    "longitude": 33.92146,
+    "pleiades_id": "648771",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648771",
+    "barrington_ref": "BAtlas 66 D4 Seleucia ad Calycadnum/Tracheia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 648771; BAtlas 66 D4 Seleucia ad Calycadnum/Tracheia",
+    "notes": "Bishop of the city where the council met. In 360 he was deposed at Constantinople for letting Annianus be ordained in his church.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Seleucia."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.34599,
+     46.58365
+    ]
+   },
+   "properties": {
+    "id": "SE359-002",
+    "list_number": "2",
+    "name_english": "St. Hilary of Poitiers",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Poitiers",
+    "see_variants": "Pictavi",
+    "province_or_country": "Gaul",
+    "region": "Gaul",
+    "region_macro": "East",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 46.58365,
+    "longitude": 0.34599,
+    "pleiades_id": "138422",
+    "pleiades_uri": "https://pleiades.stoa.org/places/138422",
+    "barrington_ref": "BAtlas 14 F2 Limonum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 138422; BAtlas 14 F2 Limonum",
+    "notes": "In exile in Asia Minor at the time. He was brought to the council by the officials and wrote an account of it.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89647,
+     36.91404
+    ]
+   },
+   "properties": {
+    "id": "SE359-003",
+    "list_number": "3",
+    "name_english": "Silvanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Tarsus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.91404,
+    "longitude": 34.89647,
+    "pleiades_id": "648789",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648789",
+    "barrington_ref": "BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 648789; BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "notes": "He proposed keeping the creed of the council held at the dedication of the church in Antioch in 341.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.88319,
+     40.38556
+    ]
+   },
+   "properties": {
+    "id": "SE359-004",
+    "list_number": "4",
+    "name_english": "Eleusius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Cyzicus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Hellespontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.38556,
+    "longitude": 27.88319,
+    "pleiades_id": "511218",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511218",
+    "barrington_ref": "BAtlas 52 B4 Cyzicus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 511218; BAtlas 52 B4 Cyzicus",
+    "notes": "A leader of the majority, who held that the Son is of like essence with the Father.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.21407,
+     41.51842
+    ]
+   },
+   "properties": {
+    "id": "SE359-005",
+    "list_number": "5",
+    "name_english": "Sophronius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Pompeiopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Paphlagonia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.51842,
+    "longitude": 34.21407,
+    "pleiades_id": "845041",
+    "pleiades_uri": "https://pleiades.stoa.org/places/845041",
+    "barrington_ref": "BAtlas 86 E2 Pompeiopolis/Sebaste",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 845041; BAtlas 86 E2 Pompeiopolis/Sebaste",
+    "notes": "A leader of the majority. He spoke against replacing the creed of Antioch.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.85933,
+     39.94379
+    ]
+   },
+   "properties": {
+    "id": "SE359-006",
+    "list_number": "6",
+    "name_english": "Basil",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Ancyra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.94379,
+    "longitude": 32.85933,
+    "pleiades_id": "619103",
+    "pleiades_uri": "https://pleiades.stoa.org/places/619103",
+    "barrington_ref": "BAtlas 63 B1 Ancyra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 619103; BAtlas 63 B1 Ancyra",
+    "notes": "A leader of the majority. He came after the first session because he had been charged with offences.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.01661,
+     39.74902
+    ]
+   },
+   "properties": {
+    "id": "SE359-007",
+    "list_number": "7",
+    "name_english": "Eustathius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Sebaste in Armenia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Armenia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.74902,
+    "longitude": 37.01661,
+    "pleiades_id": "629075",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629075",
+    "barrington_ref": "BAtlas 64 E1 Sebasteia/Megalopolis?/Talaura?",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 629075; BAtlas 64 E1 Sebasteia/Megalopolis?/Talaura?",
+    "notes": "One of the majority. He was among those who took its case to Constantinople.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "SE359-008",
+    "list_number": "8",
+    "name_english": "Macedonius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "He excused himself from the first session as ill. The council of 360 at Constantinople deposed him.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.77663,
+     35.518923
+    ]
+   },
+   "properties": {
+    "id": "SE359-009",
+    "list_number": "9",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Laodicea in Syria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Coele",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 35.518923,
+    "longitude": 35.77663,
+    "pleiades_id": "668290",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668290",
+    "barrington_ref": "BAtlas 68 A2 Laodicea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 668290; BAtlas 68 A2 Laodicea",
+    "notes": "A leader of the majority.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "SE359-010",
+    "list_number": "10",
+    "name_english": "St. Cyril of Jerusalem",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "With the majority",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 811589743",
+    "notes": "Acacius had deposed him, and he brought his case to the council. He sat with the majority.",
+    "party": "homo",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: majority, for “of like essence”."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.50309,
+     32.5037
+    ]
+   },
+   "properties": {
+    "id": "SE359-011",
+    "list_number": "11",
+    "name_english": "Patrophilus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Scythopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.5037,
+    "longitude": 35.50309,
+    "pleiades_id": "678378",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678378",
+    "barrington_ref": "BAtlas 69 C4 Scythopolis/Nysa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678378; BAtlas 69 C4 Scythopolis/Nysa",
+    "notes": "He stayed near the town and said he was ill. The majority deposed him.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.90977,
+     31.20144
+    ]
+   },
+   "properties": {
+    "id": "SE359-012",
+    "list_number": "12",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Alexandria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Egypt",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.20144,
+    "longitude": 29.90977,
+    "pleiades_id": "727070",
+    "pleiades_uri": "https://pleiades.stoa.org/places/727070",
+    "barrington_ref": "BAtlas 74 B2 Alexandria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 727070; BAtlas 74 B2 Alexandria",
+    "notes": "First among the signers of the creed of Acacius. The majority deposed him.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89245,
+     32.50184
+    ]
+   },
+   "properties": {
+    "id": "SE359-013",
+    "list_number": "13",
+    "name_english": "Acacius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea in Palestine",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.50184,
+    "longitude": 34.89245,
+    "pleiades_id": "678401",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678401",
+    "barrington_ref": "BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678401; BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "notes": "Leader of the smaller party. His creed set aside the words about essence and called the Son “like” the Father. The majority deposed him.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.20183,
+     33.26934
+    ]
+   },
+   "properties": {
+    "id": "SE359-014",
+    "list_number": "14",
+    "name_english": "Uranius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Tyre",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Phoenicia",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Lebanon",
+    "latitude": 33.26934,
+    "longitude": 35.20183,
+    "pleiades_id": "678437",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678437",
+    "barrington_ref": "BAtlas 69 B3 Tyrus/Col. Septimia Severa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678437; BAtlas 69 B3 Tyrus/Col. Septimia Severa",
+    "notes": "Signed the creed of Acacius. The majority deposed him.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.891048,
+     31.614254
+    ]
+   },
+   "properties": {
+    "id": "SE359-015",
+    "list_number": "15",
+    "name_english": "Eutychius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Suspended by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Eleutheropolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.614254,
+    "longitude": 34.891048,
+    "pleiades_id": "687854",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687854",
+    "barrington_ref": "BAtlas 70 F2 Beth Govrin/Eleutheropolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 687854; BAtlas 70 F2 Beth Govrin/Eleutheropolis",
+    "notes": "Signed the creed of Acacius. The majority suspended him from communion.",
+    "party": "excom",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, suspended by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.56645,
+     35.26634
+    ]
+   },
+   "properties": {
+    "id": "SE359-016",
+    "list_number": "16",
+    "name_english": "Zoilus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Larissa in Syria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Secunda",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 35.26634,
+    "longitude": 36.56645,
+    "pleiades_id": "668292",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668292",
+    "barrington_ref": "BAtlas 68 C3 Larissa/Sizara",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 668292; BAtlas 68 C3 Larissa/Sizara",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.236845,
+     31.350136
+    ]
+   },
+   "properties": {
+    "id": "SE359-017",
+    "list_number": "17",
+    "name_english": "Seras",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Paraetonium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Libya Inferior",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.350136,
+    "longitude": 27.236845,
+    "pleiades_id": "716615",
+    "pleiades_uri": "https://pleiades.stoa.org/places/716615",
+    "barrington_ref": "BAtlas 73 E2 Paraetonium/Ammonia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 716615; BAtlas 73 E2 Paraetonium/Ammonia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.71932,
+     34.73766
+    ]
+   },
+   "properties": {
+    "id": "SE359-018",
+    "list_number": "18",
+    "name_english": "Paul",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Emesa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Phoenicia Libanensis",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 34.73766,
+    "longitude": 36.71932,
+    "pleiades_id": "668261",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668261",
+    "barrington_ref": "BAtlas 68 C4 (H)Emesa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 668261; BAtlas 68 C4 (H)Emesa",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.7488,
+     35.13297
+    ]
+   },
+   "properties": {
+    "id": "SE359-019",
+    "list_number": "19",
+    "name_english": "Eustathius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Suspended by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Epiphania in Syria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Secunda",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 35.13297,
+    "longitude": 36.7488,
+    "pleiades_id": "668182",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668182",
+    "barrington_ref": "BAtlas 68 C3 Amathe/Epiphaneia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 668182; BAtlas 68 C3 Amathe/Epiphaneia",
+    "notes": "Signed the creed of Acacius. A Eustathius, probably this one, is among those the majority suspended from communion.",
+    "party": "excom",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, suspended by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.812,
+     34.449
+    ]
+   },
+   "properties": {
+    "id": "SE359-020",
+    "list_number": "20",
+    "name_english": "Irenaeus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Tripolis in Phoenicia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Phoenicia",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Lebanon",
+    "latitude": 34.449,
+    "longitude": 35.812,
+    "pleiades_id": "668394",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668394",
+    "barrington_ref": "BAtlas 68 A5 Tripolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 668394; BAtlas 68 A5 Tripolis",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9286,
+     36.12126
+    ]
+   },
+   "properties": {
+    "id": "SE359-021",
+    "list_number": "21",
+    "name_english": "Eusebius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Suspended by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Seleucia in Syria",
+    "see_variants": "Seleucia Pieria",
+    "province_or_country": "Syria Coele",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.12126,
+    "longitude": 35.9286,
+    "pleiades_id": "658483",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658483",
+    "barrington_ref": "BAtlas 67 B4 Hydatos Potamoi/Seleukeia Pieria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 658483; BAtlas 67 B4 Hydatos Potamoi/Seleukeia Pieria",
+    "notes": "Signed the creed of Acacius. A Eusebius is among those the majority suspended from communion, and two bishops of that name signed.",
+    "party": "excom",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, suspended by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.3145,
+     36.26179
+    ]
+   },
+   "properties": {
+    "id": "SE359-022",
+    "list_number": "22",
+    "name_english": "Eutychianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Patara",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lycia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.26179,
+    "longitude": 29.3145,
+    "pleiades_id": "639042",
+    "pleiades_uri": "https://pleiades.stoa.org/places/639042",
+    "barrington_ref": "BAtlas 65 B5 Patara/Arsinoe",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 639042; BAtlas 65 B5 Patara/Arsinoe",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.25204,
+     36.49381
+    ]
+   },
+   "properties": {
+    "id": "SE359-023",
+    "list_number": "23",
+    "name_english": "Eustathius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Pinara",
+    "see_variants": "Pinara and Sidyma",
+    "province_or_country": "Lycia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.49381,
+    "longitude": 29.25204,
+    "pleiades_id": "639058",
+    "pleiades_uri": "https://pleiades.stoa.org/places/639058",
+    "barrington_ref": "BAtlas 65 B5 Pinara",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 639058; BAtlas 65 B5 Pinara",
+    "notes": "He signed for Pinara and Sidyma together.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.62208,
+     36.82529
+    ]
+   },
+   "properties": {
+    "id": "SE359-024",
+    "list_number": "24",
+    "name_english": "Basil",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Suspended by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Caunus",
+    "see_variants": "Caunii in Lydia",
+    "province_or_country": "Caria",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.82529,
+    "longitude": 28.62208,
+    "pleiades_id": "638796",
+    "pleiades_uri": "https://pleiades.stoa.org/places/638796",
+    "barrington_ref": "BAtlas 65 A4 Caunus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 638796; BAtlas 65 A4 Caunus",
+    "notes": "Signed the creed of Acacius. A Basilicus is among those suspended from communion and may be this man.",
+    "party": "excom",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, suspended by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.65982,
+     32.77856
+    ]
+   },
+   "properties": {
+    "id": "SE359-025",
+    "list_number": "25",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Hippos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.77856,
+    "longitude": 35.65982,
+    "pleiades_id": "678185",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678185",
+    "barrington_ref": "BAtlas 69 C4 Hippos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678185; BAtlas 69 C4 Hippos",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.95385,
+     32.70713
+    ]
+   },
+   "properties": {
+    "id": "SE359-026",
+    "list_number": "26",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Ptolemais in Libya",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Libya Superior",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Libya",
+    "latitude": 32.70713,
+    "longitude": 20.95385,
+    "pleiades_id": "373879",
+    "pleiades_uri": "https://pleiades.stoa.org/places/373879",
+    "barrington_ref": "BAtlas 38 B1 Ptolemais/Barkes Limen",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 373879; BAtlas 38 B1 Ptolemais/Barkes Limen",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "SE359-027",
+    "list_number": "27",
+    "name_english": "Eudoxius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Coele",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "Signed the creed of Acacius. The majority deposed him and chose Annianus, a presbyter of Antioch, for the see. Annianus was sent into exile at once.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.65172,
+     28.542574
+    ]
+   },
+   "properties": {
+    "id": "SE359-028",
+    "list_number": "28",
+    "name_english": "Apollonius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Oxyrhynchus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Arcadia",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 28.542574,
+    "longitude": 30.65172,
+    "pleiades_id": "736983",
+    "pleiades_uri": "https://pleiades.stoa.org/places/736983",
+    "barrington_ref": "BAtlas 75 D3 Oxyrhynchus/Pemje",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 736983; BAtlas 75 D3 Oxyrhynchus/Pemje",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.43064,
+     31.11593
+    ]
+   },
+   "properties": {
+    "id": "SE359-029",
+    "list_number": "29",
+    "name_english": "Theoctistus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Ostracine",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Augustamnica",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.11593,
+    "longitude": 33.43064,
+    "pleiades_id": "687993",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687993",
+    "barrington_ref": "BAtlas 70 C3 Ostrakine",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 687993; BAtlas 70 C3 Ostrakine",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.96088,
+     38.05047
+    ]
+   },
+   "properties": {
+    "id": "SE359-030",
+    "list_number": "30",
+    "name_english": "Leontius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Tripolis in Lydia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.05047,
+    "longitude": 28.96088,
+    "pleiades_id": "639152",
+    "pleiades_uri": "https://pleiades.stoa.org/places/639152",
+    "barrington_ref": "BAtlas 65 A1 Tripolis ad Maeandrum/Apollonia ad Maeandrum/Antoniopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 639152; BAtlas 65 A1 Tripolis ad Maeandrum/Apollonia ad Maeandrum/Antoniopolis",
+    "notes": "Signed the creed of Acacius as Leontius “of Lydia”. The majority deposed a Leontius of Tripolis in Lydia.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.51662,
+     38.35037
+    ]
+   },
+   "properties": {
+    "id": "SE359-031",
+    "list_number": "31",
+    "name_english": "Theodosius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Philadelphia in Lydia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.35037,
+    "longitude": 28.51662,
+    "pleiades_id": "550822",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550822",
+    "barrington_ref": "BAtlas 56 H5 Philadelpheia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 550822; BAtlas 56 H5 Philadelpheia",
+    "notes": "Signed the creed of Acacius. The majority deposed him.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9,
+     38.6
+    ]
+   },
+   "properties": {
+    "id": "SE359-032",
+    "list_number": "32",
+    "name_english": "Phoebus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Suspended by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Polychalanda",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lydia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.6,
+    "longitude": 28.9,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271",
+    "notes": "Signed the creed of Acacius. The majority suspended him from communion. The town has not been placed with certainty and stands here within Lydia.",
+    "party": "excom",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, suspended by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.92603,
+     37.49366
+    ]
+   },
+   "properties": {
+    "id": "SE359-033",
+    "list_number": "33",
+    "name_english": "Theodulus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Chaeretapa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Phrygia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.49366,
+    "longitude": 29.92603,
+    "pleiades_id": "638914",
+    "pleiades_uri": "https://pleiades.stoa.org/places/638914",
+    "barrington_ref": "BAtlas 65 C2 Keretapa?/Diokaisareia?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 638914; BAtlas 65 C2 Keretapa?/Diokaisareia?",
+    "notes": "One of those the majority deposed. He is not among the signers of the creed of Acacius.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.38,
+     37.25
+    ]
+   },
+   "properties": {
+    "id": "SE359-034",
+    "list_number": "34",
+    "name_english": "Magnus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Suspended by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Themisonium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Phrygia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.25,
+    "longitude": 29.38,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271",
+    "notes": "Signed the creed of Acacius. The majority suspended him from communion.",
+    "party": "excom",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, suspended by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.54705,
+     39.11048
+    ]
+   },
+   "properties": {
+    "id": "SE359-035",
+    "list_number": "35",
+    "name_english": "Evagrius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Mytilene",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lesbos",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.11048,
+    "longitude": 26.54705,
+    "pleiades_id": "550763",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550763",
+    "barrington_ref": "BAtlas 56 D3 Mytilene",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 550763; BAtlas 56 D3 Mytilene",
+    "notes": "Signed the creed of Acacius. The majority deposed him.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, deposed by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.34523,
+     37.12779
+    ]
+   },
+   "properties": {
+    "id": "SE359-036",
+    "list_number": "36",
+    "name_english": "Cyrion",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Doliche",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Euphratensis",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.12779,
+    "longitude": 37.34523,
+    "pleiades_id": "658455",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658455",
+    "barrington_ref": "BAtlas 67 E2 Doliche",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 658455; BAtlas 67 E2 Doliche",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.5471,
+     31.04263
+    ]
+   },
+   "properties": {
+    "id": "SE359-037",
+    "list_number": "37",
+    "name_english": "Pancratius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Pelusium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Augustamnica",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.04263,
+    "longitude": 32.5471,
+    "pleiades_id": "727192",
+    "pleiades_uri": "https://pleiades.stoa.org/places/727192",
+    "barrington_ref": "BAtlas 74 H2 Pelusium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 727192; BAtlas 74 H2 Pelusium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.96137,
+     32.07646
+    ]
+   },
+   "properties": {
+    "id": "SE359-038",
+    "list_number": "38",
+    "name_english": "Serapion",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Antipyrgus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Libya Inferior",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Libya",
+    "latitude": 32.07646,
+    "longitude": 23.96137,
+    "pleiades_id": "716525",
+    "pleiades_uri": "https://pleiades.stoa.org/places/716525",
+    "barrington_ref": "BAtlas 73 A1 Antipyrgos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 716525; BAtlas 73 A1 Antipyrgos",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.190081,
+     32.276445
+    ]
+   },
+   "properties": {
+    "id": "SE359-039",
+    "list_number": "39",
+    "name_english": "Eusebius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Sebaste in Palestine",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.276445,
+    "longitude": 35.190081,
+    "pleiades_id": "678370",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678370",
+    "barrington_ref": "BAtlas 69 B5 Samaria/Sebaste",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678370; BAtlas 69 B5 Samaria/Sebaste",
+    "notes": "Two bishops named Eusebius signed. One of them, probably the bishop of Seleucia in Syria, was suspended from communion.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.970831,
+     32.902344
+    ]
+   },
+   "properties": {
+    "id": "SE359-040",
+    "list_number": "40",
+    "name_english": "Heliodorus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Sozusa in Libya",
+    "see_variants": "Apollonia",
+    "province_or_country": "Libya Superior",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Libya",
+    "latitude": 32.902344,
+    "longitude": 21.970831,
+    "pleiades_id": "373732",
+    "pleiades_uri": "https://pleiades.stoa.org/places/373732",
+    "barrington_ref": "BAtlas 38 C1 Apollonia/Sozousa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 373732; BAtlas 38 C1 Apollonia/Sozousa",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.51686,
+     30.93563
+    ]
+   },
+   "properties": {
+    "id": "SE359-041",
+    "list_number": "41",
+    "name_english": "Ptolemaeus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Thmuis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Augustamnica",
+    "region": "Egypt and Libya",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 30.93563,
+    "longitude": 31.51686,
+    "pleiades_id": "727249",
+    "pleiades_uri": "https://pleiades.stoa.org/places/727249",
+    "barrington_ref": "BAtlas 74 F3 Thmouis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 727249; BAtlas 74 F3 Thmouis",
+    "notes": "He held the see of St. Serapion of Thmuis, the friend of St. Athanasius.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.95971,
+     36.74507
+    ]
+   },
+   "properties": {
+    "id": "SE359-042",
+    "list_number": "42",
+    "name_english": "Abgar",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Suspended by the majority",
+    "contested_or_dual_claim": "",
+    "see": "Cyrrhus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Euphratensis",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 36.74507,
+    "longitude": 36.95971,
+    "pleiades_id": "658446",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658446",
+    "barrington_ref": "BAtlas 67 D3 Cyrrus/Hagioupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 658446; BAtlas 67 D3 Cyrrus/Hagioupolis",
+    "notes": "Signed the creed of Acacius. The majority suspended him from communion.",
+    "party": "excom",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Acacius, suspended by the majority."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.89109,
+     32.28009
+    ]
+   },
+   "properties": {
+    "id": "SE359-043",
+    "list_number": "43",
+    "name_english": "Exeresius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Gerasa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Arabia",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Jordan",
+    "latitude": 32.28009,
+    "longitude": 35.89109,
+    "pleiades_id": "678158",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678158",
+    "barrington_ref": "BAtlas 69 C5 Gerasa/Antiochia ad Chrysorhoam",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678158; BAtlas 69 C5 Gerasa/Antiochia ad Chrysorhoam",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.09966,
+     32.6125
+    ]
+   },
+   "properties": {
+    "id": "SE359-044",
+    "list_number": "44",
+    "name_english": "Arabion",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Adraa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Arabia",
+    "region": "Syria, Phoenicia and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 32.6125,
+    "longitude": 36.09966,
+    "pleiades_id": "678002",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678002",
+    "barrington_ref": "BAtlas 69 D4 Adra(h)a",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678002; BAtlas 69 D4 Adra(h)a",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.65806,
+     31.75594
+    ]
+   },
+   "properties": {
+    "id": "SE359-045",
+    "list_number": "45",
+    "name_english": "Charisius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Azotus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.75594,
+    "longitude": 34.65806,
+    "pleiades_id": "687838",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687838",
+    "barrington_ref": "BAtlas 70 F2 Ashdod/Azotos (Mesogeios)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 687838; BAtlas 70 F2 Ashdod/Azotos (Mesogeios)",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.55,
+     31.65
+    ]
+   },
+   "properties": {
+    "id": "SE359-046",
+    "list_number": "46",
+    "name_english": "Elisha",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Diocletianopolis in Palestine",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.65,
+    "longitude": 34.55,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271",
+    "notes": "The town lay near Ascalon.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "SE359-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.38268,
+     30.34504
+    ]
+   },
+   "properties": {
+    "id": "SE359-047",
+    "list_number": "47",
+    "name_english": "Germanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed the creed of Acacius",
+    "contested_or_dual_claim": "",
+    "see": "Petra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine III",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Jordan",
+    "latitude": 30.34504,
+    "longitude": 35.38268,
+    "pleiades_id": "697725",
+    "pleiades_uri": "https://pleiades.stoa.org/places/697725",
+    "barrington_ref": "BAtlas 71 A5 Petra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 697725; BAtlas 71 A5 Petra",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "acac",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed the creed of Acacius."
+   }
+  }
+ ]
+}

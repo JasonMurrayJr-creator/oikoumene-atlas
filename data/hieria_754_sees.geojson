@@ -1,0 +1,227 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Hieria (10 February to 27 August 754)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 5,
+  "total_representatives": 5,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 5,
+   "Tier B - Probable Identification": 0,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 5,
+  "party_counts": {
+   "presided": 1,
+   "named": 2,
+   "elected": 1,
+   "returned": 1
+  },
+  "primary_textual_basis": "Decree of the council as read out at Nicaea II, session 6, trans. H. R. Percival, NPNF 2nd series, vol. 14 (1900), pp. 543–546, with C. J. Hefele, A History of the Councils of the Church, vol. 5 (1896), pp. 307–315. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each bishop by what Theophanes and the acts of Nicaea II say of him.",
+  "unmapped_entries": [],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "H754-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3424,
+     37.94016
+    ]
+   },
+   "properties": {
+    "id": "H754-001",
+    "list_number": "1",
+    "name_english": "Theodosius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Ephesus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.94016,
+    "longitude": 27.3424,
+    "pleiades_id": "599612",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599612",
+    "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 5, pp. 307–315; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "notes": "He presided. He was a son of the former emperor Apsimar (Tiberius III).",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: presided."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "H754-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.85326,
+     36.96447
+    ]
+   },
+   "properties": {
+    "id": "H754-002",
+    "list_number": "2",
+    "name_english": "Sisinnius Pastillas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Named among the leaders",
+    "contested_or_dual_claim": "",
+    "see": "Perge",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pamphylia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.96447,
+    "longitude": 30.85326,
+    "pleiades_id": "639048",
+    "pleiades_uri": "https://pleiades.stoa.org/places/639048",
+    "barrington_ref": "BAtlas 65 E4 Perge",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 5, pp. 307–315; Pleiades 639048; BAtlas 65 E4 Perge",
+    "notes": "Second to Theodosius at the council, by Theophanes’ account. Nicaea II condemned him by name.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named among the leaders."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "H754-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.98762,
+     36.99163
+    ]
+   },
+   "properties": {
+    "id": "H754-003",
+    "list_number": "3",
+    "name_english": "Constantine",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named patriarch of Constantinople",
+    "contested_or_dual_claim": "",
+    "see": "Syllaeum",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pamphylia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.99163,
+    "longitude": 30.98762,
+    "pleiades_id": "639109",
+    "pleiades_uri": "https://pleiades.stoa.org/places/639109",
+    "barrington_ref": "BAtlas 65 E4 Sillyon",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 5, pp. 307–315; Pleiades 639109; BAtlas 65 E4 Sillyon",
+    "notes": "A monk and bishop of Syllaeum. The emperor named him patriarch of Constantinople on 8 August 754.",
+    "party": "elected",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named patriarch at the council."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "H754-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.18987,
+     38.30537
+    ]
+   },
+   "properties": {
+    "id": "H754-004",
+    "list_number": "4",
+    "name_english": "Basil Tricaccabus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Named among the leaders",
+    "contested_or_dual_claim": "",
+    "see": "Antioch in Pisidia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pisidia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.30537,
+    "longitude": 31.18987,
+    "pleiades_id": "609307",
+    "pleiades_uri": "https://pleiades.stoa.org/places/609307",
+    "barrington_ref": "BAtlas 62 F5 Antiochia/Col. Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 5, pp. 307–315; Pleiades 609307; BAtlas 62 F5 Antiochia/Col. Caesarea",
+    "notes": "Nicaea II condemned him by name.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named among the leaders."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "H754-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.02012,
+     40.58921
+    ]
+   },
+   "properties": {
+    "id": "H754-005",
+    "list_number": "5",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Took part; recanted in 787",
+    "contested_or_dual_claim": "",
+    "see": "Neocaesarea in Pontus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pontus Polemoniacus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.58921,
+    "longitude": 37.02012,
+    "pleiades_id": "857177",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857177",
+    "barrington_ref": "BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 5, pp. 307–315; Pleiades 857177; BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "notes": "He had taken part in 754. At Nicaea II he was received back after recanting, and there he read out the decree of 754 so that it could be answered.",
+    "party": "returned",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took back his part in it in 787."
+   }
+  }
+ ]
+}

@@ -856,7 +856,7 @@ const signsOf = ({ words }: Study): [Signer["sign"], string][] => [["signed", "S
 
 /* The same four parts for every council, so that later ones can be read and compared in the same way. */
 /* The councils that have a page of their own. */
-const PAGES: Record<string, string> = Object.fromEntries([["nicaea-325"], ["serdica-343"], ["philippopolis-343", "serdica-343"], ["lateran-649"], ["constantinople-680", "constantinople-681"], ["constantinople-1341-june", "constantinople-1351"], ["constantinople-1351"]].map(([event, page = event]) => [`event:${event}`, `./${page}.html`]));
+const PAGES: Record<string, string> = Object.fromEntries([["nicaea-325"], ["antioch-341"], ["serdica-343"], ["philippopolis-343", "serdica-343"], ["lateran-649"], ["constantinople-680", "constantinople-681"], ["constantinople-1341-june", "constantinople-1351"], ["constantinople-1351"]].map(([event, page = event]) => [`event:${event}`, `./${page}.html`]));
 
 function CouncilPanel({ council: c, onSelect }: { council: Council; onSelect: (s: Selection) => void }) {
   const study = useStudy();

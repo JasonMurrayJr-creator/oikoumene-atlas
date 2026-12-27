@@ -1,0 +1,626 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Antioch at the Dedication (Summer 341)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 15,
+  "total_representatives": 15,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 14,
+   "Tier B - Probable Identification": 1,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 15,
+  "party_counts": {
+   "named": 10,
+   "envoy": 4,
+   "away": 1
+  },
+  "primary_textual_basis": "Socrates, Church History 2.8–10 and 2.18, and Sozomen, Church History 3.5–6, in NPNF 2nd series, vol. 2 (1890), with C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 56–80. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each bishop by what Socrates, Sozomen and St. Athanasius say of him.",
+  "unmapped_entries": [],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "A341-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "A341-001",
+    "list_number": "1",
+    "name_english": "Flacillus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Coele",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "Also called Placetus or Placitus. As bishop of the city he probably presided.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.77663,
+     35.518923
+    ]
+   },
+   "properties": {
+    "id": "A341-002",
+    "list_number": "2",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Laodicea in Syria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Coele",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 35.518923,
+    "longitude": 35.77663,
+    "pleiades_id": "668290",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668290",
+    "barrington_ref": "BAtlas 68 A2 Laodicea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 668290; BAtlas 68 A2 Laodicea",
+    "notes": "Named by Sozomen among the leading bishops present.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.73511,
+     34.96017
+    ]
+   },
+   "properties": {
+    "id": "A341-003",
+    "list_number": "3",
+    "name_english": "Mark",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Took the fourth creed to the emperor Constans",
+    "contested_or_dual_claim": "",
+    "see": "Arethusa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Coele",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 34.96017,
+    "longitude": 36.73511,
+    "pleiades_id": "668199",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668199",
+    "barrington_ref": "BAtlas 68 C4 Areth(o)usa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 668199; BAtlas 68 C4 Areth(o)usa",
+    "notes": "One of the four bishops who took the fourth creed to the emperor Constans in Gaul.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took the fourth creed to Constans."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.9264,
+     37.58414
+    ]
+   },
+   "properties": {
+    "id": "A341-004",
+    "list_number": "4",
+    "name_english": "Eudoxius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Germanicia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Euphratensis",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.58414,
+    "longitude": 36.9264,
+    "pleiades_id": "658474",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658474",
+    "barrington_ref": "BAtlas 67 D1 Germanikeia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 658474; BAtlas 67 D1 Germanikeia",
+    "notes": "Named by Sozomen among the leading bishops present. He was later bishop of Antioch and then of Constantinople.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.71932,
+     34.73766
+    ]
+   },
+   "properties": {
+    "id": "A341-005",
+    "list_number": "5",
+    "name_english": "Eusebius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Emesa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Phoenicia Libanensis",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 34.73766,
+    "longitude": 36.71932,
+    "pleiades_id": "668261",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668261",
+    "barrington_ref": "BAtlas 68 C4 (H)Emesa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 668261; BAtlas 68 C4 (H)Emesa",
+    "notes": "Offered the see of Alexandria first, he declined it because the people there were devoted to St. Athanasius, and was sent to Emesa.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89245,
+     32.50184
+    ]
+   },
+   "properties": {
+    "id": "A341-006",
+    "list_number": "6",
+    "name_english": "Acacius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea in Palestine",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.50184,
+    "longitude": 34.89245,
+    "pleiades_id": "678401",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678401",
+    "barrington_ref": "BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 678401; BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "notes": "Successor of the historian Eusebius. Named by Sozomen among the leading bishops present.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.50309,
+     32.5037
+    ]
+   },
+   "properties": {
+    "id": "A341-007",
+    "list_number": "7",
+    "name_english": "Patrophilus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Scythopolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.5037,
+    "longitude": 35.50309,
+    "pleiades_id": "678378",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678378",
+    "barrington_ref": "BAtlas 69 C4 Scythopolis/Nysa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 678378; BAtlas 69 C4 Scythopolis/Nysa",
+    "notes": "Named by Sozomen among the leading bishops present.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "A341-008",
+    "list_number": "8",
+    "name_english": "St. Maximus of Jerusalem",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Stayed away",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 811589743",
+    "notes": "He stayed away on purpose. Socrates says he regretted having been led to sign the deposition of St. Athanasius at Tyre.",
+    "party": "away",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: stayed away."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.90977,
+     31.20144
+    ]
+   },
+   "properties": {
+    "id": "A341-009",
+    "list_number": "9",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "Date: whether Gregory was chosen at this council or at Antioch in 339.",
+    "see": "Alexandria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Egypt",
+    "region": "Egypt",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.20144,
+    "longitude": 29.90977,
+    "pleiades_id": "727070",
+    "pleiades_uri": "https://pleiades.stoa.org/places/727070",
+    "barrington_ref": "BAtlas 74 B2 Alexandria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 727070; BAtlas 74 B2 Alexandria",
+    "notes": "A Cappadocian, put in the place of St. Athanasius. Socrates and Sozomen tie his choice to this council. The earlier meeting at Antioch in 339 is the more likely occasion.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.47436,
+     38.7264
+    ]
+   },
+   "properties": {
+    "id": "A341-010",
+    "list_number": "10",
+    "name_english": "Dianius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea in Cappadocia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cappadocia",
+    "region": "Asia Minor and Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.7264,
+    "longitude": 35.47436,
+    "pleiades_id": "629035",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629035",
+    "barrington_ref": "BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "notes": "Named by Sozomen among the leading bishops present.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.57222,
+     37.82315
+    ]
+   },
+   "properties": {
+    "id": "A341-011",
+    "list_number": "11",
+    "name_english": "Theophronius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Tyana",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cappadocia",
+    "region": "Asia Minor and Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.82315,
+    "longitude": 34.57222,
+    "pleiades_id": "648801",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648801",
+    "barrington_ref": "BAtlas 66 F1 Tyana/Col. Aurelia Antoniniana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 648801; BAtlas 66 F1 Tyana/Col. Aurelia Antoniniana",
+    "notes": "He laid a creed of his own before the council, and the bishops signed it.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.46697,
+     37.25137
+    ]
+   },
+   "properties": {
+    "id": "A341-012",
+    "list_number": "12",
+    "name_english": "Narcissus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Took the fourth creed to the emperor Constans",
+    "contested_or_dual_claim": "",
+    "see": "Neronias",
+    "see_variants": "Irenopolis",
+    "province_or_country": "Cilicia II",
+    "region": "Asia Minor and Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.25137,
+    "longitude": 36.46697,
+    "pleiades_id": "658458",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658458",
+    "barrington_ref": "BAtlas 67 C2 Eirenopolis/Neronias",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 658458; BAtlas 67 C2 Eirenopolis/Neronias",
+    "notes": "One of the four bishops who took the fourth creed to the emperor Constans in Gaul.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took the fourth creed to Constans."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.02269,
+     40.9981
+    ]
+   },
+   "properties": {
+    "id": "A341-013",
+    "list_number": "13",
+    "name_english": "Maris",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Took the fourth creed to the emperor Constans",
+    "contested_or_dual_claim": "",
+    "see": "Chalcedon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Bithynia",
+    "region": "Asia Minor and Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.9981,
+    "longitude": 29.02269,
+    "pleiades_id": "520988",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520988",
+    "barrington_ref": "BAtlas 53 B3 Chalcedon",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 520988; BAtlas 53 B3 Chalcedon",
+    "notes": "One of the four bishops who took the fourth creed to the emperor Constans in Gaul.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took the fourth creed to Constans."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "A341-014",
+    "list_number": "14",
+    "name_english": "Eusebius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named as present",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "formerly of Nicomedia",
+    "province_or_country": "Thrace",
+    "region": "Asia Minor and Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "The leading man among the bishops opposed to St. Athanasius. He had moved from Nicomedia to Constantinople.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named as present."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A341-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.95297,
+     40.97101
+    ]
+   },
+   "properties": {
+    "id": "A341-015",
+    "list_number": "15",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Took the fourth creed to the emperor Constans",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea in Thrace",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Thrace",
+    "region": "Asia Minor and Thrace",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.97101,
+    "longitude": 27.95297,
+    "pleiades_id": "511357",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511357",
+    "barrington_ref": "BAtlas 52 B3 Perinthus/Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80; Pleiades 511357; BAtlas 52 B3 Perinthus/Heraclea",
+    "notes": "Named by Sozomen among the leading bishops present, and one of the four who took the fourth creed to the emperor Constans.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took the fourth creed to Constans."
+   }
+  }
+ ]
+}

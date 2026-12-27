@@ -4418,5 +4418,908 @@
     "says": "After Job, the synod of Moscow appoints the patriarch, and so on for ever."
    }
   ]
+ },
+ {
+  "id": "claim:act-antioch-268-1",
+  "entity": "event:antioch-268",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "pp. 118–121",
+    "role": "supports",
+    "access": "read",
+    "says": "Paul, bishop of Antioch, was accused of teaching that Christ was a man in whom the wisdom of God dwelt. Bishops met at Antioch about him at least three times between 264 and 269. At the earlier meetings he hid what he taught or promised to change it."
+   },
+   {
+    "source": "source:eusebius-he",
+    "locator": "7.27–28",
+    "role": "supports",
+    "access": "read",
+    "says": "Eusebius says bishops came to Antioch again and again to bring Paul’s teaching into the open."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-antioch-268-2",
+  "entity": "event:antioch-268",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "pp. 121–122",
+    "role": "supports",
+    "access": "read",
+    "says": "At the last meeting the presbyter Malchion debated with Paul, and shorthand writers took it down. Paul was found in error. The number of bishops is given as 70, 80 or 180 by different ancient writers."
+   },
+   {
+    "source": "source:eusebius-he",
+    "locator": "7.29",
+    "role": "supports",
+    "access": "read",
+    "says": "Eusebius says that of all of them Malchion alone was able to catch him out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-antioch-268-3",
+  "entity": "event:antioch-268",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "p. 125",
+    "role": "supports",
+    "access": "read",
+    "says": "Paul would not leave the church building. In 272 the emperor Aurelian ruled that it belonged to those whom the bishops of Italy and Rome recognized."
+   },
+   {
+    "source": "source:eusebius-he",
+    "locator": "7.30",
+    "role": "supports",
+    "access": "read",
+    "says": "The Christians appealed to Aurelian, who gave the building to those in communion with the bishops of Italy and of Rome."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-antioch-268-4",
+  "entity": "event:antioch-268",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "p. 122",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops deposed Paul and put him out of communion. Their letter also accuses him of greed, of acting like an imperial official rather than a bishop, and of living with women who were not his wives."
+   },
+   {
+    "source": "source:eusebius-he",
+    "locator": "7.30",
+    "role": "supports",
+    "access": "read",
+    "says": "Eusebius quotes much of the letter."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-antioch-268-5",
+  "entity": "event:antioch-268",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "p. 122",
+    "role": "supports",
+    "access": "read",
+    "says": "They chose Domnus, son of the earlier bishop Demetrian, in Paul’s place."
+   },
+   {
+    "source": "source:eusebius-he",
+    "locator": "7.30",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter asks other churches to write to Domnus and to accept letters from him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-antioch-268-6",
+  "entity": "event:antioch-268",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "p. 122",
+    "role": "supports",
+    "access": "read",
+    "says": "A letter addressed to Dionysius of Rome, Maximus of Alexandria and the bishops of every province reported what had been done."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-antioch-268-7",
+  "entity": "event:antioch-268",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "uncertain",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-1",
+    "locator": "pp. 123–124",
+    "role": "supports",
+    "access": "read",
+    "says": "In the fourth century it was said that this council had rejected the word homoousios (“of one essence”) because of the way Paul used it. The documents do not explain why, and St. Athanasius had not seen the letter himself."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-seleucia-359-1",
+  "entity": "event:seleucia-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 261–262",
+    "role": "supports",
+    "access": "read",
+    "says": "Constantius II wanted one creed for the whole Church and called two councils in 359, a western one at Ariminum and an eastern one at Seleucia in Isauria. About 160 bishops came to Seleucia. By St. Hilary’s count 105 held that the Son is of like essence with the Father, 30 to 40 followed Acacius of Caesarea, and the bishops from Egypt, apart from George of Alexandria, held to Nicaea."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-seleucia-359-2",
+  "entity": "event:seleucia-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 264–266",
+    "role": "supports",
+    "access": "read",
+    "says": "On the first day Silvanus of Tarsus proposed keeping the creed of Antioch from 341, and the party of Acacius walked out. The next day the majority signed that creed behind closed doors. On the third day the imperial officer Leonas had the creed of Acacius read."
+   },
+   {
+    "source": "source:socrates",
+    "locator": "2.39–40",
+    "role": "supports",
+    "access": "read",
+    "says": "Socrates tells the sessions day by day."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-seleucia-359-3",
+  "entity": "event:seleucia-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 267–268",
+    "role": "supports",
+    "access": "read",
+    "says": "Leonas then refused to come back, and the majority went on without him. Both parties sent delegates to the emperor. In the night of 31 December 359 the delegates of Seleucia signed the creed that the western bishops had already signed, which calls the Son “like” the Father and leaves out the word essence."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-seleucia-359-4",
+  "entity": "event:seleucia-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 266–267",
+    "role": "supports",
+    "access": "read",
+    "says": "The majority deposed Acacius of Caesarea, George of Alexandria, Uranius of Tyre, Eudoxius of Antioch, Patrophilus of Scythopolis and others who would not come to answer the charges against them."
+   },
+   {
+    "source": "source:socrates",
+    "locator": "2.40",
+    "role": "supports",
+    "access": "read",
+    "says": "Socrates also names Theodulus, Theodosius, Evagrius and Leontius, and nine bishops who were suspended from communion."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-seleucia-359-5",
+  "entity": "event:seleucia-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "p. 267",
+    "role": "supports",
+    "access": "read",
+    "says": "The majority chose Annianus, a presbyter of Antioch, in place of Eudoxius. The officers arrested him and sent him into exile."
+   },
+   {
+    "source": "source:socrates",
+    "locator": "2.40",
+    "role": "supports",
+    "access": "read",
+    "says": "Socrates tells the same."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-seleucia-359-6",
+  "entity": "event:seleucia-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "p. 265",
+    "role": "supports",
+    "access": "read",
+    "says": "The majority signed the second creed of Antioch from 341. It calls the Son the exact image of the Father, and does not use “of one essence”."
+   },
+   {
+    "source": "source:socrates",
+    "locator": "2.39–40",
+    "role": "supports",
+    "access": "read",
+    "says": "They closed the church doors and signed the creed of Antioch."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-seleucia-359-7",
+  "entity": "event:seleucia-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 264–266",
+    "role": "supports",
+    "access": "read",
+    "says": "The smaller party put forward its own creed, which sets aside “of one essence”, “of like essence” and “unlike” together, and says the Son is like the Father. The council as a whole did not adopt it."
+   },
+   {
+    "source": "source:socrates",
+    "locator": "2.40",
+    "role": "supports",
+    "access": "read",
+    "says": "Socrates gives its text."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-1",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 307–308",
+    "role": "supports",
+    "access": "read",
+    "says": "The emperor Constantine V called the council to condemn the making and veneration of images. It met in the palace of Hieria on the Asian shore, across from Constantinople, with 338 bishops. Theodosius of Ephesus presided. The sees of Rome, Alexandria, Antioch and Jerusalem were not represented."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-2",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "p. 308",
+    "role": "supports",
+    "access": "read",
+    "says": "The last session was held on 8 August in the church of St. Mary at Blachernae in Constantinople. There the emperor named the monk Constantine, bishop of Syllaeum, as patriarch. The decree was published on 27 August."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-3",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 308–309",
+    "role": "supports",
+    "access": "read",
+    "says": "The full acts are lost. The decree survives because the Second Council of Nicaea had it read aloud in its sixth session in 787, sentence by sentence, with an answer to each."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-4",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 545",
+    "role": "supports",
+    "access": "read",
+    "says": "No one may make an image, venerate one, set one up in a church or a house, or keep one in secret. A bishop, presbyter or deacon who does so is to be deposed. A monk or layman is to be anathematized and to answer to the emperor’s laws as well."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-5",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 545",
+    "role": "supports",
+    "access": "read",
+    "says": "No one may use the decree as an excuse to take or alter vessels, altar cloths or vestments that bear images without leave of the patriarch and the emperors. Officials may not rob churches under this pretext."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-6",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 313–314",
+    "role": "supports",
+    "access": "read",
+    "says": "The council anathematized St. Germanus of Constantinople, George of Cyprus, and Mansur, its name for St. John of Damascus. Nicaea II later honoured all three."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-7",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 546",
+    "role": "supports",
+    "access": "read",
+    "says": "The last anathema is against anyone who does not accept “this our Holy and Ecumenical Seventh Synod”. Nicaea II rejected that claim, chiefly because no other patriarchate had taken part or agreed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-8",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 543–544",
+    "role": "supports",
+    "access": "read",
+    "says": "The decree argues that whoever paints Christ either tries to depict the Godhead, which cannot be done, or paints his flesh alone and so divides him."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-9",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 544",
+    "role": "supports",
+    "access": "read",
+    "says": "The decree says the only true image of Christ is the bread and wine of the Eucharist, which he himself appointed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-hieria-754-10",
+  "entity": "event:hieria-754",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 546",
+    "role": "supports",
+    "access": "read",
+    "says": "Its anathemas defend the title Mother of God, set her above every creature, and condemn anyone who does not ask her prayers and those of the saints."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-1",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 9–16",
+    "role": "supports",
+    "access": "read",
+    "says": "Russian bishops met first, from February 1666. They examined the opponents of Patriarch Nikon’s corrections to the service books one by one. Archpriest Avvakum refused to give way and was stripped of his orders and cursed on 13 May 1666. Several others repented."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-2",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:palmer-tsar-3",
+    "locator": "pp. 437–449",
+    "role": "supports",
+    "access": "read",
+    "says": "The patriarchs Paisius of Alexandria and Macarius of Antioch reached Moscow on 2 November 1666. Patriarch Nikon came before the council on 1, 3 and 5 December, and on 12 December he was deposed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-3",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:palmer-tsar-3",
+    "locator": "pp. 449–450",
+    "role": "supports",
+    "access": "read",
+    "says": "On 31 January 1667 the tsar chose Joasaph, archimandrite of the Trinity monastery, from three candidates, and he was made patriarch of Moscow. The council then went on with him to the reform of the church books and of church life."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-4",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:palmer-tsar-3",
+    "locator": "pp. 445–448",
+    "role": "supports",
+    "access": "read",
+    "says": "The council found that Nikon had left his see of his own will, insulted the tsar and the patriarchs, and deposed Bishop Paul of Kolomna on his own authority. He was to live as a simple monk in a distant monastery, and was taken to Therapontov."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-5",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 204–219",
+    "role": "supports",
+    "access": "read",
+    "says": "The council declared the corrected books right and ordered their use: the sign of the cross with three fingers, the threefold alleluia, and the Creed without the added word “true” before “Lord”."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-6",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 219–220",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy who oppose the council’s order are deposed. Lay people are put out of communion and anathematized until they repent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-7",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 220–221",
+    "role": "supports",
+    "access": "read",
+    "says": "The council of 1551 under Metropolitan Macarius had bound people by oath to the two-finger sign and the double alleluia. Moscow set the oath aside as made “in simplicity and ignorance”."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-8",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "p. 245",
+    "role": "supports",
+    "access": "read",
+    "says": "The tale of Dmitri Tolmach, that the white cowl of Novgorod came from Rome, is not to be believed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-9",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "p. 189",
+    "role": "supports",
+    "access": "read",
+    "says": "The account of the double alleluia in the Life of St. Euphrosynus of Pskov is not to be believed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-10",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 344–356",
+    "role": "supports",
+    "access": "read",
+    "says": "The patriarchs ruled that baptism in the Roman Church is given in the name of the Trinity and is not to be repeated. This overturned the practice laid down at Moscow under Patriarch Philaret in 1620."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-11",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 198–199",
+    "role": "supports",
+    "access": "read",
+    "says": "A widowed priest or deacon of good life may go on serving, which earlier Russian councils had forbidden."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-12",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 22–116",
+    "role": "supports",
+    "access": "read",
+    "says": "Before the trials each Russian bishop declared in writing that the Greek patriarchs, the Greek books and the Moscow council of 1654 were orthodox."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-moscow-1666-13",
+  "entity": "event:moscow-1666",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:subbotin-1876",
+    "locator": "pp. 204–219",
+    "role": "supports",
+    "access": "read",
+    "says": "The council confirmed the Creed of Nicaea and Constantinople in the Greek form, without the word “true” that Russian copies had added. It made no new definition of doctrine."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-1",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 1–10",
+    "role": "supports",
+    "access": "read",
+    "says": "Patriarch Dositheus had gathered bishops and clergy of his patriarchate for the consecration of the restored church of the Nativity at Bethlehem. The meeting answered a Calvinist confession that had been published under the name of Cyril Lucaris, patriarch of Constantinople."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-2",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 11–109",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod argued that Cyril could not have written the confession, and set passages from his sermons against it. It also said that the Eastern Church had never held such teaching, whoever wrote it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-3",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 11–109",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod rejected the confession point by point and set out the decisions of the councils of Constantinople (1638) and Jassy (1642), which had already condemned it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-4",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 110–173",
+    "role": "supports",
+    "access": "read",
+    "says": "Dositheus’s own confession, in eighteen decrees and four questions, was adopted as the reply. It follows the order of the confession it answers."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-5",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 114–116",
+    "role": "supports",
+    "access": "read",
+    "says": "God chooses people because he foreknows how they will use their free will. To say that he condemns anyone without regard to what they do is called wicked."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-6",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 121–131",
+    "role": "supports",
+    "access": "read",
+    "says": "The Catholic Church is taught by the Holy Spirit and cannot go wrong. Bishops are necessary to it, and a bishop is not the same as a presbyter."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-7",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "p. 132",
+    "role": "supports",
+    "access": "read",
+    "says": "A person is not justified by faith alone, but by faith that works through love."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-8",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 135–139",
+    "role": "supports",
+    "access": "read",
+    "says": "There are seven sacraments in the Church, neither more nor fewer. Baptism is necessary, also for infants."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-9",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 143–150",
+    "role": "supports",
+    "access": "read",
+    "says": "Christ is truly present in the Eucharist, and the bread and wine are changed into his body and blood. The decree uses the word metousiosis, the Greek counterpart of transubstantiation, and says the manner of the change cannot be explained."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-10",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 150–152",
+    "role": "supports",
+    "access": "read",
+    "says": "Those who died repentant but without the fruits of repentance are helped by the prayers and alms of the living, and above all by the Liturgy."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-11",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 152–156",
+    "role": "supports",
+    "access": "read",
+    "says": "Scripture is not to be read by everyone without guidance. Wisdom, Judith, Tobit, the Dragon, Susanna, Maccabees and Sirach are counted as Scripture."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-jerusalem-1672-12",
+  "entity": "event:jerusalem-1672",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:robertson-1899",
+    "locator": "pp. 156–162",
+    "role": "supports",
+    "access": "read",
+    "says": "Honour is paid to the saints, and to icons because of those they show. Worship belongs to God alone."
+   }
+  ]
  }
 ]

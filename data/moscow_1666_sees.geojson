@@ -1,0 +1,1201 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Great Council of Moscow (1666 to 1667)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 29,
+  "total_representatives": 29,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 28,
+   "Tier B - Probable Identification": 1,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 10,
+  "party_counts": {
+   "host": 1,
+   "patriarch": 2,
+   "russian": 16,
+   "eastern": 9,
+   "deposed": 1
+  },
+  "primary_textual_basis": "W. Palmer, The Patriarch and the Tsar, vol. 3 (London 1873), pp. 439–450, for those present, with the acts in N. Subbotin, Materialy dlya istorii raskola, vol. 2 (Moscow 1876). Coordinates of the Russian towns are those of the modern towns, and the others come from the Pleiades Gazetteer where it has them.",
+  "party_method": "Each person by the list of those present in December 1666.",
+  "unmapped_entries": [
+   {
+    "name": "Epiphanius",
+    "see_as_written": "Georgia",
+    "list_no": "lists of December 1666",
+    "note": "Metropolitan of a Georgian see that the lists do not name."
+   },
+   {
+    "name": "Joachim Djaković",
+    "see_as_written": "Serbo-Slavonia",
+    "list_no": "lists of December 1666",
+    "note": "A Serbian bishop. The lists give no town."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "M1666-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.62,
+     55.75
+    ]
+   },
+   "properties": {
+    "id": "M1666-001",
+    "list_number": "1",
+    "name_english": "Joasaph II",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Elected patriarch",
+    "contested_or_dual_claim": "",
+    "see": "Moscow",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 55.75,
+    "longitude": 37.62,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "Archimandrite of the Trinity monastery, chosen patriarch in January 1667 after Nikon was deposed. He signed the acts of 1667.",
+    "party": "host",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: new patriarch of Moscow."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.90977,
+     31.20144
+    ]
+   },
+   "properties": {
+    "id": "M1666-002",
+    "list_number": "2",
+    "name_english": "Paisius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Sat as judge",
+    "contested_or_dual_claim": "",
+    "see": "Alexandria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Alexandria",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.20144,
+    "longitude": 29.90977,
+    "pleiades_id": "727070",
+    "pleiades_uri": "https://pleiades.stoa.org/places/727070",
+    "barrington_ref": "BAtlas 74 B2 Alexandria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 727070; BAtlas 74 B2 Alexandria",
+    "notes": "One of the two patriarchs who sat as judges. They reached Moscow on 2 November 1666.",
+    "party": "patriarch",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Eastern patriarch who judged."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "M1666-003",
+    "list_number": "3",
+    "name_english": "Macarius III",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Sat as judge",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "with his seat at Damascus",
+    "province_or_country": "Patriarchate of Antioch",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Arabic",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "One of the two patriarchs who sat as judges. His seat was at Damascus.",
+    "party": "patriarch",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Eastern patriarch who judged."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.28,
+     58.52
+    ]
+   },
+   "properties": {
+    "id": "M1666-004",
+    "list_number": "4",
+    "name_english": "Pitirim",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Novgorod",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Northern Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 58.52,
+    "longitude": 31.28,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.71468,
+     40.42909
+    ]
+   },
+   "properties": {
+    "id": "M1666-005",
+    "list_number": "5",
+    "name_english": "Gregory",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Nicaea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Constantinople",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.42909,
+    "longitude": 29.71468,
+    "pleiades_id": "511268",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511268",
+    "barrington_ref": "BAtlas 52 F4 Helikore/Nicaea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 511268; BAtlas 52 F4 Helikore/Nicaea",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.11,
+     55.8
+    ]
+   },
+   "properties": {
+    "id": "M1666-006",
+    "list_number": "6",
+    "name_english": "Laurence",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Kazan",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "The Volga",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 55.8,
+    "longitude": 49.11,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.82794,
+     40.66681
+    ]
+   },
+   "properties": {
+    "id": "M1666-007",
+    "list_number": "7",
+    "name_english": "Cosmas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Amaseia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Constantinople",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.66681,
+    "longitude": 35.82794,
+    "pleiades_id": "857018",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857018",
+    "barrington_ref": "BAtlas 87 A4 Amaseia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 857018; BAtlas 87 A4 Amaseia",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.4923,
+     37.87246
+    ]
+   },
+   "properties": {
+    "id": "M1666-008",
+    "list_number": "8",
+    "name_english": "Athanasius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Iconium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Constantinople",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.87246,
+    "longitude": 32.4923,
+    "pleiades_id": "648647",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648647",
+    "barrington_ref": "BAtlas 66 B1 Iconium/Claudiconium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 648647; BAtlas 66 B1 Iconium/Claudiconium",
+    "notes": "His authority to act for the patriarch of Constantinople was questioned at Moscow.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.41,
+     57.19
+    ]
+   },
+   "properties": {
+    "id": "M1666-009",
+    "list_number": "9",
+    "name_english": "Jonah",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Rostov",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 57.19,
+    "longitude": 39.41,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.72331,
+     41.00427
+    ]
+   },
+   "properties": {
+    "id": "M1666-010",
+    "list_number": "10",
+    "name_english": "Philotheus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Trebizond",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Constantinople",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.00427,
+    "longitude": 39.72331,
+    "pleiades_id": "857359",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857359",
+    "barrington_ref": "BAtlas 87 E4 Trapezus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 857359; BAtlas 87 E4 Trapezus",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.66,
+     55.73
+    ]
+   },
+   "properties": {
+    "id": "M1666-011",
+    "list_number": "11",
+    "name_english": "Paul",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Krutitsy",
+    "see_variants": "Sarai and Podonsk",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 55.73,
+    "longitude": 37.66,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "His title is Sarai and Podonsk, and he lived at Krutitsy in Moscow. He was suspended for a time during the choice of the new patriarch.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.91347,
+     43.20616
+    ]
+   },
+   "properties": {
+    "id": "M1666-012",
+    "list_number": "12",
+    "name_english": "Daniel",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Varna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Constantinople",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 43.20616,
+    "longitude": 27.91347,
+    "pleiades_id": "216904",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216904",
+    "barrington_ref": "BAtlas 22 E5 Odessus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 216904; BAtlas 22 E5 Odessus",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.45172,
+     31.52021
+    ]
+   },
+   "properties": {
+    "id": "M1666-013",
+    "list_number": "13",
+    "name_english": "Paisius Ligarides",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Gaza",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Jerusalem",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Gaza Strip",
+    "latitude": 31.52021,
+    "longitude": 34.45172,
+    "pleiades_id": "687902",
+    "pleiades_uri": "https://pleiades.stoa.org/places/687902",
+    "barrington_ref": "BAtlas 70 E2 Gaza",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 687902; BAtlas 70 E2 Gaza",
+    "notes": "A learned and much disputed figure who advised the tsar on the case against Nikon.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.13298,
+     38.37224
+    ]
+   },
+   "properties": {
+    "id": "M1666-014",
+    "list_number": "14",
+    "name_english": "Theophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Chios",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Constantinople",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.37224,
+    "longitude": 26.13298,
+    "pleiades_id": "550496",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550496",
+    "barrington_ref": "BAtlas 56 C5 Chios",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 550496; BAtlas 56 C5 Chios",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.88,
+     59.22
+    ]
+   },
+   "properties": {
+    "id": "M1666-015",
+    "list_number": "15",
+    "name_english": "Simon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Vologda",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Northern Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 59.22,
+    "longitude": 39.88,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.03,
+     46.35
+    ]
+   },
+   "properties": {
+    "id": "M1666-016",
+    "list_number": "16",
+    "name_english": "Joseph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Astrakhan",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "The Volga",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 46.35,
+    "longitude": 48.03,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.92168,
+     28.58771
+    ]
+   },
+   "properties": {
+    "id": "M1666-017",
+    "list_number": "17",
+    "name_english": "Ananias",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Sinai",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Sinai",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 28.58771,
+    "longitude": 33.92168,
+    "pleiades_id": "746815",
+    "pleiades_uri": "https://pleiades.stoa.org/places/746815",
+    "barrington_ref": "BAtlas 76 D4 Syna M.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876); Pleiades 746815; BAtlas 76 D4 Syna M.",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.04,
+     54.78
+    ]
+   },
+   "properties": {
+    "id": "M1666-018",
+    "list_number": "18",
+    "name_english": "Philaret",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Smolensk",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "The west and Ukraine",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 54.78,
+    "longitude": 32.04,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     40.45,
+     56.42
+    ]
+   },
+   "properties": {
+    "id": "M1666-019",
+    "list_number": "19",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Suzdal",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 56.42,
+    "longitude": 40.45,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.74,
+     54.63
+    ]
+   },
+   "properties": {
+    "id": "M1666-020",
+    "list_number": "20",
+    "name_english": "Hilarion",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Ryazan",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 54.63,
+    "longitude": 39.74,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "Suspended for a time, with Paul of Krutitsy, during the choice of the new patriarch.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.91,
+     56.86
+    ]
+   },
+   "properties": {
+    "id": "M1666-021",
+    "list_number": "21",
+    "name_english": "Joasaph",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Tver",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 56.86,
+    "longitude": 35.91,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.33,
+     57.82
+    ]
+   },
+   "properties": {
+    "id": "M1666-022",
+    "list_number": "22",
+    "name_english": "Arsenius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Pskov",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Northern Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 57.82,
+    "longitude": 28.33,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.48,
+     39.95
+    ]
+   },
+   "properties": {
+    "id": "M1666-023",
+    "list_number": "23",
+    "name_english": "Manasses",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Pogoniani",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Patriarchate of Constantinople",
+    "region": "Greek and eastern churches",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.95,
+    "longitude": 20.48,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "The see lay in Epirus, on the present border of Greece and Albania.",
+    "party": "eastern",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek or other eastern bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.77,
+     55.1
+    ]
+   },
+   "properties": {
+    "id": "M1666-024",
+    "list_number": "24",
+    "name_english": "Misael",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Kolomna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 55.1,
+    "longitude": 38.77,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "He held the see of Paul of Kolomna, whom Nikon had deposed.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.3,
+     51.49
+    ]
+   },
+   "properties": {
+    "id": "M1666-025",
+    "list_number": "25",
+    "name_english": "Lazar Baranovych",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Chernihiv",
+    "see_variants": "Chernigov",
+    "province_or_country": "Kyiv",
+    "region": "The west and Ukraine",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Ukraine",
+    "latitude": 51.49,
+    "longitude": 31.3,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "His see belonged to the metropolis of Kyiv, then under Constantinople.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.66,
+     58.6
+    ]
+   },
+   "properties": {
+    "id": "M1666-026",
+    "list_number": "26",
+    "name_english": "Alexander",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Vyatka",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Russia",
+    "region": "Northern Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 58.6,
+    "longitude": 49.66,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "He had doubted the corrected books, and withdrew his doubts at the council of 1666.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.72,
+     54.02
+    ]
+   },
+   "properties": {
+    "id": "M1666-027",
+    "list_number": "27",
+    "name_english": "Methodius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Mstislavl",
+    "see_variants": "Mstislavl and Orsha",
+    "province_or_country": "Kyiv",
+    "region": "The west and Ukraine",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Belarus",
+    "latitude": 54.02,
+    "longitude": 31.72,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "His see belonged to the metropolis of Kyiv, then under Constantinople.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.59,
+     50.6
+    ]
+   },
+   "properties": {
+    "id": "M1666-028",
+    "list_number": "28",
+    "name_english": "Theodosius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Belgorod",
+    "see_variants": "a Serbian metropolitan",
+    "province_or_country": "Russia",
+    "region": "The west and Ukraine",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 50.6,
+    "longitude": 36.59,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "He came from Serbia. The council made Belgorod a metropolis and he signs as its bishop.",
+    "party": "russian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop of Russia or the Kyivan lands."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "M1666-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.62,
+     55.75
+    ]
+   },
+   "properties": {
+    "id": "M1666-029",
+    "list_number": "29",
+    "name_english": "Nikon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch, deposed",
+    "council_role": "Deposed",
+    "contested_or_dual_claim": "",
+    "see": "Moscow",
+    "see_variants": "Resurrection monastery",
+    "province_or_country": "Russia",
+    "region": "Central Russia",
+    "region_macro": "East",
+    "primary_language": "Slavonic",
+    "modern_locality": "",
+    "modern_country": "Russia",
+    "latitude": 55.75,
+    "longitude": 37.62,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+    "notes": "He had left Moscow in 1658. Brought before the council on 1, 3 and 5 December, he was deposed on 12 December 1666.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deposed by the council."
+   }
+  }
+ ]
+}

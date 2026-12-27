@@ -228,5 +228,120 @@
     "says": "Its three sessions were held on 11, 20 and 30 November 1215."
    }
   ]
+ },
+ {
+  "id": "claim:ariminum-359-took-place",
+  "entity": "event:ariminum-359",
+  "attribute": "took_place",
+  "place": "place:ariminum",
+  "time": {
+   "from": 359.38,
+   "to": 359.99,
+   "label": "May to December 359"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 251–261",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops gathered from May 359 and were let go late in the year."
+   }
+  ]
+ },
+ {
+  "id": "claim:toledo-589-took-place",
+  "entity": "event:toledo-589",
+  "attribute": "took_place",
+  "place": "place:toledo",
+  "time": {
+   "from": 589.34,
+   "to": 589.36,
+   "label": "May 589"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 341–342",
+    "role": "supports",
+    "access": "read",
+    "says": "The acts are dated to the fourth year of Reccared, in the Spanish era 627, which is 589. The usual date for the opening is 8 May."
+   }
+  ]
+ },
+ {
+  "id": "claim:rome-680-took-place",
+  "entity": "event:rome-680",
+  "attribute": "took_place",
+  "place": "place:rome",
+  "time": {
+   "from": 680.22,
+   "to": 680.3,
+   "label": "Easter 680"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 141–142",
+    "role": "supports",
+    "access": "read",
+    "says": "Hefele argues for Easter 680 against Pagi’s 679, since the envoys the synod sent reached Constantinople in September 680."
+   }
+  ]
+ },
+ {
+  "id": "claim:frankfurt-794-took-place",
+  "entity": "event:frankfurt-794",
+  "attribute": "took_place",
+  "place": "place:frankfurt",
+  "time": {
+   "from": 794.42,
+   "to": 794.6,
+   "label": "From June 794"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1046",
+    "role": "supports",
+    "access": "read",
+    "says": "The king called the council for the beginning of summer 794. Werminghoff puts it in June."
+   }
+  ]
+ },
+ {
+  "id": "claim:lyons-1274-took-place",
+  "entity": "event:lyons-1274",
+  "attribute": "took_place",
+  "place": "place:lyons",
+  "time": {
+   "from": 1274.35,
+   "to": 1274.54,
+   "label": "7 May to 17 July 1274"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 168–180",
+    "role": "supports",
+    "access": "read",
+    "says": "Sessions were held on 7 May, 18 May, 7 June, 6 July, 16 July and 17 July 1274."
+   }
+  ]
  }
 ]

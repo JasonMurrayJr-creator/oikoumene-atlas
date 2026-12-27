@@ -1,0 +1,434 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Ariminum (May to December 359)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 9,
+  "total_representatives": 9,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 8,
+   "Tier B - Probable Identification": 1,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 9,
+  "party_counts": {
+   "nicene": 4,
+   "arian": 5
+  },
+  "primary_textual_basis": "C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 246–261, from Sulpicius Severus, St. Hilary and St. Athanasius. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each bishop by the side he took in July 359. By the end of the year all of them had signed the creed of Nike.",
+  "unmapped_entries": [
+   {
+    "name": "Musonius",
+    "see_as_written": "a see in Byzacena, Africa",
+    "list_no": "named in the debates",
+    "note": "An old and respected bishop on the Nicene side. His town is not given."
+   },
+   {
+    "name": "Caius",
+    "see_as_written": "a see in Illyricum",
+    "list_no": "deposed 21 July 359",
+    "note": "One of the four bishops deposed. His town is not given."
+   },
+   {
+    "name": "Three bishops from Britain",
+    "see_as_written": "not named",
+    "list_no": "Sulpicius Severus",
+    "note": "They were poor enough to accept the emperor’s keep. Neither their names nor their sees are recorded in the account used here."
+   },
+   {
+    "name": "Magdonius",
+    "see_as_written": "not given",
+    "list_no": "second deputation",
+    "note": "Sent to the emperor at the end of the council. His see is not given."
+   },
+   {
+    "name": "Megasius",
+    "see_as_written": "not given",
+    "list_no": "second deputation",
+    "note": "Sent to the emperor at the end of the council. His see is not given."
+   },
+   {
+    "name": "Justinus",
+    "see_as_written": "not given",
+    "list_no": "second deputation",
+    "note": "Sent to the emperor at the end of the council. His see is not given."
+   },
+   {
+    "name": "Optatus",
+    "see_as_written": "not given",
+    "list_no": "second deputation",
+    "note": "Sent to the emperor at the end of the council. His see is not given."
+   },
+   {
+    "name": "Martialis",
+    "see_as_written": "not given",
+    "list_no": "second deputation",
+    "note": "Sent to the emperor at the end of the council. His see is not given."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "AR359-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.32306,
+     36.85306
+    ]
+   },
+   "properties": {
+    "id": "AR359-001",
+    "list_number": "1",
+    "name_english": "Restitutus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Upheld Nicaea",
+    "contested_or_dual_claim": "",
+    "see": "Carthage",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Africa Proconsularis",
+    "region": "Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.85306,
+    "longitude": 10.32306,
+    "pleiades_id": "314921",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314921",
+    "barrington_ref": "BAtlas 32 F3 Carthago",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 314921; BAtlas 32 F3 Carthago",
+    "notes": "His name stands first in the council’s documents, and he probably presided. As a deputy he signed the creed at Nike on 10 October 359.",
+    "party": "nicene",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: upheld Nicaea."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.62001,
+     44.20491
+    ]
+   },
+   "properties": {
+    "id": "AR359-002",
+    "list_number": "2",
+    "name_english": "St. Phoebadius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Upheld Nicaea",
+    "contested_or_dual_claim": "",
+    "see": "Agen",
+    "see_variants": "Aginnum",
+    "province_or_country": "Aquitania II",
+    "region": "Gaul and Britain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.20491,
+    "longitude": 0.62001,
+    "pleiades_id": "138169",
+    "pleiades_uri": "https://pleiades.stoa.org/places/138169",
+    "barrington_ref": "BAtlas 14 F4 Aginnum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 138169; BAtlas 14 F4 Aginnum",
+    "notes": "He held out to the end with about twenty bishops, and signed only with statements against Arius added.",
+    "party": "nicene",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: upheld Nicaea."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.46392,
+     50.78063
+    ]
+   },
+   "properties": {
+    "id": "AR359-003",
+    "list_number": "3",
+    "name_english": "St. Servatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Upheld Nicaea",
+    "contested_or_dual_claim": "",
+    "see": "Tongeren",
+    "see_variants": "Civitas Tungrorum",
+    "province_or_country": "Germania II",
+    "region": "Gaul and Britain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Belgium",
+    "latitude": 50.78063,
+    "longitude": 5.46392,
+    "pleiades_id": "108765",
+    "pleiades_uri": "https://pleiades.stoa.org/places/108765",
+    "barrington_ref": "BAtlas 11 F2 Atuatuca",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 108765; BAtlas 11 F2 Atuatuca",
+    "notes": "He held out to the end with St. Phoebadius.",
+    "party": "nicene",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: upheld Nicaea."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.64853,
+     43.5468
+    ]
+   },
+   "properties": {
+    "id": "AR359-004",
+    "list_number": "4",
+    "name_english": "Grecian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Upheld Nicaea",
+    "contested_or_dual_claim": "",
+    "see": "Cagli",
+    "see_variants": "Calles",
+    "province_or_country": "Umbria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.5468,
+    "longitude": 12.64853,
+    "pleiades_id": "413058",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413058",
+    "barrington_ref": "BAtlas 42 D1 Cales",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 413058; BAtlas 42 D1 Cales",
+    "notes": "One of the best known bishops on the Nicene side.",
+    "party": "nicene",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: upheld Nicaea."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.18806,
+     45.46375
+    ]
+   },
+   "properties": {
+    "id": "AR359-005",
+    "list_number": "5",
+    "name_english": "Auxentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Party of Ursacius and Valens",
+    "contested_or_dual_claim": "",
+    "see": "Milan",
+    "see_variants": "Mediolanum",
+    "province_or_country": "Aemilia-Liguria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.46375,
+    "longitude": 9.18806,
+    "pleiades_id": "383706",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383706",
+    "barrington_ref": "BAtlas 39 E3 Mediolan(i)um",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um",
+    "notes": "Put in the place of St. Dionysius of Milan in 355. The decree of the council names him among the leaders of the other side, though his deposition is not certain.",
+    "party": "arian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Ursacius and Valens."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.79681,
+     42.09118
+    ]
+   },
+   "properties": {
+    "id": "AR359-006",
+    "list_number": "6",
+    "name_english": "Epictetus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Party of Ursacius and Valens",
+    "contested_or_dual_claim": "",
+    "see": "Centumcellae",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Tuscia",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.09118,
+    "longitude": 11.79681,
+    "pleiades_id": "413076",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413076",
+    "barrington_ref": "BAtlas 42 B4 Centum Cellae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 413076; BAtlas 42 B4 Centum Cellae",
+    "notes": "One of the leaders of the party around Valens and Ursacius.",
+    "party": "arian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Ursacius and Valens."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.45795,
+     44.81299
+    ]
+   },
+   "properties": {
+    "id": "AR359-007",
+    "list_number": "7",
+    "name_english": "Ursacius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Party of Ursacius and Valens",
+    "contested_or_dual_claim": "",
+    "see": "Singidunum",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Moesia I",
+    "region": "The Balkans",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Serbia",
+    "latitude": 44.81299,
+    "longitude": 20.45795,
+    "pleiades_id": "207443",
+    "pleiades_uri": "https://pleiades.stoa.org/places/207443",
+    "barrington_ref": "BAtlas 21 C5 Singidunum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 207443; BAtlas 21 C5 Singidunum",
+    "notes": "Deposed on 21 July 359. The emperor received him all the same, and he helped to draw up the creed signed at Nike.",
+    "party": "arian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Ursacius and Valens."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.67575,
+     45.56002
+    ]
+   },
+   "properties": {
+    "id": "AR359-008",
+    "list_number": "8",
+    "name_english": "Valens",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Party of Ursacius and Valens",
+    "contested_or_dual_claim": "",
+    "see": "Mursa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pannonia II",
+    "region": "The Balkans",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 45.56002,
+    "longitude": 18.67575,
+    "pleiades_id": "197389",
+    "pleiades_uri": "https://pleiades.stoa.org/places/197389",
+    "barrington_ref": "BAtlas 20 F4 Mursa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 197389; BAtlas 20 F4 Mursa",
+    "notes": "Deposed on 21 July 359. He led the party that in the end had its creed signed by the whole council.",
+    "party": "arian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Ursacius and Valens."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "AR359-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.609825,
+     44.973114
+    ]
+   },
+   "properties": {
+    "id": "AR359-009",
+    "list_number": "9",
+    "name_english": "Germinius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Party of Ursacius and Valens",
+    "contested_or_dual_claim": "",
+    "see": "Sirmium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pannonia II",
+    "region": "The Balkans",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Serbia",
+    "latitude": 44.973114,
+    "longitude": 19.609825,
+    "pleiades_id": "207447",
+    "pleiades_uri": "https://pleiades.stoa.org/places/207447",
+    "barrington_ref": "BAtlas 21 B5 Sirmium",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Hefele, History of the Councils 2, pp. 251–261; Pleiades 207447; BAtlas 21 B5 Sirmium",
+    "notes": "Deposed on 21 July 359.",
+    "party": "arian",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: party of Ursacius and Valens."
+   }
+  }
+ ]
+}

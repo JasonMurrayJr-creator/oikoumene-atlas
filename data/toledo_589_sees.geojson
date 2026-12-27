@@ -1,0 +1,2674 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Third Council of Toledo (May 589)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 66,
+  "total_representatives": 66,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 63,
+   "Tier B - Probable Identification": 2,
+   "Tier C - Unidentified / Regional Placement": 1
+  },
+  "pleiades_verified": 46,
+  "party_counts": {
+   "metro": 5,
+   "convert": 8,
+   "bishop": 48,
+   "proxy": 5
+  },
+  "primary_textual_basis": "Collectio canonum of St. Isidore, in J.-P. Migne, Patrologia Latina 84, cols. 341–364, read signature by signature by this atlas. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Metropolitans and deputies by their own signatures. The eight bishops from the Arian church by the separate statement they signed.",
+  "unmapped_entries": [
+   {
+    "name": "John",
+    "see_as_written": "Belensis",
+    "list_no": "subscriptions",
+    "note": "He signs as bishop of a see written Belensis, which the edition used does not explain."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "T589-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.023,
+     39.858
+    ]
+   },
+   "properties": {
+    "id": "T589-001",
+    "list_number": "1",
+    "name_english": "Euphemius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Toledo",
+    "see_variants": "Toletum",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 39.858,
+    "longitude": -4.023,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "He signs as metropolitan of the province of Carpetania.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.34103,
+     38.91766
+    ]
+   },
+   "properties": {
+    "id": "T589-002",
+    "list_number": "2",
+    "name_english": "Masona",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Mérida",
+    "see_variants": "Emerita",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 38.91766,
+    "longitude": -6.34103,
+    "pleiades_id": "256155",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256155",
+    "barrington_ref": "BAtlas 26 D3 Emerita Augusta",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256155; BAtlas 26 D3 Emerita Augusta",
+    "notes": "His name stands first among the bishops.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.99629,
+     37.38267
+    ]
+   },
+   "properties": {
+    "id": "T589-003",
+    "list_number": "3",
+    "name_english": "St. Leander of Seville",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Seville",
+    "see_variants": "Hispalis",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.38267,
+    "longitude": -5.99629,
+    "pleiades_id": "256210",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256210",
+    "barrington_ref": "BAtlas 26 E4 Hispalis/Col. Romula",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256210; BAtlas 26 E4 Hispalis/Col. Romula",
+    "notes": "He preached the closing homily on the conversion of the Goths. Older brother of St. Isidore.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.0,
+     43.183
+    ]
+   },
+   "properties": {
+    "id": "T589-004",
+    "list_number": "4",
+    "name_english": "Migetius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Narbonne",
+    "see_variants": "Narbo",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.183,
+    "longitude": 3.0,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "Spelled Micetius or Nigetius in some manuscripts.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.42,
+     41.55
+    ]
+   },
+   "properties": {
+    "id": "T589-005",
+    "list_number": "5",
+    "name_english": "Pantardus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Braga",
+    "see_variants": "Bracara",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 41.55,
+    "longitude": -8.42,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "He signed also for his brother bishop Nitigisius of Lugo.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.16991,
+     41.38791
+    ]
+   },
+   "properties": {
+    "id": "T589-006",
+    "list_number": "6",
+    "name_english": "Ugnas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Barcelona",
+    "see_variants": "Barcino",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.38791,
+    "longitude": 2.16991,
+    "pleiades_id": "246343",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246343",
+    "barrington_ref": "BAtlas 25 H4 Col. Barcino",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246343; BAtlas 25 H4 Col. Barcino",
+    "notes": "One of the eight bishops who gave up Arianism at the council.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37681,
+     39.47037
+    ]
+   },
+   "properties": {
+    "id": "T589-007",
+    "list_number": "7",
+    "name_english": "Murila",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Valencia",
+    "see_variants": "Valentia",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 39.47037,
+    "longitude": -0.37681,
+    "pleiades_id": "266090",
+    "pleiades_uri": "https://pleiades.stoa.org/places/266090",
+    "barrington_ref": "BAtlas 27 E2 Valentia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 266090; BAtlas 27 E2 Valentia",
+    "notes": "One of the eight bishops who gave up Arianism at the council. Ubiligisclus, also a convert, signed for the same city, and so did Celsinus.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.72568,
+     38.76064
+    ]
+   },
+   "properties": {
+    "id": "T589-008",
+    "list_number": "8",
+    "name_english": "Andonius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Oretum",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 38.76064,
+    "longitude": -3.72568,
+    "pleiades_id": "265990",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265990",
+    "barrington_ref": "BAtlas 27 B3 Oretum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265990; BAtlas 27 B3 Oretum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.216,
+     43.344
+    ]
+   },
+   "properties": {
+    "id": "T589-009",
+    "list_number": "9",
+    "name_english": "Sedatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Béziers",
+    "see_variants": "Baeterrae",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.344,
+    "longitude": 3.216,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.86522,
+     38.0156
+    ]
+   },
+   "properties": {
+    "id": "T589-010",
+    "list_number": "10",
+    "name_english": "Palmatius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Beja",
+    "see_variants": "Pax",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 38.0156,
+    "longitude": -7.86522,
+    "pleiades_id": "256358",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256358",
+    "barrington_ref": "BAtlas 26 C4 Pax Iulia/Pax Augusta/Col. Pacensis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256358; BAtlas 26 C4 Pax Iulia/Pax Augusta/Col. Pacensis",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.69272,
+     37.74163
+    ]
+   },
+   "properties": {
+    "id": "T589-011",
+    "list_number": "11",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Mentesa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.74163,
+    "longitude": -3.69272,
+    "pleiades_id": "265970",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265970",
+    "barrington_ref": "BAtlas 27 B4 Mentesa Bastia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265970; BAtlas 27 B4 Mentesa Bastia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.51781,
+     38.98846
+    ]
+   },
+   "properties": {
+    "id": "T589-012",
+    "list_number": "12",
+    "name_english": "Mutto",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Játiva",
+    "see_variants": "Saetabis",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 38.98846,
+    "longitude": -0.51781,
+    "pleiades_id": "266018",
+    "pleiades_uri": "https://pleiades.stoa.org/places/266018",
+    "barrington_ref": "BAtlas 27 E2 Saetabis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 266018; BAtlas 27 E2 Saetabis",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.93511,
+     37.01535
+    ]
+   },
+   "properties": {
+    "id": "T589-013",
+    "list_number": "13",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Faro",
+    "see_variants": "Ossonoba",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 37.01535,
+    "longitude": -7.93511,
+    "pleiades_id": "256345",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256345",
+    "barrington_ref": "BAtlas 26 C4 Ossonoba",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256345; BAtlas 26 C4 Ossonoba",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.72533,
+     41.90282
+    ]
+   },
+   "properties": {
+    "id": "T589-014",
+    "list_number": "14",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: the printed text reads Tarragona, five manuscripts and the older edition read Tarazona.",
+    "see": "Tarazona",
+    "see_variants": "Tarraconensis; Tirassonensis in other manuscripts",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.90282,
+    "longitude": -1.72533,
+    "pleiades_id": "246712",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246712",
+    "barrington_ref": "BAtlas 25 D4 Turiaso",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246712; BAtlas 25 D4 Turiaso",
+    "notes": "He signs among the ordinary bishops, which a bishop of Tarragona, a metropolitan, would not do.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.40733,
+     42.13945
+    ]
+   },
+   "properties": {
+    "id": "T589-015",
+    "list_number": "15",
+    "name_english": "Gabinius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Huesca",
+    "see_variants": "Osca",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.13945,
+    "longitude": -0.40733,
+    "pleiades_id": "246539",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246539",
+    "barrington_ref": "BAtlas 25 E3 Osca/Urbs Victrix",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246539; BAtlas 25 E3 Osca/Urbs Victrix",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6443,
+     42.04618
+    ]
+   },
+   "properties": {
+    "id": "T589-016",
+    "list_number": "16",
+    "name_english": "Neufila",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tuy",
+    "see_variants": "Tude",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.04618,
+    "longitude": -8.6443,
+    "pleiades_id": "236692",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236692",
+    "barrington_ref": "BAtlas 24 C2 Tude/Castellum Tyde",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236692; BAtlas 24 C2 Tude/Castellum Tyde",
+    "notes": "Gardingus, a convert from Arianism, signed for the same city.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.137,
+     38.711
+    ]
+   },
+   "properties": {
+    "id": "T589-017",
+    "list_number": "17",
+    "name_english": "Paul",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lisbon",
+    "see_variants": "Olisipo",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 38.711,
+    "longitude": -9.137,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.01043,
+     41.561
+    ]
+   },
+   "properties": {
+    "id": "T589-018",
+    "list_number": "18",
+    "name_english": "Sophronius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Egara",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.561,
+    "longitude": 2.01043,
+    "pleiades_id": "246377",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246377",
+    "barrington_ref": "BAtlas 25 H4 Egara",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246377; BAtlas 25 H4 Egara",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.42594,
+     37.47416
+    ]
+   },
+   "properties": {
+    "id": "T589-019",
+    "list_number": "19",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cabra",
+    "see_variants": "Egabrum",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.47416,
+    "longitude": -4.42594,
+    "pleiades_id": "265919",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265919",
+    "barrington_ref": "BAtlas 27 A4 Igabrum/Egabrum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265919; BAtlas 27 A4 Igabrum/Egabrum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.971,
+     42.6
+    ]
+   },
+   "properties": {
+    "id": "T589-020",
+    "list_number": "20",
+    "name_english": "Benenatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Elne",
+    "see_variants": "Elena",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 42.6,
+    "longitude": 2.971,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.62594,
+     41.61595
+    ]
+   },
+   "properties": {
+    "id": "T589-021",
+    "list_number": "21",
+    "name_english": "Polybius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lleida",
+    "see_variants": "Ilerda",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.61595,
+    "longitude": 0.62594,
+    "pleiades_id": "246431",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246431",
+    "barrington_ref": "BAtlas 25 F4 Ilerda",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246431; BAtlas 25 F4 Ilerda",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.43489,
+     41.56991
+    ]
+   },
+   "properties": {
+    "id": "T589-022",
+    "list_number": "22",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Dume",
+    "see_variants": "Dumium",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 41.56991,
+    "longitude": -8.43489,
+    "pleiades_id": "236454",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236454",
+    "barrington_ref": "BAtlas 24 C3 Dumium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236454; BAtlas 24 C3 Dumium",
+    "notes": "Bishop of the monastery near Braga founded by St. Martin.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.81302,
+     39.88532
+    ]
+   },
+   "properties": {
+    "id": "T589-023",
+    "list_number": "23",
+    "name_english": "Proculus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Segorbe",
+    "see_variants": "Segobriga",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 39.88532,
+    "longitude": -2.81302,
+    "pleiades_id": "266036",
+    "pleiades_uri": "https://pleiades.stoa.org/places/266036",
+    "barrington_ref": "BAtlas 27 C2 Segobriga",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 266036; BAtlas 27 C2 Segobriga",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.36285,
+     43.4281
+    ]
+   },
+   "properties": {
+    "id": "T589-024",
+    "list_number": "24",
+    "name_english": "Ermaricus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: the see is written Laniobrensis and is usually taken as Britonia.",
+    "see": "Britonia",
+    "see_variants": "Laniobrensis",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 43.4281,
+    "longitude": -7.36285,
+    "pleiades_id": "236384",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236384",
+    "barrington_ref": "BAtlas 24 D1 Britaniensis/Britonensis Ecclesia",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236384; BAtlas 24 D1 Britaniensis/Britonensis Ecclesia",
+    "notes": "The place is thought to lie near Mondoñedo in Galicia.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.87727,
+     41.65419
+    ]
+   },
+   "properties": {
+    "id": "T589-025",
+    "list_number": "25",
+    "name_english": "Simplicius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Zaragoza",
+    "see_variants": "Caesaraugusta",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.65419,
+    "longitude": -0.87727,
+    "pleiades_id": "246344",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246344",
+    "barrington_ref": "BAtlas 25 E4 Col. Caesaraugusta",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246344; BAtlas 25 E4 Col. Caesaraugusta",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.611,
+     41.141
+    ]
+   },
+   "properties": {
+    "id": "T589-026",
+    "list_number": "26",
+    "name_english": "Constantius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Porto",
+    "see_variants": "Portucale",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 41.141,
+    "longitude": -8.611,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "Argiovitus, a convert from Arianism, signed for the same city.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.461,
+     42.358
+    ]
+   },
+   "properties": {
+    "id": "T589-027",
+    "list_number": "27",
+    "name_english": "Simplicius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "La Seu d’Urgell",
+    "see_variants": "Urgellum",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.358,
+    "longitude": 1.461,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.30936,
+     42.3865
+    ]
+   },
+   "properties": {
+    "id": "T589-028",
+    "list_number": "28",
+    "name_english": "Asterius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Oca",
+    "see_variants": "Auca",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.3865,
+    "longitude": -3.30936,
+    "pleiades_id": "246206",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246206",
+    "barrington_ref": "BAtlas 25 B3 Auca",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246206; BAtlas 25 B3 Auca",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.779171,
+     37.884683
+    ]
+   },
+   "properties": {
+    "id": "T589-029",
+    "list_number": "29",
+    "name_english": "Agapius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Córdoba",
+    "see_variants": "Corduba",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.884683,
+    "longitude": -4.779171,
+    "pleiades_id": "256128",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256128",
+    "barrington_ref": "BAtlas 26 F4 Corduba/Col. Patricia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256128; BAtlas 26 F4 Corduba/Col. Patricia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.59793,
+     37.17648
+    ]
+   },
+   "properties": {
+    "id": "T589-030",
+    "list_number": "30",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: two bishops sign for a see written Iliberitana, so one of the two names may be miswritten.",
+    "see": "Elvira",
+    "see_variants": "Iliberis",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.17648,
+    "longitude": -3.59793,
+    "pleiades_id": "265921",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265921",
+    "barrington_ref": "BAtlas 27 B4 Iliberri",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265921; BAtlas 27 B4 Iliberri",
+    "notes": "A Peter signed for a see written almost the same way.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.66986,
+     40.43177
+    ]
+   },
+   "properties": {
+    "id": "T589-031",
+    "list_number": "31",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Arcavica",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 40.43177,
+    "longitude": -2.66986,
+    "pleiades_id": "246384",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246384",
+    "barrington_ref": "BAtlas 25 C5 Ercavica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246384; BAtlas 25 C5 Ercavica",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37681,
+     39.47037
+    ]
+   },
+   "properties": {
+    "id": "T589-032",
+    "list_number": "32",
+    "name_english": "Ubiligisclus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Valencia",
+    "see_variants": "Valentia",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 39.47037,
+    "longitude": -0.37681,
+    "pleiades_id": "266090",
+    "pleiades_uri": "https://pleiades.stoa.org/places/266090",
+    "barrington_ref": "BAtlas 27 E2 Valentia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 266090; BAtlas 27 E2 Valentia",
+    "notes": "One of the eight bishops who gave up Arianism at the council.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.91278,
+     40.65878
+    ]
+   },
+   "properties": {
+    "id": "T589-033",
+    "list_number": "33",
+    "name_english": "Sunnila",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Viseu",
+    "see_variants": "Besensis",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 40.65878,
+    "longitude": -7.91278,
+    "pleiades_id": "236722",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236722",
+    "barrington_ref": "BAtlas 24 D4 Vise(...)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236722; BAtlas 24 D4 Vise(...)",
+    "notes": "One of the eight bishops who gave up Arianism at the council.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.81094,
+     41.09873
+    ]
+   },
+   "properties": {
+    "id": "T589-034",
+    "list_number": "34",
+    "name_english": "Philip",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lamego",
+    "see_variants": "Lamecum",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 41.09873,
+    "longitude": -7.81094,
+    "pleiades_id": "236504",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236504",
+    "barrington_ref": "BAtlas 24 D3 *Lamecum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236504; BAtlas 24 D3 *Lamecum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.25431,
+     41.93023
+    ]
+   },
+   "properties": {
+    "id": "T589-035",
+    "list_number": "35",
+    "name_english": "Aquilinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Vic",
+    "see_variants": "Ausona",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.93023,
+    "longitude": 2.25431,
+    "pleiades_id": "246212",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246212",
+    "barrington_ref": "BAtlas 25 H4 Auso",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246212; BAtlas 25 H4 Auso",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.65477,
+     42.7467
+    ]
+   },
+   "properties": {
+    "id": "T589-036",
+    "list_number": "36",
+    "name_english": "Dominic",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Iria Flavia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.7467,
+    "longitude": -8.65477,
+    "pleiades_id": "236491",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236491",
+    "barrington_ref": "BAtlas 24 C2 Iria Flavia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236491; BAtlas 24 C2 Iria Flavia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.35,
+     43.217
+    ]
+   },
+   "properties": {
+    "id": "T589-037",
+    "list_number": "37",
+    "name_english": "Sergius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Carcassonne",
+    "see_variants": "Carcaso",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.217,
+    "longitude": 2.35,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.67935,
+     37.36095
+    ]
+   },
+   "properties": {
+    "id": "T589-038",
+    "list_number": "38",
+    "name_english": "Basil",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Niebla",
+    "see_variants": "Ilipla",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.36095,
+    "longitude": -6.67935,
+    "pleiades_id": "256221",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256221",
+    "barrington_ref": "BAtlas 26 D4 Ilip(ou)la",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256221; BAtlas 26 D4 Ilip(ou)la",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.664,
+     40.969
+    ]
+   },
+   "properties": {
+    "id": "T589-039",
+    "list_number": "39",
+    "name_english": "Eleutherius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Salamanca",
+    "see_variants": "Salmantica",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 40.969,
+    "longitude": -5.664,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.04391,
+     37.44186
+    ]
+   },
+   "properties": {
+    "id": "T589-040",
+    "list_number": "40",
+    "name_english": "Eulalius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Itálica",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.44186,
+    "longitude": -6.04391,
+    "pleiades_id": "256231",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256231",
+    "barrington_ref": "BAtlas 26 D4 Italica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256231; BAtlas 26 D4 Italica",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.52095,
+     40.811
+    ]
+   },
+   "properties": {
+    "id": "T589-041",
+    "list_number": "41",
+    "name_english": "Julian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tortosa",
+    "see_variants": "Dertosa",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 40.811,
+    "longitude": 0.52095,
+    "pleiades_id": "246369",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246369",
+    "barrington_ref": "BAtlas 25 F5 Dertosa/Hibera Iulia Ilercavonia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246369; BAtlas 25 F5 Dertosa/Hibera Iulia Ilercavonia",
+    "notes": "Froisclus, a convert from Arianism, signed for the same city.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.52095,
+     40.811
+    ]
+   },
+   "properties": {
+    "id": "T589-042",
+    "list_number": "42",
+    "name_english": "Froisclus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tortosa",
+    "see_variants": "Dertosa",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 40.811,
+    "longitude": 0.52095,
+    "pleiades_id": "246369",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246369",
+    "barrington_ref": "BAtlas 25 F5 Dertosa/Hibera Iulia Ilercavonia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246369; BAtlas 25 F5 Dertosa/Hibera Iulia Ilercavonia",
+    "notes": "One of the eight bishops who gave up Arianism at the council.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.73254,
+     37.51202
+    ]
+   },
+   "properties": {
+    "id": "T589-043",
+    "list_number": "43",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Baza",
+    "see_variants": "Basti",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.51202,
+    "longitude": -2.73254,
+    "pleiades_id": "265823",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265823",
+    "barrington_ref": "BAtlas 27 C4 Basti",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265823; BAtlas 27 C4 Basti",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.59793,
+     37.17648
+    ]
+   },
+   "properties": {
+    "id": "T589-044",
+    "list_number": "44",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: two bishops sign for a see written Iliberitana, so one of the two names may be miswritten.",
+    "see": "Elvira",
+    "see_variants": "Iliberis",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.17648,
+    "longitude": -3.59793,
+    "pleiades_id": "265921",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265921",
+    "barrington_ref": "BAtlas 27 B4 Iliberri",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265921; BAtlas 27 B4 Iliberri",
+    "notes": "A Stephen signed for a see written almost the same way.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.55701,
+     43.01061
+    ]
+   },
+   "properties": {
+    "id": "T589-045",
+    "list_number": "45",
+    "name_english": "Bechila",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lugo",
+    "see_variants": "Lucus",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 43.01061,
+    "longitude": -7.55701,
+    "pleiades_id": "236525",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236525",
+    "barrington_ref": "BAtlas 24 D1 Lucus Augusti",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236525; BAtlas 24 D1 Lucus Augusti",
+    "notes": "One of the eight bishops who gave up Arianism at the council. Pantardus of Braga signed for Nitigisius, the other bishop of Lugo.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.118,
+     40.948
+    ]
+   },
+   "properties": {
+    "id": "T589-046",
+    "list_number": "46",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Segovia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 40.948,
+    "longitude": -4.118,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6443,
+     42.04618
+    ]
+   },
+   "properties": {
+    "id": "T589-047",
+    "list_number": "47",
+    "name_english": "Gardingus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tuy",
+    "see_variants": "Tude",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.04618,
+    "longitude": -8.6443,
+    "pleiades_id": "236692",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236692",
+    "barrington_ref": "BAtlas 24 C2 Tude/Castellum Tyde",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236692; BAtlas 24 C2 Tude/Castellum Tyde",
+    "notes": "One of the eight bishops who gave up Arianism at the council.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.475,
+     43.31
+    ]
+   },
+   "properties": {
+    "id": "T589-048",
+    "list_number": "48",
+    "name_english": "Tigridius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Agde",
+    "see_variants": "Agatha",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.31,
+    "longitude": 3.475,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.611,
+     41.141
+    ]
+   },
+   "properties": {
+    "id": "T589-049",
+    "list_number": "49",
+    "name_english": "Argiovitus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Gave up Arianism and subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Porto",
+    "see_variants": "Portucale",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 41.141,
+    "longitude": -8.611,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "One of the eight bishops who gave up Arianism at the council.",
+    "party": "convert",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who gave up Arianism."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.13464,
+     37.30031
+    ]
+   },
+   "properties": {
+    "id": "T589-050",
+    "list_number": "50",
+    "name_english": "Liliolus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Guadix",
+    "see_variants": "Acci",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.30031,
+    "longitude": -3.13464,
+    "pleiades_id": "265765",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265765",
+    "barrington_ref": "BAtlas 27 B4 Acci/Col. Iulia Gemella",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265765; BAtlas 27 B4 Acci/Col. Iulia Gemella",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-051",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37681,
+     39.47037
+    ]
+   },
+   "properties": {
+    "id": "T589-051",
+    "list_number": "51",
+    "name_english": "Celsinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Valencia",
+    "see_variants": "Valentia",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 39.47037,
+    "longitude": -0.37681,
+    "pleiades_id": "266090",
+    "pleiades_uri": "https://pleiades.stoa.org/places/266090",
+    "barrington_ref": "BAtlas 27 E2 Valentia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 266090; BAtlas 27 E2 Valentia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-052",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.62398,
+     38.03647
+    ]
+   },
+   "properties": {
+    "id": "T589-052",
+    "list_number": "52",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cástulo",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 38.03647,
+    "longitude": -3.62398,
+    "pleiades_id": "265855",
+    "pleiades_uri": "https://pleiades.stoa.org/places/265855",
+    "barrington_ref": "BAtlas 27 B3 Castulo",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 265855; BAtlas 27 B3 Castulo",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-053",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.96624,
+     37.72276
+    ]
+   },
+   "properties": {
+    "id": "T589-053",
+    "list_number": "53",
+    "name_english": "Velatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Martos",
+    "see_variants": "Tucci",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.72276,
+    "longitude": -3.96624,
+    "pleiades_id": "266070",
+    "pleiades_uri": "https://pleiades.stoa.org/places/266070",
+    "barrington_ref": "BAtlas 27 B4 Tucci/Col. Augusta Gemella",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 266070; BAtlas 27 B4 Tucci/Col. Augusta Gemella",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-054",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.64057,
+     41.06803
+    ]
+   },
+   "properties": {
+    "id": "T589-054",
+    "list_number": "54",
+    "name_english": "Protogenes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sigüenza",
+    "see_variants": "Segontia",
+    "province_or_country": "Carthaginensis",
+    "region": "Carthaginensis and Toledo",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.06803,
+    "longitude": -2.64057,
+    "pleiades_id": "246639",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246639",
+    "barrington_ref": "BAtlas 25 C4 Segontia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246639; BAtlas 25 C4 Segontia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.965,
+     42.305
+    ]
+   },
+   "properties": {
+    "id": "T589-055",
+    "list_number": "55",
+    "name_english": "Mumius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Calahorra",
+    "see_variants": "Calagurris",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.305,
+    "longitude": -1.965,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-056",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.825,
+     41.983
+    ]
+   },
+   "properties": {
+    "id": "T589-056",
+    "list_number": "56",
+    "name_english": "Alicius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Girona",
+    "see_variants": "Gerunda",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 41.983,
+    "longitude": 2.825,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.42,
+     40.206
+    ]
+   },
+   "properties": {
+    "id": "T589-057",
+    "list_number": "57",
+    "name_english": "Posidonius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Coimbra",
+    "see_variants": "Eminium",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Portugal",
+    "latitude": 40.206,
+    "longitude": -8.42,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.06353,
+     42.45878
+    ]
+   },
+   "properties": {
+    "id": "T589-058",
+    "list_number": "58",
+    "name_english": "Talasius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Astorga",
+    "see_variants": "Asturica",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.45878,
+    "longitude": -6.06353,
+    "pleiades_id": "236352",
+    "pleiades_uri": "https://pleiades.stoa.org/places/236352",
+    "barrington_ref": "BAtlas 24 E2 Asturica (Augusta)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 236352; BAtlas 24 E2 Asturica (Augusta)",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-059",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.319,
+     43.731
+    ]
+   },
+   "properties": {
+    "id": "T589-059",
+    "list_number": "59",
+    "name_english": "Agrippinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lodève",
+    "see_variants": "Luteva",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.731,
+    "longitude": 3.319,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-060",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.64422,
+     42.81799
+    ]
+   },
+   "properties": {
+    "id": "T589-060",
+    "list_number": "60",
+    "name_english": "Liliolus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pamplona",
+    "see_variants": "Pampilona",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.81799,
+    "longitude": -1.64422,
+    "pleiades_id": "246567",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246567",
+    "barrington_ref": "BAtlas 25 D3 Pompelo",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246567; BAtlas 25 D3 Pompelo",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-061",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.53973,
+     39.98359
+    ]
+   },
+   "properties": {
+    "id": "T589-061",
+    "list_number": "61",
+    "name_english": "Hyacinthus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Coria",
+    "see_variants": "Caurium",
+    "province_or_country": "Lusitania",
+    "region": "Lusitania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 39.98359,
+    "longitude": -6.53973,
+    "pleiades_id": "256087",
+    "pleiades_uri": "https://pleiades.stoa.org/places/256087",
+    "barrington_ref": "BAtlas 26 D2 Caurium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 256087; BAtlas 26 D2 Caurium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-062",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.11455,
+     42.13342
+    ]
+   },
+   "properties": {
+    "id": "T589-062",
+    "list_number": "62",
+    "name_english": "Galanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archpriest",
+    "council_role": "Signed for his bishop",
+    "contested_or_dual_claim": "",
+    "see": "Ampurias",
+    "see_variants": "Emporiae",
+    "province_or_country": "Tarraconensis",
+    "region": "Tarraconensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.13342,
+    "longitude": 3.11455,
+    "pleiades_id": "246382",
+    "pleiades_uri": "https://pleiades.stoa.org/places/246382",
+    "barrington_ref": "BAtlas 25 I3 Emporiae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 246382; BAtlas 25 I3 Emporiae",
+    "notes": "He signed for Bishop Fructuosus.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cleric who signed for a bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-063",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.07995,
+     37.54093
+    ]
+   },
+   "properties": {
+    "id": "T589-063",
+    "list_number": "63",
+    "name_english": "Servandus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Deacon",
+    "council_role": "Signed for his bishop",
+    "contested_or_dual_claim": "",
+    "see": "Écija",
+    "see_variants": "Astigi",
+    "province_or_country": "Baetica",
+    "region": "Baetica",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 37.54093,
+    "longitude": -5.07995,
+    "pleiades_id": "255996",
+    "pleiades_uri": "https://pleiades.stoa.org/places/255996",
+    "barrington_ref": "BAtlas 26 E4 Astigi/Col. Augusta Firma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360; Pleiades 255996; BAtlas 26 E4 Astigi/Col. Augusta Firma",
+    "notes": "He signed for Bishop Pegasius.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cleric who signed for a bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-064",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.864,
+     42.336
+    ]
+   },
+   "properties": {
+    "id": "T589-064",
+    "list_number": "64",
+    "name_english": "Ildemirus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archpriest",
+    "council_role": "Signed for his bishop",
+    "contested_or_dual_claim": "",
+    "see": "Ourense",
+    "see_variants": "Auria",
+    "province_or_country": "Gallaecia",
+    "region": "Gallaecia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.336,
+    "longitude": -7.864,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "He signed for Bishop Lopatus.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cleric who signed for a bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-065",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.89,
+     43.511
+    ]
+   },
+   "properties": {
+    "id": "T589-065",
+    "list_number": "65",
+    "name_english": "Genesius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archdeacon",
+    "council_role": "Signed for his bishop",
+    "contested_or_dual_claim": "",
+    "see": "Maguelone",
+    "see_variants": "Magalona",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.511,
+    "longitude": 3.89,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "He signed for Bishop Boetius.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cleric who signed for a bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "T589-066",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.36,
+     43.837
+    ]
+   },
+   "properties": {
+    "id": "T589-066",
+    "list_number": "66",
+    "name_english": "Valerian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archdeacon",
+    "council_role": "Signed for his bishop",
+    "contested_or_dual_claim": "",
+    "see": "Nîmes",
+    "see_variants": "Nemausus",
+    "province_or_country": "Narbonensis",
+    "region": "Narbonensis",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.837,
+    "longitude": 4.36,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Third Council of Toledo, subscriptions, PL 84, cols. 358–360",
+    "notes": "He signed for Bishop Palladius.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cleric who signed for a bishop."
+   }
+  }
+ ]
+}

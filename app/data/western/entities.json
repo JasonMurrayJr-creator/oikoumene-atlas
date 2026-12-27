@@ -58,5 +58,35 @@
   "category": "event",
   "subtype": "council",
   "name": "Fourth Council of the Lateran"
+ },
+ {
+  "id": "event:ariminum-359",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Ariminum, 359"
+ },
+ {
+  "id": "event:toledo-589",
+  "category": "event",
+  "subtype": "council",
+  "name": "Third Council of Toledo, 589"
+ },
+ {
+  "id": "event:rome-680",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Rome, 680"
+ },
+ {
+  "id": "event:frankfurt-794",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Frankfurt, 794"
+ },
+ {
+  "id": "event:lyons-1274",
+  "category": "event",
+  "subtype": "council",
+  "name": "Second Council of Lyons, 1274"
  }
 ]

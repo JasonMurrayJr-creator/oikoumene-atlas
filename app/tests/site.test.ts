@@ -10,7 +10,7 @@ const points = json("site/points.json");
 const converted = readdirSync(new URL("../data/attestations/councils", import.meta.url)).flatMap((f) => json(`attestations/councils/${f}`).records);
 
 test("the home page counts every record of every council", () => {
-  expect(site.councils).toHaveLength(36);
+  expect(site.councils).toHaveLength(49);
   expect(site.tiers.A + site.tiers.B + site.tiers.C).toBe(converted.length);
   const shown = site.collections.flatMap((c: { groups: { councils: string[] }[] }) => c.groups.flatMap((g) => g.councils)).sort();
   expect(shown).toEqual(site.councils.map((c: { id: string }) => c.id).sort());
@@ -46,11 +46,12 @@ test("the page on method lists what the data holds now", () => {
   expect(json("site/method.json")).toEqual(methodData());
 });
 
-for (const id of ["nicaea-325"]) {
+for (const id of ["nicaea-325", ...json("site/added-councils.json").map((c: { id: string }) => c.id)]) {
   const config = json(`councils/${id}.json`) as CouncilConfig;
-  const council = createCouncil(config, json(`attestations/councils/${id.replace("-", "_")}.json`).records, json("attestations/corrections.json"));
+  const council = createCouncil(config, json(`attestations/councils/${id.replaceAll("-", "_")}.json`).records, json("attestations/corrections.json"));
   test(`${id}: the file that shapes the page fits its records`, () => {
-    expect(council.host.id).toBe(config.host);
+    expect(council.host?.id).toBe(config.host);
+    expect(Boolean(config.host) !== Boolean(config.seat)).toBe(true);
     for (const key of [...config.foremost, ...Object.keys(config.shortLabels), ...Object.keys(config.people)]) expect(council.byId.has(key), key).toBe(true);
     const paths = [config.standing, config.regions.field, ...config.facts.map((f) => f[1]), ...config.numbers.map((n) => n[1])];
     for (const path of paths) expect(council.records.every((r) => field(r, path) !== undefined), path).toBe(true);

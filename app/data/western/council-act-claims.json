@@ -4843,5 +4843,1792 @@
     "says": "Jews who have been baptized are to be kept by their superiors from going back to their former practice."
    }
   ]
+ },
+ {
+  "id": "claim:act-ariminum-359-1",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 251–252",
+    "role": "supports",
+    "access": "read",
+    "says": "Constantius II called the bishops of the West to Ariminum, today Rimini, while the eastern bishops were to meet at Seleucia. More than 400 came, about 80 of them on the Arian side. The prefect Taurus watched over the council for the emperor."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ariminum-359-2",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 253–256",
+    "role": "supports",
+    "access": "read",
+    "says": "The majority refused the creed that Ursacius and Valens brought from the emperor and stood by Nicaea. Both sides sent deputies to Constantius. He kept the deputies of the majority waiting and had them moved to Nike in Thrace."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ariminum-359-3",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 257–260",
+    "role": "supports",
+    "access": "read",
+    "says": "At Nike on 10 October 359 those deputies gave way and signed a creed that calls the Son “like” the Father and drops the word essence. Taurus would not let the bishops at Ariminum go home until they signed it too. St. Phoebadius of Agen and St. Servatius of Tongeren were among the last twenty to hold out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ariminum-359-4",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 253–254",
+    "role": "supports",
+    "access": "read",
+    "says": "On 21 July 359 the council confirmed the faith of Nicaea, said nothing should be added to it or taken from it, and kept the word essence."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ariminum-359-5",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 254–255",
+    "role": "supports",
+    "access": "read",
+    "says": "The council deposed Ursacius, Valens, Germinius and Caius as heretics. Whether Auxentius of Milan was also deposed is not certain."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ariminum-359-6",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 259–261",
+    "role": "supports",
+    "access": "read",
+    "says": "Under pressure, and after Valens had read out anathemas against Arius’s teaching, all the bishops signed the creed of Nike. Valens had included the words that the Son is not a creature “like the other creatures”, and it was seen afterwards that these words left room for calling him a creature."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ariminum-359-7",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 253–254",
+    "role": "supports",
+    "access": "read",
+    "says": "The first decision keeps the Creed of Nicaea and the word essence in full."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-ariminum-359-8",
+  "entity": "event:ariminum-359",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 257–258",
+    "role": "supports",
+    "access": "read",
+    "says": "The Son is like the Father according to the Scriptures. The word essence is to be dropped because it is not in the Bible, and people did not understand it."
+   },
+   {
+    "source": "source:hefele-2",
+    "locator": "p. 261",
+    "role": "supports",
+    "access": "read",
+    "says": "A note quotes St. Jerome’s words that the whole world groaned and was amazed to find itself Arian."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-1",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 341–345",
+    "role": "supports",
+    "access": "read",
+    "says": "King Reccared, who had left Arianism for the Catholic faith, called the bishops of Spain and of Gothic Gaul to Toledo in the fourth year of his reign. He handed them his own statement of faith, signed by himself and Queen Baddo."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-2",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 345–350",
+    "role": "supports",
+    "access": "read",
+    "says": "Eight Gothic bishops, with presbyters, deacons and leading nobles, gave up Arianism before the council. They signed 23 articles against it and accepted the councils of Nicaea, Constantinople, Ephesus and Chalcedon."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-3",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 357–364",
+    "role": "supports",
+    "access": "read",
+    "says": "The king confirmed the decisions by an edict and signed first. Then 62 bishops and five deputies of absent bishops signed. St. Leander of Seville closed the council with a sermon on the conversion of his people."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-4",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 345–350",
+    "role": "supports",
+    "access": "read",
+    "says": "The council received the king, eight bishops and many clergy and nobles of the Goths into the Catholic Church."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-5",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 345–350",
+    "role": "supports",
+    "access": "read",
+    "says": "The articles condemn rebaptizing Catholics, the Arian council of Ariminum, and the tract by which King Leovigild’s bishops had won people over in 580."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-6",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 357–358",
+    "role": "supports",
+    "access": "read",
+    "says": "Reccared gave the canons the force of law and set penalties for those who broke them, down to the loss of property and exile."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-7",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 345–346",
+    "role": "supports",
+    "access": "read",
+    "says": "The third article condemns anyone who does not believe that the Spirit proceeds from the Father and the Son. Spain’s later use of the Creed with the added words is often traced to this council. Whether the Creed itself was already read out with the addition in 589 is debated, since the manuscripts differ."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-8",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 347–350",
+    "role": "supports",
+    "access": "read",
+    "says": "The creeds of Nicaea and Constantinople and the definition of Chalcedon were written into the acts and signed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-9",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 350–352",
+    "role": "supports",
+    "access": "read",
+    "says": "The older canons and the letters of the popes stay in force."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-10",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 350–352",
+    "role": "supports",
+    "access": "read",
+    "says": "At the king’s wish, the Creed of Constantinople is to be said aloud by the people in every church on Sundays before the Lord’s Prayer, as the eastern churches do."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-11",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 350–352",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops may not give away church property, though they may help monasteries, strangers and the poor."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-12",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 350–352",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop may turn one of his parish churches into a monastery."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-13",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 350–352",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy who came over from Arianism must live in continence with their wives. Suspect women found with clergy are to be sold and the price given to the poor."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-14",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 350–352",
+    "role": "supports",
+    "access": "read",
+    "says": "People freed by a bishop keep their freedom and stay under the Church’s protection."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-15",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 350–352",
+    "role": "supports",
+    "access": "read",
+    "says": "Scripture is to be read at the bishop’s table."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-16",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "No one may claim from the king clergy who come from families belonging to the royal estates."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-17",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "Churches that had been Arian belong to the Catholic bishop of the diocese."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-18",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "No one may force a widow or a virgin to marry."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-19",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "Penance follows the old canons. People may not ask for absolution again and again after each fall."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-20",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "A man who asks for penance has his hair cut, and a woman changes her dress, before it is given."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-21",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy may not take one another to the civil courts."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-22",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "Jews may not have Christian wives, concubines or slaves, or hold offices with power to punish Christians. Children of such unions are to be baptized. It is one of the first laws of the Visigothic kingdom of this kind to come from a church council."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-23",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–354",
+    "role": "supports",
+    "access": "read",
+    "says": "Churches founded and endowed by slaves of the royal estates keep their endowment."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-24",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 353–355",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops and judges are to search out and end the worship of idols."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-25",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 354–356",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops and judges are to punish parents who kill their children."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-26",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 355–356",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops of each province meet once a year, and the judges and managers of the royal estates come to be taught how to treat the people."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-27",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 355–356",
+    "role": "supports",
+    "access": "read",
+    "says": "The endowment of a new church is under the bishop’s care."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-28",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 355–356",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops may not burden their parishes with forced work or new dues."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-29",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 355–356",
+    "role": "supports",
+    "access": "read",
+    "says": "Judges may not use the slaves of churches or clergy for public work."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-30",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 355–356",
+    "role": "supports",
+    "access": "read",
+    "says": "Monks and clergy are buried with the singing of psalms only, without funeral songs or beating of the breast."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-toledo-589-31",
+  "entity": "event:toledo-589",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:pl-84",
+    "locator": "cols. 355–356",
+    "role": "supports",
+    "access": "read",
+    "says": "There is to be no dancing and no shameful singing at the feasts of the saints."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-rome-680-1",
+  "entity": "event:rome-680",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 140–141",
+    "role": "supports",
+    "access": "read",
+    "says": "The emperor Constantine IV wanted a council at Constantinople to settle whether Christ has one will or two. Pope St. Agatho first asked the churches of the West for their judgement, and Milan and England held synods of their own. At Easter 680 he gathered 125 bishops at Rome."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-rome-680-2",
+  "entity": "event:rome-680",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 142–143",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod waited long for bishops from distant provinces. It chose three bishops to speak for it at Constantinople: Abundantius of Tempsa, John of Rhegium and John of Portus. St. Agatho sent Roman clergy as his own legates. They arrived on 10 September 680."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-rome-680-3",
+  "entity": "event:rome-680",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 146–147",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod’s letter to the emperor apologizes that men who lived among barbarians and worked with their hands could not be expected to be learned. It says they kept in simplicity the faith handed down to them."
+   },
+   {
+    "source": "source:mansi-11",
+    "locator": "cols. 286–316",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter ends with the names of St. Agatho and the bishops, in Latin and Greek."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-rome-680-4",
+  "entity": "event:rome-680",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 146–147",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod sent its confession in the name of all the bishops of the West. The Sixth Ecumenical Council read it and accepted it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-rome-680-5",
+  "entity": "event:rome-680",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "p. 147",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter names Theodore of Pharan, Cyrus of Alexandria, and Sergius, Pyrrhus, Paul and Peter of Constantinople. It does not mention Pope Honorius, whom the council of 680 to 681 also condemned."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-rome-680-6",
+  "entity": "event:rome-680",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "p. 143",
+    "role": "supports",
+    "access": "read",
+    "says": "Three bishops, with presbyters, a deacon and a subdeacon, were sent to explain the tradition of the Roman Church, without power to add to it, take from it or change it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-rome-680-7",
+  "entity": "event:rome-680",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-5",
+    "locator": "pp. 144–147",
+    "role": "supports",
+    "access": "read",
+    "says": "As Christ has two natures, he has two natural wills and two natural operations, without division and without conflict."
+   },
+   {
+    "source": "source:mansi-11",
+    "locator": "cols. 286–316",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod gives this in the form of a creed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-1",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1045–1047",
+    "role": "supports",
+    "access": "read",
+    "says": "Charlemagne called the bishops of his kingdom, Italy, Aquitaine and Provence to the royal palace at Frankfurt at the beginning of summer 794, together with a general assembly. Bishops Theophylact and Stephen came as legates of Pope Hadrian. The king himself opened the debate."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-2",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1047–1055",
+    "role": "supports",
+    "access": "read",
+    "says": "The first subject was Adoptionism, the teaching of Elipandus of Toledo and Felix of Urgell that Christ as man is the adopted son of God. A letter from Elipandus was read, and the bishops had two days to write their opinions."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-3",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1055–1060",
+    "role": "supports",
+    "access": "read",
+    "says": "The council then passed 56 chapters on doctrine, the clergy, prices, coins and lawsuits. It also rejected the decision of Nicaea II on images, which it knew from a faulty Latin translation."
+   },
+   {
+    "source": "source:werminghoff-1906",
+    "locator": "pp. 165–171",
+    "role": "supports",
+    "access": "read",
+    "says": "The chapters are printed in Werminghoff’s edition."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-4",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1055–1056",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapter 1: the council condemned the teaching of Elipandus and Felix and said it was to be rooted out."
+   },
+   {
+    "source": "source:werminghoff-1906",
+    "locator": "p. 165",
+    "role": "supports",
+    "access": "read",
+    "says": "The Latin text of chapter 1."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-5",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1056",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapter 2: the council refused what it took to be the teaching of the recent Greek synod, that images are owed the same service and adoration as the Trinity. Nicaea II had taught the opposite. The Latin translation had blurred its distinction between honour and worship."
+   },
+   {
+    "source": "source:werminghoff-1906",
+    "locator": "p. 165",
+    "role": "supports",
+    "access": "read",
+    "says": "The Latin text of chapter 2, which places the synod at Constantinople."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-6",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1056",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapter 3: the former duke asked forgiveness, gave up every claim and was pardoned."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-7",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1056",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapter 4: the king, with the council’s agreement, fixed the highest price for grain and bread."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-8",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1057",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapter 5: the new silver pennies are to be accepted everywhere."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-9",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1057",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapters 6 to 10: the bishop judges in his diocese, then the metropolitan, then the king. The bishop lives in his own city. Vienne has four dioceses under it and Arles nine. Peter of Verdun is cleared, and Gerbod, who could not prove he had been ordained a bishop, is deposed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-10",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1057–1058",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapters 11 to 18: monks are not to go out on business, hermits need leave, abbots may not take money from new monks or have monks blinded or maimed as punishment, and the bishop must agree to the choice of an abbot."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-11",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1058",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapters 19 to 32: clergy may not drink in taverns, move between churches without letters or be ordained without a church. Sunday runs from evening to evening. Everyone pays tithes, and plots and sworn bands are forbidden."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-12",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1058–1059",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapters 33 to 41: the faith in the Trinity, the Our Father and the Creed are to be taught to all. Sinners in need of it are to be reconciled, and orphan girls cared for. A bishop may not be away from his church for more than three weeks."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-13",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1059",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapters 42 to 48: no new saints are to be honoured and no chapels to them built by the roads. Sacred trees and groves are to be cut down. Children are not to be made to swear oaths, and virgins are not to be veiled before 25."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-14",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1060",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapter 52: no one should believe that God may be prayed to in three languages only. He hears people in every tongue."
+   },
+   {
+    "source": "source:werminghoff-1906",
+    "locator": "p. 171",
+    "role": "supports",
+    "access": "read",
+    "says": "The Latin text of chapter 52."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-15",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "p. 1060",
+    "role": "supports",
+    "access": "read",
+    "says": "Chapters 55 and 56: Archbishop Hildebold may stay at court with the pope’s leave, and Alcuin is received into the fellowship and prayers of the council."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-16",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1047–1054",
+    "role": "supports",
+    "access": "read",
+    "says": "Four writings set this out: the memorandum of St. Paulinus and the Italian bishops, the letter of the bishops of Gaul and Germany, the letter of Pope Hadrian, and the letter of Charlemagne."
+   },
+   {
+    "source": "source:werminghoff-1906",
+    "locator": "pp. 111–164",
+    "role": "supports",
+    "access": "read",
+    "says": "The texts of all four."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-frankfurt-794-17",
+  "entity": "event:frankfurt-794",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-3-2",
+    "locator": "pp. 1053–1055",
+    "role": "supports",
+    "access": "read",
+    "says": "Charlemagne’s letter ends with a creed. It confesses that the Spirit proceeds from the Father and the Son, and that the Son is so by nature and not by adoption."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-1",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 168–170",
+    "role": "supports",
+    "access": "read",
+    "says": "Pope Gregory X opened the council in the cathedral of St. John at Lyons on 7 May 1274. He gave three aims: help for the Holy Land, union with the Greeks, and the reform of the Church. About 500 bishops, 70 abbots and 1,000 other clergy are said to have come. St. Thomas Aquinas died on the way to it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-2",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 172–174",
+    "role": "supports",
+    "access": "read",
+    "says": "Envoys of the emperor Michael VIII Palaiologos arrived on 24 June: the former patriarch Germanos III, Theophanes of Nicaea and the grand logothete George Akropolites. One of their two ships had been wrecked. On 29 June the Creed was sung in Latin and Greek with the words “and the Son”."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-3",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 174–178",
+    "role": "supports",
+    "access": "read",
+    "says": "At the fourth session, on 6 July, Akropolites swore to the union in the emperor’s name. Mongol envoys also came, and one of them was baptized on 16 July. St. Bonaventure died on 15 July. The council closed on 17 July."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-4",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 174–177",
+    "role": "supports",
+    "access": "read",
+    "says": "The union was declared on 6 July on the strength of letters from the emperor, his son and a number of Greek bishops. In Constantinople most clergy and people refused it. It was undone after Michael’s death, and the synod of Blachernae rejected its teaching in 1285."
+   },
+   {
+    "source": "source:mansi-24",
+    "locator": "cols. 74–76",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter of the Greek bishops names their sees without their own names."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-5",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 169–170",
+    "role": "supports",
+    "access": "read",
+    "says": "All church income was to pay a tenth for six years to help the Holy Land. The crusade never set out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-6",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 170",
+    "role": "supports",
+    "access": "read",
+    "says": "The day before the third session the pope came out for Rudolf against Alfonso of Castile, after Rudolf’s envoys had confirmed the promises of earlier emperors."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-7",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 181–182",
+    "role": "supports",
+    "access": "read",
+    "says": "Constitution 1: the Spirit proceeds eternally from the Father and the Son “not as from two principles but as from one, not by two spirations but by one”. It condemns those who deny this, and also those who say that he proceeds from two principles."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-8",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 174–177",
+    "role": "supports",
+    "access": "read",
+    "says": "Michael VIII’s letter repeats a creed the popes had sent him. It confesses purgatory, seven sacraments and the full primacy of the Roman Church."
+   },
+   {
+    "source": "source:mansi-24",
+    "locator": "cols. 67–74",
+    "role": "supports",
+    "access": "read",
+    "says": "The letters of the emperor and his son."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-9",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 182–186",
+    "role": "supports",
+    "access": "read",
+    "says": "The cardinals must begin the choice of a pope within ten days, shut up together in one place. After three days their food is cut to one dish at a meal, and after five more to bread, water and wine."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-10",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 187",
+    "role": "supports",
+    "access": "read",
+    "says": "Anyone who objects to an election must put all his reasons in writing and swear that he believes them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-11",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 188",
+    "role": "supports",
+    "access": "read",
+    "says": "A man elected to a church office may not run it before his election is confirmed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-12",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 188–189",
+    "role": "supports",
+    "access": "read",
+    "says": "The man elected must be told quickly, accept within a month and ask for confirmation within three months."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-13",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 189",
+    "role": "supports",
+    "access": "read",
+    "says": "Voting for a man one knows to be unworthy is a grave sin, but does not by itself take away the right to vote."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-14",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 189–190",
+    "role": "supports",
+    "access": "read",
+    "says": "A voter who agreed to an election may not attack it later, except for something he could not have known."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-15",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 190",
+    "role": "supports",
+    "access": "read",
+    "says": "When one side has twice as many votes, the smaller side may not question the zeal or standing of the larger."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-16",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 190–191",
+    "role": "supports",
+    "access": "read",
+    "says": "A plainly frivolous appeal over a bishop’s election does not bring the case before the pope."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-17",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 191–192",
+    "role": "supports",
+    "access": "read",
+    "says": "If the man elected is accused of ignorance or another clear defect, that is examined first. False accusers are punished."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-18",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 192",
+    "role": "supports",
+    "access": "read",
+    "says": "Those who take revenge on voters for not choosing their candidate are excommunicated."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-19",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 192–193",
+    "role": "supports",
+    "access": "read",
+    "says": "Those who newly seize the income or guardianship of vacant churches are excommunicated."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-20",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 193–194",
+    "role": "supports",
+    "access": "read",
+    "says": "A parish priest must be at least 25, live in his parish and be ordained priest within a year."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-21",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 194",
+    "role": "supports",
+    "access": "read",
+    "says": "A parish may be entrusted for a time only to a priest of the right age, one at a time and for no more than six months."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-22",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 194",
+    "role": "supports",
+    "access": "read",
+    "says": "A bishop who ordains another bishop’s clergy without leave may not ordain for a year."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-23",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 194–195",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy who have married twice lose every privilege of the clergy."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-24",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 195–196",
+    "role": "supports",
+    "access": "read",
+    "says": "Canons who stop the services must first state their reasons in writing. Throwing crosses and statues to the ground among thorns as a protest is forbidden."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-25",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 196",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy who hold several offices with care of souls must show their dispensation or lose them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-26",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 197–198",
+    "role": "supports",
+    "access": "read",
+    "says": "Church lawyers swear each year to defend only just causes, and their fees are limited."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-27",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 198",
+    "role": "supports",
+    "access": "read",
+    "says": "An absolution forced by violence or fear is void."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-28",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 199",
+    "role": "supports",
+    "access": "read",
+    "says": "Local patrons may fill offices that fall vacant at the Roman court if the pope has not done so within a month."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-29",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 199–200",
+    "role": "supports",
+    "access": "read",
+    "says": "Prelates may not put their churches under the power of laymen without leave of the chapter and the pope."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-30",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 200–201",
+    "role": "supports",
+    "access": "read",
+    "says": "Mendicant orders founded since 1215 without the pope’s approval are abolished. Those approved may take no new members. The Franciscans and Dominicans are exempt."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-31",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 202",
+    "role": "supports",
+    "access": "read",
+    "says": "Those who take money instead of the hospitality due on a visitation must pay back double."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-32",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 203",
+    "role": "supports",
+    "access": "read",
+    "says": "People are to be reverent in church and bow their heads at the name of Jesus. No markets, courts or town meetings are to be held there."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-33",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 204",
+    "role": "supports",
+    "access": "read",
+    "says": "Towns and lords must drive out foreign moneylenders within three months, and no one may rent them a house."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-34",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 205",
+    "role": "supports",
+    "access": "read",
+    "says": "A known usurer is refused church burial until what he took has been paid back or guaranteed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-35",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 206",
+    "role": "supports",
+    "access": "read",
+    "says": "Seizing one person’s goods for another’s debt is forbidden, above all against clergy."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-36",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 207",
+    "role": "supports",
+    "access": "read",
+    "says": "A warning must come before people are excommunicated for dealing with an excommunicated person."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-37",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "p. 207",
+    "role": "supports",
+    "access": "read",
+    "says": "Lifting a sentence as a precaution does not apply to an interdict laid on a whole town or country."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-lyons-1274-38",
+  "entity": "event:lyons-1274",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-6-1",
+    "locator": "pp. 207–208",
+    "role": "supports",
+    "access": "read",
+    "says": "Those who allow harm to be done to clergy for passing a sentence of excommunication are excommunicated themselves."
+   }
+  ]
  }
 ]

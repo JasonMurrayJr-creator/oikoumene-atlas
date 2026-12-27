@@ -1,0 +1,1765 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Second Council of Lyons (7 May to 17 July 1274)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 41,
+  "total_representatives": 41,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 29,
+   "Tier B - Probable Identification": 9,
+   "Tier C - Unidentified / Regional Placement": 3
+  },
+  "pleiades_verified": 38,
+  "party_counts": {
+   "pope": 1,
+   "cardinal": 4,
+   "latin": 2,
+   "envoy": 2,
+   "letter": 32
+  },
+  "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum collectio 24 (Venice 1780), cols. 74–76, for the letter of the Greek bishops. C. J. Hefele and H. Leclercq, Histoire des conciles VI.1 (Paris 1914), pp. 167–210, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Those present by the accounts of the council. The Greek bishops by the letter that Michael VIII’s envoys brought.",
+  "unmapped_entries": [
+   {
+    "name": "James I",
+    "see_as_written": "king of Aragon",
+    "list_no": "first session",
+    "note": "The only king present."
+   },
+   {
+    "name": "Ottobono Fieschi",
+    "see_as_written": "cardinal deacon of St. Hadrian",
+    "list_no": "list of cardinals",
+    "note": "Later Pope Hadrian V. His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "Simon",
+    "see_as_written": "cardinal priest of St. Martin",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "Ancher",
+    "see_as_written": "cardinal priest of St. Praxedis",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "William",
+    "see_as_written": "cardinal priest of St. Mark",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "Simon",
+    "see_as_written": "cardinal priest of St. Cecilia",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "Hubert",
+    "see_as_written": "cardinal deacon of St. Eustace",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "James",
+    "see_as_written": "cardinal deacon of St. Mary in Cosmedin",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "Godfrey",
+    "see_as_written": "cardinal deacon of St. George in Velabro",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "Matthew",
+    "see_as_written": "cardinal deacon of St. Mary in Portico",
+    "list_no": "list of cardinals",
+    "note": "His title is a church in Rome, not a diocese."
+   },
+   {
+    "name": "George Akropolites",
+    "see_as_written": "grand logothete, envoy of Michael VIII",
+    "list_no": "fourth session",
+    "note": "A layman. He swore to the union in the emperor’s name."
+   },
+   {
+    "name": "Metropolitan",
+    "see_as_written": "Conconium",
+    "list_no": "letter of the Greek bishops",
+    "note": "The Latin copy is corrupt here. The margin suggests a second mention of Iconium."
+   },
+   {
+    "name": "Metropolitan",
+    "see_as_written": "Alania",
+    "list_no": "letter of the Greek bishops",
+    "note": "A people of the northern Caucasus, with no single town given."
+   },
+   {
+    "name": "Archbishop",
+    "see_as_written": "Gatilleris",
+    "list_no": "letter of the Greek bishops",
+    "note": "The Latin copy is corrupt here. Garella in Thrace may be meant."
+   },
+   {
+    "name": "Archbishop",
+    "see_as_written": "Melanii",
+    "list_no": "letter of the Greek bishops",
+    "note": "The Latin copy is corrupt here. Melagina in Bithynia may be meant."
+   },
+   {
+    "name": "Archbishop",
+    "see_as_written": "Beriga",
+    "list_no": "letter of the Greek bishops",
+    "note": "The Latin copy is corrupt here."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "L1274-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49169,
+     41.88987
+    ]
+   },
+   "properties": {
+    "id": "L1274-001",
+    "list_number": "1",
+    "name_english": "Gregory X",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Pope",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "Roma",
+    "province_or_country": "Papal court",
+    "region": "The pope and cardinals",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88987,
+    "longitude": 12.49169,
+    "pleiades_id": "423025",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 423025; BAtlas 43 B2 Roma",
+    "notes": "He called the council, presided, and published its constitutions on 1 November 1274.",
+    "party": "pope",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: pope."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.28936,
+     41.75358
+    ]
+   },
+   "properties": {
+    "id": "L1274-002",
+    "list_number": "2",
+    "name_english": "Peter of Tarentaise",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Ostia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Papal court",
+    "region": "The pope and cardinals",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.75358,
+    "longitude": 12.28936,
+    "pleiades_id": "422995",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422995",
+    "barrington_ref": "BAtlas 43 B2 Ostia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 422995; BAtlas 43 B2 Ostia",
+    "notes": "A Dominican, later Pope Innocent V. He preached at the funeral of St. Bonaventure.",
+    "party": "cardinal",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cardinal bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.66021,
+     41.72902
+    ]
+   },
+   "properties": {
+    "id": "L1274-003",
+    "list_number": "3",
+    "name_english": "St. Bonaventure",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Albano",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Papal court",
+    "region": "The pope and cardinals",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.72902,
+    "longitude": 12.66021,
+    "pleiades_id": "422885",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422885",
+    "barrington_ref": "BAtlas 43 C3 Castra Albana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 422885; BAtlas 43 C3 Castra Albana",
+    "notes": "He worked with the Greek envoys and died at Lyons on 15 July 1274, during the council.",
+    "party": "cardinal",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cardinal bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.70721,
+     41.79808
+    ]
+   },
+   "properties": {
+    "id": "L1274-004",
+    "list_number": "4",
+    "name_english": "Peter of Spain",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Tusculum",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Papal court",
+    "region": "The pope and cardinals",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.79808,
+    "longitude": 12.70721,
+    "pleiades_id": "423108",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423108",
+    "barrington_ref": "BAtlas 43 C2 Tusculum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 423108; BAtlas 43 C2 Tusculum",
+    "notes": "Later Pope John XXI.",
+    "party": "cardinal",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cardinal bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.25632,
+     41.77705
+    ]
+   },
+   "properties": {
+    "id": "L1274-005",
+    "list_number": "5",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Cardinal bishop",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Porto",
+    "see_variants": "Portus",
+    "province_or_country": "Papal court",
+    "region": "The pope and cardinals",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.77705,
+    "longitude": 12.25632,
+    "pleiades_id": "423012",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423012",
+    "barrington_ref": "BAtlas 43 B2 Portus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 423012; BAtlas 43 B2 Portus",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "cardinal",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: cardinal bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "L1274-006",
+    "list_number": "6",
+    "name_english": "Pantaleon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "Latin patriarch",
+    "province_or_country": "Latin patriarchs",
+    "region": "The Latin East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "Latin patriarch in exile. The city had been back in Greek hands since 1261.",
+    "party": "latin",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: latin patriarch in exile."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "L1274-007",
+    "list_number": "7",
+    "name_english": "Opizo",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Present",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "Latin patriarch",
+    "province_or_country": "Latin patriarchs",
+    "region": "The Latin East",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "Latin patriarch in exile. Antioch had fallen to the Mamluks in 1268.",
+    "party": "latin",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: latin patriarch in exile."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "L1274-008",
+    "list_number": "8",
+    "name_english": "Germanos III",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Former patriarch",
+    "council_role": "Present as envoy",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "former patriarch",
+    "province_or_country": "Envoys of Michael VIII",
+    "region": "Greek envoys",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "Head of the envoys of Michael VIII Palaiologos. He had been patriarch for a short time in 1265 to 1266.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: envoy of Michael VIII."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.71468,
+     40.42909
+    ]
+   },
+   "properties": {
+    "id": "L1274-009",
+    "list_number": "9",
+    "name_english": "Theophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Present as envoy",
+    "contested_or_dual_claim": "",
+    "see": "Nicaea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Envoys of Michael VIII",
+    "region": "Greek envoys",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.42909,
+    "longitude": 29.71468,
+    "pleiades_id": "511268",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511268",
+    "barrington_ref": "BAtlas 52 F4 Helikore/Nicaea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511268; BAtlas 52 F4 Helikore/Nicaea",
+    "notes": "One of the envoys of Michael VIII.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: envoy of Michael VIII."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3424,
+     37.94016
+    ]
+   },
+   "properties": {
+    "id": "L1274-010",
+    "list_number": "10",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Ephesus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.94016,
+    "longitude": 27.3424,
+    "pleiades_id": "599612",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599612",
+    "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.95297,
+     40.97101
+    ]
+   },
+   "properties": {
+    "id": "L1274-011",
+    "list_number": "11",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea in Thrace",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.97101,
+    "longitude": 27.95297,
+    "pleiades_id": "511357",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511357",
+    "barrington_ref": "BAtlas 52 B3 Perinthus/Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511357; BAtlas 52 B3 Perinthus/Heraclea",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.02269,
+     40.9981
+    ]
+   },
+   "properties": {
+    "id": "L1274-012",
+    "list_number": "12",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Chalcedon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.9981,
+    "longitude": 29.02269,
+    "pleiades_id": "520988",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520988",
+    "barrington_ref": "BAtlas 53 B3 Chalcedon",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 520988; BAtlas 53 B3 Chalcedon",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.57222,
+     37.82315
+    ]
+   },
+   "properties": {
+    "id": "L1274-013",
+    "list_number": "13",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Tyana",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.82315,
+    "longitude": 34.57222,
+    "pleiades_id": "648801",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648801",
+    "barrington_ref": "BAtlas 66 F1 Tyana/Col. Aurelia Antoniniana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 648801; BAtlas 66 F1 Tyana/Col. Aurelia Antoniniana",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.4923,
+     37.87246
+    ]
+   },
+   "properties": {
+    "id": "L1274-014",
+    "list_number": "14",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Iconium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.87246,
+    "longitude": 32.4923,
+    "pleiades_id": "648647",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648647",
+    "barrington_ref": "BAtlas 66 B1 Iconium/Claudiconium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 648647; BAtlas 66 B1 Iconium/Claudiconium",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.83127,
+     38.39973
+    ]
+   },
+   "properties": {
+    "id": "L1274-015",
+    "list_number": "15",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Naupactus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 38.39973,
+    "longitude": 21.83127,
+    "pleiades_id": "540960",
+    "pleiades_uri": "https://pleiades.stoa.org/places/540960",
+    "barrington_ref": "BAtlas 55 B4 Naupactus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 540960; BAtlas 55 B4 Naupactus",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.41741,
+     41.28326
+    ]
+   },
+   "properties": {
+    "id": "L1274-016",
+    "list_number": "16",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Heraclea Pontica",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.28326,
+    "longitude": 31.41741,
+    "pleiades_id": "844944",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844944",
+    "barrington_ref": "BAtlas 86 B2 Heraclea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 844944; BAtlas 86 B2 Heraclea",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.72382,
+     37.7085
+    ]
+   },
+   "properties": {
+    "id": "L1274-017",
+    "list_number": "17",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Stauropolis",
+    "see_variants": "Caria",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.7085,
+    "longitude": 28.72382,
+    "pleiades_id": "638753",
+    "pleiades_uri": "https://pleiades.stoa.org/places/638753",
+    "barrington_ref": "BAtlas 65 A2 Aphrodisias/Ninoe",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 638753; BAtlas 65 A2 Aphrodisias/Ninoe",
+    "notes": "The letter says only “of Caria”, whose metropolis was Stauropolis, the old Aphrodisias.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.20149,
+     40.52213
+    ]
+   },
+   "properties": {
+    "id": "L1274-018",
+    "list_number": "18",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Beroea in Macedonia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 40.52213,
+    "longitude": 22.20149,
+    "pleiades_id": "491546",
+    "pleiades_uri": "https://pleiades.stoa.org/places/491546",
+    "barrington_ref": "BAtlas 50 B3 Ber(r)oia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 491546; BAtlas 50 B3 Ber(r)oia",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.72395,
+     37.97165
+    ]
+   },
+   "properties": {
+    "id": "L1274-019",
+    "list_number": "19",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Athens",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.97165,
+    "longitude": 23.72395,
+    "pleiades_id": "579885",
+    "pleiades_uri": "https://pleiades.stoa.org/places/579885",
+    "barrington_ref": "BAtlas 59 B3 Athenae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 579885; BAtlas 59 B3 Athenae",
+    "notes": "He signs also in the place of Philippopolis. Athens itself was under Latin rule.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.37759,
+     37.10387
+    ]
+   },
+   "properties": {
+    "id": "L1274-020",
+    "list_number": "20",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Naxos",
+    "see_variants": "the Cyclades",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.10387,
+    "longitude": 25.37759,
+    "pleiades_id": "599821",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599821",
+    "barrington_ref": "BAtlas 61 A3 Naxos",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 599821; BAtlas 61 A3 Naxos",
+    "notes": "The letter calls him exarch of the islands of the Cyclades and names no town. The mark stands at Naxos within them.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.28464,
+     41.01265
+    ]
+   },
+   "properties": {
+    "id": "L1274-021",
+    "list_number": "21",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Philippi",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.01265,
+    "longitude": 24.28464,
+    "pleiades_id": "501482",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501482",
+    "barrington_ref": "BAtlas 51 C2 Krenides/Philippi/Col. Augusta Iulia Philippensis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501482; BAtlas 51 C2 Krenides/Philippi/Col. Augusta Iulia Philippensis",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.14139,
+     38.4172
+    ]
+   },
+   "properties": {
+    "id": "L1274-022",
+    "list_number": "22",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "Identification: the Latin copy reads Sinnica, taken here as Smyrna.",
+    "see": "Smyrna",
+    "see_variants": "Sinnica",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.4172,
+    "longitude": 27.14139,
+    "pleiades_id": "550893",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550893",
+    "barrington_ref": "BAtlas 56 E5 Smyrna/Eurydikeia",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 550893; BAtlas 56 E5 Smyrna/Eurydikeia",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.54245,
+     41.08798
+    ]
+   },
+   "properties": {
+    "id": "L1274-023",
+    "list_number": "23",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Serres",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.08798,
+    "longitude": 23.54245,
+    "pleiades_id": "501616",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501616",
+    "barrington_ref": "BAtlas 51 B2 Sirra",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501616; BAtlas 51 B2 Sirra",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.38565,
+     41.74697
+    ]
+   },
+   "properties": {
+    "id": "L1274-024",
+    "list_number": "24",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "Identification: the text reads Amastris and the margin of the edition offers Apamea.",
+    "see": "Amastris",
+    "see_variants": "or Apamea, by the margin",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.74697,
+    "longitude": 32.38565,
+    "pleiades_id": "844856",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844856",
+    "barrington_ref": "BAtlas 86 C2 Amastris/Sesamos",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 844856; BAtlas 86 C2 Amastris/Sesamos",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.06382,
+     40.1829
+    ]
+   },
+   "properties": {
+    "id": "L1274-025",
+    "list_number": "25",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Prusa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.1829,
+    "longitude": 29.06382,
+    "pleiades_id": "511384",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511384",
+    "barrington_ref": "BAtlas 52 E4 Prusa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511384; BAtlas 52 E4 Prusa",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.35607,
+     40.18475
+    ]
+   },
+   "properties": {
+    "id": "L1274-026",
+    "list_number": "26",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Madytos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.18475,
+    "longitude": 26.35607,
+    "pleiades_id": "501503",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501503",
+    "barrington_ref": "BAtlas 51 G4 Madytos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501503; BAtlas 51 G4 Madytos",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.41131,
+     40.19422
+    ]
+   },
+   "properties": {
+    "id": "L1274-027",
+    "list_number": "27",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Abydos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.19422,
+    "longitude": 26.41131,
+    "pleiades_id": "501325",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501325",
+    "barrington_ref": "BAtlas 51 G4 Abydos",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501325; BAtlas 51 G4 Abydos",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.846,
+     37.262
+    ]
+   },
+   "properties": {
+    "id": "L1274-028",
+    "list_number": "28",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Christianoupolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 37.262,
+    "longitude": 21.846,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.24768,
+     41.0785
+    ]
+   },
+   "properties": {
+    "id": "L1274-029",
+    "list_number": "29",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Selymbria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.0785,
+    "longitude": 28.24768,
+    "pleiades_id": "511414",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511414",
+    "barrington_ref": "BAtlas 52 C2 Sely(m)bria/Eudoxiopolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511414; BAtlas 52 C2 Sely(m)bria/Eudoxiopolis",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.72444,
+     42.65958
+    ]
+   },
+   "properties": {
+    "id": "L1274-030",
+    "list_number": "30",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Mesembria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Bulgaria",
+    "latitude": 42.65958,
+    "longitude": 27.72444,
+    "pleiades_id": "216882",
+    "pleiades_uri": "https://pleiades.stoa.org/places/216882",
+    "barrington_ref": "BAtlas 22 E6 Mesembria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 216882; BAtlas 22 E6 Mesembria",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.10736,
+     40.92694
+    ]
+   },
+   "properties": {
+    "id": "L1274-031",
+    "list_number": "31",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Apros",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.92694,
+    "longitude": 27.10736,
+    "pleiades_id": "511153",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511153",
+    "barrington_ref": "BAtlas 52 A3 Aproi/Col. Claudia Aprensis/Nova Theodosiopolis",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511153; BAtlas 52 A3 Aproi/Col. Claudia Aprensis/Nova Theodosiopolis",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.08573,
+     40.7249
+    ]
+   },
+   "properties": {
+    "id": "L1274-032",
+    "list_number": "32",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "Identification: the Latin copy reads Acinnii, taken here as Ainos.",
+    "see": "Ainos",
+    "see_variants": "Acinnii",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.7249,
+    "longitude": 26.08573,
+    "pleiades_id": "501337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501337",
+    "barrington_ref": "BAtlas 51 G3 Ainos",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501337; BAtlas 51 G3 Ainos",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3,
+     40.4
+    ]
+   },
+   "properties": {
+    "id": "L1274-033",
+    "list_number": "33",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Parion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.4,
+    "longitude": 27.3,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.50446,
+     41.34428
+    ]
+   },
+   "properties": {
+    "id": "L1274-034",
+    "list_number": "34",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Didymoteichon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.34428,
+    "longitude": 26.50446,
+    "pleiades_id": "501572",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501572",
+    "barrington_ref": "BAtlas 51 G2 Plotino(u)polis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501572; BAtlas 51 G2 Plotino(u)polis",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.07578,
+     41.11618
+    ]
+   },
+   "properties": {
+    "id": "L1274-035",
+    "list_number": "35",
+    "name_english": "Metropolitan (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Anastasioupolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 41.11618,
+    "longitude": 25.07578,
+    "pleiades_id": "501348",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501348",
+    "barrington_ref": "BAtlas 51 E2 Anastasioupolis",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501348; BAtlas 51 E2 Anastasioupolis",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.76529,
+     41.5727
+    ]
+   },
+   "properties": {
+    "id": "L1274-036",
+    "list_number": "36",
+    "name_english": "Archbishop (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Bizye",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.5727,
+    "longitude": 27.76529,
+    "pleiades_id": "511190",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511190",
+    "barrington_ref": "BAtlas 52 B1 Bizye",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511190; BAtlas 52 B1 Bizye",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.39205,
+     40.92451
+    ]
+   },
+   "properties": {
+    "id": "L1274-037",
+    "list_number": "37",
+    "name_english": "Archbishop (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Kypsela",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.92451,
+    "longitude": 26.39205,
+    "pleiades_id": "501489",
+    "pleiades_uri": "https://pleiades.stoa.org/places/501489",
+    "barrington_ref": "BAtlas 51 G3 Kypsela",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 501489; BAtlas 51 G3 Kypsela",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.57577,
+     41.33938
+    ]
+   },
+   "properties": {
+    "id": "L1274-038",
+    "list_number": "38",
+    "name_english": "Archbishop (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Derkos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.33938,
+    "longitude": 28.57577,
+    "pleiades_id": "511232",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511232",
+    "barrington_ref": "BAtlas 52 D2 Delkos/Phileatine L.",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511232; BAtlas 52 D2 Delkos/Phileatine L.",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.55568,
+     40.59169
+    ]
+   },
+   "properties": {
+    "id": "L1274-039",
+    "list_number": "39",
+    "name_english": "Archbishop (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Prokonnesos",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.59169,
+    "longitude": 27.55568,
+    "pleiades_id": "511378",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511378",
+    "barrington_ref": "BAtlas 52 B3 Proconnesus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 511378; BAtlas 52 B3 Proconnesus",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.4,
+     40.2
+    ]
+   },
+   "properties": {
+    "id": "L1274-040",
+    "list_number": "40",
+    "name_english": "Archbishop (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Lopadion",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.2,
+    "longitude": 28.4,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "L1274-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.18417,
+     39.1325
+    ]
+   },
+   "properties": {
+    "id": "L1274-041",
+    "list_number": "41",
+    "name_english": "Archbishop (name not given)",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Not present; wrote in favour of the union",
+    "contested_or_dual_claim": "",
+    "see": "Pergamon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Greek bishops, by letter",
+    "region": "Greek bishops, by letter",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.1325,
+    "longitude": 27.18417,
+    "pleiades_id": "550812",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550812",
+    "barrington_ref": "BAtlas 56 E3 Pergamum",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 550812; BAtlas 56 E3 Pergamum",
+    "notes": "No further note on this person in the sources used for this map.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: Greek bishop who wrote for the union."
+   }
+  }
+ ]
+}

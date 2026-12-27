@@ -21,7 +21,7 @@
 .roads path { fill: none; stroke: var(--parchment); stroke-width: 1.6; opacity: 0.6; stroke-linejoin: round; }
 .frontier path { fill: none; stroke: var(--opponent); stroke-width: 1.7; stroke-dasharray: 8 5; opacity: 0.75; }
 .sees g { pointer-events: auto; cursor: pointer; }
-.sees .host { fill: var(--gold); stroke: var(--halo); stroke-width: 1.2; }
+.sees .host, .see-names .host { fill: var(--gold); stroke: var(--halo); stroke-width: 1.2; }
 .sees .cross { fill: none; stroke-width: 1.6; }
 .sees .chosen { fill: color-mix(in srgb, var(--gold) 24%, transparent); stroke: var(--gold); stroke-width: 2; }
 .see-names .strong { font-weight: 700; font-size: 15px; fill: var(--gold); }

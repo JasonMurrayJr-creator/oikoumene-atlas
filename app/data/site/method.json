@@ -1,22 +1,22 @@
 {
  "claims": {
-  "total": 1846,
+  "total": 2054,
   "status": {
-   "candidate": 1350,
+   "candidate": 1558,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1656,
-   "uncertain": 50,
+   "attested": 1861,
+   "uncertain": 53,
    "inferred": 59,
    "disputed": 66,
    "strongly_supported": 15
   }
  },
  "evidence": {
-  "total": 2192,
+  "total": 2427,
   "access": {
-   "read": 2168,
+   "read": 2403,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1
@@ -50,6 +50,10 @@
   {
    "kind": "scholarship",
    "citation": "A. Robertson, Prolegomena and notes to A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 4 (1892)."
+  },
+  {
+   "kind": "critical_edition",
+   "citation": "A. Werminghoff, ed., Concilia aevi Karolini, part 1, Monumenta Germaniae Historica, Concilia 2.1 (Hanover and Leipzig: Hahn, 1906). Latin text."
   },
   {
    "kind": "scholarship",
@@ -160,12 +164,20 @@
    "citation": "Basil of Caesarea, Letters, trans. Jackson, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 8 (1895)."
   },
   {
+   "kind": "translation",
+   "citation": "Bishop Ukhtanes of Sebastia, History of Armenia, Part II: History of the Severance of the Georgians from the Armenians, trans. Z. Arzoumanian (Fort Lauderdale, 1985)."
+  },
+  {
    "kind": "scholarship",
    "citation": "C. D. Hartranft, \"Introductory Essay\" to Augustine, Writings against the Donatists, in P. Schaff, ed., Nicene and Post-Nicene Fathers, First Series, vol. 4 (New York: Christian Literature Publishing Co., 1887). Public domain."
   },
   {
    "kind": "scholarship",
    "citation": "C. J. Hefele, A History of the Christian Councils, vol. 1, to the Close of the Council of Nicaea, A.D. 325, trans. W. R. Clark, 2nd ed. (Edinburgh: T. & T. Clark, 1894). Public domain."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "C. J. Hefele, A History of the Councils of the Church, vol. 2, A.D. 326 to A.D. 429, trans. H. N. Oxenham (Edinburgh: T. & T. Clark, 1896). Public domain."
   },
   {
    "kind": "scholarship",
@@ -177,7 +189,19 @@
   },
   {
    "kind": "scholarship",
+   "citation": "C. J. Hefele, A History of the Councils of the Church, vol. 5, A.D. 626 to the close of the Second Council of Nicaea, A.D. 787, trans. W. R. Clark (Edinburgh: T. & T. Clark, 1896). Public domain."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "C. J. Hefele, Histoire des conciles, vol. III, part 2, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1910). In French. Public domain."
+  },
+  {
+   "kind": "scholarship",
    "citation": "C. J. Hefele, Histoire des conciles, vol. IV, part 1, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1911). In French. Public domain."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "C. J. Hefele, Histoire des conciles, vol. VI, part 1, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1914). In French. Public domain."
   },
   {
    "kind": "scholarship",
@@ -241,7 +265,15 @@
   },
   {
    "kind": "scholarship",
+   "citation": "E. Ter-Minassiantz, Die armenische Kirche in ihren Beziehungen zu den syrischen Kirchen bis zum Ende des 13. Jahrhunderts, Texte und Untersuchungen 26.4 (Leipzig: J. C. Hinrichs, 1904). It gives the letter of Babgen in German translation."
+  },
+  {
+   "kind": "scholarship",
    "citation": "Eric Leigh Lopez, Maximus the Confessor and the Trinity: The Early Works (PhD thesis, Durham University, 2014)."
+  },
+  {
+   "kind": "translation",
+   "citation": "Eusebius of Caesarea, Church History, trans. A. C. McGiffert, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 1 (New York: Christian Literature Company, 1890). Public domain."
   },
   {
    "kind": "translation",
@@ -254,6 +286,10 @@
   {
    "kind": "critical_edition",
    "citation": "F. Maassen, ed., Concilia aevi Merovingici, Monumenta Germaniae Historica, Concilia 1 (Hanover 1893). Latin text."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "G. Garitte, ed., La Narratio de rebus Armeniae, Corpus Scriptorum Christianorum Orientalium 132, Subsidia 4 (Louvain, 1952). In French."
   },
   {
    "kind": "translation",
@@ -316,6 +352,18 @@
    "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio XXXI (Venice 1798), cols. 1033-1040, the signatures of the decree of union of 1439. Public domain; archive.org/details/sacrorumconcilio0031jonn."
   },
   {
+   "kind": "primary",
+   "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 11 (Florence, 1765). Greek and Latin text."
+  },
+  {
+   "kind": "primary",
+   "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 24 (Venice, 1780). The letter of the Greek bishops is given there in Latin only."
+  },
+  {
+   "kind": "translation",
+   "citation": "J. N. W. B. Robertson, trans., The Acts and Decrees of the Synod of Jerusalem, Sometimes Called the Council of Bethlehem, Holden under Dositheus, Patriarch of Jerusalem in 1672 (London: Thomas Baker, 1899). Public domain."
+  },
+  {
    "kind": "critical_edition",
    "citation": "J. Werner, \"Nachlese aus Zürcher Handschriften I. Die Teilnehmerliste des Laterankonzils vom Jahre 1215\", Neues Archiv 31 (1906), pp. 577-593. Public domain; archive.org/details/neuesarchiv31geseuoft."
   },
@@ -350,6 +398,10 @@
   {
    "kind": "scholarship",
    "citation": "K. I. Dyovouniotis, on the year of Palamas's death (1904)."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "K. Sarkissian, The Council of Chalcedon and the Armenian Church (London: SPCK, 1965)."
   },
   {
    "kind": "scholarship",
@@ -402,6 +454,10 @@
   {
    "kind": "scholarship",
    "citation": "N. Constas, \"Mark Eugenikos\", in C. G. Conticello and V. Conticello, eds., La théologie byzantine et sa tradition, vol. 2 (Turnhout: Brepols, 2002), pp. 411-464."
+  },
+  {
+   "kind": "primary",
+   "citation": "N. I. Subbotin, ed., Materialy dlya istorii raskola za pervoe vremya ego sushchestvovaniya, vol. 2, Acts relating to the council of 1666-1667 (Moscow, 1876). Slavonic text."
   },
   {
    "kind": "primary",
@@ -541,6 +597,10 @@
   },
   {
    "kind": "primary",
+   "citation": "Third Council of Toledo, in the Collectio canonum ascribed to St. Isidore, ed. J.-P. Migne, Patrologia Latina 84 (Paris, 1850), cols. 341-364. Latin text."
+  },
+  {
+   "kind": "primary",
    "citation": "Three anonymous brief chronicles (ed. P. Schreiner, Die byzantinischen Kleinchroniken)."
   },
   {
@@ -556,6 +616,10 @@
    "citation": "Vita ac certamen of St. Maximus (Greek Life), in J.-P. Migne, Patrologia Graeca 90 (Paris, 1860), Greek with Latin translation; read in the Latin. Critical edition: Allen and Neil, CCSG 39 (1999), not read. Modern studies place its account of his youth in the eighth or ninth century or later."
   },
   {
+   "kind": "scholarship",
+   "citation": "W. Palmer, The Patriarch and the Tsar, vol. 3, History of the Condemnation of the Patriarch Nicon (London: Trübner, 1873). It translates acts of the council. Palmer writes in defence of Nikon."
+  },
+  {
    "kind": "critical_edition",
    "citation": "W. Regel, Analecta Byzantino-Russica (St Petersburg 1891), pp. 85-91, the synodal deed of May 1590. Public domain; digitale-sammlungen.de, bsb11613931."
   }
@@ -566,6 +630,12 @@
    "name": "Council of Carthage",
    "year": 256,
    "basis": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), read bishop by bishop by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas; sees whose site is not known are listed and not placed."
+  },
+  {
+   "id": "antioch-268",
+   "name": "Councils of Antioch against Paul of Samosata",
+   "year": 268,
+   "basis": "Eusebius, Church History 7.27–30, trans. A. C. McGiffert, NPNF 2nd series, vol. 1 (1890), with C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 118–126. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "ancyra-314",
@@ -586,10 +656,28 @@
    "basis": "Gelzer, Hilgenfeld and Cuntz (1898), Patrum Nicaenorum nomina, checked against Honigmann (1939), Turner (1899–1904) and Mladjov in Kim (2021). Places follow Pleiades and the Barrington Atlas (WGS 84)."
   },
   {
+   "id": "antioch-341",
+   "name": "Council of Antioch at the Dedication",
+   "year": 341,
+   "basis": "Socrates, Church History 2.8–10 and 2.18, and Sozomen, Church History 3.5–6, in NPNF 2nd series, vol. 2 (1890), with C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 56–80. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "serdica-343",
    "name": "Council of Serdica",
    "year": 343,
    "basis": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops); and Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis); read name by name by this atlas, with the corrections of corrupt names in Migne's notes, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas."
+  },
+  {
+   "id": "ariminum-359",
+   "name": "Council of Ariminum",
+   "year": 359,
+   "basis": "C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 246–261, from Sulpicius Severus, St. Hilary and St. Athanasius. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
+   "id": "seleucia-359",
+   "name": "Council of Seleucia",
+   "year": 359,
+   "basis": "St. Epiphanius, Panarion 73.26 (ed. Holl, GCS 37, pp. 299–301; trans. F. Williams), for the signers of the creed of Acacius. Socrates, Church History 2.39–42, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 261–271, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "constantinople-381",
@@ -652,6 +740,12 @@
    "basis": "Signatures of the synod, checked against the attendance lists, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 315-317, read name by name by this atlas. Places from the Pleiades Gazetteer where it has them; otherwise the points of this atlas's map of the synod of Dadisho (424) or a placement by this atlas, each explained in the notes. Sees whose site is not known are tier C and marked."
   },
   {
+   "id": "dvin-506",
+   "name": "First Council of Dvin",
+   "year": 506,
+   "basis": "Letter of the catholicos Babgen in the Armenian Book of Letters, as translated by E. Ter-Minassiantz, Die armenische Kirche in ihren Beziehungen zu den syrischen Kirchen (Leipzig 1904), pp. 152–157, with K. Sarkissian, The Council of Chalcedon and the Armenian Church (London 1965), pp. 196–213. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "orleans-511",
    "name": "Council of Orléans, 511",
    "year": 511,
@@ -694,10 +788,22 @@
    "basis": "Signatures of the synod, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 423-424, read name by name by this atlas. Places from the Pleiades Gazetteer where it has them; otherwise the points of this atlas's map of the synod of Dadisho (424) or a placement by this atlas, each explained in the notes. Sees whose site is not known are tier C and marked."
   },
   {
+   "id": "toledo-589",
+   "name": "Third Council of Toledo",
+   "year": 589,
+   "basis": "Collectio canonum of St. Isidore, in J.-P. Migne, Patrologia Latina 84, cols. 341–364, read signature by signature by this atlas. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "gregory-605",
    "name": "Synod of Gregory I",
    "year": 605,
    "basis": "Seals and signatures of the synod, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 478-479, read name by name by this atlas. Places from the Pleiades Gazetteer where it has them; otherwise the points of this atlas's map of the synod of Dadisho (424) or a placement by this atlas, each explained in the notes. Sees whose site is not known are tier C and marked."
+  },
+  {
+   "id": "dvin-607",
+   "name": "Council of Dvin",
+   "year": 607,
+   "basis": "Bishop Ukhtanes of Sebastia, History of Armenia, part II, trans. Z. Arzoumanian (Fort Lauderdale 1985), pp. 77–84 and the notes on p. 151, with G. Garitte, La Narratio de rebus Armeniae (Louvain 1952), pp. 255–260. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "paris-614",
@@ -718,6 +824,12 @@
    "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, read name by name by this atlas, with corrupt sees read with Mansi's margins and the list of those present, which are marked. Sees, provinces, names and numbers then follow Richard Price, The Acts of the Lateran Synod of 649 (Liverpool 2014), wherever he differs, with the few exceptions noted above. Places from the Pleiades Gazetteer and the Barrington Atlas; three sees are placed at their modern towns."
   },
   {
+   "id": "rome-680",
+   "name": "Synod of Rome under St. Agatho",
+   "year": 680,
+   "basis": "Letter of the synod to the emperor Constantine IV, with its signatures in Latin and Greek, in J. D. Mansi, Sacrorum conciliorum collectio 11 (Florence 1765), cols. 285–316, read name by name by this atlas. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "constantinople-681",
    "name": "Third Council of Constantinople",
    "year": 681,
@@ -730,10 +842,22 @@
    "basis": "Subscriptions to the canons, ed. H. Ohme, Das Concilium Quinisextum und seine Bischofsliste (Berlin 1990), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated); the dataset marks the signatures that Mansi XI lacks. Spot-checked by this atlas against the Mansi XI text. Pleiades Gazetteer and Barrington Atlas (Talbert 2000)."
   },
   {
+   "id": "hieria-754",
+   "name": "Council of Hieria",
+   "year": 754,
+   "basis": "Decree of the council as read out at Nicaea II, session 6, trans. H. R. Percival, NPNF 2nd series, vol. 14 (1900), pp. 543–546, with C. J. Hefele, A History of the Councils of the Church, vol. 5 (1896), pp. 307–315. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "nicaea-787",
    "name": "Second Council of Nicaea",
    "year": 787,
    "basis": "Subscriptions to the horos of session VII, numbered as in E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), checked against R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018); the Latin version (Mansi XIII cols. 379-398) is given as a variant. Theodosius of Amorium and Leo of Carpathos, present at session VII but not in its subscriptions, are added from the attendance list. Transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated); then checked line by line. Pleiades Gazetteer and Barrington Atlas (Talbert 2000)."
+  },
+  {
+   "id": "frankfurt-794",
+   "name": "Council of Frankfurt",
+   "year": 794,
+   "basis": "A. Werminghoff, ed., Concilia aevi Karolini, MGH Concilia 2.1 (Hanover and Leipzig 1906), pp. 110–171, with C. J. Hefele and H. Leclercq, Histoire des conciles III.2 (Paris 1910), pp. 1045–1060. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "constantinople-869",
@@ -752,6 +876,12 @@
    "name": "Fourth Council of the Lateran",
    "year": 1215,
    "basis": "Attendance list of the prelates, ed. J. Werner, Neues Archiv 31 (1906), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset."
+  },
+  {
+   "id": "lyons-1274",
+   "name": "Second Council of Lyons",
+   "year": 1274,
+   "basis": "J. D. Mansi, Sacrorum conciliorum collectio 24 (Venice 1780), cols. 74–76, for the letter of the Greek bishops. C. J. Hefele and H. Leclercq, Histoire des conciles VI.1 (Paris 1914), pp. 167–210, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "blachernae-1285",
@@ -776,6 +906,18 @@
    "name": "Synod of Constantinople",
    "year": 1590,
    "basis": "Signatures of the synodal deed of May 1590, ed. W. Regel, Analecta Byzantino-Russica (St Petersburg 1891), as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with Regel in December 2026. Pleiades Gazetteer where an ancient place matches; otherwise the dataset coordinates."
+  },
+  {
+   "id": "moscow-1666",
+   "name": "Great Council of Moscow",
+   "year": 1666,
+   "basis": "W. Palmer, The Patriarch and the Tsar, vol. 3 (London 1873), pp. 439–450, for those present, with the acts in N. Subbotin, Materialy dlya istorii raskola, vol. 2 (Moscow 1876). Coordinates of the Russian towns are those of the modern towns, and the others come from the Pleiades Gazetteer where it has them."
+  },
+  {
+   "id": "jerusalem-1672",
+   "name": "Synod of Jerusalem",
+   "year": 1672,
+   "basis": "J. N. W. B. Robertson, trans., The Acts and Decrees of the Synod of Jerusalem (London 1899), pp. 173–181, read signature by signature by this atlas. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   }
  ],
  "corrections": [

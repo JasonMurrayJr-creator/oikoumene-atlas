@@ -1,0 +1,486 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Frankfurt (Summer 794)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 11,
+  "total_representatives": 11,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 9,
+   "Tier B - Probable Identification": 2,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 9,
+  "party_counts": {
+   "legate": 2,
+   "named": 6,
+   "proxy": 1,
+   "absent": 2
+  },
+  "primary_textual_basis": "A. Werminghoff, ed., Concilia aevi Karolini, MGH Concilia 2.1 (Hanover and Leipzig 1906), pp. 110–171, with C. J. Hefele and H. Leclercq, Histoire des conciles III.2 (Paris 1910), pp. 1045–1060. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each bishop by the place where the acts or the chronicles name him.",
+  "unmapped_entries": [
+   {
+    "name": "Alcuin",
+    "see_as_written": "a deacon at the king’s court",
+    "list_no": "chapter 56",
+    "note": "He was received into the fellowship and prayers of the council. He held no bishop’s see."
+   },
+   {
+    "name": "Gerbod",
+    "see_as_written": "not known",
+    "list_no": "chapter 10",
+    "note": "A man called a bishop who could not show that he had been ordained. He was deposed."
+   },
+   {
+    "name": "St. Benedict of Aniane",
+    "see_as_written": "abbot",
+    "list_no": "Annals of Aniane",
+    "note": "Said to have come with his monks. The account that names them is later and enlarged."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "F794-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.40849,
+     42.78025
+    ]
+   },
+   "properties": {
+    "id": "F794-001",
+    "list_number": "1",
+    "name_english": "Theophylact",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Papal legate",
+    "contested_or_dual_claim": "Identification: the editor of the acts suggests Todi.",
+    "see": "Todi",
+    "see_variants": "Tuder",
+    "province_or_country": "Papal legates",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.78025,
+    "longitude": 12.40849,
+    "pleiades_id": "413354",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413354",
+    "barrington_ref": "BAtlas 42 C3 Tuder",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 413354; BAtlas 42 C3 Tuder",
+    "notes": "Legate of Pope Hadrian I. The sources give his name without a see.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: legate of Pope Hadrian I."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.25287,
+     40.84
+    ]
+   },
+   "properties": {
+    "id": "F794-002",
+    "list_number": "2",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Papal legate",
+    "contested_or_dual_claim": "Identification: the editor of the acts suggests Naples.",
+    "see": "Naples",
+    "see_variants": "Neapolis",
+    "province_or_country": "Papal legates",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.84,
+    "longitude": 14.25287,
+    "pleiades_id": "433014",
+    "pleiades_uri": "https://pleiades.stoa.org/places/433014",
+    "barrington_ref": "BAtlas 44 F4 Parthenope/Neapolis",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 433014; BAtlas 44 F4 Parthenope/Neapolis",
+    "notes": "Legate of Pope Hadrian I. The sources give his name without a see.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: legate of Pope Hadrian I."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.37095,
+     45.76963
+    ]
+   },
+   "properties": {
+    "id": "F794-003",
+    "list_number": "3",
+    "name_english": "St. Paulinus of Aquileia",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Named in the acts",
+    "contested_or_dual_claim": "",
+    "see": "Aquileia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.76963,
+    "longitude": 13.37095,
+    "pleiades_id": "187290",
+    "pleiades_uri": "https://pleiades.stoa.org/places/187290",
+    "barrington_ref": "BAtlas 19 F4 Aquileia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 187290; BAtlas 19 F4 Aquileia",
+    "notes": "He wrote the memorandum of the Italian bishops against Adoptionism.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.18806,
+     45.46375
+    ]
+   },
+   "properties": {
+    "id": "F794-004",
+    "list_number": "4",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Named in the acts",
+    "contested_or_dual_claim": "",
+    "see": "Milan",
+    "see_variants": "Mediolanum",
+    "province_or_country": "Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.46375,
+    "longitude": 9.18806,
+    "pleiades_id": "383706",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383706",
+    "barrington_ref": "BAtlas 39 E3 Mediolan(i)um",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um",
+    "notes": "Named with St. Paulinus at the head of the Italian bishops.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.87598,
+     45.52451
+    ]
+   },
+   "properties": {
+    "id": "F794-005",
+    "list_number": "5",
+    "name_english": "Ursio",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the acts",
+    "contested_or_dual_claim": "",
+    "see": "Vienne",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Provence and the Rhône",
+    "region": "Gaul",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 45.52451,
+    "longitude": 4.87598,
+    "pleiades_id": "167719",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167719",
+    "barrington_ref": "BAtlas 17 D2 Col. Vienna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 167719; BAtlas 17 D2 Col. Vienna",
+    "notes": "His dispute with Arles over their dioceses was settled in chapter 8.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6308,
+     43.67762
+    ]
+   },
+   "properties": {
+    "id": "F794-006",
+    "list_number": "6",
+    "name_english": "Elifantus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Spoke through an advocate",
+    "contested_or_dual_claim": "",
+    "see": "Arles",
+    "see_variants": "Arelate",
+    "province_or_country": "Provence and the Rhône",
+    "region": "Gaul",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.67762,
+    "longitude": 4.6308,
+    "pleiades_id": "148217",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148217",
+    "barrington_ref": "BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 148217; BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "notes": "He sent an advocate, who spoke for him in the dispute with Vienne.",
+    "party": "proxy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: spoke through an advocate."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.38315,
+     49.15924
+    ]
+   },
+   "properties": {
+    "id": "F794-007",
+    "list_number": "7",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Named in the acts",
+    "contested_or_dual_claim": "",
+    "see": "Verdun",
+    "see_variants": "Virodunum",
+    "province_or_country": "Northern Gaul",
+    "region": "Gaul",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 49.15924,
+    "longitude": 5.38315,
+    "pleiades_id": "109435",
+    "pleiades_uri": "https://pleiades.stoa.org/places/109435",
+    "barrington_ref": "BAtlas 11 F3 Viriodunum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 109435; BAtlas 11 F3 Viriodunum",
+    "notes": "He cleared himself of the charge of plotting against the king through an ordeal undergone by his man, and was given back his office.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.09645,
+     49.44084
+    ]
+   },
+   "properties": {
+    "id": "F794-008",
+    "list_number": "8",
+    "name_english": "Magnard",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Named in the acts",
+    "contested_or_dual_claim": "",
+    "see": "Rouen",
+    "see_variants": "Rotomagus",
+    "province_or_country": "Northern Gaul",
+    "region": "Gaul",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 49.44084,
+    "longitude": 1.09645,
+    "pleiades_id": "109287",
+    "pleiades_uri": "https://pleiades.stoa.org/places/109287",
+    "barrington_ref": "BAtlas 11 B3 Rotomagus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 109287; BAtlas 11 B3 Rotomagus",
+    "notes": "Named in chapter 10, on Gerbod. The chapter gives his name, and his see is supplied by the editor.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.95991,
+     50.94066
+    ]
+   },
+   "properties": {
+    "id": "F794-009",
+    "list_number": "9",
+    "name_english": "Hildebold",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Named in the acts",
+    "contested_or_dual_claim": "",
+    "see": "Cologne",
+    "see_variants": "Colonia Agrippina",
+    "province_or_country": "Rhineland",
+    "region": "The Rhineland",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Germany",
+    "latitude": 50.94066,
+    "longitude": 6.95991,
+    "pleiades_id": "108751",
+    "pleiades_uri": "https://pleiades.stoa.org/places/108751",
+    "barrington_ref": "BAtlas 11 G2 Ara Ubiorum/Col. Claudia Ara Agrippinensium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060; Pleiades 108751; BAtlas 11 G2 Ara Ubiorum/Col. Claudia Ara Agrippinensium",
+    "notes": "The king was allowed to keep him at court with the pope’s leave.",
+    "party": "named",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named in the acts."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.461,
+     42.358
+    ]
+   },
+   "properties": {
+    "id": "F794-010",
+    "list_number": "10",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Condemned while absent",
+    "contested_or_dual_claim": "",
+    "see": "Urgell",
+    "see_variants": "La Seu d’Urgell",
+    "province_or_country": "Spain",
+    "region": "Spain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 42.358,
+    "longitude": 1.461,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060",
+    "notes": "One of the two chief teachers of Adoptionism. He was summoned, and it is not recorded that he came.",
+    "party": "absent",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: condemned while absent."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "F794-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.023,
+     39.858
+    ]
+   },
+   "properties": {
+    "id": "F794-011",
+    "list_number": "11",
+    "name_english": "Elipandus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Condemned while absent",
+    "contested_or_dual_claim": "",
+    "see": "Toledo",
+    "see_variants": "Toletum",
+    "province_or_country": "Spain",
+    "region": "Spain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Spain",
+    "latitude": 39.858,
+    "longitude": -4.023,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060",
+    "notes": "The other chief teacher of Adoptionism, living under Muslim rule. His letter was read to the council and answered.",
+    "party": "absent",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: condemned while absent."
+   }
+  }
+ ]
+}

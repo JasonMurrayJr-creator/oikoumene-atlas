@@ -1,0 +1,495 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Councils of Antioch against Paul of Samosata (About 264 to 268 or 269)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 10,
+  "total_representatives": 10,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 9,
+   "Tier B - Probable Identification": 1,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 10,
+  "party_counts": {
+   "deposed": 1,
+   "presbyter": 1,
+   "sender": 5,
+   "earlier": 2,
+   "letter": 1
+  },
+  "primary_textual_basis": "Eusebius, Church History 7.27–30, trans. A. C. McGiffert, NPNF 2nd series, vol. 1 (1890), with C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 118–126. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each person by what Eusebius says of him.",
+  "unmapped_entries": [
+   {
+    "name": "Theophilus",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Proclus",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Aelianus",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Paul",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. He is not Paul of Samosata, and Eusebius does not give his see."
+   },
+   {
+    "name": "Bolanus",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Protogenes",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Hierax",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Eutychius",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Theodore",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see."
+   },
+   {
+    "name": "Lucius",
+    "see_as_written": "not given",
+    "list_no": "letter",
+    "note": "Named among the senders. Eusebius does not give his see or his rank."
+   },
+   {
+    "name": "Athenodorus",
+    "see_as_written": "a church in Pontus",
+    "list_no": "first meeting",
+    "note": "Brother of St. Gregory the Wonderworker. His town is not given."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "A268-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "A268-001",
+    "list_number": "1",
+    "name_english": "Paul of Samosata",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deposed",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Coele",
+    "region": "Antioch",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "Bishop of Antioch since about 260, deposed by the last of the three synods. Domnus, son of the earlier bishop Demetrian, was chosen in his place.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: the bishop on trial."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "A268-002",
+    "list_number": "2",
+    "name_english": "Malchion",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Presbyter",
+    "council_role": "Debated with Paul",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria Coele",
+    "region": "Antioch",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "Presbyter of Antioch and head of a school of rhetoric there. He held the debate with Paul that was taken down by shorthand writers, and he is among the senders of the synod’s letter.",
+    "party": "presbyter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: presbyter of Antioch."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89647,
+     36.91404
+    ]
+   },
+   "properties": {
+    "id": "A268-003",
+    "list_number": "3",
+    "name_english": "Helenus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "",
+    "see": "Tarsus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.91404,
+    "longitude": 34.89647,
+    "pleiades_id": "648789",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648789",
+    "barrington_ref": "BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 648789; BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "notes": "First among the senders of the synod’s letter. The later Libellus Synodicus says he presided.",
+    "party": "sender",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who sent the council’s letter."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23069,
+     31.77812
+    ]
+   },
+   "properties": {
+    "id": "A268-004",
+    "list_number": "4",
+    "name_english": "Hymenaeus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "",
+    "see": "Jerusalem",
+    "see_variants": "Aelia",
+    "province_or_country": "Palestine",
+    "region": "Palestine and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 31.77812,
+    "longitude": 35.23069,
+    "pleiades_id": "811589743",
+    "pleiades_uri": "https://pleiades.stoa.org/places/811589743",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 811589743",
+    "notes": "Among the senders of the synod’s letter.",
+    "party": "sender",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who sent the council’s letter."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89245,
+     32.50184
+    ]
+   },
+   "properties": {
+    "id": "A268-005",
+    "list_number": "5",
+    "name_english": "Theotecnus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea in Palestine",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Palestine",
+    "region": "Palestine and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.50184,
+    "longitude": 34.89245,
+    "pleiades_id": "678401",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678401",
+    "barrington_ref": "BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 678401; BAtlas 69 A4 Stratonos Pyrgos/Caesarea",
+    "notes": "Among the senders of the synod’s letter.",
+    "party": "sender",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who sent the council’s letter."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.4813,
+     32.52045
+    ]
+   },
+   "properties": {
+    "id": "A268-006",
+    "list_number": "6",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "",
+    "see": "Bostra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Arabia",
+    "region": "Palestine and Arabia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 32.52045,
+    "longitude": 36.4813,
+    "pleiades_id": "678073",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678073",
+    "barrington_ref": "BAtlas 69 D4 Bostra/Col. Nova Traiana Alexandriana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 678073; BAtlas 69 D4 Bostra/Col. Nova Traiana Alexandriana",
+    "notes": "Among the senders of the synod’s letter.",
+    "party": "sender",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who sent the council’s letter."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.4923,
+     37.87246
+    ]
+   },
+   "properties": {
+    "id": "A268-007",
+    "list_number": "7",
+    "name_english": "Nicomas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "",
+    "see": "Iconium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Lycaonia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.87246,
+    "longitude": 32.4923,
+    "pleiades_id": "648647",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648647",
+    "barrington_ref": "BAtlas 66 B1 Iconium/Claudiconium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 648647; BAtlas 66 B1 Iconium/Claudiconium",
+    "notes": "Among the senders of the synod’s letter.",
+    "party": "sender",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who sent the council’s letter."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.47436,
+     38.7264
+    ]
+   },
+   "properties": {
+    "id": "A268-008",
+    "list_number": "8",
+    "name_english": "St. Firmilian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present at an earlier meeting",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea in Cappadocia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cappadocia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.7264,
+    "longitude": 35.47436,
+    "pleiades_id": "629035",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629035",
+    "barrington_ref": "BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "notes": "He came to the earlier meetings and hoped Paul would mend his teaching. He died at Tarsus on the way to the last one.",
+    "party": "earlier",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop at the first meeting only."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.02012,
+     40.58921
+    ]
+   },
+   "properties": {
+    "id": "A268-009",
+    "list_number": "9",
+    "name_english": "St. Gregory the Wonderworker",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Present at an earlier meeting",
+    "contested_or_dual_claim": "",
+    "see": "Neocaesarea in Pontus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.58921,
+    "longitude": 37.02012,
+    "pleiades_id": "857177",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857177",
+    "barrington_ref": "BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 857177; BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "notes": "Present with his brother Athenodorus at the first meeting, by Eusebius’s account.",
+    "party": "earlier",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop at the first meeting only."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "A268-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.90977,
+     31.20144
+    ]
+   },
+   "properties": {
+    "id": "A268-010",
+    "list_number": "10",
+    "name_english": "St. Dionysius of Alexandria",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent a letter",
+    "contested_or_dual_claim": "",
+    "see": "Alexandria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Egypt",
+    "region": "Egypt",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Egypt",
+    "latitude": 31.20144,
+    "longitude": 29.90977,
+    "pleiades_id": "727070",
+    "pleiades_uri": "https://pleiades.stoa.org/places/727070",
+    "barrington_ref": "BAtlas 74 B2 Alexandria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126; Pleiades 727070; BAtlas 74 B2 Alexandria",
+    "notes": "Invited to the first meeting, he sent a letter instead, pleading age and illness, and died soon after.",
+    "party": "letter",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: wrote instead of coming."
+   }
+  }
+ ]
+}

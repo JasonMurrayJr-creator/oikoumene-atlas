@@ -1,0 +1,234 @@
+[
+ {
+  "id": "antioch-268",
+  "year": 268,
+  "name": "Councils of Antioch against Paul of Samosata",
+  "where": "Antioch · 264 to 268",
+  "text": "The meetings of eastern bishops that judged Paul of Samosata, bishop of Antioch, and in the end deposed him. The few bishops whose sees are known come from Eusebius.",
+  "host": [
+   36.18,
+   36.22
+  ],
+  "receivedLabel": "Its judgement on Paul accepted by",
+  "received": [
+   "eo",
+   "cath",
+   "oo"
+  ],
+  "note": null,
+  "data": "antioch_268_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "antioch-341",
+  "year": 341,
+  "name": "Council of Antioch at the Dedication",
+  "where": "Antioch · 341",
+  "text": "The council held when the great church of Antioch was dedicated. It wrote creeds that avoided the wording of Nicaea. The bishops come from Socrates, Sozomen and St. Athanasius, since the original list is lost.",
+  "host": [
+   36.18,
+   36.22
+  ],
+  "receivedLabel": "Its canons received by",
+  "received": [
+   "eo",
+   "cath"
+  ],
+  "note": "whether the 25 canons belong to this council or to an earlier one at Antioch is disputed; its creeds were not received",
+  "data": "antioch_341_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "ariminum-359",
+  "year": 359,
+  "name": "Council of Ariminum",
+  "where": "Ariminum · 359",
+  "text": "The western half of the double council of 359. It confirmed the Creed of Nicaea and was then pressed into giving up its key word. Few names of its bishops are known.",
+  "host": [
+   12.57,
+   44.06
+  ],
+  "receivedLabel": "Not received by any church today",
+  "received": [],
+  "note": "its first decision, in July, upheld Nicaea; its final creed was signed under pressure and was soon rejected in the West",
+  "data": "ariminum_359_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "seleucia-359",
+  "year": 359,
+  "name": "Council of Seleucia",
+  "where": "Seleucia in Isauria · 359",
+  "text": "The eastern half of the double council of 359. Its two parties could not agree on a creed. The signers of the smaller party are known from St. Epiphanius.",
+  "host": [
+   33.92,
+   36.38
+  ],
+  "receivedLabel": "Not received by any church today",
+  "received": [],
+  "note": "the council broke up without agreement, and both of its creeds were later set aside for the Creed of Nicaea",
+  "data": "seleucia_359_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "dvin-506",
+  "year": 506,
+  "name": "First Council of Dvin",
+  "where": "Dvin, Armenia · 506",
+  "text": "The council of the Armenian bishops and nobles under the catholicos Babgen. It condemned the teaching ascribed to Nestorius, and the rejection of Chalcedon followed. From Babgen’s own letter.",
+  "host": [
+   44.58,
+   40.01
+  ],
+  "receivedLabel": "A council of the Armenian Church, received by",
+  "received": [
+   "oo"
+  ],
+  "note": null,
+  "data": "dvin_506_sees.geojson",
+  "group": "oriental"
+ },
+ {
+  "id": "toledo-589",
+  "year": 589,
+  "name": "Third Council of Toledo",
+  "where": "Toledo · May 589",
+  "text": "The council at which King Reccared brought the Visigoths of Spain into the Catholic Church. Its bishops are read from their signatures, with the eight who had been Arian marked.",
+  "host": [
+   -4.02,
+   39.86
+  ],
+  "receivedLabel": "Canons received by",
+  "received": [
+   "cath"
+  ],
+  "note": null,
+  "data": "toledo_589_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "dvin-607",
+  "year": 607,
+  "name": "Council of Dvin",
+  "where": "Dvin, Armenia · 607",
+  "text": "The council that chose Abraham as catholicos of the Armenians and condemned Chalcedon again. The break with the Georgian church followed. Bishops and abbots from Ukhtanes.",
+  "host": [
+   44.58,
+   40.01
+  ],
+  "receivedLabel": "A council of the Armenian Church, received by",
+  "received": [
+   "oo"
+  ],
+  "note": null,
+  "data": "dvin_607_sees.geojson",
+  "group": "oriental"
+ },
+ {
+  "id": "rome-680",
+  "year": 680,
+  "name": "Synod of Rome under St. Agatho",
+  "where": "Rome · Easter 680",
+  "text": "The synod of 125 bishops under Pope St. Agatho that spoke for the West against the teaching of one will in Christ. Its long list of signatures covers nearly all of Italy.",
+  "host": [
+   12.49,
+   41.89
+  ],
+  "receivedLabel": "Its teaching received by",
+  "received": [
+   "eo",
+   "cath"
+  ],
+  "note": "its letter was read and accepted at the sixth ecumenical council (680–81)",
+  "data": "rome_680_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "hieria-754",
+  "year": 754,
+  "name": "Council of Hieria",
+  "where": "Hieria, near Chalcedon · 754",
+  "text": "The iconoclast council of the emperor Constantine V, which claimed to be the seventh ecumenical council. Nicaea II answered it in 787. Of its 338 bishops only a few are known by name.",
+  "host": [
+   29.04,
+   40.97
+  ],
+  "receivedLabel": "Not received by any church today",
+  "received": [],
+  "note": "the seventh ecumenical council (787), which the Eastern Orthodox and Catholic churches receive, rejected it point by point",
+  "data": "hieria_754_sees.geojson",
+  "group": "byzantine"
+ },
+ {
+  "id": "frankfurt-794",
+  "year": 794,
+  "name": "Council of Frankfurt",
+  "where": "Frankfurt · summer 794",
+  "text": "Charlemagne’s council against Adoptionism, which also rejected the seventh ecumenical council through a misreading. Its signatures are lost, so only the bishops named in its papers are shown.",
+  "host": [
+   8.68,
+   50.11
+  ],
+  "receivedLabel": "Its judgement on Adoptionism received by",
+  "received": [
+   "cath"
+  ],
+  "note": "Rome did not follow it in rejecting the seventh ecumenical council",
+  "data": "frankfurt_794_sees.geojson",
+  "group": "latin"
+ },
+ {
+  "id": "lyons-1274",
+  "year": 1274,
+  "name": "Second Council of Lyons",
+  "where": "Lyons · May to July 1274",
+  "text": "The council of Pope Gregory X that declared union with the Greeks and set the rules for choosing a pope in conclave. The map shows its leaders and the Greek bishops who wrote for the union.",
+  "host": [
+   4.82,
+   45.76
+  ],
+  "receivedLabel": "Received by",
+  "received": [
+   "cath"
+  ],
+  "note": "counted as the fourteenth ecumenical council by the Catholic Church; the Orthodox rejected its union",
+  "data": "lyons_1274_sees.geojson",
+  "group": "latin"
+ },
+ {
+  "id": "moscow-1666",
+  "year": 1666,
+  "name": "Great Council of Moscow",
+  "where": "Moscow · 1666–1667",
+  "text": "The council that deposed Patriarch Nikon and confirmed his corrected service books, with the patriarchs of Alexandria and Antioch as judges. Its bishops come from the list at Nikon’s trial.",
+  "host": [
+   37.62,
+   55.75
+  ],
+  "receivedLabel": "Received by",
+  "received": [
+   "eo"
+  ],
+  "note": "the Old Believers reject it; the Moscow Patriarchate lifted its condemnation of the old rites in 1971",
+  "data": "moscow_1666_sees.geojson",
+  "group": "byzantine"
+ },
+ {
+  "id": "jerusalem-1672",
+  "year": 1672,
+  "name": "Synod of Jerusalem",
+  "where": "Bethlehem and Jerusalem · March 1672",
+  "text": "The synod of Patriarch Dositheus against the Calvinist confession that bore the name of Cyril Lucaris. Bishops, abbots and clergy of the Holy Land are read from their signatures.",
+  "host": [
+   35.23,
+   31.78
+  ],
+  "receivedLabel": "Received by",
+  "received": [
+   "eo"
+  ],
+  "note": null,
+  "data": "jerusalem_1672_sees.geojson",
+  "group": "byzantine"
+ }
+]

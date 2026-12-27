@@ -46,5 +46,35 @@
   "category": "event",
   "subtype": "council",
   "name": "Synod of Constantinople, 1590"
+ },
+ {
+  "id": "event:antioch-268",
+  "category": "event",
+  "subtype": "council",
+  "name": "Councils of Antioch, 264 to 268"
+ },
+ {
+  "id": "event:seleucia-359",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Seleucia, 359"
+ },
+ {
+  "id": "event:hieria-754",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Hieria, 754"
+ },
+ {
+  "id": "event:moscow-1666",
+  "category": "event",
+  "subtype": "council",
+  "name": "Great Council of Moscow, 1666 to 1667"
+ },
+ {
+  "id": "event:jerusalem-1672",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Jerusalem, 1672"
  }
 ]

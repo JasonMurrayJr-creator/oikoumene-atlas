@@ -64,13 +64,13 @@ describe("the data in the repository", () => {
   test("says what every council decided", () => {
     const written = new Set(data().acts.map((a) => (a as { event: string }).event));
     const configs = readdirSync(new URL("../data/councils", import.meta.url)).map((f) => json(`councils/${f}`));
-    expect(configs).toHaveLength(36);
+    expect(configs).toHaveLength(49);
     for (const c of configs) for (const e of c.story?.events ?? [null]) expect(written, c.id).toContain(e);
   });
-  test("holds 4,376 council records with unique ids", () => {
-    expect(councils).toHaveLength(36);
-    expect(records).toHaveLength(4376);
-    expect(new Set(records.map((r) => r.id)).size).toBe(4376);
+  test("holds 4,817 council records with unique ids", () => {
+    expect(councils).toHaveLength(49);
+    expect(records).toHaveLength(4817);
+    expect(new Set(records.map((r) => r.id)).size).toBe(4817);
   });
   test("gives every person on the map a card, a place and a sourced link", () => {
     const d = data() as unknown as Record<string, Row[]>;

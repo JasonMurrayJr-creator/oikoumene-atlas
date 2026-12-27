@@ -130,7 +130,8 @@
    "claim:act-ephesus-449-5",
    "claim:act-ephesus-449-6",
    "claim:act-ephesus-449-7",
-   "claim:act-ephesus-449-8", "claim:act-ephesus-449-19"
+   "claim:act-ephesus-449-8",
+   "claim:act-ephesus-449-19"
   ],
   "decisions": [
    {
@@ -978,5 +979,233 @@
    "cited": []
   },
   "canonNote": "Its decisions are in a single letter to the tsar. It issued no numbered canons."
+ },
+ {
+  "event": "event:antioch-268",
+  "synopsis": [
+   "claim:act-antioch-268-1",
+   "claim:act-antioch-268-2",
+   "claim:act-antioch-268-3"
+  ],
+  "decisions": [
+   {
+    "name": "Paul of Samosata is deposed",
+    "claim": "claim:act-antioch-268-4"
+   },
+   {
+    "name": "Domnus is chosen for Antioch",
+    "claim": "claim:act-antioch-268-5"
+   },
+   {
+    "name": "A letter to all the churches",
+    "claim": "claim:act-antioch-268-6"
+   },
+   {
+    "name": "The word homoousios is set aside",
+    "claim": "claim:act-antioch-268-7"
+   }
+  ],
+  "definitions": [],
+  "definitionNote": "The council’s own statement of faith has not survived. Two creeds were later passed under its name, and Hefele judges that neither can be from it (p. 124).",
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "No canons are recorded."
+ },
+ {
+  "event": "event:seleucia-359",
+  "synopsis": [
+   "claim:act-seleucia-359-1",
+   "claim:act-seleucia-359-2",
+   "claim:act-seleucia-359-3"
+  ],
+  "decisions": [
+   {
+    "name": "Acacius and others are deposed",
+    "claim": "claim:act-seleucia-359-4"
+   },
+   {
+    "name": "Annianus is chosen for Antioch",
+    "claim": "claim:act-seleucia-359-5"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The creed of Antioch, 341",
+    "claim": "claim:act-seleucia-359-6"
+   },
+   {
+    "name": "The creed of Acacius",
+    "claim": "claim:act-seleucia-359-7"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "No canons are recorded."
+ },
+ {
+  "event": "event:hieria-754",
+  "synopsis": [
+   "claim:act-hieria-754-1",
+   "claim:act-hieria-754-2",
+   "claim:act-hieria-754-3"
+  ],
+  "decisions": [
+   {
+    "name": "Images are to be removed",
+    "claim": "claim:act-hieria-754-4"
+   },
+   {
+    "name": "Church goods are protected",
+    "claim": "claim:act-hieria-754-5"
+   },
+   {
+    "name": "Three defenders of images are condemned",
+    "claim": "claim:act-hieria-754-6"
+   },
+   {
+    "name": "It calls itself the Seventh Ecumenical Council",
+    "claim": "claim:act-hieria-754-7"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "Why an image of Christ is refused",
+    "claim": "claim:act-hieria-754-8"
+   },
+   {
+    "name": "The Eucharist as the only true image",
+    "claim": "claim:act-hieria-754-9"
+   },
+   {
+    "name": "Mary and the saints",
+    "claim": "claim:act-hieria-754-10"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "The decree sets penalties, but no separate canons are recorded."
+ },
+ {
+  "event": "event:moscow-1666",
+  "synopsis": [
+   "claim:act-moscow-1666-1",
+   "claim:act-moscow-1666-2",
+   "claim:act-moscow-1666-3"
+  ],
+  "decisions": [
+   {
+    "name": "Patriarch Nikon is deposed",
+    "claim": "claim:act-moscow-1666-4"
+   },
+   {
+    "name": "The corrected service books are approved",
+    "claim": "claim:act-moscow-1666-5"
+   },
+   {
+    "name": "Those who refuse are cut off",
+    "claim": "claim:act-moscow-1666-6"
+   },
+   {
+    "name": "The oath of the Stoglav council is annulled",
+    "claim": "claim:act-moscow-1666-7"
+   },
+   {
+    "name": "The story of the white cowl is rejected",
+    "claim": "claim:act-moscow-1666-8"
+   },
+   {
+    "name": "The Life of St. Euphrosynus is not to be used as proof",
+    "claim": "claim:act-moscow-1666-9"
+   },
+   {
+    "name": "Roman Catholics are not rebaptized",
+    "claim": "claim:act-moscow-1666-10"
+   },
+   {
+    "name": "Widowed priests may serve",
+    "claim": "claim:act-moscow-1666-11"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The bishops’ first declaration",
+    "claim": "claim:act-moscow-1666-12"
+   },
+   {
+    "name": "The faith of the corrected books",
+    "claim": "claim:act-moscow-1666-13"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "The council issued long rules on church life in the form of articles and questions with answers. They are not numbered canons, and only the main ones are given here."
+ },
+ {
+  "event": "event:jerusalem-1672",
+  "synopsis": [
+   "claim:act-jerusalem-1672-1",
+   "claim:act-jerusalem-1672-2"
+  ],
+  "decisions": [
+   {
+    "name": "The confession under Cyril’s name is rejected",
+    "claim": "claim:act-jerusalem-1672-3"
+   },
+   {
+    "name": "The confession of Dositheus is issued",
+    "claim": "claim:act-jerusalem-1672-4"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "Predestination",
+    "claim": "claim:act-jerusalem-1672-5"
+   },
+   {
+    "name": "The Church cannot err",
+    "claim": "claim:act-jerusalem-1672-6"
+   },
+   {
+    "name": "Faith and works",
+    "claim": "claim:act-jerusalem-1672-7"
+   },
+   {
+    "name": "Seven mysteries",
+    "claim": "claim:act-jerusalem-1672-8"
+   },
+   {
+    "name": "The Eucharist",
+    "claim": "claim:act-jerusalem-1672-9"
+   },
+   {
+    "name": "Prayer for the dead",
+    "claim": "claim:act-jerusalem-1672-10"
+   },
+   {
+    "name": "Scripture and its books",
+    "claim": "claim:act-jerusalem-1672-11"
+   },
+   {
+    "name": "The saints and their icons",
+    "claim": "claim:act-jerusalem-1672-12"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "The synod issued a confession and no canons."
  }
 ]

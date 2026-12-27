@@ -1,0 +1,4973 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Synod of Rome under St. Agatho (Easter 680)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 123,
+  "total_representatives": 123,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 110,
+   "Tier B - Probable Identification": 13,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 92,
+  "party_counts": {
+   "pope": 1,
+   "bishop": 112,
+   "envoy": 3,
+   "legate": 4,
+   "metro": 3
+  },
+  "primary_textual_basis": "Letter of the synod to the emperor Constantine IV, with its signatures in Latin and Greek, in J. D. Mansi, Sacrorum conciliorum collectio 11 (Florence 1765), cols. 285–316, read name by name by this atlas. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each signer by his own signature. The three envoys are named in the letters sent to the emperor.",
+  "unmapped_entries": [
+   {
+    "name": "Clarentius",
+    "see_as_written": "Balnensis",
+    "list_no": "subscriptions",
+    "note": "The Latin gives Balnensis, perhaps Bagni near Amiternum or Balneum Regis. It is not decided here."
+   },
+   {
+    "name": "Custoditus",
+    "see_as_written": "Valentocastrum in the Greek",
+    "list_no": "subscriptions",
+    "note": "The Latin and the Greek give different names, and the place is not certain."
+   },
+   {
+    "name": "Valerian",
+    "see_as_written": "Rosana",
+    "list_no": "subscriptions",
+    "note": "The name of the see is doubtful, and the margin of the edition offers several others."
+   },
+   {
+    "name": "Andrew",
+    "see_as_written": "Vejentana in Istria; Celeia in the Greek",
+    "list_no": "subscriptions",
+    "note": "The Latin and the Greek give different sees."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "R680-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49169,
+     41.88987
+    ]
+   },
+   "properties": {
+    "id": "R680-001",
+    "list_number": "1",
+    "name_english": "St. Agatho",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Pope",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "Roma",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88987,
+    "longitude": 12.49169,
+    "pleiades_id": "423025",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 423025; BAtlas 43 B2 Roma",
+    "notes": "He called the synod and sent its letter to the emperor Constantine IV.",
+    "party": "pope",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: pope."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.28936,
+     41.75358
+    ]
+   },
+   "properties": {
+    "id": "R680-002",
+    "list_number": "2",
+    "name_english": "Andrew",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ostia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.75358,
+    "longitude": 12.28936,
+    "pleiades_id": "422995",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422995",
+    "barrington_ref": "BAtlas 43 B2 Ostia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 422995; BAtlas 43 B2 Ostia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.24885,
+     41.29117
+    ]
+   },
+   "properties": {
+    "id": "R680-003",
+    "list_number": "3",
+    "name_english": "Agnellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Terracina",
+    "see_variants": "Tarracina",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.29117,
+    "longitude": 13.24885,
+    "pleiades_id": "433143",
+    "pleiades_uri": "https://pleiades.stoa.org/places/433143",
+    "barrington_ref": "BAtlas 44 D3 Tarracina(e)/Anxur",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 433143; BAtlas 44 D3 Tarracina(e)/Anxur",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.42792,
+     41.35743
+    ]
+   },
+   "properties": {
+    "id": "R680-004",
+    "list_number": "4",
+    "name_english": "Agnellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Fondi",
+    "see_variants": "Fundi",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.35743,
+    "longitude": 13.42792,
+    "pleiades_id": "432855",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432855",
+    "barrington_ref": "BAtlas 44 D3 Fundi",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432855; BAtlas 44 D3 Fundi",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.60353,
+     41.25604
+    ]
+   },
+   "properties": {
+    "id": "R680-005",
+    "list_number": "5",
+    "name_english": "Adeodatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Formia",
+    "see_variants": "Formiae",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.25604,
+    "longitude": 13.60353,
+    "pleiades_id": "432839",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432839",
+    "barrington_ref": "BAtlas 44 E3 Formiae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432839; BAtlas 44 E3 Formiae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.05638,
+     40.84795
+    ]
+   },
+   "properties": {
+    "id": "R680-006",
+    "list_number": "6",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cumae",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.84795,
+    "longitude": 14.05638,
+    "pleiades_id": "432808",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432808",
+    "barrington_ref": "BAtlas 44 F4 Cumae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432808; BAtlas 44 F4 Cumae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.08488,
+     40.78628
+    ]
+   },
+   "properties": {
+    "id": "R680-007",
+    "list_number": "7",
+    "name_english": "Agnellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Misenum",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.78628,
+    "longitude": 14.08488,
+    "pleiades_id": "432941",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432941",
+    "barrington_ref": "BAtlas 44 F4 Misenum",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432941; BAtlas 44 F4 Misenum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.121742,
+     40.825838
+    ]
+   },
+   "properties": {
+    "id": "R680-008",
+    "list_number": "8",
+    "name_english": "Gaudiosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pozzuoli",
+    "see_variants": "Puteoli",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.825838,
+    "longitude": 14.121742,
+    "pleiades_id": "432815",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432815",
+    "barrington_ref": "BAtlas 44 F4 Dikaiarcheia/Puteoli",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432815; BAtlas 44 F4 Dikaiarcheia/Puteoli",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.24434,
+     38.2263
+    ]
+   },
+   "properties": {
+    "id": "R680-009",
+    "list_number": "9",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Locri",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.2263,
+    "longitude": 16.24434,
+    "pleiades_id": "452369",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452369",
+    "barrington_ref": "BAtlas 46 D5 Lokroi Epizephyrioi",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 452369; BAtlas 46 D5 Lokroi Epizephyrioi",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.25287,
+     40.84
+    ]
+   },
+   "properties": {
+    "id": "R680-010",
+    "list_number": "10",
+    "name_english": "Agnellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Naples",
+    "see_variants": "Neapolis",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.84,
+    "longitude": 14.25287,
+    "pleiades_id": "433014",
+    "pleiades_uri": "https://pleiades.stoa.org/places/433014",
+    "barrington_ref": "BAtlas 44 F4 Parthenope/Neapolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 433014; BAtlas 44 F4 Parthenope/Neapolis",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528,
+     40.926
+    ]
+   },
+   "properties": {
+    "id": "R680-011",
+    "list_number": "11",
+    "name_english": "Aurelian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Nola",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.926,
+    "longitude": 14.528,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.78116,
+     41.13044
+    ]
+   },
+   "properties": {
+    "id": "R680-012",
+    "list_number": "12",
+    "name_english": "St. Barbatus of Benevento",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Benevento",
+    "see_variants": "Beneventum",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.13044,
+    "longitude": 14.78116,
+    "pleiades_id": "432721",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432721",
+    "barrington_ref": "BAtlas 44 G3 Beneventum/Maleventum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432721; BAtlas 44 G3 Beneventum/Maleventum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.25021,
+     41.08609
+    ]
+   },
+   "properties": {
+    "id": "R680-013",
+    "list_number": "13",
+    "name_english": "Decorosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Capua",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.08609,
+    "longitude": 14.25021,
+    "pleiades_id": "432754",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432754",
+    "barrington_ref": "BAtlas 44 F3 Capua",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432754; BAtlas 44 F3 Capua",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.252,
+     39.304
+    ]
+   },
+   "properties": {
+    "id": "R680-014",
+    "list_number": "14",
+    "name_english": "Julian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cosenza",
+    "see_variants": "Consentia",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.304,
+    "longitude": 16.252,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.49108,
+     40.14585
+    ]
+   },
+   "properties": {
+    "id": "R680-015",
+    "list_number": "15",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Otranto",
+    "see_variants": "Hydruntum",
+    "province_or_country": "Apulia",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.14585,
+    "longitude": 18.49108,
+    "pleiades_id": "442615",
+    "pleiades_uri": "https://pleiades.stoa.org/places/442615",
+    "barrington_ref": "BAtlas 45 H4 Hydruntum/Hydrous",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 442615; BAtlas 45 H4 Hydruntum/Hydrous",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.23304,
+     40.47379
+    ]
+   },
+   "properties": {
+    "id": "R680-016",
+    "list_number": "16",
+    "name_english": "Germanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Taranto",
+    "see_variants": "Tarentum",
+    "province_or_country": "Apulia",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.47379,
+    "longitude": 17.23304,
+    "pleiades_id": "442810",
+    "pleiades_uri": "https://pleiades.stoa.org/places/442810",
+    "barrington_ref": "BAtlas 45 F4 Taras/Tarentum/Neptunia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 442810; BAtlas 45 F4 Taras/Tarentum/Neptunia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.49426,
+     39.71733
+    ]
+   },
+   "properties": {
+    "id": "R680-017",
+    "list_number": "17",
+    "name_english": "Theophanes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Thurii",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.71733,
+    "longitude": 16.49426,
+    "pleiades_id": "452457",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452457",
+    "barrington_ref": "BAtlas 46 D2 Sybaris/Thurii/Copia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 452457; BAtlas 46 D2 Sybaris/Thurii/Copia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.12797,
+     39.08117
+    ]
+   },
+   "properties": {
+    "id": "R680-018",
+    "list_number": "18",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Crotone",
+    "see_variants": "Croton",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.08117,
+    "longitude": 17.12797,
+    "pleiades_id": "452317",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452317",
+    "barrington_ref": "BAtlas 46 F3 Croto(n)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 452317; BAtlas 46 F3 Croto(n)",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.517,
+     38.78
+    ]
+   },
+   "properties": {
+    "id": "R680-019",
+    "list_number": "19",
+    "name_english": "Paul",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Squillace",
+    "see_variants": "Scylletium",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.78,
+    "longitude": 16.517,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.87142,
+     38.39439
+    ]
+   },
+   "properties": {
+    "id": "R680-020",
+    "list_number": "20",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tauriana",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.39439,
+    "longitude": 15.87142,
+    "pleiades_id": "452466",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452466",
+    "barrington_ref": "BAtlas 46 C5 Taurianum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 452466; BAtlas 46 C5 Taurianum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.895,
+     38.674
+    ]
+   },
+   "properties": {
+    "id": "R680-021",
+    "list_number": "21",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tropea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.674,
+    "longitude": 15.895,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.15963,
+     39.03645
+    ]
+   },
+   "properties": {
+    "id": "R680-022",
+    "list_number": "22",
+    "name_english": "Abundantius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed; sent to Constantinople",
+    "contested_or_dual_claim": "",
+    "see": "Tempsa",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "East",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 39.03645,
+    "longitude": 16.15963,
+    "pleiades_id": "452469",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452469",
+    "barrington_ref": "BAtlas 46 D3 Temesa/Tempsa",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 452469; BAtlas 46 D3 Temesa/Tempsa",
+    "notes": "One of the three bishops sent to Constantinople to represent the synod. The letter to the emperor calls him bishop of Paterno.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop sent on to Constantinople."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.381,
+     40.624
+    ]
+   },
+   "properties": {
+    "id": "R680-023",
+    "list_number": "23",
+    "name_english": "Hyacinth",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sorrento",
+    "see_variants": "Surrentum",
+    "province_or_country": "Campania",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 40.624,
+    "longitude": 14.381,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.77721,
+     41.68743
+    ]
+   },
+   "properties": {
+    "id": "R680-024",
+    "list_number": "24",
+    "name_english": "Placentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Velletri",
+    "see_variants": "Velitrae",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.68743,
+    "longitude": 12.77721,
+    "pleiades_id": "423117",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423117",
+    "barrington_ref": "BAtlas 43 D3 Velitrae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 423117; BAtlas 43 D3 Velitrae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.66021,
+     41.72902
+    ]
+   },
+   "properties": {
+    "id": "R680-025",
+    "list_number": "25",
+    "name_english": "Juvenal",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Albano",
+    "see_variants": "Alba",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.72902,
+    "longitude": 12.66021,
+    "pleiades_id": "422885",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422885",
+    "barrington_ref": "BAtlas 43 C3 Castra Albana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 422885; BAtlas 43 C3 Castra Albana",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.37172,
+     41.94271
+    ]
+   },
+   "properties": {
+    "id": "R680-026",
+    "list_number": "26",
+    "name_english": "Vitus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Silva Candida",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.94271,
+    "longitude": 12.37172,
+    "pleiades_id": "423054",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423054",
+    "barrington_ref": "BAtlas 43 B2 S. Rufina",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 423054; BAtlas 43 B2 S. Rufina",
+    "notes": "The see lay on the Via Cornelia, west of Rome.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.64235,
+     42.0337
+    ]
+   },
+   "properties": {
+    "id": "R680-027",
+    "list_number": "27",
+    "name_english": "Paul",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Nomentum",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.0337,
+    "longitude": 12.64235,
+    "pleiades_id": "422986",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422986",
+    "barrington_ref": "BAtlas 43 C1 Nomentum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 422986; BAtlas 43 C1 Nomentum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.25632,
+     41.77705
+    ]
+   },
+   "properties": {
+    "id": "R680-028",
+    "list_number": "28",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed; sent to Constantinople",
+    "contested_or_dual_claim": "",
+    "see": "Portus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "East",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.77705,
+    "longitude": 12.25632,
+    "pleiades_id": "423012",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423012",
+    "barrington_ref": "BAtlas 43 B2 Portus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 423012; BAtlas 43 B2 Portus",
+    "notes": "One of the three bishops sent to Constantinople to represent the synod.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop sent on to Constantinople."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.89231,
+     41.83948
+    ]
+   },
+   "properties": {
+    "id": "R680-029",
+    "list_number": "29",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Palestrina",
+    "see_variants": "Praeneste",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.83948,
+    "longitude": 12.89231,
+    "pleiades_id": "423013",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423013",
+    "barrington_ref": "BAtlas 43 D2 Praeneste",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 423013; BAtlas 43 D2 Praeneste",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.73839,
+     42.7453
+    ]
+   },
+   "properties": {
+    "id": "R680-030",
+    "list_number": "30",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Spoleto",
+    "see_variants": "Spoletium",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.7453,
+    "longitude": 12.73839,
+    "pleiades_id": "413320",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413320",
+    "barrington_ref": "BAtlas 42 D3 Spoletium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413320; BAtlas 42 D3 Spoletium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.24338,
+     43.52242
+    ]
+   },
+   "properties": {
+    "id": "R680-031",
+    "list_number": "31",
+    "name_english": "Honestus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Jesi",
+    "see_variants": "Aesis",
+    "province_or_country": "Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.52242,
+    "longitude": 13.24338,
+    "pleiades_id": "413002",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413002",
+    "barrington_ref": "BAtlas 42 E1 Aesis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413002; BAtlas 42 E1 Aesis",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.06876,
+     43.14037
+    ]
+   },
+   "properties": {
+    "id": "R680-032",
+    "list_number": "32",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Camerino",
+    "see_variants": "Camerinum",
+    "province_or_country": "Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.14037,
+    "longitude": 13.06876,
+    "pleiades_id": "413060",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413060",
+    "barrington_ref": "BAtlas 42 E2 Camerinum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413060; BAtlas 42 E2 Camerinum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.70328,
+     42.95614
+    ]
+   },
+   "properties": {
+    "id": "R680-033",
+    "list_number": "33",
+    "name_english": "Florus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Foligno",
+    "see_variants": "Fulginium",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.95614,
+    "longitude": 12.70328,
+    "pleiades_id": "413151",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413151",
+    "barrington_ref": "BAtlas 42 D3 Fulginiae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413151; BAtlas 42 D3 Fulginiae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.72647,
+     42.9843
+    ]
+   },
+   "properties": {
+    "id": "R680-034",
+    "list_number": "34",
+    "name_english": "Decentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Forum Flaminii",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.9843,
+    "longitude": 12.72647,
+    "pleiades_id": "413147",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413147",
+    "barrington_ref": "BAtlas 42 D3 Forum Flaminii",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413147; BAtlas 42 D3 Forum Flaminii",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.09643,
+     42.79425
+    ]
+   },
+   "properties": {
+    "id": "R680-035",
+    "list_number": "35",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Norcia",
+    "see_variants": "Nursia",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.79425,
+    "longitude": 13.09643,
+    "pleiades_id": "413229",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413229",
+    "barrington_ref": "BAtlas 42 E3 Nursia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413229; BAtlas 42 E3 Nursia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.57495,
+     42.8554
+    ]
+   },
+   "properties": {
+    "id": "R680-036",
+    "list_number": "36",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ascoli",
+    "see_variants": "Asculum",
+    "province_or_country": "Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.8554,
+    "longitude": 13.57495,
+    "pleiades_id": "413036",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413036",
+    "barrington_ref": "BAtlas 42 F3 Asculum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413036; BAtlas 42 F3 Asculum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.86118,
+     42.40307
+    ]
+   },
+   "properties": {
+    "id": "R680-037",
+    "list_number": "37",
+    "name_english": "Hadrian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Rieti",
+    "see_variants": "Reate",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.40307,
+    "longitude": 12.86118,
+    "pleiades_id": "413283",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413283",
+    "barrington_ref": "BAtlas 42 D4 Reate",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413283; BAtlas 42 D4 Reate",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.48741,
+     42.29574
+    ]
+   },
+   "properties": {
+    "id": "R680-038",
+    "list_number": "38",
+    "name_english": "Florus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Furconium",
+    "see_variants": "Aveia",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.29574,
+    "longitude": 13.48741,
+    "pleiades_id": "413046",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413046",
+    "barrington_ref": "BAtlas 42 E4 Aveia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413046; BAtlas 42 E4 Aveia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.09765,
+     38.67558
+    ]
+   },
+   "properties": {
+    "id": "R680-039",
+    "list_number": "39",
+    "name_english": "Orestes",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Vibo Valentia",
+    "see_variants": "Vibo",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.67558,
+    "longitude": 16.09765,
+    "pleiades_id": "452337",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452337",
+    "barrington_ref": "BAtlas 46 D4 Hipponion/Vibo Valentia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 452337; BAtlas 46 D4 Hipponion/Vibo Valentia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.28334,
+     37.07008
+    ]
+   },
+   "properties": {
+    "id": "R680-040",
+    "list_number": "40",
+    "name_english": "Theodosius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Syracuse",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.07008,
+    "longitude": 15.28334,
+    "pleiades_id": "462503",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462503",
+    "barrington_ref": "BAtlas 47 G4 Syracusae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462503; BAtlas 47 G4 Syracusae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.55663,
+     38.19225
+    ]
+   },
+   "properties": {
+    "id": "R680-041",
+    "list_number": "41",
+    "name_english": "Benedict",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Messina",
+    "see_variants": "Messana",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.19225,
+    "longitude": 15.55663,
+    "pleiades_id": "462538",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462538",
+    "barrington_ref": "BAtlas 47 H2 Zancle/Messana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462538; BAtlas 47 H2 Zancle/Messana",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.69625,
+     37.9852
+    ]
+   },
+   "properties": {
+    "id": "R680-042",
+    "list_number": "42",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Termini Imerese",
+    "see_variants": "Thermae",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.9852,
+    "longitude": 13.69625,
+    "pleiades_id": "462513",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462513",
+    "barrington_ref": "BAtlas 47 D3 Thermae Himeraeae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462513; BAtlas 47 D3 Thermae Himeraeae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.24038,
+     38.21937
+    ]
+   },
+   "properties": {
+    "id": "R680-043",
+    "list_number": "43",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Milazzo",
+    "see_variants": "Mylae",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.21937,
+    "longitude": 15.24038,
+    "pleiades_id": "462379",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462379",
+    "barrington_ref": "BAtlas 47 G2 Mylae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462379; BAtlas 47 G2 Mylae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.29212,
+     37.85239
+    ]
+   },
+   "properties": {
+    "id": "R680-044",
+    "list_number": "44",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Taormina",
+    "see_variants": "Tauromenium",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.85239,
+    "longitude": 15.29212,
+    "pleiades_id": "462506",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462506",
+    "barrington_ref": "BAtlas 47 G3 Tauromenium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462506; BAtlas 47 G3 Tauromenium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.08814,
+     37.50296
+    ]
+   },
+   "properties": {
+    "id": "R680-045",
+    "list_number": "45",
+    "name_english": "Julian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Catania",
+    "see_variants": "Catana",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.50296,
+    "longitude": 15.08814,
+    "pleiades_id": "462270",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462270",
+    "barrington_ref": "BAtlas 47 G3 Katane/Catina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462270; BAtlas 47 G3 Katane/Catina",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.21758,
+     37.57861
+    ]
+   },
+   "properties": {
+    "id": "R680-046",
+    "list_number": "46",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Triocala",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.57861,
+    "longitude": 13.21758,
+    "pleiades_id": "462525",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462525",
+    "barrington_ref": "BAtlas 47 C3 Triokala?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462525; BAtlas 47 C3 Triokala?",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.58548,
+     37.29059
+    ]
+   },
+   "properties": {
+    "id": "R680-047",
+    "list_number": "47",
+    "name_english": "George",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Agrigento",
+    "see_variants": "Agrigentum",
+    "province_or_country": "Sicily",
+    "region": "Sicily",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 37.29059,
+    "longitude": 13.58548,
+    "pleiades_id": "462086",
+    "pleiades_uri": "https://pleiades.stoa.org/places/462086",
+    "barrington_ref": "BAtlas 47 D4 Akragas/Agrigentum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 462086; BAtlas 47 D4 Akragas/Agrigentum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.64393,
+     38.10928
+    ]
+   },
+   "properties": {
+    "id": "R680-048",
+    "list_number": "48",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed; sent to Constantinople",
+    "contested_or_dual_claim": "",
+    "see": "Reggio Calabria",
+    "see_variants": "Rhegium",
+    "province_or_country": "Calabria",
+    "region": "Southern Italy",
+    "region_macro": "East",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 38.10928,
+    "longitude": 15.64393,
+    "pleiades_id": "452416",
+    "pleiades_uri": "https://pleiades.stoa.org/places/452416",
+    "barrington_ref": "BAtlas 46 C5 Rhegion/Regium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 452416; BAtlas 46 C5 Rhegion/Regium",
+    "notes": "One of the three bishops sent to Constantinople to represent the synod. He is named in the letter to the emperor.",
+    "party": "envoy",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop sent on to Constantinople."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.89478,
+     48.67936
+    ]
+   },
+   "properties": {
+    "id": "R680-049",
+    "list_number": "49",
+    "name_english": "Adeodatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed as legate",
+    "contested_or_dual_claim": "",
+    "see": "Toul",
+    "see_variants": "Leuci",
+    "province_or_country": "Gaul",
+    "region": "Gaul and Britain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 48.67936,
+    "longitude": 5.89478,
+    "pleiades_id": "109396",
+    "pleiades_uri": "https://pleiades.stoa.org/places/109396",
+    "barrington_ref": "BAtlas 11 F4 Tullum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 109396; BAtlas 11 F4 Tullum",
+    "notes": "He signed as legate of the synod of the Gauls.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed for Gaul or Britain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.0823,
+     53.95767
+    ]
+   },
+   "properties": {
+    "id": "R680-050",
+    "list_number": "50",
+    "name_english": "St. Wilfrid of York",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed as legate",
+    "contested_or_dual_claim": "",
+    "see": "York",
+    "see_variants": "Eboracum",
+    "province_or_country": "Britain",
+    "region": "Gaul and Britain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "United Kingdom",
+    "latitude": 53.95767,
+    "longitude": -1.0823,
+    "pleiades_id": "89175",
+    "pleiades_uri": "https://pleiades.stoa.org/places/89175",
+    "barrington_ref": "BAtlas 9 F7 Eburacum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 89175; BAtlas 9 F7 Eburacum",
+    "notes": "He signed for the bishops of Britain, though he had no commission from them. He was in Rome because of his dispute with St. Theodore of Canterbury over his diocese.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed for Gaul or Britain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-051",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.79818,
+     41.9636
+    ]
+   },
+   "properties": {
+    "id": "R680-051",
+    "list_number": "51",
+    "name_english": "Maurice",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tivoli",
+    "see_variants": "Tibur",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.9636,
+    "longitude": 12.79818,
+    "pleiades_id": "423081",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423081",
+    "barrington_ref": "BAtlas 43 D2 Tibur",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 423081; BAtlas 43 D2 Tibur",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-052",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6308,
+     43.67762
+    ]
+   },
+   "properties": {
+    "id": "R680-052",
+    "list_number": "52",
+    "name_english": "Felix",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed as legate",
+    "contested_or_dual_claim": "",
+    "see": "Arles",
+    "see_variants": "Arelate",
+    "province_or_country": "Gaul",
+    "region": "Gaul and Britain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.67762,
+    "longitude": 4.6308,
+    "pleiades_id": "148217",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148217",
+    "barrington_ref": "BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 148217; BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "notes": "He signed as legate of the synod of the Gauls.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed for Gaul or Britain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-053",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.93103,
+     43.1251
+    ]
+   },
+   "properties": {
+    "id": "R680-053",
+    "list_number": "53",
+    "name_english": "Taurinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Deacon",
+    "council_role": "Subscribed as legate",
+    "contested_or_dual_claim": "",
+    "see": "Toulon",
+    "see_variants": "Telo Martius",
+    "province_or_country": "Gaul",
+    "region": "Gaul and Britain",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.1251,
+    "longitude": 5.93103,
+    "pleiades_id": "157936",
+    "pleiades_uri": "https://pleiades.stoa.org/places/157936",
+    "barrington_ref": "BAtlas 16 A3 Telo Martius",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 157936; BAtlas 16 A3 Telo Martius",
+    "notes": "A deacon of Toulon, legate of the synod of the Gauls.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: signed for Gaul or Britain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-054",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.18806,
+     45.46375
+    ]
+   },
+   "properties": {
+    "id": "R680-054",
+    "list_number": "54",
+    "name_english": "St. Mansuetus of Milan",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Milan",
+    "see_variants": "Mediolanum",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.46375,
+    "longitude": 9.18806,
+    "pleiades_id": "383706",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383706",
+    "barrington_ref": "BAtlas 39 E3 Mediolan(i)um",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 383706; BAtlas 39 E3 Mediolan(i)um",
+    "notes": "Metropolitan of the bishops of the Lombard kingdom who follow him in the list. His own synod also wrote to the emperor.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.667,
+     45.696
+    ]
+   },
+   "properties": {
+    "id": "R680-055",
+    "list_number": "55",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Bergamo",
+    "see_variants": "Bergomum",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.696,
+    "longitude": 9.667,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-056",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.41878,
+     45.30346
+    ]
+   },
+   "properties": {
+    "id": "R680-056",
+    "list_number": "56",
+    "name_english": "Donatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lodi",
+    "see_variants": "Laus",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.30346,
+    "longitude": 9.41878,
+    "pleiades_id": "383691",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383691",
+    "barrington_ref": "BAtlas 39 E3 Laus Pompeia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 383691; BAtlas 39 E3 Laus Pompeia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.159,
+     45.192
+    ]
+   },
+   "properties": {
+    "id": "R680-057",
+    "list_number": "57",
+    "name_english": "Anastasius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pavia",
+    "see_variants": "Ticinum",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.192,
+    "longitude": 9.159,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.465,
+     44.675
+    ]
+   },
+   "properties": {
+    "id": "R680-058",
+    "list_number": "58",
+    "name_english": "Valentine",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Acqui",
+    "see_variants": "Aquae",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.675,
+    "longitude": 8.465,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-059",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.02615,
+     45.13364
+    ]
+   },
+   "properties": {
+    "id": "R680-059",
+    "list_number": "59",
+    "name_english": "Desiderius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cremona",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.13364,
+    "longitude": 10.02615,
+    "pleiades_id": "383628",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383628",
+    "barrington_ref": "BAtlas 39 G3 Cremona",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 383628; BAtlas 39 G3 Cremona",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-060",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.623,
+     45.448
+    ]
+   },
+   "properties": {
+    "id": "R680-060",
+    "list_number": "60",
+    "name_english": "Gratian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Novara",
+    "see_variants": "Novaria",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.448,
+    "longitude": 8.623,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-061",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.876,
+     45.467
+    ]
+   },
+   "properties": {
+    "id": "R680-061",
+    "list_number": "61",
+    "name_english": "Desiderius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ivrea",
+    "see_variants": "Eporedia",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.467,
+    "longitude": 7.876,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-062",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.934,
+     44.407
+    ]
+   },
+   "properties": {
+    "id": "R680-062",
+    "list_number": "62",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Genoa",
+    "see_variants": "Genua",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.407,
+    "longitude": 8.934,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-063",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.22313,
+     45.53977
+    ]
+   },
+   "properties": {
+    "id": "R680-063",
+    "list_number": "63",
+    "name_english": "Deusdedit",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Brescia",
+    "see_variants": "Brixia",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.53977,
+    "longitude": 10.22313,
+    "pleiades_id": "383603",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383603",
+    "barrington_ref": "BAtlas 39 G2 Brixia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 383603; BAtlas 39 G2 Brixia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-064",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.86545,
+     44.89717
+    ]
+   },
+   "properties": {
+    "id": "R680-064",
+    "list_number": "64",
+    "name_english": "Audax",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Tortona",
+    "see_variants": "Dertona",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.89717,
+    "longitude": 8.86545,
+    "pleiades_id": "383633",
+    "pleiades_uri": "https://pleiades.stoa.org/places/383633",
+    "barrington_ref": "BAtlas 39 D4 Dertona",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 383633; BAtlas 39 D4 Dertona",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-065",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.208,
+     44.902
+    ]
+   },
+   "properties": {
+    "id": "R680-065",
+    "list_number": "65",
+    "name_english": "Benenatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Asti",
+    "see_variants": "Asta",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.902,
+    "longitude": 8.208,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-066",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.926,
+     42.048
+    ]
+   },
+   "properties": {
+    "id": "R680-066",
+    "list_number": "66",
+    "name_english": "Benedict",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Valva",
+    "see_variants": "Corfinium",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.048,
+    "longitude": 13.926,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-067",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.218,
+     44.05
+    ]
+   },
+   "properties": {
+    "id": "R680-067",
+    "list_number": "67",
+    "name_english": "Bonus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Albenga",
+    "see_variants": "Albingaunum",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.05,
+    "longitude": 8.218,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-068",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.42,
+     45.322
+    ]
+   },
+   "properties": {
+    "id": "R680-068",
+    "list_number": "68",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Vercelli",
+    "see_variants": "Vercellae",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.322,
+    "longitude": 8.42,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-069",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.686,
+     45.07
+    ]
+   },
+   "properties": {
+    "id": "R680-069",
+    "list_number": "69",
+    "name_english": "Rusticus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Turin",
+    "see_variants": "Taurini",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.07,
+    "longitude": 7.686,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-070",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.609,
+     43.79
+    ]
+   },
+   "properties": {
+    "id": "R680-070",
+    "list_number": "70",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ventimiglia",
+    "see_variants": "Vintimilium",
+    "province_or_country": "Liguria and Lombardy",
+    "region": "Northern Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.79,
+    "longitude": 7.609,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-071",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.01679,
+     44.06399
+    ]
+   },
+   "properties": {
+    "id": "R680-071",
+    "list_number": "71",
+    "name_english": "Severus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Luni",
+    "see_variants": "Luna",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.06399,
+    "longitude": 10.01679,
+    "pleiades_id": "403235",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403235",
+    "barrington_ref": "BAtlas 41 C1 Luna",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 403235; BAtlas 41 C1 Luna",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-072",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.50703,
+     43.84184
+    ]
+   },
+   "properties": {
+    "id": "R680-072",
+    "list_number": "72",
+    "name_english": "Eleutherius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Lucca",
+    "see_variants": "Luca",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.84184,
+    "longitude": 10.50703,
+    "pleiades_id": "403234",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403234",
+    "barrington_ref": "BAtlas 41 C2 Luca",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 403234; BAtlas 41 C2 Luca",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-073",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.40011,
+     43.71942
+    ]
+   },
+   "properties": {
+    "id": "R680-073",
+    "list_number": "73",
+    "name_english": "Maurianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pisa",
+    "see_variants": "Pisae",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.71942,
+    "longitude": 10.40011,
+    "pleiades_id": "403253",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403253",
+    "barrington_ref": "BAtlas 41 C2 Pisae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 403253; BAtlas 41 C2 Pisae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-074",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.48965,
+     42.98824
+    ]
+   },
+   "properties": {
+    "id": "R680-074",
+    "list_number": "74",
+    "name_english": "Serenus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Populonia",
+    "see_variants": "Populonium",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.98824,
+    "longitude": 10.48965,
+    "pleiades_id": "403212",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403212",
+    "barrington_ref": "BAtlas 41 C4 Fufluna/Populonium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 403212; BAtlas 41 C4 Fufluna/Populonium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-075",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.256,
+     43.773
+    ]
+   },
+   "properties": {
+    "id": "R680-075",
+    "list_number": "75",
+    "name_english": "Reparatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Florence",
+    "see_variants": "Florentia",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.773,
+    "longitude": 11.256,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-076",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.16,
+     42.82772
+    ]
+   },
+   "properties": {
+    "id": "R680-076",
+    "list_number": "76",
+    "name_english": "Valerian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Roselle",
+    "see_variants": "Rusellae",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.82772,
+    "longitude": 11.16,
+    "pleiades_id": "413288",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413288",
+    "barrington_ref": "BAtlas 42 A3 Rusellae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413288; BAtlas 42 A3 Rusellae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-077",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.869,
+     43.447
+    ]
+   },
+   "properties": {
+    "id": "R680-077",
+    "list_number": "77",
+    "name_english": "Cyprian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Arezzo",
+    "see_variants": "Arretium",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.447,
+    "longitude": 11.869,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-078",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.331,
+     43.318
+    ]
+   },
+   "properties": {
+    "id": "R680-078",
+    "list_number": "78",
+    "name_english": "Vitalian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Siena",
+    "see_variants": "Sena",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.318,
+    "longitude": 11.331,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-079",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.86006,
+     43.4016
+    ]
+   },
+   "properties": {
+    "id": "R680-079",
+    "list_number": "79",
+    "name_english": "Marcian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Volterra",
+    "see_variants": "Volaterrae",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.4016,
+    "longitude": 10.86006,
+    "pleiades_id": "403292",
+    "pleiades_uri": "https://pleiades.stoa.org/places/403292",
+    "barrington_ref": "BAtlas 41 D3 Velathri/Volaterrae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 403292; BAtlas 41 D3 Velathri/Volaterrae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-080",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.646,
+     42.658
+    ]
+   },
+   "properties": {
+    "id": "R680-080",
+    "list_number": "80",
+    "name_english": "Maurice",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sovana",
+    "see_variants": "Suana",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.658,
+    "longitude": 11.646,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-081",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.98511,
+     42.64803
+    ]
+   },
+   "properties": {
+    "id": "R680-081",
+    "list_number": "81",
+    "name_english": "Agnellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Bolsena",
+    "see_variants": "Volsinii",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.64803,
+    "longitude": 11.98511,
+    "pleiades_id": "413389",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413389",
+    "barrington_ref": "BAtlas 42 B3 Volsinii",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413389; BAtlas 42 B3 Volsinii",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-082",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.94774,
+     43.01651
+    ]
+   },
+   "properties": {
+    "id": "R680-082",
+    "list_number": "82",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Chiusi",
+    "see_variants": "Clusium",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.01651,
+    "longitude": 11.94774,
+    "pleiades_id": "413096",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413096",
+    "barrington_ref": "BAtlas 42 B2 Clusium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413096; BAtlas 42 B2 Clusium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-083",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.87028,
+     42.41925
+    ]
+   },
+   "properties": {
+    "id": "R680-083",
+    "list_number": "83",
+    "name_english": "Vitalian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: the Latin text reads Tusculum, the Greek reads Tuscania.",
+    "see": "Tuscania",
+    "see_variants": "Tusculanensis in the Latin",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.41925,
+    "longitude": 11.87028,
+    "pleiades_id": "413356",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413356",
+    "barrington_ref": "BAtlas 42 B4 Tuscana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413356; BAtlas 42 B4 Tuscana",
+    "notes": "He stands among the bishops of Tuscany.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-084",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.15896,
+     41.74221
+    ]
+   },
+   "properties": {
+    "id": "R680-084",
+    "list_number": "84",
+    "name_english": "Maurice",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Anagni",
+    "see_variants": "Anagnia",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.74221,
+    "longitude": 13.15896,
+    "pleiades_id": "422833",
+    "pleiades_uri": "https://pleiades.stoa.org/places/422833",
+    "barrington_ref": "BAtlas 43 E3 Anagnia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 422833; BAtlas 43 E3 Anagnia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-085",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.34395,
+     41.72482
+    ]
+   },
+   "properties": {
+    "id": "R680-085",
+    "list_number": "85",
+    "name_english": "Saturninus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Alatri",
+    "see_variants": "Alatrium",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.72482,
+    "longitude": 13.34395,
+    "pleiades_id": "432664",
+    "pleiades_uri": "https://pleiades.stoa.org/places/432664",
+    "barrington_ref": "BAtlas 44 D2 Aletrium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 432664; BAtlas 44 D2 Aletrium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-086",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.02223,
+     41.69145
+    ]
+   },
+   "properties": {
+    "id": "R680-086",
+    "list_number": "86",
+    "name_english": "Gaudiosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Segni",
+    "see_variants": "Signia",
+    "province_or_country": "Rome and Latium",
+    "region": "Rome and Latium",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.69145,
+    "longitude": 13.02223,
+    "pleiades_id": "423072",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423072",
+    "barrington_ref": "BAtlas 43 E3 Signia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 423072; BAtlas 43 E3 Signia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-087",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.37095,
+     45.76963
+    ]
+   },
+   "properties": {
+    "id": "R680-087",
+    "list_number": "87",
+    "name_english": "Agatho",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Aquileia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.76963,
+    "longitude": 13.37095,
+    "pleiades_id": "187290",
+    "pleiades_uri": "https://pleiades.stoa.org/places/187290",
+    "barrington_ref": "BAtlas 19 F4 Aquileia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 187290; BAtlas 19 F4 Aquileia",
+    "notes": "Bishops of Istria and Venetia follow him in the list.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-088",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.84112,
+     44.86957
+    ]
+   },
+   "properties": {
+    "id": "R680-088",
+    "list_number": "88",
+    "name_english": "Cyriacus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pula",
+    "see_variants": "Pola",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 44.86957,
+    "longitude": 13.84112,
+    "pleiades_id": "197448",
+    "pleiades_uri": "https://pleiades.stoa.org/places/197448",
+    "barrington_ref": "BAtlas 20 A5 Pola",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 197448; BAtlas 20 A5 Pola",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-089",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5949,
+     45.22735
+    ]
+   },
+   "properties": {
+    "id": "R680-089",
+    "list_number": "89",
+    "name_english": "Aurelian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Poreč",
+    "see_variants": "Parentium",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Croatia",
+    "latitude": 45.22735,
+    "longitude": 13.5949,
+    "pleiades_id": "197427",
+    "pleiades_uri": "https://pleiades.stoa.org/places/197427",
+    "barrington_ref": "BAtlas 20 A4 Parentium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 197427; BAtlas 20 A4 Parentium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-090",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.298,
+     45.983
+    ]
+   },
+   "properties": {
+    "id": "R680-090",
+    "list_number": "90",
+    "name_english": "Ursinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ceneda",
+    "see_variants": "Ceneta",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.983,
+    "longitude": 12.298,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-091",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.79,
+     45.643
+    ]
+   },
+   "properties": {
+    "id": "R680-091",
+    "list_number": "91",
+    "name_english": "Gaudentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Trieste",
+    "see_variants": "Tergeste",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.643,
+    "longitude": 13.79,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-092",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49368,
+     45.78121
+    ]
+   },
+   "properties": {
+    "id": "R680-092",
+    "list_number": "92",
+    "name_english": "Benenatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Oderzo",
+    "see_variants": "Opitergium",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.78121,
+    "longitude": 12.49368,
+    "pleiades_id": "393459",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393459",
+    "barrington_ref": "BAtlas 40 D1 Opitergium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 393459; BAtlas 40 D1 Opitergium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-093",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.877,
+     45.408
+    ]
+   },
+   "properties": {
+    "id": "R680-093",
+    "list_number": "93",
+    "name_english": "Ursinian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Padua",
+    "see_variants": "Patavium",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.408,
+    "longitude": 11.877,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-094",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.39968,
+     45.54627
+    ]
+   },
+   "properties": {
+    "id": "R680-094",
+    "list_number": "94",
+    "name_english": "Paul",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Altino",
+    "see_variants": "Altinum",
+    "province_or_country": "Istria and Venetia",
+    "region": "Venetia and Istria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.54627,
+    "longitude": 12.39968,
+    "pleiades_id": "393374",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393374",
+    "barrington_ref": "BAtlas 40 C1 Altinum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 393374; BAtlas 40 C1 Altinum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-095",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.568,
+     44.06
+    ]
+   },
+   "properties": {
+    "id": "R680-095",
+    "list_number": "95",
+    "name_english": "Hadrian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Rimini",
+    "see_variants": "Ariminum",
+    "province_or_country": "Pentapolis and Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.06,
+    "longitude": 12.568,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-096",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.91577,
+     43.91208
+    ]
+   },
+   "properties": {
+    "id": "R680-096",
+    "list_number": "96",
+    "name_english": "Beatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Pesaro",
+    "see_variants": "Pisaurum",
+    "province_or_country": "Pentapolis and Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.91208,
+    "longitude": 12.91577,
+    "pleiades_id": "413256",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413256",
+    "barrington_ref": "BAtlas 42 D1 Pisaurum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413256; BAtlas 42 D1 Pisaurum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-097",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.01692,
+     43.8449
+    ]
+   },
+   "properties": {
+    "id": "R680-097",
+    "list_number": "97",
+    "name_english": "Dominic",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Fano",
+    "see_variants": "Fanum Fortunae",
+    "province_or_country": "Pentapolis and Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.8449,
+    "longitude": 13.01692,
+    "pleiades_id": "413129",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413129",
+    "barrington_ref": "BAtlas 42 E1 Fanum Fortunae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413129; BAtlas 42 E1 Fanum Fortunae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-098",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.62142,
+     43.51127
+    ]
+   },
+   "properties": {
+    "id": "R680-098",
+    "list_number": "98",
+    "name_english": "Hadrian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Numana",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pentapolis and Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.51127,
+    "longitude": 13.62142,
+    "pleiades_id": "413228",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413228",
+    "barrington_ref": "BAtlas 42 F1 Numana",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413228; BAtlas 42 F1 Numana",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-099",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.48244,
+     43.48612
+    ]
+   },
+   "properties": {
+    "id": "R680-099",
+    "list_number": "99",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Osimo",
+    "see_variants": "Auximum",
+    "province_or_country": "Pentapolis and Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.48612,
+    "longitude": 13.48244,
+    "pleiades_id": "413045",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413045",
+    "barrington_ref": "BAtlas 42 E2 Auximum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413045; BAtlas 42 E2 Auximum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-100",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.51607,
+     43.61899
+    ]
+   },
+   "properties": {
+    "id": "R680-100",
+    "list_number": "100",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ancona",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pentapolis and Picenum",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.61899,
+    "longitude": 13.51607,
+    "pleiades_id": "413014",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413014",
+    "barrington_ref": "BAtlas 42 F1 Ancon(a)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413014; BAtlas 42 F1 Ancon(a)",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-101",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.38991,
+     43.11119
+    ]
+   },
+   "properties": {
+    "id": "R680-101",
+    "list_number": "101",
+    "name_english": "Benenatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Perugia",
+    "see_variants": "Perusia",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.11119,
+    "longitude": 12.38991,
+    "pleiades_id": "413248",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413248",
+    "barrington_ref": "BAtlas 42 C2 Perusia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413248; BAtlas 42 C2 Perusia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-102",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.40849,
+     42.78025
+    ]
+   },
+   "properties": {
+    "id": "R680-102",
+    "list_number": "102",
+    "name_english": "Boniface",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Todi",
+    "see_variants": "Tuder",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.78025,
+    "longitude": 12.40849,
+    "pleiades_id": "413354",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413354",
+    "barrington_ref": "BAtlas 42 C3 Tuder",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413354; BAtlas 42 C3 Tuder",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-103",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.60939,
+     42.93488
+    ]
+   },
+   "properties": {
+    "id": "R680-103",
+    "list_number": "103",
+    "name_english": "Exhilaratus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: the see is written Metuarensis and is taken here as Mevania.",
+    "see": "Bevagna",
+    "see_variants": "Mevania; written Metuarensis",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.93488,
+    "longitude": 12.60939,
+    "pleiades_id": "413200",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413200",
+    "barrington_ref": "BAtlas 42 D3 Mevania",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413200; BAtlas 42 D3 Mevania",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-104",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.02754,
+     42.27268
+    ]
+   },
+   "properties": {
+    "id": "R680-104",
+    "list_number": "104",
+    "name_english": "Amator",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Blera",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.27268,
+    "longitude": 12.02754,
+    "pleiades_id": "413054",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413054",
+    "barrington_ref": "BAtlas 42 C4 Blera",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413054; BAtlas 42 C4 Blera",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-105",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.51568,
+     42.51876
+    ]
+   },
+   "properties": {
+    "id": "R680-105",
+    "list_number": "105",
+    "name_english": "Deusdedit",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Narni",
+    "see_variants": "Narnia",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.51876,
+    "longitude": 12.51568,
+    "pleiades_id": "413225",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413225",
+    "barrington_ref": "BAtlas 42 D3 Nequinum/Narnia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413225; BAtlas 42 D3 Nequinum/Narnia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-106",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.22046,
+     42.24279
+    ]
+   },
+   "properties": {
+    "id": "R680-106",
+    "list_number": "106",
+    "name_english": "Gratiosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sutri",
+    "see_variants": "Sutrium",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.24279,
+    "longitude": 12.22046,
+    "pleiades_id": "413328",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413328",
+    "barrington_ref": "BAtlas 42 C4 Sutrium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413328; BAtlas 42 C4 Sutrium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-107",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.34656,
+     42.24406
+    ]
+   },
+   "properties": {
+    "id": "R680-107",
+    "list_number": "107",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Nepi",
+    "see_variants": "Nepet",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.24406,
+    "longitude": 12.34656,
+    "pleiades_id": "413224",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413224",
+    "barrington_ref": "BAtlas 42 C4 Nepet",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413224; BAtlas 42 C4 Nepet",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-108",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.35889,
+     42.29984
+    ]
+   },
+   "properties": {
+    "id": "R680-108",
+    "list_number": "108",
+    "name_english": "John",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: the see is written like Salerno and is taken here as Falerii.",
+    "see": "Falerii",
+    "see_variants": "written Salernitana",
+    "province_or_country": "Tuscany",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.29984,
+    "longitude": 12.35889,
+    "pleiades_id": "413125",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413125",
+    "barrington_ref": "BAtlas 42 C4 Falerii",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413125; BAtlas 42 C4 Falerii",
+    "notes": "He stands between Nepi and Amelia in the list, which suits Falerii.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-109",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.41347,
+     42.55724
+    ]
+   },
+   "properties": {
+    "id": "R680-109",
+    "list_number": "109",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Amelia",
+    "see_variants": "Ameria",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.55724,
+    "longitude": 12.41347,
+    "pleiades_id": "413012",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413012",
+    "barrington_ref": "BAtlas 42 C3 Ameria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413012; BAtlas 42 C3 Ameria",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-110",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.24831,
+     42.48815
+    ]
+   },
+   "properties": {
+    "id": "R680-110",
+    "list_number": "110",
+    "name_english": "Barbatian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Bomarzo",
+    "see_variants": "Polymartium",
+    "province_or_country": "Umbria and Spoleto",
+    "region": "Tuscany and Umbria",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 42.48815,
+    "longitude": 12.24831,
+    "pleiades_id": "413268",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413268",
+    "barrington_ref": "BAtlas 42 C4 Polimartium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413268; BAtlas 42 C4 Polimartium",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-111",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.197,
+     44.416
+    ]
+   },
+   "properties": {
+    "id": "R680-111",
+    "list_number": "111",
+    "name_english": "Theodore",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Archbishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Ravenna",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.416,
+    "longitude": 12.197,
+    "pleiades_id": "51062012",
+    "pleiades_uri": "https://pleiades.stoa.org/places/51062012",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 51062012",
+    "notes": "A presbyter of Ravenna, also named Theodore, went to Constantinople for his church.",
+    "party": "metro",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: metropolitan."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-112",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.14216,
+     43.9194
+    ]
+   },
+   "properties": {
+    "id": "R680-112",
+    "list_number": "112",
+    "name_english": "Stephen",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Sarsina",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.9194,
+    "longitude": 12.14216,
+    "pleiades_id": "413306",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413306",
+    "barrington_ref": "BAtlas 42 C1 Sarsina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 413306; BAtlas 42 C1 Sarsina",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-113",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.713,
+     44.359
+    ]
+   },
+   "properties": {
+    "id": "R680-113",
+    "list_number": "113",
+    "name_english": "Barbatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Imola",
+    "see_variants": "Forum Cornelii",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.359,
+    "longitude": 11.713,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-114",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.34555,
+     44.49457
+    ]
+   },
+   "properties": {
+    "id": "R680-114",
+    "list_number": "114",
+    "name_english": "Victor",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Bologna",
+    "see_variants": "Bononia",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.49457,
+    "longitude": 11.34555,
+    "pleiades_id": "393421",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393421",
+    "barrington_ref": "BAtlas 40 A4 Felsina/Bononia",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 393421; BAtlas 40 A4 Felsina/Bononia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-115",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2418,
+     44.13511
+    ]
+   },
+   "properties": {
+    "id": "R680-115",
+    "list_number": "115",
+    "name_english": "Florus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Cesena",
+    "see_variants": "Caesena",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.13511,
+    "longitude": 12.2418,
+    "pleiades_id": "393397",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393397",
+    "barrington_ref": "BAtlas 40 C4 Caesena",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 393397; BAtlas 40 C4 Caesena",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-116",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.88351,
+     44.28624
+    ]
+   },
+   "properties": {
+    "id": "R680-116",
+    "list_number": "116",
+    "name_english": "Vitalis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Faenza",
+    "see_variants": "Faventia",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.28624,
+    "longitude": 11.88351,
+    "pleiades_id": "393420",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393420",
+    "barrington_ref": "BAtlas 40 B4 Faventia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 393420; BAtlas 40 B4 Faventia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-117",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.95,
+     44.75
+    ]
+   },
+   "properties": {
+    "id": "R680-117",
+    "list_number": "117",
+    "name_english": "Justin",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "Identification: the Latin text reads Fidentinensis, and Vicohabentia near Ferrara is thought to be meant.",
+    "see": "Voghenza",
+    "see_variants": "Vicohabentia; written Fidentinensis",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.75,
+    "longitude": 11.95,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-118",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0427,
+     44.22128
+    ]
+   },
+   "properties": {
+    "id": "R680-118",
+    "list_number": "118",
+    "name_english": "Vincent",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Forlì",
+    "see_variants": "Forum Livii",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.22128,
+    "longitude": 12.0427,
+    "pleiades_id": "393426",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393426",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 393426",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-119",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.705,
+     45.042
+    ]
+   },
+   "properties": {
+    "id": "R680-119",
+    "list_number": "119",
+    "name_english": "Placentius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Piacenza",
+    "see_variants": "Placentia",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 45.042,
+    "longitude": 9.705,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-120",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.631,
+     44.698
+    ]
+   },
+   "properties": {
+    "id": "R680-120",
+    "list_number": "120",
+    "name_english": "Maurice",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Reggio Emilia",
+    "see_variants": "Regium Lepidi",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.698,
+    "longitude": 10.631,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-121",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.925,
+     44.647
+    ]
+   },
+   "properties": {
+    "id": "R680-121",
+    "list_number": "121",
+    "name_english": "Peter",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Modena",
+    "see_variants": "Mutina",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.647,
+    "longitude": 10.925,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-122",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.326,
+     44.799
+    ]
+   },
+   "properties": {
+    "id": "R680-122",
+    "list_number": "122",
+    "name_english": "Gratiosus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Parma",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.799,
+    "longitude": 10.326,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "R680-123",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.12589,
+     44.18823
+    ]
+   },
+   "properties": {
+    "id": "R680-123",
+    "list_number": "123",
+    "name_english": "Magnus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Subscribed",
+    "contested_or_dual_claim": "",
+    "see": "Forlimpopoli",
+    "see_variants": "Forum Popilii",
+    "province_or_country": "Ravenna and Aemilia",
+    "region": "Ravenna and the Adriatic",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 44.18823,
+    "longitude": 12.12589,
+    "pleiades_id": "393427",
+    "pleiades_uri": "https://pleiades.stoa.org/places/393427",
+    "barrington_ref": "BAtlas 40 C4 Forum Popilii",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316; Pleiades 393427; BAtlas 40 C4 Forum Popilii",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop."
+   }
+  }
+ ]
+}

@@ -719,5 +719,99 @@
    "cited": []
   },
   "canonNote": "The rulings are set out in one continuous act, without numbered canons."
+ },
+ {
+  "event": "event:dvin-506",
+  "synopsis": [
+   "claim:act-dvin-506-1",
+   "claim:act-dvin-506-2",
+   "claim:act-dvin-506-3"
+  ],
+  "decisions": [
+   {
+    "name": "The teaching ascribed to Nestorius is rejected",
+    "claim": "claim:act-dvin-506-4"
+   },
+   {
+    "name": "The Council of Chalcedon",
+    "claim": "claim:act-dvin-506-5"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The faith of Nicaea and Constantinople",
+    "claim": "claim:act-dvin-506-6"
+   },
+   {
+    "name": "Agreement with the Henotikon",
+    "claim": "claim:act-dvin-506-7"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "No canons of this council are known."
+ },
+ {
+  "event": "event:dvin-607",
+  "synopsis": [
+   "claim:act-dvin-607-1",
+   "claim:act-dvin-607-2",
+   "claim:act-dvin-607-3",
+   "claim:act-dvin-607-4"
+  ],
+  "decisions": [
+   {
+    "name": "The Council of Chalcedon is condemned",
+    "claim": "claim:act-dvin-607-5"
+   },
+   {
+    "name": "Abraham is chosen as catholicos",
+    "claim": "claim:act-dvin-607-6"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The statement of faith",
+    "claim": "claim:act-dvin-607-7"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1",
+     "claim": "claim:act-dvin-607-8"
+    },
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-dvin-607-9"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-dvin-607-10"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-dvin-607-11"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-dvin-607-12"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-dvin-607-13"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-dvin-607-14"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": "Ukhtanes says only that seven canons were made. The translator’s note gives their content from the Armenian Book of Letters."
  }
 ]

@@ -89,7 +89,7 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
       <Ground council={current} shade={shade} />
       <div className="opening">
         <h2 id="hero-title">Go through the councils yourself</h2>
-        <p>The map holds the names on the lists of thirty-six councils and synods between 256 and 1590, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
+        <p>The map holds the names on the lists of forty-nine councils and synods between 256 and 1672, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
         <p className="doors"><a className="door quiet" href="#maps">Find a council</a></p>
       </div>
       <article className="glass now-showing" aria-live={playing ? "off" : "polite"}>
@@ -206,7 +206,7 @@ function Councils({ shade }: { shade: "dark" | "light" }) {
   const small = shade === "light" ? smallLight : smallDark;
   return (
     <section className="band deep" id="maps" aria-labelledby="maps-title">
-      <h2 id="maps-title">Thirty-six councils and synods</h2>
+      <h2 id="maps-title">Forty-nine councils and synods</h2>
       <p className="under">They are grouped by the churches whose history they belong to. Each opens on a map of its own, where you can look up any bishop and town.</p>
       <p className="jump">{collections.map((c) => <a key={c.id} href={`#${c.id}`}>{c.title}</a>)}</p>
       {collections.map((c) => (

@@ -182,5 +182,72 @@
     "says": "The synod is dated to April in the 15th year of King Khosrau II."
    }
   ]
+ },
+ {
+  "id": "claim:dvin-506-took-place",
+  "entity": "event:dvin-506",
+  "attribute": "took_place",
+  "place": "place:dvin",
+  "time": {
+   "from": 505.56,
+   "to": 506.55,
+   "label": "Between July 505 and July 506"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:sarkissian-1965",
+    "locator": "pp. 196–199",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter names the 18th year of Kavadh, which ran from 22 July 505 to 21 July 506. Older books wrongly place the council at Vagharshapat in 491."
+   },
+   {
+    "source": "source:ter-minassiantz-1904",
+    "locator": "pp. 31–33",
+    "role": "supports",
+    "access": "read",
+    "says": "Ter-Minassiantz explains the date in the same way."
+   }
+  ]
+ },
+ {
+  "id": "claim:dvin-607-took-place",
+  "entity": "event:dvin-607",
+  "attribute": "took_place",
+  "place": "place:dvin",
+  "time": {
+   "from": 607.2,
+   "to": 607.4,
+   "label": "Spring 607"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 77",
+    "role": "supports",
+    "access": "read",
+    "says": "The first meeting took place in the 17th year of Khosrov II, in the month of Mareri."
+   },
+   {
+    "source": "source:ukhtanes-1985",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "The note dates the election to 30 April 607."
+   },
+   {
+    "source": "source:garitte-1952",
+    "locator": "pp. 255–260",
+    "role": "supports",
+    "access": "read",
+    "says": "Garitte discusses the dating."
+   }
+  ]
  }
 ]

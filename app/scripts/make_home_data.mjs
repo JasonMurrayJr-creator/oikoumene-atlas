@@ -44,7 +44,15 @@ const all = [...ALLC, ...LATER].map((c) => {
     host: main < 0 ? degrees(window.ATLAS2, window.ATLAS2.seats[c.href]) : degrees(window.ATLAS, window.ATLAS.seats[main]),
     receivedLabel: c.rlbl ?? "Received by", received: c.recv ?? RECV[c.year], note: plain(c.note) ?? null, data: c.geo.replace("data/", ""), ...wording.councils[id],
   };
-}).sort((a, b) => a.year - b.year);
+});
+/* Councils that were never on the first site. Their words are in data/site/added-councils.json, and "group" says which heading of the home page they stand under. */
+const added = JSON.parse(read("../data/site/added-councils.json"));
+for (const { group, ...c } of added) {
+  const records = files.get(c.data);
+  points[c.id] = records.filter((r) => r.lat !== null).map((r) => [+r.lon.toFixed(2), +r.lat.toFixed(2)]);
+  all.push({ ...c, count: records.length, placed: points[c.id].length, unplaced: left.get(c.data) });
+}
+all.sort((a, b) => a.year - b.year);
 
 const idOf = (key) => (typeof key === "number" ? all.find((c) => c.year === key && ALLC.some((o) => o.year === key)).id : key.replace(".html", ""));
 const collections = COLLS.map((c) => ({
@@ -52,6 +60,13 @@ const collections = COLLS.map((c) => ({
   groups: c.groups ? c.groups.map((g) => ({ title: plain(g.h), councils: g.items.map(idOf) })) : [{ title: null, councils: c.years.map(idOf) }],
   ...wording.collections[c.id],
 }));
+const headings = { early: ["latin-byzantine", 0], byzantine: ["latin-byzantine", 1], latin: ["latin-byzantine", 2], oriental: ["oriental", 0] };
+const yearOf = (id) => all.find((c) => c.id === id).year;
+for (const { id, group } of added) {
+  const [collection, n] = headings[group];
+  collections.find((c) => c.id === collection).groups[n].councils.push(id);
+}
+for (const c of collections) for (const g of c.groups) g.councils.sort((a, b) => yearOf(a) - yearOf(b));
 const tiers = { A: 0, B: 0, C: 0 };
 for (const rows of files.values()) for (const r of rows) tiers[r.tier]++;
 

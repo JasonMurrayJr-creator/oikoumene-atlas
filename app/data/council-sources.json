@@ -136,5 +136,101 @@
   "kind": "scholarship",
   "short": "Gray, The Defense of Chalcedon in the East",
   "citation": "P. T. R. Gray, The Defense of Chalcedon in the East (451-553), Studies in the History of Christian Thought 20 (Leiden: E. J. Brill, 1979)."
+ },
+ {
+  "id": "source:hefele-2",
+  "kind": "scholarship",
+  "short": "Hefele, History of the Councils 2",
+  "citation": "C. J. Hefele, A History of the Councils of the Church, vol. 2, A.D. 326 to A.D. 429, trans. H. N. Oxenham (Edinburgh: T. & T. Clark, 1896). Public domain."
+ },
+ {
+  "id": "source:hefele-5",
+  "kind": "scholarship",
+  "short": "Hefele, History of the Councils 5",
+  "citation": "C. J. Hefele, A History of the Councils of the Church, vol. 5, A.D. 626 to the close of the Second Council of Nicaea, A.D. 787, trans. W. R. Clark (Edinburgh: T. & T. Clark, 1896). Public domain."
+ },
+ {
+  "id": "source:hefele-leclercq-3-2",
+  "kind": "scholarship",
+  "short": "Hefele and Leclercq, Histoire des conciles III.2",
+  "citation": "C. J. Hefele, Histoire des conciles, vol. III, part 2, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1910). In French. Public domain."
+ },
+ {
+  "id": "source:hefele-leclercq-6-1",
+  "kind": "scholarship",
+  "short": "Hefele and Leclercq, Histoire des conciles VI.1",
+  "citation": "C. J. Hefele, Histoire des conciles, vol. VI, part 1, trans. and enlarged by H. Leclercq (Paris: Letouzey et Ané, 1914). In French. Public domain."
+ },
+ {
+  "id": "source:eusebius-he",
+  "kind": "translation",
+  "short": "Eusebius, Church History",
+  "citation": "Eusebius of Caesarea, Church History, trans. A. C. McGiffert, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 1 (New York: Christian Literature Company, 1890). Public domain."
+ },
+ {
+  "id": "source:pl-84",
+  "kind": "primary",
+  "short": "Acts of Toledo III (Migne)",
+  "citation": "Third Council of Toledo, in the Collectio canonum ascribed to St. Isidore, ed. J.-P. Migne, Patrologia Latina 84 (Paris, 1850), cols. 341-364. Latin text."
+ },
+ {
+  "id": "source:mansi-11",
+  "kind": "primary",
+  "short": "Mansi XI",
+  "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 11 (Florence, 1765). Greek and Latin text."
+ },
+ {
+  "id": "source:mansi-24",
+  "kind": "primary",
+  "short": "Mansi XXIV",
+  "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 24 (Venice, 1780). The letter of the Greek bishops is given there in Latin only."
+ },
+ {
+  "id": "source:werminghoff-1906",
+  "kind": "critical_edition",
+  "short": "Werminghoff, Concilia aevi Karolini",
+  "citation": "A. Werminghoff, ed., Concilia aevi Karolini, part 1, Monumenta Germaniae Historica, Concilia 2.1 (Hanover and Leipzig: Hahn, 1906). Latin text."
+ },
+ {
+  "id": "source:palmer-tsar-3",
+  "kind": "scholarship",
+  "short": "Palmer, The Patriarch and the Tsar 3",
+  "citation": "W. Palmer, The Patriarch and the Tsar, vol. 3, History of the Condemnation of the Patriarch Nicon (London: Trübner, 1873). It translates acts of the council. Palmer writes in defence of Nikon."
+ },
+ {
+  "id": "source:subbotin-1876",
+  "kind": "primary",
+  "short": "Subbotin, Materialy 2",
+  "citation": "N. I. Subbotin, ed., Materialy dlya istorii raskola za pervoe vremya ego sushchestvovaniya, vol. 2, Acts relating to the council of 1666-1667 (Moscow, 1876). Slavonic text."
+ },
+ {
+  "id": "source:robertson-1899",
+  "kind": "translation",
+  "short": "Robertson, Synod of Jerusalem",
+  "citation": "J. N. W. B. Robertson, trans., The Acts and Decrees of the Synod of Jerusalem, Sometimes Called the Council of Bethlehem, Holden under Dositheus, Patriarch of Jerusalem in 1672 (London: Thomas Baker, 1899). Public domain."
+ },
+ {
+  "id": "source:ter-minassiantz-1904",
+  "kind": "scholarship",
+  "short": "Ter-Minassiantz, Die armenische Kirche",
+  "citation": "E. Ter-Minassiantz, Die armenische Kirche in ihren Beziehungen zu den syrischen Kirchen bis zum Ende des 13. Jahrhunderts, Texte und Untersuchungen 26.4 (Leipzig: J. C. Hinrichs, 1904). It gives the letter of Babgen in German translation."
+ },
+ {
+  "id": "source:sarkissian-1965",
+  "kind": "scholarship",
+  "short": "Sarkissian, The Council of Chalcedon and the Armenian Church",
+  "citation": "K. Sarkissian, The Council of Chalcedon and the Armenian Church (London: SPCK, 1965)."
+ },
+ {
+  "id": "source:ukhtanes-1985",
+  "kind": "translation",
+  "short": "Ukhtanes, History of Armenia II",
+  "citation": "Bishop Ukhtanes of Sebastia, History of Armenia, Part II: History of the Severance of the Georgians from the Armenians, trans. Z. Arzoumanian (Fort Lauderdale, 1985)."
+ },
+ {
+  "id": "source:garitte-1952",
+  "kind": "scholarship",
+  "short": "Garitte, La Narratio de rebus Armeniae",
+  "citation": "G. Garitte, ed., La Narratio de rebus Armeniae, Corpus Scriptorum Christianorum Orientalium 132, Subsidia 4 (Louvain, 1952). In French."
  }
 ]
