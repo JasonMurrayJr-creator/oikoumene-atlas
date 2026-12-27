@@ -23,6 +23,13 @@
         "says": "Booth reports that the Syriac Life, written by a contemporary who opposed him, places his birth in the Golan."
       },
       {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 143-149",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth defends this Life at length. He thinks that the low birth it gives him may be a slur, but not his years as a monk in Palestine."
+      },
+      {
         "source": "source:max-lopez-2014",
         "locator": "p. 80",
         "role": "supports",
@@ -55,6 +62,13 @@
         "says": "The Syriac Life trains him at the Old Lavra in the Judean desert. Booth thinks it probable that he came from the monks of Palestine."
       },
       {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 148-149",
+        "role": "supports",
+        "access": "read",
+        "says": "His friends, his interest in Origen and his tie with Sophronius all fit a monk of Palestine, Booth says."
+      },
+      {
         "source": "source:max-lopez-2014",
         "locator": "p. 80",
         "role": "supports",
@@ -83,6 +97,13 @@
         "role": "supports",
         "access": "read",
         "says": "Booth says that the Syriac Life is silent on his movements between 600 and 630, and that anything said about his road to the West is speculation."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 150-151",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth thinks it possible that he travelled with John Moschus and Sophronius by Antioch, Alexandria and the islands. He calls the idea speculative."
       }
     ]
   },
@@ -94,10 +115,10 @@
     "time": {
       "from": 626.4,
       "to": 627.6,
-      "label": "about 626 or 627"
+      "label": "perhaps 626 or 627"
     },
-    "interpretation": "He gives no date for the debate. The year is Sherwood's estimate, taken from Lopez.",
-    "assessment": "inferred",
+    "interpretation": "He gives no date for the debate. The map follows Sherwood's estimate, taken from Lopez. Booth gives no other year.",
+    "assessment": "uncertain",
     "status": "candidate",
     "evidence": [
       {
@@ -113,6 +134,13 @@
         "role": "supports",
         "access": "read",
         "says": "Sherwood put a stay on Crete in 626 or 627, early on his way to Africa."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 150 n. 44",
+        "role": "challenges",
+        "access": "read",
+        "says": "Booth notes that the debate touched on two wills and two operations, and so seems to belong to a later stay."
       }
     ]
   },
@@ -156,7 +184,7 @@
       "to": 638.9,
       "label": "late 634 to about 639"
     },
-    "interpretation": "This rests on the Syriac Life as Booth reads it. The Life was not opened for this map.",
+    "interpretation": "This rests on the Syriac Life as Booth reads it. The Life was not opened for this map. The year he went back to Africa is not certain.",
     "assessment": "disputed",
     "dispute": "dispute:maximus-634-639",
     "preferred": false,
@@ -168,6 +196,20 @@
         "role": "supports",
         "access": "read",
         "says": "Booth brings him back to Sophronius, now patriarch of Jerusalem, and lets him return to Africa when Sophronius died, about 639."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 254",
+        "role": "supports",
+        "access": "read",
+        "says": "On this Life, after the emperor's edict he shut himself in a small cell for fear, and stayed in Syria until the Arabs took it. It has him leave for Africa only after 641."
+      },
+      {
+        "source": "source:price-2014",
+        "locator": "p. 13 n. 36",
+        "role": "supports",
+        "access": "read",
+        "says": "His own letters have him in Africa in 632 and again in November 641. The Life puts him in Syria in between."
       }
     ]
   },
@@ -198,6 +240,13 @@
         "role": "supports",
         "access": "read",
         "says": "From about 640 he wrote against the teaching of one will, and gathered support in Africa and Rome."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 254-258",
+        "role": "supports",
+        "access": "read",
+        "says": "In November 641 he defended the governor George, who had refused an order of the Empress Martina. The Syriac Life has him live with other monks at Hippo Diarrhytus, up the coast from Carthage."
       }
     ]
   },
@@ -265,6 +314,13 @@
         "role": "supports",
         "access": "read",
         "says": "Constas thinks that he lived at the Greek monastery of Cella Nova on the Aventine."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 290",
+        "role": "supports",
+        "access": "read",
+        "says": "The Syriac Life says that Pope Martin gave this house to the monks who came with him from Africa."
       }
     ]
   },
@@ -274,11 +330,11 @@
     "attribute": "stayed_at",
     "place": "place:constantinople",
     "time": {
-      "from": 654.1,
+      "from": 655.05,
       "to": 655.45,
-      "label": "a prisoner, until 655"
+      "label": "a prisoner in 655"
     },
-    "interpretation": "The record gives no year for the landing. The map lets him arrive early in 654.",
+    "interpretation": "Where he was between the arrest and the trial is not known. The month of the trial is not known either.",
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
@@ -295,6 +351,20 @@
         "role": "supports",
         "access": "read",
         "says": "He was arrested in Rome with Pope Martin in 653, and tried in 655."
+      },
+      {
+        "source": "source:price-2014",
+        "locator": "p. 83",
+        "role": "supports",
+        "access": "read",
+        "says": "If he was arrested in Rome in June 653, he must have been held somewhere else for a long time, since he reached the capital only in 655."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 23",
+        "role": "supports",
+        "access": "read",
+        "says": "Allen and Neil also have him brought to Constantinople for trial in 655."
       }
     ]
   },
@@ -384,7 +454,7 @@
       "to": 662.2,
       "label": "September 656 to 662"
     },
-    "interpretation": "Louth says that he wrote from Bizya in April 658. The end of the Dispute puts him at Perberis by then.",
+    "interpretation": "The end of the Dispute takes him to Perberis in September 656, which fits Allen and Neil better than Louth.",
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
@@ -401,6 +471,27 @@
         "role": "supports",
         "access": "read",
         "says": "Theodore Spoudaios counts three exiles, at Bizya, at Perberis and in Lazica."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "pp. 21, 24, 185 n. 1",
+        "role": "supports",
+        "access": "read",
+        "says": "In April 658 he and the monk Anastasius were both held at Perberis, in separate camps."
+      },
+      {
+        "source": "source:max-louth-martin",
+        "locator": "p. 26",
+        "role": "challenges",
+        "access": "read",
+        "says": "Louth has him write from Bizya in April 658."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 324-325",
+        "role": "contextualizes",
+        "access": "read",
+        "says": "The Syriac Life has him in a house of nuns in the capital before his last trial. Booth thinks that he was moved there about 659."
       }
     ]
   },
@@ -423,7 +514,14 @@
         "locator": "cols. 169-172",
         "role": "supports",
         "access": "read",
-        "says": "A council condemned him. He was flogged, his tongue and right hand were cut off, and he was led through the twelve quarters of the city."
+        "says": "A council condemned him. His tongue and right hand were cut off, and he was led through the twelve quarters of the city."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 119",
+        "role": "supports",
+        "access": "read",
+        "says": "The sentence orders the flogging of the two men named Anastasius. It does not order it for Maximus."
       },
       {
         "source": "source:max-louth-martin",
@@ -431,6 +529,13 @@
         "role": "contextualizes",
         "access": "read",
         "says": "Louth thinks that Maximus was spared the flogging because of his age."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 323 n. 202",
+        "role": "challenges",
+        "access": "read",
+        "says": "Booth notes some doubt whether the mutilation was carried out, since the companion who lost his hand and tongue is said to have gone on writing and speaking."
       }
     ]
   },
@@ -525,6 +630,13 @@
         "role": "challenges",
         "access": "read",
         "says": "Booth finds clear anachronisms in this Life and thinks its account of his youth is modelled on other saints."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 144-147",
+        "role": "challenges",
+        "access": "read",
+        "says": "The office it gives him is not found until after his lifetime. The line in his letters that was taken to prove it is not about himself."
       }
     ]
   },
@@ -580,6 +692,13 @@
         "role": "supports",
         "access": "read",
         "says": "Booth suggests a stay among the scholars of Alexandria, because his later friends and his training in logic point there."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 148, 153-154",
+        "role": "supports",
+        "access": "read",
+        "says": "He may have been there with Sophronius, and may have met his disciple Anastasius there about 618."
       }
     ]
   },
@@ -708,7 +827,7 @@
     "time": {
       "from": 634,
       "to": 639,
-      "label": "634 to about 639"
+      "label": "634 to 638 or 639"
     },
     "interpretation": null,
     "assessment": "attested",
@@ -727,6 +846,13 @@
         "role": "supports",
         "access": "read",
         "says": "Booth gives his years as 634 to about 639."
+      },
+      {
+        "source": "source:price-2014",
+        "locator": "pp. 10 n. 20, 11 n. 28",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth now argues that he was chosen late in 634, and that he died in March 638 or March 639."
       }
     ]
   },
@@ -740,7 +866,7 @@
       "to": 636.6,
       "label": "636, at the council"
     },
-    "interpretation": "The year is Booth's. Hovorun and Brock prefer about 634.",
+    "interpretation": "The Life says that Maximus was afraid to come himself and sent him (Booth 2013, p. 240). The year is Booth's. Hovorun and Brock prefer about 634.",
     "assessment": "inferred",
     "status": "candidate",
     "evidence": [
@@ -812,9 +938,9 @@
     "attribute": "stayed_at",
     "place": "place:constantinople",
     "time": {
-      "from": 654.1,
+      "from": 655.05,
       "to": 655.45,
-      "label": "a prisoner, until 655"
+      "label": "a prisoner in 655"
     },
     "interpretation": null,
     "assessment": "attested",
@@ -839,7 +965,7 @@
       "to": 662.2,
       "label": "655 to 662"
     },
-    "interpretation": "Whether the two were kept together after September 656 is not clear from the sources read here.",
+    "interpretation": null,
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
@@ -856,6 +982,13 @@
         "role": "supports",
         "access": "read",
         "says": "Maximus wrote to him in exile in April 658."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 185 n. 1",
+        "role": "supports",
+        "access": "read",
+        "says": "Both were then at Perberis, in different camps."
       }
     ]
   },
@@ -911,20 +1044,50 @@
     "attribute": "stayed_at",
     "place": "place:constantinople",
     "time": {
-      "from": 648,
-      "to": 655.45,
-      "label": "until 655"
+      "from": 645,
+      "to": 647.8,
+      "label": "until 647 or 648"
     },
     "interpretation": "The year he came to Constantinople is not given. The map's start is a guess.",
     "assessment": "inferred",
     "status": "candidate",
     "evidence": [
       {
-        "source": "source:max-louth-martin",
-        "locator": "p. 19",
+        "source": "source:max-booth-2013",
+        "locator": "pp. 292-293",
         "role": "supports",
         "access": "read",
-        "says": "Louth calls him a papal envoy at the court, who joined Maximus when he was brought to the capital."
+        "says": "He was the pope's envoy, and was sent away when the Typos was published."
+      }
+    ]
+  },
+  {
+    "id": "claim:anastasius-apocrisiarius-in-trebizond",
+    "entity": "person:anastasius-apocrisiarius",
+    "attribute": "stayed_at",
+    "place": "place:trebizond",
+    "time": {
+      "from": 647.9,
+      "to": 655.5,
+      "label": "from 647 or 648"
+    },
+    "interpretation": "The day he was moved is not recorded. He was in Mesembria by August 656.",
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 155",
+        "role": "supports",
+        "access": "read",
+        "says": "The Commemoration names Trebizond and Mesembria as his places of exile before Lazica, and counts his sufferings from the sixth indiction, which ran from September 647 to August 648."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 293 with n. 65",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth puts Trebizond first, after the Typos, and Mesembria after the trial of Maximus."
       }
     ]
   },
@@ -936,7 +1099,7 @@
     "time": {
       "from": 655.55,
       "to": 662.2,
-      "label": "655 to 662"
+      "label": "by August 656, to 662"
     },
     "interpretation": null,
     "assessment": "attested",
@@ -948,6 +1111,13 @@
         "role": "supports",
         "access": "read",
         "says": "Maximus says that one of his companions was sent to Perberis and the other to Mesembria."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "pp. 24, 189 n. 14",
+        "role": "supports",
+        "access": "read",
+        "says": "He had been moved there from Trebizond by August 656."
       },
       {
         "source": "source:max-life",
@@ -978,6 +1148,13 @@
         "role": "supports",
         "access": "read",
         "says": "He too lost his tongue and right hand."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 119",
+        "role": "supports",
+        "access": "read",
+        "says": "He was flogged first."
       }
     ]
   },
@@ -1021,7 +1198,7 @@
       "to": 646,
       "label": "630s and 640s"
     },
-    "interpretation": "The sources read here do not name his monastery.",
+    "interpretation": "A Thalassius, abbot of an Armenian monastery in Rome, signed the petition of the Greek monks in 649. He may be the same man (Booth 2013, p. 298).",
     "assessment": "inferred",
     "status": "candidate",
     "evidence": [
@@ -1082,7 +1259,7 @@
       "label": "in the 620s"
     },
     "interpretation": "His years as bishop were not found. The map covers the years around the book.",
-    "assessment": "attested",
+    "assessment": "uncertain",
     "status": "candidate",
     "evidence": [
       {
@@ -1098,6 +1275,13 @@
         "role": "supports",
         "access": "read",
         "says": "Lopez dates the book to 628 to 630."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 146-147",
+        "role": "challenges",
+        "access": "read",
+        "says": "Booth doubts the link. The town rests on a shortened word in the Latin translation, and another John of Cyzicus of the time was an abbot on the Mount of Olives."
       }
     ]
   },
@@ -1141,8 +1325,8 @@
       "to": 633.4,
       "label": "until about 633"
     },
-    "interpretation": "The trial puts this twenty-two years earlier, which gives 633.",
-    "assessment": "inferred",
+    "interpretation": "The trial puts this twenty-two years earlier, which gives 633. Allen and Neil (p. 176 n. 7) think that this general is the man who got the letters. Booth (2013, p. 152 n. 53) thinks that they were two men.",
+    "assessment": "uncertain",
     "status": "candidate",
     "evidence": [
       {
@@ -1164,8 +1348,8 @@
       "to": 640,
       "label": "about 634 to 639"
     },
-    "interpretation": "Benevich calls him exarch of Africa. The Record of the Trial calls him a general.",
-    "assessment": "inferred",
+    "interpretation": "If he was the general of Numidia, he cannot have been alive in 639, because Allen and Neil (p. 176 n. 5) have that general die in 637.",
+    "assessment": "uncertain",
     "status": "candidate",
     "evidence": [
       {
@@ -1259,6 +1443,13 @@
         "says": "He was a Greek refugee from Palestine, elected in November 642."
       },
       {
+        "source": "source:max-booth-2013",
+        "locator": "p. 262",
+        "role": "contextualizes",
+        "access": "read",
+        "says": "The Book of the Popes calls him the son of a bishop from Jerusalem. Booth thinks that he was more a man of the Roman church than a recent refugee."
+      },
+      {
         "source": "source:max-liber-pontificalis",
         "locator": "pp. 331-333",
         "role": "supports",
@@ -1296,20 +1487,27 @@
     "attribute": "stayed_at",
     "place": "place:constantinople",
     "time": {
-      "from": 654.7,
-      "to": 655.23,
-      "label": "until 26 March 655"
+      "from": 653.709,
+      "to": 654.25,
+      "label": "17 September 653 to spring 654"
     },
-    "interpretation": null,
+    "interpretation": "The map follows the later studies. The death of Paul on 27 December 653 fits only their dating.",
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
       {
-        "source": "source:max-liber-pontificalis",
-        "locator": "p. 340 n. 15",
+        "source": "source:price-2014",
+        "locator": "p. 82",
         "role": "supports",
         "access": "read",
-        "says": "Duchesne works out that his ship left for Cherson on Holy Thursday, 26 March 655."
+        "says": "He arrived on 17 September 653 and was brought before the Senate after ninety-three days in prison."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 303-305",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth dates the trial to December 653. Patriarch Paul spoke up for him on his deathbed, and Paul died that month."
       },
       {
         "source": "source:max-louth-martin",
@@ -1317,6 +1515,13 @@
         "role": "supports",
         "access": "read",
         "says": "He was tried for treason, chained and dragged through the city."
+      },
+      {
+        "source": "source:max-liber-pontificalis",
+        "locator": "p. 340 n. 15",
+        "role": "challenges",
+        "access": "read",
+        "says": "Duchesne put all this a year later, and had his ship leave for Cherson on 26 March 655."
       }
     ]
   },
@@ -1326,20 +1531,34 @@
     "attribute": "stayed_at",
     "place": "place:cherson",
     "time": {
-      "from": 655.367,
+      "from": 654.367,
       "to": 655.706,
-      "label": "15 May to 16 September 655"
+      "label": "May 654 to 16 September 655"
     },
-    "interpretation": null,
+    "interpretation": "Duchesne has him arrive in May 655. The map uses the September date for his death.",
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 22",
+        "role": "supports",
+        "access": "read",
+        "says": "He reached Cherson in the May after his trial. He died on 16 September 655 or 13 April 656."
+      },
       {
         "source": "source:max-liber-pontificalis",
         "locator": "p. 340 nn. 15-16",
         "role": "supports",
         "access": "read",
         "says": "He arrived on 15 May and died on 16 September, and was buried outside the walls in the church of the Mother of God called Blachernae."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 189 n. 27",
+        "role": "contextualizes",
+        "access": "read",
+        "says": "The Commemoration gives September and the Greek Life of Martin gives April. Peeters thought it impossible to choose between them."
       }
     ]
   },
@@ -1376,7 +1595,7 @@
       "to": 650,
       "label": "about 649"
     },
-    "interpretation": "He travelled to Rome more than once. The map draws only the last stay.",
+    "interpretation": "He says himself that this was his third visit (Price 2014, p. 136). The map draws only this one.",
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
@@ -1403,10 +1622,10 @@
     "place": "place:lazica",
     "time": {
       "from": 667.8,
-      "to": 668.7,
-      "label": "667 to 668"
+      "to": 668.63,
+      "label": "before 20 August 668"
     },
-    "interpretation": null,
+    "interpretation": "The start is a guess.",
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
@@ -1418,11 +1637,11 @@
         "says": "He came to Lazica, could not climb to Schemaris because of the height of the mountain, the winter and the unrest there, and was told of the lamps seen at the tomb."
       },
       {
-        "source": "source:max-vinogradov-2014",
-        "locator": "p. 13",
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 21",
         "role": "supports",
         "access": "read",
-        "says": "Vinogradov dates his book to about 668."
+        "says": "The book was written late in 668 or early in 669, after he and his brother had come back."
       }
     ]
   },
@@ -1768,9 +1987,9 @@
     "attribute": "stayed_at",
     "place": "place:constantinople",
     "time": {
-      "from": 654.5,
+      "from": 653.9,
       "to": 656.682,
-      "label": "654 to 656"
+      "label": "653 to 656"
     },
     "interpretation": null,
     "assessment": "attested",

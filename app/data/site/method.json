@@ -1,22 +1,22 @@
 {
  "claims": {
-  "total": 1817,
+  "total": 1821,
   "status": {
-   "candidate": 1321,
+   "candidate": 1325,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1627,
+   "attested": 1631,
    "uncertain": 50,
-   "inferred": 60,
-   "disputed": 65,
+   "inferred": 59,
+   "disputed": 66,
    "strongly_supported": 15
   }
  },
  "evidence": {
-  "total": 2137,
+  "total": 2155,
   "access": {
-   "read": 2113,
+   "read": 2131,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1
@@ -393,11 +393,19 @@
   },
   {
    "kind": "scholarship",
+   "citation": "Pauline Allen and Bronwen Neil (eds. and trans.), Maximus the Confessor and his Companions: Documents from Exile, Oxford Early Christian Texts (Oxford, 2002). Greek and Latin texts with English translation; the English, the introduction and the notes were read."
+  },
+  {
+   "kind": "scholarship",
    "citation": "Peter Gemeinhardt, review of David Brakke and David M. Gwynn, The Festal Letters of Athanasius of Alexandria, with the Festal Index and the Historia Acephala (Liverpool, 2022), Plekos 25 (2023), pp. 547 ff."
   },
   {
    "kind": "scholarship",
    "citation": "Phil Booth, 'Maximos the Confessor', in A. Kaldellis and N. Siniossoglou (eds.), The Cambridge Intellectual History of Byzantium (Cambridge, 2017), 414-430."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "Phil Booth, Crisis of Empire: Doctrine and Dissent at the End of Late Antiquity (Berkeley, 2013). The parts on Maximus were read, not the whole book."
   },
   {
    "kind": "critical_edition",

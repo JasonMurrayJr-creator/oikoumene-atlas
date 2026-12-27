@@ -21,6 +21,13 @@
         "role": "supports",
         "access": "read",
         "says": "Booth dates it to 636, just before Roman resistance in Syria collapsed, and has all four patriarchates represented."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 239-240",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth keeps to 636. Four patriarchal sees were represented, and Antioch was vacant."
       }
     ]
   },
@@ -59,7 +66,7 @@
       "to": 641.2,
       "label": "about 641"
     },
-    "interpretation": "Hovorun gives no day. The emperor's answer came before his death in February 641, so the council fell early.",
+    "interpretation": "Hovorun gives no day. The emperor's answer came before his death in February 641, so the council fell early. Jankowiak, reported by Booth (2013, p. 259 n. 132), puts it in the autumn of 641, after the emperor had died.",
     "assessment": "uncertain",
     "status": "candidate",
     "evidence": [
@@ -99,6 +106,13 @@
         "role": "supports",
         "access": "read",
         "says": "Hovorun lists Numidia, Mauritania, Byzacena and probably Carthage."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 287",
+        "role": "supports",
+        "access": "read",
+        "says": "The letters show two large councils between September 645 and August 646, for Byzacena and for the province of Carthage."
       }
     ]
   },

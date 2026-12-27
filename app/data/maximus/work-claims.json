@@ -333,8 +333,8 @@
     "attribute": "written",
     "time": {
       "from": 640,
-      "to": 641.9,
-      "label": "about 640 or 641"
+      "to": 642.5,
+      "label": "about 640 to 642"
     },
     "interpretation": null,
     "assessment": "uncertain",
@@ -346,6 +346,13 @@
         "role": "supports",
         "access": "read",
         "says": "Booth dates it about 640 or 641."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 15",
+        "role": "supports",
+        "access": "read",
+        "says": "Allen and Neil give 642."
       }
     ]
   },

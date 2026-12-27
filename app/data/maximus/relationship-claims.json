@@ -58,20 +58,27 @@
     "id": "claim:anastasius-apocrisiarius-allied-with-maximus",
     "relationship": "rel:anastasius-apocrisiarius-allied-with-maximus",
     "time": {
-      "from": 654.1,
+      "from": 647.9,
       "to": 666.775,
-      "label": "from his arrest to 666"
+      "label": "by 656, to 666"
     },
-    "interpretation": null,
+    "interpretation": "No source read here says when the two first met.",
     "assessment": "attested",
     "status": "candidate",
     "evidence": [
       {
-        "source": "source:max-louth-martin",
-        "locator": "p. 19",
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 85",
         "role": "supports",
         "access": "read",
-        "says": "He threw in his lot with Maximus when the prisoners reached the capital."
+        "says": "At Bizya in 656 Maximus called him his fellow servant."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 155",
+        "role": "supports",
+        "access": "read",
+        "says": "He was exiled for the same cause in 647 or 648, years before Maximus."
       },
       {
         "source": "source:max-apocrisiarius",
@@ -82,7 +89,7 @@
       }
     ],
     "stance": {
-      "now": "Shares his exile and records his death"
+      "now": "Exiled for the same cause, and records his death"
     }
   },
   {
@@ -925,9 +932,9 @@
     "id": "claim:anastasius-apocrisiarius-allied-with-anastasius-monk",
     "relationship": "rel:anastasius-apocrisiarius-allied-with-anastasius-monk",
     "time": {
-      "from": 654.1,
+      "from": 655.5,
       "to": 662.559,
-      "label": "654 to 662"
+      "label": "by 656, to 662"
     },
     "interpretation": null,
     "assessment": "attested",
@@ -938,7 +945,14 @@
         "locator": "cols. 173-175",
         "role": "supports",
         "access": "read",
-        "says": "They were tried, exiled and taken to Lazica together."
+        "says": "They were condemned in 662 and taken to Lazica together."
+      },
+      {
+        "source": "source:max-allen-neil-2002",
+        "locator": "p. 85",
+        "role": "supports",
+        "access": "read",
+        "says": "In 656 one was held at Perberis and the other at Mesembria."
       }
     ]
   },
@@ -946,9 +960,9 @@
     "id": "claim:troilus-opposed-pope-martin",
     "relationship": "rel:troilus-opposed-pope-martin",
     "time": {
-      "from": 654.7,
-      "to": 655.2,
-      "label": "654 to 655"
+      "from": 653.9,
+      "to": 654.2,
+      "label": "December 653"
     },
     "interpretation": null,
     "assessment": "attested",

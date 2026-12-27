@@ -42,16 +42,17 @@
     "event": "event:africa-646",
     "synopsis": [
       "claim:act-africa-646-1",
-      "claim:act-africa-646-2"
+      "claim:act-africa-646-2",
+      "claim:act-africa-646-3"
     ],
     "decisions": [
       {
         "name": "Letters of protest",
-        "claim": "claim:act-africa-646-3"
+        "claim": "claim:act-africa-646-4"
       }
     ],
     "definitions": [],
-    "definitionNote": "Their letters survive in the Lateran acts and were not read for this map.",
+    "definitionNote": "Their letters survive in the Lateran acts. Only Price's account of them was read for this map.",
     "canons": {
       "issued": [],
       "cited": []
@@ -176,16 +177,17 @@
   {
     "event": "event:constantinople-662",
     "synopsis": [
-      "claim:act-constantinople-662-1"
+      "claim:act-constantinople-662-1",
+      "claim:act-constantinople-662-2"
     ],
     "decisions": [
       {
         "name": "Five men condemned",
-        "claim": "claim:act-constantinople-662-2"
+        "claim": "claim:act-constantinople-662-3"
       },
       {
         "name": "Handed over for punishment",
-        "claim": "claim:act-constantinople-662-3"
+        "claim": "claim:act-constantinople-662-4"
       }
     ],
     "definitions": [],

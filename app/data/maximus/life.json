@@ -87,7 +87,8 @@
     "at": 649.8,
     "claims": [
       "claim:life-of-maximus-12",
-      "claim:life-of-maximus-13"
+      "claim:life-of-maximus-13",
+      "claim:life-of-maximus-14"
     ],
     "mentions": [
       "person:pope-theodore",
@@ -98,14 +99,14 @@
   {
     "title": "The first trial",
     "time": {
-      "from": 654.1,
+      "from": 655.05,
       "to": 655.45,
-      "label": "654 to 655"
+      "label": "655"
     },
     "at": 655.3,
     "claims": [
-      "claim:life-of-maximus-14",
-      "claim:life-of-maximus-15"
+      "claim:life-of-maximus-15",
+      "claim:life-of-maximus-16"
     ],
     "mentions": [
       "person:constans-ii",
@@ -122,9 +123,9 @@
     },
     "at": 656.7,
     "claims": [
-      "claim:life-of-maximus-16",
       "claim:life-of-maximus-17",
-      "claim:life-of-maximus-18"
+      "claim:life-of-maximus-18",
+      "claim:life-of-maximus-19"
     ],
     "mentions": [
       "person:theodosius-caesarea",
@@ -141,9 +142,9 @@
     },
     "at": 662.5,
     "claims": [
-      "claim:life-of-maximus-19",
       "claim:life-of-maximus-20",
-      "claim:life-of-maximus-21"
+      "claim:life-of-maximus-21",
+      "claim:life-of-maximus-22"
     ],
     "mentions": [
       "person:anastasius-apocrisiarius",
@@ -159,8 +160,8 @@
     },
     "at": 681.2,
     "claims": [
-      "claim:life-of-maximus-22",
-      "claim:life-of-maximus-23"
+      "claim:life-of-maximus-23",
+      "claim:life-of-maximus-24"
     ],
     "mentions": [
       "person:theodore-spoudaios",

@@ -11,5 +11,5 @@
   {"id": "homecoming", "saints": ["person:athanasius", "person:gregory-palamas"], "title": "His biographer compared the two homecomings", "claims": ["claim:palamas-athanasius-homecoming-1", "claim:palamas-athanasius-homecoming-2"], "topics": []},
   {"id": "maximus-tomos-1351", "saints": ["person:maximus", "person:gregory-palamas"], "title": "Both sides quoted St. Maximus in 1351", "claims": ["claim:palamas-maximus-tomos-1", "claim:palamas-maximus-tomos-2"], "topics": ["concept:essence-and-energies"]},
   {"id": "maximus-sixth-council", "saints": ["person:maximus", "person:gregory-palamas"], "title": "The council of 1351 argued from the two activities in Christ", "claims": ["claim:palamas-maximus-sixth-council-1"], "topics": ["concept:essence-and-energies"]},
-  {"id": "maximus-gethsemane", "saints": ["person:athanasius", "person:maximus"], "title": "St. Maximus quotes St. Athanasius on the prayer in Gethsemane", "claims": ["claim:maximus-athanasius-gethsemane-1"], "topics": []}
+  {"id": "maximus-gethsemane", "saints": ["person:athanasius", "person:maximus"], "title": "St. Maximus quotes a book on Gethsemane that he took to be by St. Athanasius", "claims": ["claim:maximus-athanasius-gethsemane-1"], "topics": []}
 ]

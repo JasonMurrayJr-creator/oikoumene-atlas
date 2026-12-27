@@ -364,6 +364,13 @@ describe("St. Maximus", () => {
     for (const q of maximus.questions) for (const c of q.readings) expect(c.assessment, c.id).toBe("disputed");
     expect(maximus.questions.filter((q) => q.readings.some((c) => c.preferred)).map((q) => q.id)).toEqual(["dispute:cyprus-synod-date", "dispute:anastasius-death", "dispute:schemaris-site"]);
   });
+  test("follows the exiles as the documents tell it", () => {
+    const where = (who: string, t: number) => rows("stays").filter((s) => s.entity === `person:${who}` && s.time.from <= t && t <= s.time.to).map((s) => s.place);
+    expect([646, 650, 656.65, 664].map((t) => where("anastasius-apocrisiarius", t))).toEqual([["place:constantinople"], ["place:trebizond"], ["place:mesembria"], ["place:thusume"]]);
+    /* Patriarch Paul spoke up for the pope and died on 27 December 653, so the pope was tried before that. */
+    expect(where("pope-martin", 653.97)).toEqual(["place:constantinople"]);
+    expect(where("pope-martin", 655)).toEqual(["place:cherson"]);
+  });
   test("lets Pyrrhus change sides three times", () => {
     expect([634, 640, 646, 650].map((t) => at("pyrrhus", t))).toEqual(["ally", "opponent", "ally", "opponent"]);
     expect([634.5, 638].map((t) => at("sergius-constantinople", t))).toEqual(["patron", "opponent"]);

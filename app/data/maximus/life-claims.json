@@ -51,6 +51,13 @@
         "role": "supports",
         "access": "read",
         "says": "The Syriac Life has him born in the Golan and trained as a monk in Palestine. Its writer, George of Resh'aina, was his contemporary and his enemy."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 148",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth thinks the Greek story was made up later, to clean up the memory of a man who had been a thorn in the side of Constantinople."
       }
     ]
   },
@@ -233,6 +240,23 @@
     "status": "candidate",
     "evidence": [
       {
+        "source": "source:price-2014",
+        "locator": "p. 62",
+        "role": "supports",
+        "access": "read",
+        "says": "The Greek monks around Maximus wrote the acts, including the speeches given to the Italian bishops."
+      }
+    ]
+  },
+  {
+    "id": "claim:life-of-maximus-15",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": null,
+    "assessment": "attested",
+    "status": "candidate",
+    "evidence": [
+      {
         "source": "source:max-trial",
         "locator": "cols. 112-117",
         "role": "supports",
@@ -242,7 +266,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-15",
+    "id": "claim:life-of-maximus-16",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,
@@ -259,7 +283,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-16",
+    "id": "claim:life-of-maximus-17",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,
@@ -276,7 +300,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-17",
+    "id": "claim:life-of-maximus-18",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,
@@ -293,7 +317,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-18",
+    "id": "claim:life-of-maximus-19",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,
@@ -310,7 +334,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-19",
+    "id": "claim:life-of-maximus-20",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,
@@ -327,7 +351,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-20",
+    "id": "claim:life-of-maximus-21",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,
@@ -344,7 +368,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-21",
+    "id": "claim:life-of-maximus-22",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": "The companion's letter is the better witness.",
@@ -361,7 +385,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-22",
+    "id": "claim:life-of-maximus-23",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,
@@ -378,7 +402,7 @@
     ]
   },
   {
-    "id": "claim:life-of-maximus-23",
+    "id": "claim:life-of-maximus-24",
     "entity": "person:maximus",
     "attribute": "described",
     "interpretation": null,

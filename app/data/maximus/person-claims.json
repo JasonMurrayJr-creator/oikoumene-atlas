@@ -128,6 +128,20 @@
         "role": "supports",
         "access": "read",
         "says": "Booth says that some or all of the charges were perhaps true, and that he and Pope Theodore may have encouraged Gregory's revolt."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "p. 309",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth says that the part he played was surely exaggerated, but that the charge of supporting the revolt should not be dismissed out of hand."
+      },
+      {
+        "source": "source:price-2014",
+        "locator": "p. viii",
+        "role": "supports",
+        "access": "read",
+        "says": "Price calls the charges serious and well founded."
       }
     ]
   },
@@ -170,6 +184,32 @@
           "locator": "p. 145"
         },
         "says": "Riedinger thought that the sessions could not have taken place as recorded."
+      }
+    ]
+  },
+  {
+    "id": "claim:lateran-acts-written-up",
+    "entity": "person:maximus",
+    "attribute": "described",
+    "interpretation": "Real sessions, written up by the Greek monks around him.",
+    "assessment": "disputed",
+    "dispute": "dispute:lateran-acts-author",
+    "preferred": false,
+    "status": "candidate",
+    "evidence": [
+      {
+        "source": "source:price-2014",
+        "locator": "pp. 64-66",
+        "role": "supports",
+        "access": "read",
+        "says": "Price holds that the sessions were real but carefully prepared, and that the acts are no word-for-word record."
+      },
+      {
+        "source": "source:max-booth-2013",
+        "locator": "pp. 293-294",
+        "role": "supports",
+        "access": "read",
+        "says": "Booth has no doubt that the council met, or that Maximus and the Greek monks controlled its text."
       }
     ]
   },
