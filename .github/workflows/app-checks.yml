@@ -21,8 +21,7 @@ jobs:
         run: |
           mkdir -p /tmp/fresh/councils
           python3 app/scripts/normalize.py data/uncorrected /tmp/fresh
-          diff -r /tmp/fresh/councils app/data/attestations/councils
-          diff /tmp/fresh/places.json app/data/attestations/places.json
+          python3 app/scripts/check_converted.py /tmp/fresh
       - name: The files people download hold the corrections
         run: python3 app/scripts/make_downloads.py --check
       - run: npm ci

@@ -54,6 +54,7 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 | `scripts/make_relief.py` | Paints the relief in `src/relief` (`wide` for the whole empire, `relief` for the eastern half, `aegean` close up) and cuts the coastlines |
 | `scripts/make_downloads.py` | Writes the GeoJSON files people download, from the converted records and `corrections.json`. `--check` says whether they are up to date, and `npm test` compares them with the pages |
 | `scripts/normalize.py` | Converts `../data/uncorrected`, then rebuilds every original file and compares it byte for byte |
+| `scripts/check_converted.py` | Compares a fresh conversion with `data/attestations`, and allows only the councils in `added-councils.json` beside it. GitHub runs it on every push |
 | `src/schema.ts` | The rules the data must pass |
 
 After a change in `corrections.json`: `python3 scripts/make_downloads.py`, then `node scripts/make_home_data.mjs` and `node scripts/make_method_data.mjs`. To convert again after a change in `../data/uncorrected`, first run `python3 scripts/normalize.py ../data/uncorrected data/attestations`. It also writes `report.json`, which is not kept.
