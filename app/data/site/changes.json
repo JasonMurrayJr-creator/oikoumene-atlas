@@ -13,5 +13,6 @@
   {"date": "2026-12-27", "council": null, "was": "The St. Maximus map put the trial of Pope St. Martin between 654 and 655.", "now": "The pope reached Constantinople on 17 September 653 and was tried that December.", "source": "Price 2014, p. 82; Booth 2013, p. 303"},
   {"date": "2026-12-27", "council": null, "was": "The St. Maximus map kept Anastasius the envoy in Constantinople until 655.", "now": "He was sent to Trebizond after the Typos, and later to Mesembria.", "source": "Booth 2013, p. 293"},
   {"date": "2026-12-27", "council": "constantinople-879", "was": "The page said that the list of the first session has 384 names.", "now": "It has 383. Peter, the pope’s legate, came in after it was read.", "source": "Mansi XVII, cols. 373–378"},
-  {"date": "2026-12-27", "council": "constantinople-1590", "was": "The page called 85 bishops metropolitans as if they had signed so.", "now": "Only nine of them give the title, and the other 76 are now marked.", "source": "Regel 1891, pp. 87–91"}
+  {"date": "2026-12-27", "council": "constantinople-1590", "was": "The page called 85 bishops metropolitans as if they had signed so.", "now": "Only nine of them give the title, and the other 76 are now marked.", "source": "Regel 1891, pp. 87–91"},
+  {"date": "2026-12-28", "council": "lyons-1274", "was": "The site had no page for Lyons II (1274).", "now": "It has one, among fourteen councils added on this day.", "source": "The list of councils"}
 ]
