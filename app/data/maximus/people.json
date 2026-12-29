@@ -16,7 +16,8 @@
     "person": "person:anastasius-monk",
     "saint": "Orthodox calendar, 21 January and 20 September",
     "years": "died 22 or 24 July 662",
-    "role": "His disciple for thirty-seven years, exiled with him"
+    "role": "His disciple for thirty-seven years, exiled with him",
+    "portrait": "No likeness of Anastasius is known to us, so the face is invented. The writing tablets recall that he had been secretary to the emperor's grandmother before he was a monk. A Syriac writer calls him a North African, and his skin tone follows from that."
   },
   {
     "person": "person:anastasius-apocrisiarius",
@@ -64,18 +65,21 @@
     "person": "person:pope-theodore",
     "saint": "Orthodox calendar, 18 May",
     "years": "pope from 642 to 649",
-    "role": "Pope of Greek family who prepared the Lateran council"
+    "role": "Pope of Greek family who prepared the Lateran council",
+    "portrait": "The likeness follows a figure in the seventh-century mosaic of the San Venanzio chapel at the Lateran baptistery. Not everyone agrees which figure there is Theodore, so it is a possible likeness. The finer features and the halo were added."
   },
   {
     "person": "person:pope-martin",
     "saint": "Orthodox calendar, 14 April",
     "years": "pope from 649, died 16 September 655",
-    "role": "Held the Lateran council of 649; died in exile in Cherson"
+    "role": "Held the Lateran council of 649; died in exile in Cherson",
+    "portrait": "The face is invented. He is shown signing the judgment of the Lateran council of 649; the bound book is a choice made for the picture. The halo is there because the Church venerates him."
   },
   {
     "person": "person:stephen-dora",
     "years": "active 634 to 649",
-    "role": "Bishop in Palestine, sent to Rome by St. Sophronius"
+    "role": "Bishop in Palestine, sent to Rome by St. Sophronius",
+    "portrait": "No likeness of Stephen is known to us, so the face is invented. The petition is the one he brought before the Lateran council of 649, and the staff and worn cloak stand for his three journeys to Rome."
   },
   {
     "person": "person:theodore-spoudaios",
@@ -90,17 +94,20 @@
   {
     "person": "person:pyrrhus",
     "years": "patriarch 638 to 641 and in 654",
-    "role": "Abbot of Chrysopolis, then patriarch; debated with him in 645"
+    "role": "Abbot of Chrysopolis, then patriarch; debated with him in 645",
+    "portrait": "No likeness of Pyrrhus is known to us, so the face is invented. The two letters stand for his change of mind: he gave up his teaching at Rome, then went back to it. No source we know gives his origin or looks, so the skin tone is a guess."
   },
   {
     "person": "person:cyrus-alexandria",
     "years": "patriarch from about 631",
-    "role": "Made the union of 633 in Egypt on the formula of one operation"
+    "role": "Made the union of 633 in Egypt on the formula of one operation",
+    "portrait": "No likeness of Cyrus is known to us, so the face is invented. The document with two seals stands for the union he made in Egypt in 633. No source we know gives his looks, so the skin tone is a guess."
   },
   {
     "person": "person:paul-constantinople-ii",
     "years": "patriarch 641 to 27 December 653",
-    "role": "Patriarch behind the Typos"
+    "role": "Patriarch behind the Typos",
+    "portrait": "No likeness of Paul is known to us, so the face is invented. The sealed document is the Typos of 648. No source we know gives his origin or looks, so the skin tone is a guess."
   },
   {
     "person": "person:peter-constantinople",
@@ -110,12 +117,14 @@
   {
     "person": "person:heraclius",
     "years": "emperor 610 to 11 February 641",
-    "role": "Emperor who issued the Ekthesis"
+    "role": "Emperor who issued the Ekthesis",
+    "portrait": "The long, broad beard follows his seals and the chronicler Kedrenos (PG 121, 781), who calls him strong and broad-chested, pale and light-eyed. Kedrenos gives him fair hair; here he is shown older and grey. The face is modelled on a modern illustration, not an ancient portrait. The helmet stands for his war with Persia, and the sealed document is the Ekthesis."
   },
   {
     "person": "person:constans-ii",
     "years": "emperor 641 to 668",
-    "role": "Emperor who issued the Typos and exiled him"
+    "role": "Emperor who issued the Typos and exiled him",
+    "portrait": "The short beard follows his coins of 648 and 649, when he was about eighteen. Later coins give him a very long one. The rest of the face is invented, and the fair skin is inferred from his grandfather Heraclius. The globe stands for his rule."
   },
   {
     "person": "person:theodosius-caesarea",
