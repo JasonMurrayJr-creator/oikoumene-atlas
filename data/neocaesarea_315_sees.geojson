@@ -1,0 +1,576 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Neocaesarea (Between 314 and 325)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 13,
+  "total_representatives": 13,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 13,
+   "Tier B - Probable Identification": 0,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 13,
+  "party_counts": {
+   "both": 5,
+   "later": 8
+  },
+  "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (1759), col. 548, for the names. H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 79–86, and C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 222–230, for the canons and the date. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each bishop by whether his name and town also stand in the atlas lists of Ancyra, 314, and Nicaea, 325. Some stand in all three.",
+  "unmapped_entries": [
+   {
+    "name": "Gregory",
+    "see_as_written": "Cinna",
+    "list_no": "3",
+    "note": "A town of Galatia. Its position is not fixed in the sources used here."
+   },
+   {
+    "name": "Stephen",
+    "see_as_written": "Cappadocia",
+    "list_no": "",
+    "note": "A country bishop of Cappadocia. The list gives no town."
+   },
+   {
+    "name": "Rudus",
+    "see_as_written": "Cappadocia",
+    "list_no": "",
+    "note": "A country bishop of Cappadocia. The list gives no town."
+   },
+   {
+    "name": "Eretius",
+    "see_as_written": "Plactanensis",
+    "list_no": "",
+    "note": "The name of the town is damaged in the Latin list."
+   },
+   {
+    "name": "Leontius",
+    "see_as_written": "none given",
+    "list_no": "",
+    "note": "A second bishop of this name, with no see."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "N315-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.17684,
+     36.21589
+    ]
+   },
+   "properties": {
+    "id": "N315-001",
+    "list_number": "1",
+    "name_english": "Vitalis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Antioch",
+    "see_variants": "Salaminus in some copies",
+    "province_or_country": "Syria",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.21589,
+    "longitude": 36.17684,
+    "pleiades_id": "658381",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
+    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "notes": "His name heads the lists of Ancyra and Neocaesarea. He died before Nicaea.",
+    "party": "both",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Ancyra in 314."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.402413,
+     35.421377
+    ]
+   },
+   "properties": {
+    "id": "N315-002",
+    "list_number": "2",
+    "name_english": "Alphius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Apamea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 35.421377,
+    "longitude": 36.402413,
+    "pleiades_id": "668335",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668335",
+    "barrington_ref": "BAtlas 68 B3 Pella/Apamea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 668335; BAtlas 68 B3 Pella/Apamea",
+    "notes": "He signed at Nicaea in 325 as bishop of Apamea.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.56645,
+     35.26634
+    ]
+   },
+   "properties": {
+    "id": "N315-003",
+    "list_number": "3",
+    "name_english": "Gerontius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Larissa in Syria",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Syria",
+    "latitude": 35.26634,
+    "longitude": 36.56645,
+    "pleiades_id": "668292",
+    "pleiades_uri": "https://pleiades.stoa.org/places/668292",
+    "barrington_ref": "BAtlas 68 C3 Larissa/Sizara",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 668292; BAtlas 68 C3 Larissa/Sizara",
+    "notes": "He signed at Nicaea in 325 as bishop of Larissa.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.9264,
+     37.58414
+    ]
+   },
+   "properties": {
+    "id": "N315-004",
+    "list_number": "4",
+    "name_english": "Salaminus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Germanicia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Syria",
+    "region": "Syria and Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.58414,
+    "longitude": 36.9264,
+    "pleiades_id": "658474",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658474",
+    "barrington_ref": "BAtlas 67 D1 Germanikeia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 658474; BAtlas 67 D1 Germanikeia",
+    "notes": "He appears at Nicaea in 325 as Salamanes of Germanicia.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.262911,
+     32.218685
+    ]
+   },
+   "properties": {
+    "id": "N315-005",
+    "list_number": "5",
+    "name_english": "Germanus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Neapolis",
+    "see_variants": "Flavia Neapolis",
+    "province_or_country": "Palestine",
+    "region": "Palestine",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Israel & Palestine",
+    "latitude": 32.218685,
+    "longitude": 35.262911,
+    "pleiades_id": "678301",
+    "pleiades_uri": "https://pleiades.stoa.org/places/678301",
+    "barrington_ref": "BAtlas 69 B5 Neapolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 678301; BAtlas 69 B5 Neapolis",
+    "notes": "He signed at Nicaea in 325 as bishop of Neapolis.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.15441,
+     36.96189
+    ]
+   },
+   "properties": {
+    "id": "N315-006",
+    "list_number": "6",
+    "name_english": "Amphion",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Epiphania",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.96189,
+    "longitude": 36.15441,
+    "pleiades_id": "658556",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658556",
+    "barrington_ref": "BAtlas 67 C3 Oeniandos/Epiphaneia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 658556; BAtlas 67 C3 Oeniandos/Epiphaneia",
+    "notes": "He signed at Nicaea in 325 as bishop of Epiphania.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89647,
+     36.91404
+    ]
+   },
+   "properties": {
+    "id": "N315-007",
+    "list_number": "7",
+    "name_english": "Lupus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Tarsus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 36.91404,
+    "longitude": 34.89647,
+    "pleiades_id": "648789",
+    "pleiades_uri": "https://pleiades.stoa.org/places/648789",
+    "barrington_ref": "BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 648789; BAtlas 66 F3 Tarsus/Antiochia ad Cydnum",
+    "notes": "He is also in the list of Ancyra, 314.",
+    "party": "both",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Ancyra in 314."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.46697,
+     37.25137
+    ]
+   },
+   "properties": {
+    "id": "N315-008",
+    "list_number": "8",
+    "name_english": "Narcissus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Neronias",
+    "see_variants": "Irenopolis",
+    "province_or_country": "Cilicia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.25137,
+    "longitude": 36.46697,
+    "pleiades_id": "658458",
+    "pleiades_uri": "https://pleiades.stoa.org/places/658458",
+    "barrington_ref": "BAtlas 67 C2 Eirenopolis/Neronias",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 658458; BAtlas 67 C2 Eirenopolis/Neronias",
+    "notes": "He is in the lists of Ancyra and Nicaea too, and later sided against St. Athanasius.",
+    "party": "both",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Ancyra in 314."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.47436,
+     38.7264
+    ]
+   },
+   "properties": {
+    "id": "N315-009",
+    "list_number": "9",
+    "name_english": "Leontius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Caesarea in Cappadocia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Cappadocia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.7264,
+    "longitude": 35.47436,
+    "pleiades_id": "629035",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629035",
+    "barrington_ref": "BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
+    "notes": "He signed at Nicaea in 325 as bishop of Caesarea.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.02012,
+     40.58921
+    ]
+   },
+   "properties": {
+    "id": "N315-010",
+    "list_number": "10",
+    "name_english": "Longinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Neocaesarea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.58921,
+    "longitude": 37.02012,
+    "pleiades_id": "857177",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857177",
+    "barrington_ref": "BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 857177; BAtlas 87 B4 Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane",
+    "notes": "Bishop of the city where the council met. He signed at Nicaea in 325.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.82794,
+     40.66681
+    ]
+   },
+   "properties": {
+    "id": "N315-011",
+    "list_number": "11",
+    "name_english": "Basil",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Amasea",
+    "see_variants": "Amaseia",
+    "province_or_country": "Pontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.66681,
+    "longitude": 35.82794,
+    "pleiades_id": "857018",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857018",
+    "barrington_ref": "BAtlas 87 A4 Amaseia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 857018; BAtlas 87 A4 Amaseia",
+    "notes": "He is also in the list of Ancyra, 314.",
+    "party": "both",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Ancyra in 314."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.89019,
+     40.30388
+    ]
+   },
+   "properties": {
+    "id": "N315-012",
+    "list_number": "12",
+    "name_english": "Heraclius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Zela",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.30388,
+    "longitude": 35.89019,
+    "pleiades_id": "857382",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857382",
+    "barrington_ref": "BAtlas 87 A4 Zela",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 857382; BAtlas 87 A4 Zela",
+    "notes": "He is in the lists of Ancyra and Nicaea too.",
+    "party": "both",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Ancyra in 314."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "N315-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51833,
+     39.85833
+    ]
+   },
+   "properties": {
+    "id": "N315-013",
+    "list_number": "13",
+    "name_english": "Dicasius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "In the Latin list",
+    "contested_or_dual_claim": "",
+    "see": "Tavium",
+    "see_variants": "Tabia",
+    "province_or_country": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.85833,
+    "longitude": 34.51833,
+    "pleiades_id": "619267",
+    "pleiades_uri": "https://pleiades.stoa.org/places/619267",
+    "barrington_ref": "BAtlas 63 F1 Taouion/Tabia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86; Pleiades 619267; BAtlas 63 F1 Taouion/Tabia",
+    "notes": "He signed at Nicaea in 325 as bishop of Tavium.",
+    "party": "later",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: also at Nicaea in 325, not at Ancyra."
+   }
+  }
+ ]
+}

@@ -1718,5 +1718,1500 @@
    "cited": []
   },
   "canonNote": "The council gave its rules the form of decrees and did not number them as canons. The reform decrees of 1417 and 1418 are listed with the decisions."
+ },
+ {
+  "event": "event:carthage-419",
+  "synopsis": [
+   "claim:act-carthage-419-1",
+   "claim:act-carthage-419-2",
+   "claim:act-carthage-419-3",
+   "claim:act-carthage-419-4",
+   "claim:act-carthage-419-5"
+  ],
+  "decisions": [
+   {
+    "name": "Apiarius is restored but moved",
+    "claim": "claim:act-carthage-419-6"
+   },
+   {
+    "name": "True copies of Nicaea are sent for",
+    "claim": "claim:act-carthage-419-7"
+   },
+   {
+    "name": "The canons of Africa are gathered",
+    "claim": "claim:act-carthage-419-8"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The faith of Nicaea",
+    "claim": "claim:act-carthage-419-9"
+   },
+   {
+    "name": "Sin and grace, from the council of 418",
+    "claim": "claim:act-carthage-419-10"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1",
+     "claim": "claim:act-carthage-419-11"
+    },
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-carthage-419-12"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-carthage-419-13"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-carthage-419-14"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-carthage-419-15"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-carthage-419-16"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-carthage-419-17"
+    },
+    {
+     "name": "Canon 8",
+     "claim": "claim:act-carthage-419-18"
+    },
+    {
+     "name": "Canon 9",
+     "claim": "claim:act-carthage-419-19"
+    },
+    {
+     "name": "Canon 10",
+     "claim": "claim:act-carthage-419-20"
+    },
+    {
+     "name": "Canon 11",
+     "claim": "claim:act-carthage-419-21"
+    },
+    {
+     "name": "Canon 12",
+     "claim": "claim:act-carthage-419-22"
+    },
+    {
+     "name": "Canon 13",
+     "claim": "claim:act-carthage-419-23"
+    },
+    {
+     "name": "Canon 14",
+     "claim": "claim:act-carthage-419-24"
+    },
+    {
+     "name": "Canon 15",
+     "claim": "claim:act-carthage-419-25"
+    },
+    {
+     "name": "Canon 16",
+     "claim": "claim:act-carthage-419-26"
+    },
+    {
+     "name": "Canon 17",
+     "claim": "claim:act-carthage-419-27"
+    },
+    {
+     "name": "Canon 18",
+     "claim": "claim:act-carthage-419-28"
+    },
+    {
+     "name": "Canon 19",
+     "claim": "claim:act-carthage-419-29"
+    },
+    {
+     "name": "Canon 20",
+     "claim": "claim:act-carthage-419-30"
+    },
+    {
+     "name": "Canon 21",
+     "claim": "claim:act-carthage-419-31"
+    },
+    {
+     "name": "Canon 22",
+     "claim": "claim:act-carthage-419-32"
+    },
+    {
+     "name": "Canon 23",
+     "claim": "claim:act-carthage-419-33"
+    },
+    {
+     "name": "Canon 24",
+     "claim": "claim:act-carthage-419-34"
+    },
+    {
+     "name": "Canon 25",
+     "claim": "claim:act-carthage-419-35"
+    },
+    {
+     "name": "Canon 26",
+     "claim": "claim:act-carthage-419-36"
+    },
+    {
+     "name": "Canon 27",
+     "claim": "claim:act-carthage-419-37"
+    },
+    {
+     "name": "Canon 28",
+     "claim": "claim:act-carthage-419-38"
+    },
+    {
+     "name": "Canon 29",
+     "claim": "claim:act-carthage-419-39"
+    },
+    {
+     "name": "Canon 30",
+     "claim": "claim:act-carthage-419-40"
+    },
+    {
+     "name": "Canon 31",
+     "claim": "claim:act-carthage-419-41"
+    },
+    {
+     "name": "Canon 32",
+     "claim": "claim:act-carthage-419-42"
+    },
+    {
+     "name": "Canon 33",
+     "claim": "claim:act-carthage-419-43"
+    },
+    {
+     "name": "Canon 34",
+     "claim": "claim:act-carthage-419-44"
+    },
+    {
+     "name": "Canon 35",
+     "claim": "claim:act-carthage-419-45"
+    },
+    {
+     "name": "Canon 36",
+     "claim": "claim:act-carthage-419-46"
+    },
+    {
+     "name": "Canon 37",
+     "claim": "claim:act-carthage-419-47"
+    },
+    {
+     "name": "Canon 38",
+     "claim": "claim:act-carthage-419-48"
+    },
+    {
+     "name": "Canon 39",
+     "claim": "claim:act-carthage-419-49"
+    },
+    {
+     "name": "Canon 40",
+     "claim": "claim:act-carthage-419-50"
+    },
+    {
+     "name": "Canon 41",
+     "claim": "claim:act-carthage-419-51"
+    },
+    {
+     "name": "Canon 42",
+     "claim": "claim:act-carthage-419-52"
+    },
+    {
+     "name": "Canon 43",
+     "claim": "claim:act-carthage-419-53"
+    },
+    {
+     "name": "Canon 44",
+     "claim": "claim:act-carthage-419-54"
+    },
+    {
+     "name": "Canon 45",
+     "claim": "claim:act-carthage-419-55"
+    },
+    {
+     "name": "Canon 46",
+     "claim": "claim:act-carthage-419-56"
+    },
+    {
+     "name": "Canon 47",
+     "claim": "claim:act-carthage-419-57"
+    },
+    {
+     "name": "Canon 48",
+     "claim": "claim:act-carthage-419-58"
+    },
+    {
+     "name": "Canon 49",
+     "claim": "claim:act-carthage-419-59"
+    },
+    {
+     "name": "Canon 50",
+     "claim": "claim:act-carthage-419-60"
+    },
+    {
+     "name": "Canon 51",
+     "claim": "claim:act-carthage-419-61"
+    },
+    {
+     "name": "Canon 52",
+     "claim": "claim:act-carthage-419-62"
+    },
+    {
+     "name": "Canon 53",
+     "claim": "claim:act-carthage-419-63"
+    },
+    {
+     "name": "Canon 54",
+     "claim": "claim:act-carthage-419-64"
+    },
+    {
+     "name": "Canon 55",
+     "claim": "claim:act-carthage-419-65"
+    },
+    {
+     "name": "Canon 56",
+     "claim": "claim:act-carthage-419-66"
+    },
+    {
+     "name": "Canon 57",
+     "claim": "claim:act-carthage-419-67"
+    },
+    {
+     "name": "Canon 58",
+     "claim": "claim:act-carthage-419-68"
+    },
+    {
+     "name": "Canon 59",
+     "claim": "claim:act-carthage-419-69"
+    },
+    {
+     "name": "Canon 60",
+     "claim": "claim:act-carthage-419-70"
+    },
+    {
+     "name": "Canon 61",
+     "claim": "claim:act-carthage-419-71"
+    },
+    {
+     "name": "Canon 62",
+     "claim": "claim:act-carthage-419-72"
+    },
+    {
+     "name": "Canon 63",
+     "claim": "claim:act-carthage-419-73"
+    },
+    {
+     "name": "Canon 64",
+     "claim": "claim:act-carthage-419-74"
+    },
+    {
+     "name": "Canon 65",
+     "claim": "claim:act-carthage-419-75"
+    },
+    {
+     "name": "Canon 66",
+     "claim": "claim:act-carthage-419-76"
+    },
+    {
+     "name": "Canon 67",
+     "claim": "claim:act-carthage-419-77"
+    },
+    {
+     "name": "Canon 68",
+     "claim": "claim:act-carthage-419-78"
+    },
+    {
+     "name": "Canon 69",
+     "claim": "claim:act-carthage-419-79"
+    },
+    {
+     "name": "Canon 70",
+     "claim": "claim:act-carthage-419-80"
+    },
+    {
+     "name": "Canon 71",
+     "claim": "claim:act-carthage-419-81"
+    },
+    {
+     "name": "Canon 72",
+     "claim": "claim:act-carthage-419-82"
+    },
+    {
+     "name": "Canon 73",
+     "claim": "claim:act-carthage-419-83"
+    },
+    {
+     "name": "Canon 74",
+     "claim": "claim:act-carthage-419-84"
+    },
+    {
+     "name": "Canon 75",
+     "claim": "claim:act-carthage-419-85"
+    },
+    {
+     "name": "Canon 76",
+     "claim": "claim:act-carthage-419-86"
+    },
+    {
+     "name": "Canon 77",
+     "claim": "claim:act-carthage-419-87"
+    },
+    {
+     "name": "Canon 78",
+     "claim": "claim:act-carthage-419-88"
+    },
+    {
+     "name": "Canon 79",
+     "claim": "claim:act-carthage-419-89"
+    },
+    {
+     "name": "Canon 80",
+     "claim": "claim:act-carthage-419-90"
+    },
+    {
+     "name": "Canon 81",
+     "claim": "claim:act-carthage-419-91"
+    },
+    {
+     "name": "Canon 82",
+     "claim": "claim:act-carthage-419-92"
+    },
+    {
+     "name": "Canon 83",
+     "claim": "claim:act-carthage-419-93"
+    },
+    {
+     "name": "Canon 84",
+     "claim": "claim:act-carthage-419-94"
+    },
+    {
+     "name": "Canon 85",
+     "claim": "claim:act-carthage-419-95"
+    },
+    {
+     "name": "Canon 86",
+     "claim": "claim:act-carthage-419-96"
+    },
+    {
+     "name": "Canon 87",
+     "claim": "claim:act-carthage-419-97"
+    },
+    {
+     "name": "Canon 88",
+     "claim": "claim:act-carthage-419-98"
+    },
+    {
+     "name": "Canon 89",
+     "claim": "claim:act-carthage-419-99"
+    },
+    {
+     "name": "Canon 90",
+     "claim": "claim:act-carthage-419-100"
+    },
+    {
+     "name": "Canon 91",
+     "claim": "claim:act-carthage-419-101"
+    },
+    {
+     "name": "Canon 92",
+     "claim": "claim:act-carthage-419-102"
+    },
+    {
+     "name": "Canon 93",
+     "claim": "claim:act-carthage-419-103"
+    },
+    {
+     "name": "Canon 94",
+     "claim": "claim:act-carthage-419-104"
+    },
+    {
+     "name": "Canon 95",
+     "claim": "claim:act-carthage-419-105"
+    },
+    {
+     "name": "Canon 96",
+     "claim": "claim:act-carthage-419-106"
+    },
+    {
+     "name": "Canon 97",
+     "claim": "claim:act-carthage-419-107"
+    },
+    {
+     "name": "Canon 98",
+     "claim": "claim:act-carthage-419-108"
+    },
+    {
+     "name": "Canon 99",
+     "claim": "claim:act-carthage-419-109"
+    },
+    {
+     "name": "Canon 100",
+     "claim": "claim:act-carthage-419-110"
+    },
+    {
+     "name": "Canon 101",
+     "claim": "claim:act-carthage-419-111"
+    },
+    {
+     "name": "Canon 102",
+     "claim": "claim:act-carthage-419-112"
+    },
+    {
+     "name": "Canon 103",
+     "claim": "claim:act-carthage-419-113"
+    },
+    {
+     "name": "Canon 104",
+     "claim": "claim:act-carthage-419-114"
+    },
+    {
+     "name": "Canon 105",
+     "claim": "claim:act-carthage-419-115"
+    },
+    {
+     "name": "Canon 106",
+     "claim": "claim:act-carthage-419-116"
+    },
+    {
+     "name": "Canon 107",
+     "claim": "claim:act-carthage-419-117"
+    },
+    {
+     "name": "Canon 108",
+     "claim": "claim:act-carthage-419-118"
+    },
+    {
+     "name": "Canon 109",
+     "claim": "claim:act-carthage-419-119"
+    },
+    {
+     "name": "Canon 110",
+     "claim": "claim:act-carthage-419-120"
+    },
+    {
+     "name": "Canon 111",
+     "claim": "claim:act-carthage-419-121"
+    },
+    {
+     "name": "Canon 112",
+     "claim": "claim:act-carthage-419-122"
+    },
+    {
+     "name": "Canon 113",
+     "claim": "claim:act-carthage-419-123"
+    },
+    {
+     "name": "Canon 114",
+     "claim": "claim:act-carthage-419-124"
+    },
+    {
+     "name": "Canon 115",
+     "claim": "claim:act-carthage-419-125"
+    },
+    {
+     "name": "Canon 116",
+     "claim": "claim:act-carthage-419-126"
+    },
+    {
+     "name": "Canon 117",
+     "claim": "claim:act-carthage-419-127"
+    },
+    {
+     "name": "Canon 118",
+     "claim": "claim:act-carthage-419-128"
+    },
+    {
+     "name": "Canon 119",
+     "claim": "claim:act-carthage-419-129"
+    },
+    {
+     "name": "Canon 120",
+     "claim": "claim:act-carthage-419-130"
+    },
+    {
+     "name": "Canon 121",
+     "claim": "claim:act-carthage-419-131"
+    },
+    {
+     "name": "Canon 122",
+     "claim": "claim:act-carthage-419-132"
+    },
+    {
+     "name": "Canon 123",
+     "claim": "claim:act-carthage-419-133"
+    },
+    {
+     "name": "Canon 124",
+     "claim": "claim:act-carthage-419-134"
+    },
+    {
+     "name": "Canon 125",
+     "claim": "claim:act-carthage-419-135"
+    },
+    {
+     "name": "Canon 126",
+     "claim": "claim:act-carthage-419-136"
+    },
+    {
+     "name": "Canon 127",
+     "claim": "claim:act-carthage-419-137"
+    },
+    {
+     "name": "Canon 128",
+     "claim": "claim:act-carthage-419-138"
+    },
+    {
+     "name": "Canon 129",
+     "claim": "claim:act-carthage-419-139"
+    },
+    {
+     "name": "Canon 130",
+     "claim": "claim:act-carthage-419-140"
+    },
+    {
+     "name": "Canon 131",
+     "claim": "claim:act-carthage-419-141"
+    },
+    {
+     "name": "Canon 132",
+     "claim": "claim:act-carthage-419-142"
+    },
+    {
+     "name": "Canon 133",
+     "claim": "claim:act-carthage-419-143"
+    },
+    {
+     "name": "Canon 134",
+     "claim": "claim:act-carthage-419-144"
+    },
+    {
+     "name": "Canon 135",
+     "claim": "claim:act-carthage-419-145"
+    },
+    {
+     "name": "Canon 136",
+     "claim": "claim:act-carthage-419-146"
+    },
+    {
+     "name": "Canon 137",
+     "claim": "claim:act-carthage-419-147"
+    },
+    {
+     "name": "Canon 138",
+     "claim": "claim:act-carthage-419-148"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:orange-529",
+  "synopsis": [
+   "claim:act-orange-529-1",
+   "claim:act-orange-529-2",
+   "claim:act-orange-529-3",
+   "claim:act-orange-529-4"
+  ],
+  "decisions": [
+   {
+    "name": "The teaching on grace is signed",
+    "claim": "claim:act-orange-529-5"
+   },
+   {
+    "name": "Lay people sign with the bishops",
+    "claim": "claim:act-orange-529-6"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The closing statement of faith",
+    "claim": "claim:act-orange-529-7"
+   },
+   {
+    "name": "No one is predestined to evil",
+    "claim": "claim:act-orange-529-8"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1",
+     "claim": "claim:act-orange-529-9"
+    },
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-orange-529-10"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-orange-529-11"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-orange-529-12"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-orange-529-13"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-orange-529-14"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-orange-529-15"
+    },
+    {
+     "name": "Canon 8",
+     "claim": "claim:act-orange-529-16"
+    },
+    {
+     "name": "Canon 9",
+     "claim": "claim:act-orange-529-17"
+    },
+    {
+     "name": "Canon 10",
+     "claim": "claim:act-orange-529-18"
+    },
+    {
+     "name": "Canon 11",
+     "claim": "claim:act-orange-529-19"
+    },
+    {
+     "name": "Canon 12",
+     "claim": "claim:act-orange-529-20"
+    },
+    {
+     "name": "Canon 13",
+     "claim": "claim:act-orange-529-21"
+    },
+    {
+     "name": "Canon 14",
+     "claim": "claim:act-orange-529-22"
+    },
+    {
+     "name": "Canon 15",
+     "claim": "claim:act-orange-529-23"
+    },
+    {
+     "name": "Canon 16",
+     "claim": "claim:act-orange-529-24"
+    },
+    {
+     "name": "Canon 17",
+     "claim": "claim:act-orange-529-25"
+    },
+    {
+     "name": "Canon 18",
+     "claim": "claim:act-orange-529-26"
+    },
+    {
+     "name": "Canon 19",
+     "claim": "claim:act-orange-529-27"
+    },
+    {
+     "name": "Canon 20",
+     "claim": "claim:act-orange-529-28"
+    },
+    {
+     "name": "Canon 21",
+     "claim": "claim:act-orange-529-29"
+    },
+    {
+     "name": "Canon 22",
+     "claim": "claim:act-orange-529-30"
+    },
+    {
+     "name": "Canon 23",
+     "claim": "claim:act-orange-529-31"
+    },
+    {
+     "name": "Canon 24",
+     "claim": "claim:act-orange-529-32"
+    },
+    {
+     "name": "Canon 25",
+     "claim": "claim:act-orange-529-33"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:trent-1545",
+  "synopsis": [
+   "claim:act-trent-1545-1",
+   "claim:act-trent-1545-2",
+   "claim:act-trent-1545-3",
+   "claim:act-trent-1545-4",
+   "claim:act-trent-1545-5"
+  ],
+  "decisions": [
+   {
+    "name": "The canon of Scripture",
+    "claim": "claim:act-trent-1545-6"
+   },
+   {
+    "name": "The Latin Vulgate",
+    "claim": "claim:act-trent-1545-7"
+   },
+   {
+    "name": "Preaching and residence",
+    "claim": "claim:act-trent-1545-8"
+   },
+   {
+    "name": "Seminaries",
+    "claim": "claim:act-trent-1545-9"
+   },
+   {
+    "name": "The chalice for the laity",
+    "claim": "claim:act-trent-1545-10"
+   },
+   {
+    "name": "Marriage before a priest",
+    "claim": "claim:act-trent-1545-11"
+   },
+   {
+    "name": "Reform of the clergy",
+    "claim": "claim:act-trent-1545-12"
+   },
+   {
+    "name": "Religious houses",
+    "claim": "claim:act-trent-1545-13"
+   },
+   {
+    "name": "Catechism, missal and breviary",
+    "claim": "claim:act-trent-1545-14"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The Creed",
+    "claim": "claim:act-trent-1545-15"
+   },
+   {
+    "name": "Original sin",
+    "claim": "claim:act-trent-1545-16"
+   },
+   {
+    "name": "Justification",
+    "claim": "claim:act-trent-1545-17"
+   },
+   {
+    "name": "The Eucharist",
+    "claim": "claim:act-trent-1545-18"
+   },
+   {
+    "name": "Penance and the last anointing",
+    "claim": "claim:act-trent-1545-19"
+   },
+   {
+    "name": "Communion under one kind",
+    "claim": "claim:act-trent-1545-20"
+   },
+   {
+    "name": "The sacrifice of the Mass",
+    "claim": "claim:act-trent-1545-21"
+   },
+   {
+    "name": "Holy orders",
+    "claim": "claim:act-trent-1545-22"
+   },
+   {
+    "name": "Purgatory, saints and images",
+    "claim": "claim:act-trent-1545-23"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1 on original sin",
+     "claim": "claim:act-trent-1545-24"
+    },
+    {
+     "name": "Canon 2 on original sin",
+     "claim": "claim:act-trent-1545-25"
+    },
+    {
+     "name": "Canon 3 on original sin",
+     "claim": "claim:act-trent-1545-26"
+    },
+    {
+     "name": "Canon 4 on original sin",
+     "claim": "claim:act-trent-1545-27"
+    },
+    {
+     "name": "Canon 5 on original sin",
+     "claim": "claim:act-trent-1545-28"
+    },
+    {
+     "name": "Canon 1 on justification",
+     "claim": "claim:act-trent-1545-29"
+    },
+    {
+     "name": "Canon 2 on justification",
+     "claim": "claim:act-trent-1545-30"
+    },
+    {
+     "name": "Canon 3 on justification",
+     "claim": "claim:act-trent-1545-31"
+    },
+    {
+     "name": "Canon 4 on justification",
+     "claim": "claim:act-trent-1545-32"
+    },
+    {
+     "name": "Canon 5 on justification",
+     "claim": "claim:act-trent-1545-33"
+    },
+    {
+     "name": "Canon 6 on justification",
+     "claim": "claim:act-trent-1545-34"
+    },
+    {
+     "name": "Canon 7 on justification",
+     "claim": "claim:act-trent-1545-35"
+    },
+    {
+     "name": "Canon 8 on justification",
+     "claim": "claim:act-trent-1545-36"
+    },
+    {
+     "name": "Canon 9 on justification",
+     "claim": "claim:act-trent-1545-37"
+    },
+    {
+     "name": "Canon 10 on justification",
+     "claim": "claim:act-trent-1545-38"
+    },
+    {
+     "name": "Canon 11 on justification",
+     "claim": "claim:act-trent-1545-39"
+    },
+    {
+     "name": "Canon 12 on justification",
+     "claim": "claim:act-trent-1545-40"
+    },
+    {
+     "name": "Canon 13 on justification",
+     "claim": "claim:act-trent-1545-41"
+    },
+    {
+     "name": "Canon 14 on justification",
+     "claim": "claim:act-trent-1545-42"
+    },
+    {
+     "name": "Canon 15 on justification",
+     "claim": "claim:act-trent-1545-43"
+    },
+    {
+     "name": "Canon 16 on justification",
+     "claim": "claim:act-trent-1545-44"
+    },
+    {
+     "name": "Canon 17 on justification",
+     "claim": "claim:act-trent-1545-45"
+    },
+    {
+     "name": "Canon 18 on justification",
+     "claim": "claim:act-trent-1545-46"
+    },
+    {
+     "name": "Canon 19 on justification",
+     "claim": "claim:act-trent-1545-47"
+    },
+    {
+     "name": "Canon 20 on justification",
+     "claim": "claim:act-trent-1545-48"
+    },
+    {
+     "name": "Canon 21 on justification",
+     "claim": "claim:act-trent-1545-49"
+    },
+    {
+     "name": "Canon 22 on justification",
+     "claim": "claim:act-trent-1545-50"
+    },
+    {
+     "name": "Canon 23 on justification",
+     "claim": "claim:act-trent-1545-51"
+    },
+    {
+     "name": "Canon 24 on justification",
+     "claim": "claim:act-trent-1545-52"
+    },
+    {
+     "name": "Canon 25 on justification",
+     "claim": "claim:act-trent-1545-53"
+    },
+    {
+     "name": "Canon 26 on justification",
+     "claim": "claim:act-trent-1545-54"
+    },
+    {
+     "name": "Canon 27 on justification",
+     "claim": "claim:act-trent-1545-55"
+    },
+    {
+     "name": "Canon 28 on justification",
+     "claim": "claim:act-trent-1545-56"
+    },
+    {
+     "name": "Canon 29 on justification",
+     "claim": "claim:act-trent-1545-57"
+    },
+    {
+     "name": "Canon 30 on justification",
+     "claim": "claim:act-trent-1545-58"
+    },
+    {
+     "name": "Canon 31 on justification",
+     "claim": "claim:act-trent-1545-59"
+    },
+    {
+     "name": "Canon 32 on justification",
+     "claim": "claim:act-trent-1545-60"
+    },
+    {
+     "name": "Canon 33 on justification",
+     "claim": "claim:act-trent-1545-61"
+    },
+    {
+     "name": "Canon 1 on the sacraments in general",
+     "claim": "claim:act-trent-1545-62"
+    },
+    {
+     "name": "Canon 2 on the sacraments in general",
+     "claim": "claim:act-trent-1545-63"
+    },
+    {
+     "name": "Canon 3 on the sacraments in general",
+     "claim": "claim:act-trent-1545-64"
+    },
+    {
+     "name": "Canon 4 on the sacraments in general",
+     "claim": "claim:act-trent-1545-65"
+    },
+    {
+     "name": "Canon 5 on the sacraments in general",
+     "claim": "claim:act-trent-1545-66"
+    },
+    {
+     "name": "Canon 6 on the sacraments in general",
+     "claim": "claim:act-trent-1545-67"
+    },
+    {
+     "name": "Canon 7 on the sacraments in general",
+     "claim": "claim:act-trent-1545-68"
+    },
+    {
+     "name": "Canon 8 on the sacraments in general",
+     "claim": "claim:act-trent-1545-69"
+    },
+    {
+     "name": "Canon 9 on the sacraments in general",
+     "claim": "claim:act-trent-1545-70"
+    },
+    {
+     "name": "Canon 10 on the sacraments in general",
+     "claim": "claim:act-trent-1545-71"
+    },
+    {
+     "name": "Canon 11 on the sacraments in general",
+     "claim": "claim:act-trent-1545-72"
+    },
+    {
+     "name": "Canon 12 on the sacraments in general",
+     "claim": "claim:act-trent-1545-73"
+    },
+    {
+     "name": "Canon 13 on the sacraments in general",
+     "claim": "claim:act-trent-1545-74"
+    },
+    {
+     "name": "Canon 1 on baptism",
+     "claim": "claim:act-trent-1545-75"
+    },
+    {
+     "name": "Canon 2 on baptism",
+     "claim": "claim:act-trent-1545-76"
+    },
+    {
+     "name": "Canon 3 on baptism",
+     "claim": "claim:act-trent-1545-77"
+    },
+    {
+     "name": "Canon 4 on baptism",
+     "claim": "claim:act-trent-1545-78"
+    },
+    {
+     "name": "Canon 5 on baptism",
+     "claim": "claim:act-trent-1545-79"
+    },
+    {
+     "name": "Canon 6 on baptism",
+     "claim": "claim:act-trent-1545-80"
+    },
+    {
+     "name": "Canon 7 on baptism",
+     "claim": "claim:act-trent-1545-81"
+    },
+    {
+     "name": "Canon 8 on baptism",
+     "claim": "claim:act-trent-1545-82"
+    },
+    {
+     "name": "Canon 9 on baptism",
+     "claim": "claim:act-trent-1545-83"
+    },
+    {
+     "name": "Canon 10 on baptism",
+     "claim": "claim:act-trent-1545-84"
+    },
+    {
+     "name": "Canon 11 on baptism",
+     "claim": "claim:act-trent-1545-85"
+    },
+    {
+     "name": "Canon 12 on baptism",
+     "claim": "claim:act-trent-1545-86"
+    },
+    {
+     "name": "Canon 13 on baptism",
+     "claim": "claim:act-trent-1545-87"
+    },
+    {
+     "name": "Canon 14 on baptism",
+     "claim": "claim:act-trent-1545-88"
+    },
+    {
+     "name": "Canon 1 on confirmation",
+     "claim": "claim:act-trent-1545-89"
+    },
+    {
+     "name": "Canon 2 on confirmation",
+     "claim": "claim:act-trent-1545-90"
+    },
+    {
+     "name": "Canon 3 on confirmation",
+     "claim": "claim:act-trent-1545-91"
+    },
+    {
+     "name": "Canon 1 on the Eucharist",
+     "claim": "claim:act-trent-1545-92"
+    },
+    {
+     "name": "Canon 2 on the Eucharist",
+     "claim": "claim:act-trent-1545-93"
+    },
+    {
+     "name": "Canon 3 on the Eucharist",
+     "claim": "claim:act-trent-1545-94"
+    },
+    {
+     "name": "Canon 4 on the Eucharist",
+     "claim": "claim:act-trent-1545-95"
+    },
+    {
+     "name": "Canon 5 on the Eucharist",
+     "claim": "claim:act-trent-1545-96"
+    },
+    {
+     "name": "Canon 6 on the Eucharist",
+     "claim": "claim:act-trent-1545-97"
+    },
+    {
+     "name": "Canon 7 on the Eucharist",
+     "claim": "claim:act-trent-1545-98"
+    },
+    {
+     "name": "Canon 8 on the Eucharist",
+     "claim": "claim:act-trent-1545-99"
+    },
+    {
+     "name": "Canon 9 on the Eucharist",
+     "claim": "claim:act-trent-1545-100"
+    },
+    {
+     "name": "Canon 10 on the Eucharist",
+     "claim": "claim:act-trent-1545-101"
+    },
+    {
+     "name": "Canon 11 on the Eucharist",
+     "claim": "claim:act-trent-1545-102"
+    },
+    {
+     "name": "Canon 1 on penance",
+     "claim": "claim:act-trent-1545-103"
+    },
+    {
+     "name": "Canon 2 on penance",
+     "claim": "claim:act-trent-1545-104"
+    },
+    {
+     "name": "Canon 3 on penance",
+     "claim": "claim:act-trent-1545-105"
+    },
+    {
+     "name": "Canon 4 on penance",
+     "claim": "claim:act-trent-1545-106"
+    },
+    {
+     "name": "Canon 5 on penance",
+     "claim": "claim:act-trent-1545-107"
+    },
+    {
+     "name": "Canon 6 on penance",
+     "claim": "claim:act-trent-1545-108"
+    },
+    {
+     "name": "Canon 7 on penance",
+     "claim": "claim:act-trent-1545-109"
+    },
+    {
+     "name": "Canon 8 on penance",
+     "claim": "claim:act-trent-1545-110"
+    },
+    {
+     "name": "Canon 9 on penance",
+     "claim": "claim:act-trent-1545-111"
+    },
+    {
+     "name": "Canon 10 on penance",
+     "claim": "claim:act-trent-1545-112"
+    },
+    {
+     "name": "Canon 11 on penance",
+     "claim": "claim:act-trent-1545-113"
+    },
+    {
+     "name": "Canon 12 on penance",
+     "claim": "claim:act-trent-1545-114"
+    },
+    {
+     "name": "Canon 13 on penance",
+     "claim": "claim:act-trent-1545-115"
+    },
+    {
+     "name": "Canon 14 on penance",
+     "claim": "claim:act-trent-1545-116"
+    },
+    {
+     "name": "Canon 15 on penance",
+     "claim": "claim:act-trent-1545-117"
+    },
+    {
+     "name": "Canon 1 on the last anointing",
+     "claim": "claim:act-trent-1545-118"
+    },
+    {
+     "name": "Canon 2 on the last anointing",
+     "claim": "claim:act-trent-1545-119"
+    },
+    {
+     "name": "Canon 3 on the last anointing",
+     "claim": "claim:act-trent-1545-120"
+    },
+    {
+     "name": "Canon 4 on the last anointing",
+     "claim": "claim:act-trent-1545-121"
+    },
+    {
+     "name": "Canon 1 on communion",
+     "claim": "claim:act-trent-1545-122"
+    },
+    {
+     "name": "Canon 2 on communion",
+     "claim": "claim:act-trent-1545-123"
+    },
+    {
+     "name": "Canon 3 on communion",
+     "claim": "claim:act-trent-1545-124"
+    },
+    {
+     "name": "Canon 4 on communion",
+     "claim": "claim:act-trent-1545-125"
+    },
+    {
+     "name": "Canon 1 on the Mass",
+     "claim": "claim:act-trent-1545-126"
+    },
+    {
+     "name": "Canon 2 on the Mass",
+     "claim": "claim:act-trent-1545-127"
+    },
+    {
+     "name": "Canon 3 on the Mass",
+     "claim": "claim:act-trent-1545-128"
+    },
+    {
+     "name": "Canon 4 on the Mass",
+     "claim": "claim:act-trent-1545-129"
+    },
+    {
+     "name": "Canon 5 on the Mass",
+     "claim": "claim:act-trent-1545-130"
+    },
+    {
+     "name": "Canon 6 on the Mass",
+     "claim": "claim:act-trent-1545-131"
+    },
+    {
+     "name": "Canon 7 on the Mass",
+     "claim": "claim:act-trent-1545-132"
+    },
+    {
+     "name": "Canon 8 on the Mass",
+     "claim": "claim:act-trent-1545-133"
+    },
+    {
+     "name": "Canon 9 on the Mass",
+     "claim": "claim:act-trent-1545-134"
+    },
+    {
+     "name": "Canon 1 on holy orders",
+     "claim": "claim:act-trent-1545-135"
+    },
+    {
+     "name": "Canon 2 on holy orders",
+     "claim": "claim:act-trent-1545-136"
+    },
+    {
+     "name": "Canon 3 on holy orders",
+     "claim": "claim:act-trent-1545-137"
+    },
+    {
+     "name": "Canon 4 on holy orders",
+     "claim": "claim:act-trent-1545-138"
+    },
+    {
+     "name": "Canon 5 on holy orders",
+     "claim": "claim:act-trent-1545-139"
+    },
+    {
+     "name": "Canon 6 on holy orders",
+     "claim": "claim:act-trent-1545-140"
+    },
+    {
+     "name": "Canon 7 on holy orders",
+     "claim": "claim:act-trent-1545-141"
+    },
+    {
+     "name": "Canon 8 on holy orders",
+     "claim": "claim:act-trent-1545-142"
+    },
+    {
+     "name": "Canon 1 on marriage",
+     "claim": "claim:act-trent-1545-143"
+    },
+    {
+     "name": "Canon 2 on marriage",
+     "claim": "claim:act-trent-1545-144"
+    },
+    {
+     "name": "Canon 3 on marriage",
+     "claim": "claim:act-trent-1545-145"
+    },
+    {
+     "name": "Canon 4 on marriage",
+     "claim": "claim:act-trent-1545-146"
+    },
+    {
+     "name": "Canon 5 on marriage",
+     "claim": "claim:act-trent-1545-147"
+    },
+    {
+     "name": "Canon 6 on marriage",
+     "claim": "claim:act-trent-1545-148"
+    },
+    {
+     "name": "Canon 7 on marriage",
+     "claim": "claim:act-trent-1545-149"
+    },
+    {
+     "name": "Canon 8 on marriage",
+     "claim": "claim:act-trent-1545-150"
+    },
+    {
+     "name": "Canon 9 on marriage",
+     "claim": "claim:act-trent-1545-151"
+    },
+    {
+     "name": "Canon 10 on marriage",
+     "claim": "claim:act-trent-1545-152"
+    },
+    {
+     "name": "Canon 11 on marriage",
+     "claim": "claim:act-trent-1545-153"
+    },
+    {
+     "name": "Canon 12 on marriage",
+     "claim": "claim:act-trent-1545-154"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:vatican-1869",
+  "synopsis": [
+   "claim:act-vatican-1869-1",
+   "claim:act-vatican-1869-2",
+   "claim:act-vatican-1869-3",
+   "claim:act-vatican-1869-4",
+   "claim:act-vatican-1869-5"
+  ],
+  "decisions": [
+   {
+    "name": "Dei Filius is passed",
+    "claim": "claim:act-vatican-1869-6"
+   },
+   {
+    "name": "Pastor aeternus is passed",
+    "claim": "claim:act-vatican-1869-7"
+   },
+   {
+    "name": "The council is suspended",
+    "claim": "claim:act-vatican-1869-8"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "God and creation",
+    "claim": "claim:act-vatican-1869-9"
+   },
+   {
+    "name": "Revelation",
+    "claim": "claim:act-vatican-1869-10"
+   },
+   {
+    "name": "Faith",
+    "claim": "claim:act-vatican-1869-11"
+   },
+   {
+    "name": "Faith and reason",
+    "claim": "claim:act-vatican-1869-12"
+   },
+   {
+    "name": "Peter and his successors",
+    "claim": "claim:act-vatican-1869-13"
+   },
+   {
+    "name": "The pope’s authority over the Church",
+    "claim": "claim:act-vatican-1869-14"
+   },
+   {
+    "name": "The pope’s infallibility",
+    "claim": "claim:act-vatican-1869-15"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1 on God the Creator",
+     "claim": "claim:act-vatican-1869-16"
+    },
+    {
+     "name": "Canon 2 on God the Creator",
+     "claim": "claim:act-vatican-1869-17"
+    },
+    {
+     "name": "Canon 3 on God the Creator",
+     "claim": "claim:act-vatican-1869-18"
+    },
+    {
+     "name": "Canon 4 on God the Creator",
+     "claim": "claim:act-vatican-1869-19"
+    },
+    {
+     "name": "Canon 5 on God the Creator",
+     "claim": "claim:act-vatican-1869-20"
+    },
+    {
+     "name": "Canon 1 on revelation",
+     "claim": "claim:act-vatican-1869-21"
+    },
+    {
+     "name": "Canon 2 on revelation",
+     "claim": "claim:act-vatican-1869-22"
+    },
+    {
+     "name": "Canon 3 on revelation",
+     "claim": "claim:act-vatican-1869-23"
+    },
+    {
+     "name": "Canon 4 on revelation",
+     "claim": "claim:act-vatican-1869-24"
+    },
+    {
+     "name": "Canon 1 on faith",
+     "claim": "claim:act-vatican-1869-25"
+    },
+    {
+     "name": "Canon 2 on faith",
+     "claim": "claim:act-vatican-1869-26"
+    },
+    {
+     "name": "Canon 3 on faith",
+     "claim": "claim:act-vatican-1869-27"
+    },
+    {
+     "name": "Canon 4 on faith",
+     "claim": "claim:act-vatican-1869-28"
+    },
+    {
+     "name": "Canon 5 on faith",
+     "claim": "claim:act-vatican-1869-29"
+    },
+    {
+     "name": "Canon 6 on faith",
+     "claim": "claim:act-vatican-1869-30"
+    },
+    {
+     "name": "Canon 1 on faith and reason",
+     "claim": "claim:act-vatican-1869-31"
+    },
+    {
+     "name": "Canon 2 on faith and reason",
+     "claim": "claim:act-vatican-1869-32"
+    },
+    {
+     "name": "Canon 3 on faith and reason",
+     "claim": "claim:act-vatican-1869-33"
+    },
+    {
+     "name": "Canon 1 on the pope",
+     "claim": "claim:act-vatican-1869-34"
+    },
+    {
+     "name": "Canon 2 on the pope",
+     "claim": "claim:act-vatican-1869-35"
+    },
+    {
+     "name": "Canon 3 on the pope",
+     "claim": "claim:act-vatican-1869-36"
+    },
+    {
+     "name": "Canon 4 on the pope",
+     "claim": "claim:act-vatican-1869-37"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
  }
 ]

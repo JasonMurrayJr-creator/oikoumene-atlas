@@ -5321,5 +5321,2112 @@
     "says": "Honour is paid to the saints, and to icons because of those they show. Worship belongs to God alone."
    }
   ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-1",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 79",
+    "role": "supports",
+    "access": "read",
+    "says": "Some years after the council of Ancyra of 314, bishops from Asia Minor and Syria met at Neocaesarea in Pontus, today Niksar. Nothing is recorded about why they met or what was said."
+   },
+   {
+    "source": "source:hefele-1",
+    "locator": "p. 222",
+    "role": "supports",
+    "access": "read",
+    "says": "Hefele puts the council between 314 and 325, and probably several years after Ancyra."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-2",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 79–85",
+    "role": "supports",
+    "access": "read",
+    "says": "The council left fifteen short canons on marriage, ordination, baptism and the duties of country clergy. There is nothing in them about persecution, unlike the canons of Ancyra, and this is one reason for placing it later."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-3",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 79",
+    "role": "supports",
+    "access": "read",
+    "says": "A list of bishops survives only with the Latin translation called the Isidorian. The Greek manuscripts and the best copies of Dionysius Exiguus lack it, and some scholars have rejected it."
+   },
+   {
+    "source": "source:mansi-2",
+    "locator": "col. 548",
+    "role": "supports",
+    "access": "read",
+    "says": "The list prints the names with their sees."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-4",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 79–85",
+    "role": "supports",
+    "access": "read",
+    "says": "The council made fifteen canons, which were later joined to those of Ancyra and entered the common law of the Church in East and West."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-5",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 79",
+    "role": "supports",
+    "access": "read",
+    "says": "A presbyter who marries is to be removed from his order. One guilty of fornication or adultery is to be put out of communion and brought to penance."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-6",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 79–80",
+    "role": "supports",
+    "access": "read",
+    "says": "A woman who marries two brothers in turn is to be put out until her death. She may be received at the point of death if she promises to end the marriage."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-7",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 80",
+    "role": "supports",
+    "access": "read",
+    "says": "For those who marry many times the length of penance is fixed, but their conduct and faith can shorten it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-8",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 81",
+    "role": "supports",
+    "access": "read",
+    "says": "A man who desired a woman but did not carry out his intention seems to have been saved by grace."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-9",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 81",
+    "role": "supports",
+    "access": "read",
+    "says": "A catechumen who sins is put back among the hearers. If he goes on sinning as a hearer, he is to be sent away."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-10",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 81",
+    "role": "supports",
+    "access": "read",
+    "says": "A pregnant woman may be baptized whenever she wishes. Her baptism does not pass to the child, since each person must make their own profession."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-11",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 81–82",
+    "role": "supports",
+    "access": "read",
+    "says": "A presbyter is not to be a guest at the feast of someone marrying for the second time, since second marriages call for penance."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-12",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 82",
+    "role": "supports",
+    "access": "read",
+    "says": "A layman whose wife has been proved an adulteress cannot be ordained. If it happens after his ordination, he must put her away or leave his ministry."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-13",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 83",
+    "role": "supports",
+    "access": "read",
+    "says": "A presbyter who confesses that he sinned bodily before his ordination no longer offers the Eucharist, though he keeps his other duties."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-14",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 83",
+    "role": "supports",
+    "access": "read",
+    "says": "A deacon in the same case is to hold the rank of a lower minister."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-15",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 84",
+    "role": "supports",
+    "access": "read",
+    "says": "No one is to be ordained presbyter before the age of thirty, because the Lord was baptized and began to teach at thirty."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-16",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 84",
+    "role": "supports",
+    "access": "read",
+    "says": "Someone baptized during an illness may not become a presbyter, since the faith came from need and not from choice. Zeal shown later or a shortage of men can allow it."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-17",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 85",
+    "role": "supports",
+    "access": "read",
+    "says": "Country presbyters do not celebrate in the city church when the bishop or the city presbyters are there. They may do so if those are absent and they alone are called to prayer."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-18",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 85",
+    "role": "supports",
+    "access": "read",
+    "says": "Country bishops are made after the pattern of the Seventy. As fellow ministers they may celebrate, and they are honoured for their care of the poor."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-neocaesarea-315-19",
+  "entity": "event:neocaesarea-315",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 85",
+    "role": "supports",
+    "access": "read",
+    "says": "There should be seven deacons in a city, however great it is, after the book of Acts."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-1",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 91",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops met at Gangra, the chief city of Paphlagonia, to judge the followers of Eustathius. Their letter to the bishops of Armenia sets out the charges, and it is the only record of the meeting."
+   },
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 325–327",
+    "role": "supports",
+    "access": "read",
+    "says": "Hefele sets out the letter, the names and the question of the date."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-2",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 91",
+    "role": "supports",
+    "access": "read",
+    "says": "The letter says that these ascetics condemned marriage, so that wives left husbands and husbands left wives. Slaves put on the monks’ cloak and despised their masters, women wore men’s clothes, and private meetings took the place of the church’s services."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-3",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 101",
+    "role": "supports",
+    "access": "read",
+    "says": "The council closes by saying that it does not reject asceticism practised with humility. It honours virginity and continence, and it honours marriage as well."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-4",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 325–327",
+    "role": "supports",
+    "access": "read",
+    "says": "The date has never been settled. Sozomen’s order of events points to about 340 and Socrates’s to after 360. Others have argued for the 360s or for after 376."
+   },
+   {
+    "source": "source:fourth-century-gangra",
+    "locator": "Council of Gangra (AD 355)",
+    "role": "supports",
+    "access": "read",
+    "says": "The page reports T. D. Barnes’s case for about 355."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-5",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 91",
+    "role": "supports",
+    "access": "read",
+    "says": "Anyone who keeps to these teachings is cut off from the Church. Those who renounce them in writing can be received back."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-6",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 101",
+    "role": "supports",
+    "access": "read",
+    "says": "The epilogue sets out what the bishops do honour, which includes virginity, marriage, plain clothes and gifts to the poor."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-7",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 92",
+    "role": "supports",
+    "access": "read",
+    "says": "Anyone who condemns marriage, or says that a devout wife who lives with her husband cannot enter the Kingdom, is anathema."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-8",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 92",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who condemns a person for eating meat with faith, when it is without blood, has not been offered to idols and has not been strangled."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-9",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 93",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who teaches a slave, under pretext of piety, to despise the master and run away from service."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-10",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 93",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who refuses communion from a married presbyter."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-11",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 94",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who teaches that the church and its assemblies are to be despised."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-12",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 94",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who holds private assemblies outside the church without a presbyter who has the bishop’s consent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-13",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 95",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who takes church offerings, or gives them out, against the will of the bishop or of the person he has put in charge."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-14",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 95",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who gives or receives such gifts apart from the bishop or his steward."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-15",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 95",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who lives in virginity because they abhor marriage and not for the beauty of virginity itself."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-16",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 96",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone living in virginity for the Lord who looks down on the married."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-17",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 96",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who despises those who hold love-feasts in faith and invite their brothers for the Lord’s sake."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-18",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 97",
+    "role": "supports",
+    "access": "read",
+    "says": "So is any man who wears the ascetic’s cloak as if it made him righteous and despises those who wear ordinary clothes."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-19",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 97",
+    "role": "supports",
+    "access": "read",
+    "says": "So is any woman who puts on men’s clothes under pretence of asceticism."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-20",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 98",
+    "role": "supports",
+    "access": "read",
+    "says": "So is any woman who leaves her husband because she abhors marriage."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-21",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 98",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who abandons their children, or fails to bring them up in piety, under pretence of asceticism."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-22",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 99",
+    "role": "supports",
+    "access": "read",
+    "says": "So are children who, under pretence of piety, forsake their parents, above all if the parents are believers."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-23",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 99",
+    "role": "supports",
+    "access": "read",
+    "says": "So is any woman who, under pretence of asceticism, cuts off the hair that God gave her as a reminder of her subjection."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-24",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 99",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who fasts on Sunday under pretence of asceticism."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-25",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 100",
+    "role": "supports",
+    "access": "read",
+    "says": "So are ascetics who, without bodily need, disregard the fasts kept by the whole Church."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-gangra-355-26",
+  "entity": "event:gangra-355",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 100",
+    "role": "supports",
+    "access": "read",
+    "says": "So is anyone who despises the services held in honour of the martyrs."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-1",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 125",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops from different provinces of Asia met at Laodicea in Phrygia Pacatiana, near today’s Denizli. That short preface is all that the council says about itself."
+   },
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 295–298",
+    "role": "supports",
+    "access": "read",
+    "says": "Hefele discusses the date and the names proposed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-2",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 295–298",
+    "role": "supports",
+    "access": "read",
+    "says": "No year can be recovered. Hefele places the council after Serdica in 343 and before Constantinople in 381. The date 364 often given for it is a guess."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-3",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 125–159",
+    "role": "supports",
+    "access": "read",
+    "says": "Sixty canons survive, many of them only a sentence long. They deal with worship, fasting, the clergy, and Christians who joined in the practices of Jews, heretics and pagans."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-4",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 125–159",
+    "role": "supports",
+    "access": "read",
+    "says": "The council issued sixty canons. Chalcedon later took them into the Church’s law together with those of other early councils."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-5",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 125",
+    "role": "supports",
+    "access": "read",
+    "says": "People who have lawfully married a second time may be admitted to communion after a short time of prayer and fasting."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-6",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 126",
+    "role": "supports",
+    "access": "read",
+    "says": "Sinners who have turned from evil and persevered in prayer are to be restored to communion after a fitting time."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-7",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 126",
+    "role": "supports",
+    "access": "read",
+    "says": "The newly baptized are not to be promoted to the priesthood."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-8",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 126",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy may not lend at interest."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-9",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 126",
+    "role": "supports",
+    "access": "read",
+    "says": "Ordinations are not to be held in the presence of hearers."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-10",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 127",
+    "role": "supports",
+    "access": "read",
+    "says": "Heretics who persist in their heresy may not enter the house of God."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-11",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 127",
+    "role": "supports",
+    "access": "read",
+    "says": "Novatians, Photinians and Quartodecimans who come over must renounce every heresy and be anointed with chrism before they receive communion."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-12",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 128",
+    "role": "supports",
+    "access": "read",
+    "says": "Montanists who come over, even if they were called clergy, are to be instructed and baptized."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-13",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 129",
+    "role": "supports",
+    "access": "read",
+    "says": "Church members may not go to the cemeteries or martyrs’ shrines of heretics to pray or be healed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-14",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 129",
+    "role": "supports",
+    "access": "read",
+    "says": "Church members are not to marry their children to heretics without distinction."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-15",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 129",
+    "role": "supports",
+    "access": "read",
+    "says": "Women called presbytides, or presidents, are not to be appointed in the church. What office is meant is disputed."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-16",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 131",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops are to be appointed by the judgement of the metropolitan and the neighbouring bishops, after long proof of their faith and life."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-17",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 131",
+    "role": "supports",
+    "access": "read",
+    "says": "The choice of those to be ordained is not to be left to the crowd."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-18",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 132",
+    "role": "supports",
+    "access": "read",
+    "says": "The holy gifts are not to be sent into other dioceses at Easter as if they were blessed bread."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-19",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 132",
+    "role": "supports",
+    "access": "read",
+    "says": "Only the appointed singers, who go up into the ambo and sing from the book, are to sing in church."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-20",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 133",
+    "role": "supports",
+    "access": "read",
+    "says": "The Gospels are to be read on Saturday together with the other Scriptures."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-21",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 133",
+    "role": "supports",
+    "access": "read",
+    "says": "The psalms are not to be sung one after another without a break. A lesson is to come after each."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-22",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 134",
+    "role": "supports",
+    "access": "read",
+    "says": "The same service of prayers is to be used at the ninth hour and at vespers."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-23",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 136",
+    "role": "supports",
+    "access": "read",
+    "says": "After the sermon come the prayers for the catechumens, then for the penitents, and then three prayers of the faithful. The peace is given, and the offering follows."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-24",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 140",
+    "role": "supports",
+    "access": "read",
+    "says": "A deacon may not sit in the presence of a presbyter unless he is told to."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-25",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 140",
+    "role": "supports",
+    "access": "read",
+    "says": "Subdeacons have no place in the deacons’ room and may not touch the Lord’s vessels."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-26",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 140",
+    "role": "supports",
+    "access": "read",
+    "says": "A subdeacon may not wear the stole or leave the doors."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-27",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 143",
+    "role": "supports",
+    "access": "read",
+    "says": "Readers and singers may not wear the stole when they read or sing."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-28",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 144",
+    "role": "supports",
+    "access": "read",
+    "says": "No one of the clergy, and no ascetic, may enter a tavern."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-29",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 147",
+    "role": "supports",
+    "access": "read",
+    "says": "A subdeacon may not give the bread or bless the cup."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-30",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 147",
+    "role": "supports",
+    "access": "read",
+    "says": "Those not appointed by bishops may not exorcise, either in churches or in houses."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-31",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 148",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy and laity called to a love-feast may not carry their portions away."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-32",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 148",
+    "role": "supports",
+    "access": "read",
+    "says": "Love-feasts are not to be held in churches, nor may people eat or set up couches there."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-33",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 148",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians are not to rest on the Sabbath as the Jews do. They are to work on that day and honour Sunday, and rest then if they can."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-34",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 149",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy, ascetics and all Christian men may not bathe with women."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-35",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 149",
+    "role": "supports",
+    "access": "read",
+    "says": "Church members are not to give their children in marriage to heretics, though they may take wives or husbands from them if these promise to become Christians."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-36",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 149",
+    "role": "supports",
+    "access": "read",
+    "says": "The blessings of heretics are not to be received."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-37",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 149",
+    "role": "supports",
+    "access": "read",
+    "says": "No one is to pray with heretics or schismatics."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-38",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 150",
+    "role": "supports",
+    "access": "read",
+    "says": "No Christian is to leave the martyrs of Christ for the false martyrs of the heretics."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-39",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 150",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians are not to leave the Church and hold assemblies in which angels are invoked. This is called a hidden idolatry."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-40",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy may not be magicians, enchanters or astrologers, and may not make amulets. Those who wear them are to be cast out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-41",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "Festival gifts are not to be accepted from Jews or heretics, nor feasts kept with them."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-42",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "Unleavened bread is not to be accepted from the Jews."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-43",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 151",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians are not to feast together with the heathen."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-44",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 152",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops called to a synod must go, to teach or to be taught, unless they are ill."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-45",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 152",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy may not travel without letters from their bishop."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-46",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 152",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy may not travel without the bishop’s order."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-47",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 152",
+    "role": "supports",
+    "access": "read",
+    "says": "Subdeacons are not to leave the doors to join in the prayers, even for a short time."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-48",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 153",
+    "role": "supports",
+    "access": "read",
+    "says": "Women may not go to the altar."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-49",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 153",
+    "role": "supports",
+    "access": "read",
+    "says": "Candidates for baptism are not to be received after the second week of Lent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-50",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 154",
+    "role": "supports",
+    "access": "read",
+    "says": "Those who are to be baptized must learn the Creed by heart and recite it to the bishop or presbyters on the Thursday."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-51",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 154",
+    "role": "supports",
+    "access": "read",
+    "says": "Those baptized during an illness must learn the Creed afterwards and know what gift they received."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-52",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 154",
+    "role": "supports",
+    "access": "read",
+    "says": "The baptized are to be anointed with the heavenly chrism after baptism."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-53",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 155",
+    "role": "supports",
+    "access": "read",
+    "says": "During Lent the bread is to be offered only on Saturday and Sunday."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-54",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 155",
+    "role": "supports",
+    "access": "read",
+    "says": "The fast is not to be broken on the Thursday of the last week in Lent. The whole of Lent is to be kept on dry food."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-55",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 156",
+    "role": "supports",
+    "access": "read",
+    "says": "Martyrs’ feasts are not kept in Lent, except by remembering them on Saturdays and Sundays."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-56",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 156",
+    "role": "supports",
+    "access": "read",
+    "says": "Weddings and birthday feasts are not to be held in Lent."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-57",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 156",
+    "role": "supports",
+    "access": "read",
+    "says": "Christians at weddings are to eat modestly and not to leap or dance."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-58",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 157",
+    "role": "supports",
+    "access": "read",
+    "says": "Clergy at weddings and banquets are to leave before the players come in."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-59",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 157",
+    "role": "supports",
+    "access": "read",
+    "says": "Neither clergy nor laity may hold drinking parties at shared expense."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-60",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 157",
+    "role": "supports",
+    "access": "read",
+    "says": "Presbyters may not enter and sit in the sanctuary before the bishop, unless he is ill or away."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-61",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 158",
+    "role": "supports",
+    "access": "read",
+    "says": "Villages and country districts are to have visiting presbyters and not bishops. Country bishops already appointed do nothing without the bishop of the city."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-62",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 158",
+    "role": "supports",
+    "access": "read",
+    "says": "Bishops and presbyters may not offer the Eucharist in private houses."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-63",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 158",
+    "role": "supports",
+    "access": "read",
+    "says": "Private psalms and books outside the canon are not to be read in church."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-laodicea-364-64",
+  "entity": "event:laodicea-364",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "uncertain",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 159",
+    "role": "supports",
+    "access": "read",
+    "says": "A list of the books of the Old and New Testaments follows, without the Revelation of John. Many scholars doubt that this list belongs to the council."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-1",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 82–87",
+    "role": "supports",
+    "access": "read",
+    "says": "The emperor Theophilos, the last to forbid the icons, died in January 842 and left a son of two. The empress Theodora ruled for the boy. With her minister Theoktistos and her relatives she prepared the return of the icons."
+   },
+   {
+    "source": "source:pg-109-theophanes-continuatus",
+    "locator": "cols. 163–175",
+    "role": "supports",
+    "access": "read",
+    "says": "The chronicle called Theophanes Continuatus tells the same story and gives much of the credit to the general Manuel."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-2",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 82–83",
+    "role": "supports",
+    "access": "read",
+    "says": "The patriarch John the Grammarian would not agree and was removed. The monk Methodios, who had been imprisoned for the icons, was chosen in his place with the advice of St. Ioannikios and other monks."
+   },
+   {
+    "source": "source:pg-109-theophanes-continuatus",
+    "locator": "cols. 165–167",
+    "role": "supports",
+    "access": "read",
+    "says": "The chronicle says that John wounded himself and blamed the empress’s men, and that Bardas found this out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-3",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 91–95",
+    "role": "supports",
+    "access": "read",
+    "says": "Methodios was chosen about 3 or 4 March 843. On 11 March, the first Sunday of Lent, the court and the clergy went in procession to Hagia Sophia, and the icons were restored. Where the council itself met is disputed, and it may have been a private palace or Blachernae."
+   },
+   {
+    "source": "source:pg-109-theophanes-continuatus",
+    "locator": "cols. 169–175",
+    "role": "supports",
+    "access": "read",
+    "says": "The chronicle describes the night vigil at Blachernae and the procession."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-4",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-4-1",
+    "locator": "pp. 111–115",
+    "role": "supports",
+    "access": "read",
+    "says": "The council’s acts are lost. What it did has to be put together from chronicles, saints’ lives and the Synodikon, and these do not always agree. Hefele and Leclercq placed it in 842."
+   },
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 91–95",
+    "role": "supports",
+    "access": "read",
+    "says": "Later study places it in March 843."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-5",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 91–95",
+    "role": "supports",
+    "access": "read",
+    "says": "The council restored the veneration of icons, and the empress and her son ordered it to be carried out."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-6",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 82–83",
+    "role": "supports",
+    "access": "read",
+    "says": "The council removed the patriarch John and set Methodios in his place."
+   },
+   {
+    "source": "source:pg-109-theophanes-continuatus",
+    "locator": "col. 167",
+    "role": "supports",
+    "access": "read",
+    "says": "John was sent out of the city."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-7",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 85–87",
+    "role": "supports",
+    "access": "read",
+    "says": "Theodora asked the bishops to pray for her husband. The council agreed that he should not be condemned by name. The accounts of how this came about are legendary in part."
+   },
+   {
+    "source": "source:pg-109-theophanes-continuatus",
+    "locator": "col. 169",
+    "role": "supports",
+    "access": "read",
+    "says": "The bishops gave her a written assurance."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-8",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 157–159",
+    "role": "supports",
+    "access": "read",
+    "says": "Methodios removed bishops and clergy who had supported iconoclasm. How many were removed is not certain."
+   },
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 168–172",
+    "role": "supports",
+    "access": "read",
+    "says": "A letter of his to the patriarch of Jerusalem explains his policy."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-9",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 139–140",
+    "role": "supports",
+    "access": "read",
+    "says": "The council made no new definition. It confirmed the teaching of the seventh ecumenical council, held at Nicaea in 787."
+   }
+  ]
+ },
+ {
+  "id": "claim:act-constantinople-843-10",
+  "entity": "event:constantinople-843",
+  "attribute": "described",
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 148–151",
+    "role": "supports",
+    "access": "read",
+    "says": "The Synodikon, read each year on the first Sunday of Lent, honours the defenders of the icons by name and condemns their opponents. Its oldest part goes back to this restoration, and later centuries added to it, including the decisions on St. Gregory Palamas."
+   }
+  ]
  }
 ]

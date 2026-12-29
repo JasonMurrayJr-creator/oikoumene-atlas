@@ -1207,5 +1207,499 @@
    "cited": []
   },
   "canonNote": "The synod issued a confession and no canons."
+ },
+ {
+  "event": "event:neocaesarea-315",
+  "synopsis": [
+   "claim:act-neocaesarea-315-1",
+   "claim:act-neocaesarea-315-2",
+   "claim:act-neocaesarea-315-3"
+  ],
+  "decisions": [
+   {
+    "name": "Rules for the clergy and for marriage",
+    "claim": "claim:act-neocaesarea-315-4"
+   }
+  ],
+  "definitions": [],
+  "definitionNote": "No statement of faith is recorded.",
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1",
+     "claim": "claim:act-neocaesarea-315-5"
+    },
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-neocaesarea-315-6"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-neocaesarea-315-7"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-neocaesarea-315-8"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-neocaesarea-315-9"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-neocaesarea-315-10"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-neocaesarea-315-11"
+    },
+    {
+     "name": "Canon 8",
+     "claim": "claim:act-neocaesarea-315-12"
+    },
+    {
+     "name": "Canon 9",
+     "claim": "claim:act-neocaesarea-315-13"
+    },
+    {
+     "name": "Canon 10",
+     "claim": "claim:act-neocaesarea-315-14"
+    },
+    {
+     "name": "Canon 11",
+     "claim": "claim:act-neocaesarea-315-15"
+    },
+    {
+     "name": "Canon 12",
+     "claim": "claim:act-neocaesarea-315-16"
+    },
+    {
+     "name": "Canon 13",
+     "claim": "claim:act-neocaesarea-315-17"
+    },
+    {
+     "name": "Canon 14",
+     "claim": "claim:act-neocaesarea-315-18"
+    },
+    {
+     "name": "Canon 15",
+     "claim": "claim:act-neocaesarea-315-19"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:gangra-355",
+  "synopsis": [
+   "claim:act-gangra-355-1",
+   "claim:act-gangra-355-2",
+   "claim:act-gangra-355-3",
+   "claim:act-gangra-355-4"
+  ],
+  "decisions": [
+   {
+    "name": "The followers of Eustathius are condemned",
+    "claim": "claim:act-gangra-355-5"
+   },
+   {
+    "name": "Marriage and ordinary Christian life are defended",
+    "claim": "claim:act-gangra-355-6"
+   }
+  ],
+  "definitions": [],
+  "definitionNote": "No creed was issued. The canons and their epilogue state what the bishops hold about marriage and asceticism.",
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1",
+     "claim": "claim:act-gangra-355-7"
+    },
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-gangra-355-8"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-gangra-355-9"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-gangra-355-10"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-gangra-355-11"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-gangra-355-12"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-gangra-355-13"
+    },
+    {
+     "name": "Canon 8",
+     "claim": "claim:act-gangra-355-14"
+    },
+    {
+     "name": "Canon 9",
+     "claim": "claim:act-gangra-355-15"
+    },
+    {
+     "name": "Canon 10",
+     "claim": "claim:act-gangra-355-16"
+    },
+    {
+     "name": "Canon 11",
+     "claim": "claim:act-gangra-355-17"
+    },
+    {
+     "name": "Canon 12",
+     "claim": "claim:act-gangra-355-18"
+    },
+    {
+     "name": "Canon 13",
+     "claim": "claim:act-gangra-355-19"
+    },
+    {
+     "name": "Canon 14",
+     "claim": "claim:act-gangra-355-20"
+    },
+    {
+     "name": "Canon 15",
+     "claim": "claim:act-gangra-355-21"
+    },
+    {
+     "name": "Canon 16",
+     "claim": "claim:act-gangra-355-22"
+    },
+    {
+     "name": "Canon 17",
+     "claim": "claim:act-gangra-355-23"
+    },
+    {
+     "name": "Canon 18",
+     "claim": "claim:act-gangra-355-24"
+    },
+    {
+     "name": "Canon 19",
+     "claim": "claim:act-gangra-355-25"
+    },
+    {
+     "name": "Canon 20",
+     "claim": "claim:act-gangra-355-26"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:laodicea-364",
+  "synopsis": [
+   "claim:act-laodicea-364-1",
+   "claim:act-laodicea-364-2",
+   "claim:act-laodicea-364-3"
+  ],
+  "decisions": [
+   {
+    "name": "Rules for worship and clergy",
+    "claim": "claim:act-laodicea-364-4"
+   }
+  ],
+  "definitions": [],
+  "definitionNote": "No statement of faith is recorded.",
+  "canons": {
+   "issued": [
+    {
+     "name": "Canon 1",
+     "claim": "claim:act-laodicea-364-5"
+    },
+    {
+     "name": "Canon 2",
+     "claim": "claim:act-laodicea-364-6"
+    },
+    {
+     "name": "Canon 3",
+     "claim": "claim:act-laodicea-364-7"
+    },
+    {
+     "name": "Canon 4",
+     "claim": "claim:act-laodicea-364-8"
+    },
+    {
+     "name": "Canon 5",
+     "claim": "claim:act-laodicea-364-9"
+    },
+    {
+     "name": "Canon 6",
+     "claim": "claim:act-laodicea-364-10"
+    },
+    {
+     "name": "Canon 7",
+     "claim": "claim:act-laodicea-364-11"
+    },
+    {
+     "name": "Canon 8",
+     "claim": "claim:act-laodicea-364-12"
+    },
+    {
+     "name": "Canon 9",
+     "claim": "claim:act-laodicea-364-13"
+    },
+    {
+     "name": "Canon 10",
+     "claim": "claim:act-laodicea-364-14"
+    },
+    {
+     "name": "Canon 11",
+     "claim": "claim:act-laodicea-364-15"
+    },
+    {
+     "name": "Canon 12",
+     "claim": "claim:act-laodicea-364-16"
+    },
+    {
+     "name": "Canon 13",
+     "claim": "claim:act-laodicea-364-17"
+    },
+    {
+     "name": "Canon 14",
+     "claim": "claim:act-laodicea-364-18"
+    },
+    {
+     "name": "Canon 15",
+     "claim": "claim:act-laodicea-364-19"
+    },
+    {
+     "name": "Canon 16",
+     "claim": "claim:act-laodicea-364-20"
+    },
+    {
+     "name": "Canon 17",
+     "claim": "claim:act-laodicea-364-21"
+    },
+    {
+     "name": "Canon 18",
+     "claim": "claim:act-laodicea-364-22"
+    },
+    {
+     "name": "Canon 19",
+     "claim": "claim:act-laodicea-364-23"
+    },
+    {
+     "name": "Canon 20",
+     "claim": "claim:act-laodicea-364-24"
+    },
+    {
+     "name": "Canon 21",
+     "claim": "claim:act-laodicea-364-25"
+    },
+    {
+     "name": "Canon 22",
+     "claim": "claim:act-laodicea-364-26"
+    },
+    {
+     "name": "Canon 23",
+     "claim": "claim:act-laodicea-364-27"
+    },
+    {
+     "name": "Canon 24",
+     "claim": "claim:act-laodicea-364-28"
+    },
+    {
+     "name": "Canon 25",
+     "claim": "claim:act-laodicea-364-29"
+    },
+    {
+     "name": "Canon 26",
+     "claim": "claim:act-laodicea-364-30"
+    },
+    {
+     "name": "Canon 27",
+     "claim": "claim:act-laodicea-364-31"
+    },
+    {
+     "name": "Canon 28",
+     "claim": "claim:act-laodicea-364-32"
+    },
+    {
+     "name": "Canon 29",
+     "claim": "claim:act-laodicea-364-33"
+    },
+    {
+     "name": "Canon 30",
+     "claim": "claim:act-laodicea-364-34"
+    },
+    {
+     "name": "Canon 31",
+     "claim": "claim:act-laodicea-364-35"
+    },
+    {
+     "name": "Canon 32",
+     "claim": "claim:act-laodicea-364-36"
+    },
+    {
+     "name": "Canon 33",
+     "claim": "claim:act-laodicea-364-37"
+    },
+    {
+     "name": "Canon 34",
+     "claim": "claim:act-laodicea-364-38"
+    },
+    {
+     "name": "Canon 35",
+     "claim": "claim:act-laodicea-364-39"
+    },
+    {
+     "name": "Canon 36",
+     "claim": "claim:act-laodicea-364-40"
+    },
+    {
+     "name": "Canon 37",
+     "claim": "claim:act-laodicea-364-41"
+    },
+    {
+     "name": "Canon 38",
+     "claim": "claim:act-laodicea-364-42"
+    },
+    {
+     "name": "Canon 39",
+     "claim": "claim:act-laodicea-364-43"
+    },
+    {
+     "name": "Canon 40",
+     "claim": "claim:act-laodicea-364-44"
+    },
+    {
+     "name": "Canon 41",
+     "claim": "claim:act-laodicea-364-45"
+    },
+    {
+     "name": "Canon 42",
+     "claim": "claim:act-laodicea-364-46"
+    },
+    {
+     "name": "Canon 43",
+     "claim": "claim:act-laodicea-364-47"
+    },
+    {
+     "name": "Canon 44",
+     "claim": "claim:act-laodicea-364-48"
+    },
+    {
+     "name": "Canon 45",
+     "claim": "claim:act-laodicea-364-49"
+    },
+    {
+     "name": "Canon 46",
+     "claim": "claim:act-laodicea-364-50"
+    },
+    {
+     "name": "Canon 47",
+     "claim": "claim:act-laodicea-364-51"
+    },
+    {
+     "name": "Canon 48",
+     "claim": "claim:act-laodicea-364-52"
+    },
+    {
+     "name": "Canon 49",
+     "claim": "claim:act-laodicea-364-53"
+    },
+    {
+     "name": "Canon 50",
+     "claim": "claim:act-laodicea-364-54"
+    },
+    {
+     "name": "Canon 51",
+     "claim": "claim:act-laodicea-364-55"
+    },
+    {
+     "name": "Canon 52",
+     "claim": "claim:act-laodicea-364-56"
+    },
+    {
+     "name": "Canon 53",
+     "claim": "claim:act-laodicea-364-57"
+    },
+    {
+     "name": "Canon 54",
+     "claim": "claim:act-laodicea-364-58"
+    },
+    {
+     "name": "Canon 55",
+     "claim": "claim:act-laodicea-364-59"
+    },
+    {
+     "name": "Canon 56",
+     "claim": "claim:act-laodicea-364-60"
+    },
+    {
+     "name": "Canon 57",
+     "claim": "claim:act-laodicea-364-61"
+    },
+    {
+     "name": "Canon 58",
+     "claim": "claim:act-laodicea-364-62"
+    },
+    {
+     "name": "Canon 59",
+     "claim": "claim:act-laodicea-364-63"
+    },
+    {
+     "name": "Canon 60",
+     "claim": "claim:act-laodicea-364-64"
+    }
+   ],
+   "cited": []
+  },
+  "canonNote": null
+ },
+ {
+  "event": "event:constantinople-843",
+  "synopsis": [
+   "claim:act-constantinople-843-1",
+   "claim:act-constantinople-843-2",
+   "claim:act-constantinople-843-3",
+   "claim:act-constantinople-843-4"
+  ],
+  "decisions": [
+   {
+    "name": "The icons are restored",
+    "claim": "claim:act-constantinople-843-5"
+   },
+   {
+    "name": "John the Grammarian is deposed",
+    "claim": "claim:act-constantinople-843-6"
+   },
+   {
+    "name": "Theophilos is forgiven",
+    "claim": "claim:act-constantinople-843-7"
+   },
+   {
+    "name": "Iconoclast clergy are removed",
+    "claim": "claim:act-constantinople-843-8"
+   }
+  ],
+  "definitions": [
+   {
+    "name": "The Second Council of Nicaea is upheld",
+    "claim": "claim:act-constantinople-843-9"
+   },
+   {
+    "name": "The Synodikon of Orthodoxy",
+    "claim": "claim:act-constantinople-843-10"
+   }
+  ],
+  "definitionNote": null,
+  "canons": {
+   "issued": [],
+   "cited": []
+  },
+  "canonNote": "No canons are recorded."
  }
 ]

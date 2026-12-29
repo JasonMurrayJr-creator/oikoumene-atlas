@@ -17,6 +17,8 @@ export interface CouncilConfig {
   id: string; event: string; title: string; when: string; where: string;
   /* Where the council met: the record of the bishop of that place, or the place itself when no bishop of it is on the map. */
   host?: string; seat?: { name: string; lon: number; lat: number };
+  /* Whether its bishops came from beyond the wide painting, so that the page needs the map of the whole world. */
+  world?: boolean;
   represented: string; list: string; basis: string;
   /* Where the map does not follow the edition it is based on, and why. */
   differs?: { title: string; items: { name: string; text: string }[] };

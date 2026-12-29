@@ -311,5 +311,104 @@
     "says": "The signatures and the entry in the patriarchal codex are dated to March 1672."
    }
   ]
+ },
+ {
+  "id": "claim:neocaesarea-315-took-place",
+  "entity": "event:neocaesarea-315",
+  "attribute": "took_place",
+  "place": "place:neocaesarea",
+  "time": {
+   "from": 314.0,
+   "to": 325.0,
+   "label": "Between 314 and 325"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "p. 79",
+    "role": "supports",
+    "access": "read",
+    "says": "Percival gives about 315 and says the date is not certain."
+   },
+   {
+    "source": "source:hefele-1",
+    "locator": "p. 222",
+    "role": "supports",
+    "access": "read",
+    "says": "Between Ancyra in 314 and Nicaea in 325."
+   }
+  ]
+ },
+ {
+  "id": "claim:gangra-355-took-place",
+  "entity": "event:gangra-355",
+  "attribute": "took_place",
+  "place": "place:gangra",
+  "time": {
+   "from": 340.0,
+   "to": 376.0,
+   "label": "Date disputed, about 340 to 376"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 325–327",
+    "role": "supports",
+    "access": "read",
+    "says": "The council belongs somewhere between about 340 and 376. No year is given in its letter."
+   }
+  ]
+ },
+ {
+  "id": "claim:laodicea-364-took-place",
+  "entity": "event:laodicea-364",
+  "attribute": "took_place",
+  "place": "place:laodicea-lycus",
+  "time": {
+   "from": 343.0,
+   "to": 381.0,
+   "label": "Between 343 and 381"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-2",
+    "locator": "pp. 295–298",
+    "role": "supports",
+    "access": "read",
+    "says": "After Serdica in 343 and before Constantinople in 381."
+   }
+  ]
+ },
+ {
+  "id": "claim:constantinople-843-took-place",
+  "entity": "event:constantinople-843",
+  "attribute": "took_place",
+  "place": "place:constantinople",
+  "time": {
+   "from": 843.17,
+   "to": 843.2,
+   "label": "March 843"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:bithos-2001",
+    "locator": "pp. 91–95",
+    "role": "supports",
+    "access": "read",
+    "says": "Methodios was enthroned and the icons restored on Sunday 11 March 843, or on 4 March by another reckoning."
+   }
+  ]
  }
 ]

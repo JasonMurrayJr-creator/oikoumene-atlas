@@ -76,5 +76,29 @@
   "category": "event",
   "subtype": "council",
   "name": "Synod of Jerusalem, 1672"
+ },
+ {
+  "id": "event:neocaesarea-315",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Neocaesarea, about 315"
+ },
+ {
+  "id": "event:gangra-355",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Gangra, about 340 to 376"
+ },
+ {
+  "id": "event:laodicea-364",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Laodicea, between 343 and 381"
+ },
+ {
+  "id": "event:constantinople-843",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Constantinople, 843"
  }
 ]

@@ -1,0 +1,910 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Carthage, 419 (25 and 30 May 419)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 21,
+  "total_representatives": 21,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 19,
+   "Tier B - Probable Identification": 0,
+   "Tier C - Unidentified / Regional Placement": 2
+  },
+  "pleiades_verified": 21,
+  "party_counts": {
+   "president": 1,
+   "legate": 16,
+   "case": 1,
+   "roman": 3
+  },
+  "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 437–510, with the list of deputies on pp. 503–504, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 462–481. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each person by what the acts say of him.",
+  "unmapped_entries": [
+   {
+    "name": "Valentine",
+    "see_as_written": "none given",
+    "list_no": "2",
+    "note": "Primate of Numidia. The acts do not name his town."
+   },
+   {
+    "name": "Marianus",
+    "see_as_written": "Uzippari",
+    "list_no": "",
+    "note": "A deputy of the Proconsular province. The town is not placed with any confidence."
+   },
+   {
+    "name": "Adeodatus",
+    "see_as_written": "Simidicca",
+    "list_no": "",
+    "note": "A deputy of the Proconsular province. The town is not placed."
+   },
+   {
+    "name": "Quodvultdeus",
+    "see_as_written": "Veri",
+    "list_no": "",
+    "note": "A deputy of the Proconsular province. The town is not placed."
+   },
+   {
+    "name": "Candidus",
+    "see_as_written": "Abbir Germaniciana",
+    "list_no": "",
+    "note": "A deputy of the Proconsular province. It is not the Abbir already on the map, and its position is not fixed."
+   },
+   {
+    "name": "Leo",
+    "see_as_written": "Mocta",
+    "list_no": "",
+    "note": "A deputy of Mauretania Sitifensis. The town is not placed."
+   },
+   {
+    "name": "The other bishops",
+    "see_as_written": "not named",
+    "list_no": "",
+    "note": "The acts count 217 bishops in all and name only the deputies."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "C419-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.32306,
+     36.85306
+    ]
+   },
+   "properties": {
+    "id": "C419-001",
+    "list_number": "1",
+    "name_english": "Aurelius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Carthage",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.85306,
+    "longitude": 10.32306,
+    "pleiades_id": "314921",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314921",
+    "barrington_ref": "BAtlas 32 F3 Carthago",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 314921; BAtlas 32 F3 Carthago",
+    "notes": "He presided over both sessions, 25 and 30 May 419.",
+    "party": "president",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: president."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.58493,
+     36.68135
+    ]
+   },
+   "properties": {
+    "id": "C419-002",
+    "list_number": "2",
+    "name_english": "Vincent",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Culusi",
+    "see_variants": "Culusa",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.68135,
+    "longitude": 10.58493,
+    "pleiades_id": "314942",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314942",
+    "barrington_ref": "BAtlas 32 F3 *Culusa",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 314942; BAtlas 32 F3 *Culusa",
+    "notes": "A deputy of the Proconsular province.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.71835,
+     36.44034
+    ]
+   },
+   "properties": {
+    "id": "C419-003",
+    "list_number": "3",
+    "name_english": "Fortunatian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Neapolis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.44034,
+    "longitude": 10.71835,
+    "pleiades_id": "315093",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315093",
+    "barrington_ref": "BAtlas 32 G4 Neapolis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 315093; BAtlas 32 G4 Neapolis",
+    "notes": "A deputy of the Proconsular province.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.55312,
+     36.76524
+    ]
+   },
+   "properties": {
+    "id": "C419-004",
+    "list_number": "4",
+    "name_english": "Pentadius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Carpi",
+    "see_variants": "Carpis",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.76524,
+    "longitude": 10.55312,
+    "pleiades_id": "314920",
+    "pleiades_uri": "https://pleiades.stoa.org/places/314920",
+    "barrington_ref": "BAtlas 32 G3 Carpi(s)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 314920; BAtlas 32 G3 Carpi(s)",
+    "notes": "A deputy of the Proconsular province.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8003,
+     36.02572
+    ]
+   },
+   "properties": {
+    "id": "C419-005",
+    "list_number": "5",
+    "name_english": "Rufinian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "Identification: two towns in Africa bore this name, and which of them is meant is not certain.",
+    "see": "Muzuca",
+    "see_variants": "Muzuc",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.02572,
+    "longitude": 9.8003,
+    "pleiades_id": "315088",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315088",
+    "barrington_ref": "BAtlas 32 E4 Muzuc",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 315088; BAtlas 32 E4 Muzuc",
+    "notes": "A deputy of the Proconsular province.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8736,
+     36.68588
+    ]
+   },
+   "properties": {
+    "id": "C419-006",
+    "list_number": "6",
+    "name_english": "Praetextatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Sicilibba",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.68588,
+    "longitude": 9.8736,
+    "pleiades_id": "315153",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315153",
+    "barrington_ref": "BAtlas 32 E3 Sicilibba",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 315153; BAtlas 32 E3 Sicilibba",
+    "notes": "A deputy of the Proconsular province.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.06001,
+     37.05588
+    ]
+   },
+   "properties": {
+    "id": "C419-007",
+    "list_number": "7",
+    "name_english": "Gallonian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Utica",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 37.05588,
+    "longitude": 10.06001,
+    "pleiades_id": "315248",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315248",
+    "barrington_ref": "BAtlas 32 F2 Utica",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 315248; BAtlas 32 F2 Utica",
+    "notes": "A deputy of the Proconsular province.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.7122,
+     36.18057
+    ]
+   },
+   "properties": {
+    "id": "C419-008",
+    "list_number": "8",
+    "name_english": "Urban",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "His judgement was appealed",
+    "contested_or_dual_claim": "",
+    "see": "Sicca",
+    "see_variants": "Sicca Veneria",
+    "province_or_country": "Proconsular Africa",
+    "region": "Proconsular Africa",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.18057,
+    "longitude": 8.7122,
+    "pleiades_id": "315152",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315152",
+    "barrington_ref": "BAtlas 32 C4 Sicca Veneria",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 315152; BAtlas 32 C4 Sicca Veneria",
+    "notes": "He had removed the presbyter Apiarius, whose appeal to Rome started the dispute. The council told him to correct what needed correcting in his own conduct.",
+    "party": "case",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop in the case of Apiarius."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.00496,
+     36.23841
+    ]
+   },
+   "properties": {
+    "id": "C419-009",
+    "list_number": "9",
+    "name_english": "St. Alypius of Tagaste",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Tagaste",
+    "see_variants": "Thagaste",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.23841,
+    "longitude": 8.00496,
+    "pleiades_id": "315198",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315198",
+    "barrington_ref": "BAtlas 32 A4 Thagaste",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 315198; BAtlas 32 A4 Thagaste",
+    "notes": "A deputy of Numidia, and a lifelong friend of St. Augustine. He proposed writing to Constantinople, Alexandria and Antioch for true copies of the canons of Nicaea.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.75015,
+     36.88254
+    ]
+   },
+   "properties": {
+    "id": "C419-010",
+    "list_number": "10",
+    "name_english": "St. Augustine of Hippo",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Hippo Regius",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.88254,
+    "longitude": 7.75015,
+    "pleiades_id": "305090",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305090",
+    "barrington_ref": "BAtlas 31 H3 Hippo Regius",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 305090; BAtlas 31 H3 Hippo Regius",
+    "notes": "A deputy of Numidia. He asked that the canon on appeals be kept until the true text of Nicaea could be checked.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.42768,
+     36.46433
+    ]
+   },
+   "properties": {
+    "id": "C419-011",
+    "list_number": "11",
+    "name_english": "St. Possidius of Calama",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Calama",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Numidia",
+    "region": "Numidia",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.46433,
+    "longitude": 7.42768,
+    "pleiades_id": "305039",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305039",
+    "barrington_ref": "BAtlas 31 G4 Calama",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 305039; BAtlas 31 G4 Calama",
+    "notes": "A deputy of Numidia. He later wrote the life of St. Augustine.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.71868,
+     35.58292
+    ]
+   },
+   "properties": {
+    "id": "C419-012",
+    "list_number": "12",
+    "name_english": "Maximian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Aquae Regiae",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.58292,
+    "longitude": 9.71868,
+    "pleiades_id": "324667",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324667",
+    "barrington_ref": "BAtlas 33 E1 Aquae Regiae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 324667; BAtlas 33 E1 Aquae Regiae",
+    "notes": "A deputy of Byzacena.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.11899,
+     35.24103
+    ]
+   },
+   "properties": {
+    "id": "C419-013",
+    "list_number": "13",
+    "name_english": "Jocundus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Sufetula",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 35.24103,
+    "longitude": 9.11899,
+    "pleiades_id": "324816",
+    "pleiades_uri": "https://pleiades.stoa.org/places/324816",
+    "barrington_ref": "BAtlas 33 D2 Sufetula",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 324816; BAtlas 33 D2 Sufetula",
+    "notes": "A deputy of Byzacena.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.50791,
+     36.0301
+    ]
+   },
+   "properties": {
+    "id": "C419-014",
+    "list_number": "14",
+    "name_english": "Hilary",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Horrea Caelia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Byzacena",
+    "region": "Byzacena",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Tunisia",
+    "latitude": 36.0301,
+    "longitude": 10.50791,
+    "pleiades_id": "315041",
+    "pleiades_uri": "https://pleiades.stoa.org/places/315041",
+    "barrington_ref": "BAtlas 32 G4 Horrea Caelia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 315041; BAtlas 32 G4 Horrea Caelia",
+    "notes": "A deputy of Byzacena.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.40418,
+     36.19214
+    ]
+   },
+   "properties": {
+    "id": "C419-015",
+    "list_number": "15",
+    "name_english": "Novatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Sitifis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Mauretania Sitifensis",
+    "region": "Mauretania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.19214,
+    "longitude": 5.40418,
+    "pleiades_id": "305153",
+    "pleiades_uri": "https://pleiades.stoa.org/places/305153",
+    "barrington_ref": "BAtlas 31 C4 Sitifis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 305153; BAtlas 31 C4 Sitifis",
+    "notes": "A deputy of Mauretania Sitifensis.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.90964,
+     36.91285
+    ]
+   },
+   "properties": {
+    "id": "C419-016",
+    "list_number": "16",
+    "name_english": "Ninellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Rusuccuru",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Mauretania Caesariensis",
+    "region": "Mauretania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.91285,
+    "longitude": 3.90964,
+    "pleiades_id": "295334",
+    "pleiades_uri": "https://pleiades.stoa.org/places/295334",
+    "barrington_ref": "BAtlas 30 G3 Rusuccuru",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 295334; BAtlas 30 G3 Rusuccuru",
+    "notes": "A deputy of Mauretania Caesariensis.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.05322,
+     36.76891
+    ]
+   },
+   "properties": {
+    "id": "C419-017",
+    "list_number": "17",
+    "name_english": "Laurence",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Icosium",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Mauretania Caesariensis",
+    "region": "Mauretania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.76891,
+    "longitude": 3.05322,
+    "pleiades_id": "295276",
+    "pleiades_uri": "https://pleiades.stoa.org/places/295276",
+    "barrington_ref": "BAtlas 30 F3 Icosium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 295276; BAtlas 30 F3 Icosium",
+    "notes": "A deputy of Mauretania Caesariensis.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.23789,
+     36.79909
+    ]
+   },
+   "properties": {
+    "id": "C419-018",
+    "list_number": "18",
+    "name_english": "Numerian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Deputy of his province",
+    "contested_or_dual_claim": "",
+    "see": "Rusguniae",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Mauretania Caesariensis",
+    "region": "Mauretania",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Algeria",
+    "latitude": 36.79909,
+    "longitude": 3.23789,
+    "pleiades_id": "295331",
+    "pleiades_uri": "https://pleiades.stoa.org/places/295331",
+    "barrington_ref": "BAtlas 30 F3 Rusguniae",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 295331; BAtlas 30 F3 Rusguniae",
+    "notes": "A deputy of Mauretania Caesariensis.",
+    "party": "legate",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deputy of a province."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.66733,
+     43.41984
+    ]
+   },
+   "properties": {
+    "id": "C419-019",
+    "list_number": "19",
+    "name_english": "Faustinus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Legate of the pope",
+    "contested_or_dual_claim": "",
+    "see": "Potentia in Picenum",
+    "see_variants": "Potentia Picena",
+    "province_or_country": "Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 43.41984,
+    "longitude": 13.66733,
+    "pleiades_id": "413272",
+    "pleiades_uri": "https://pleiades.stoa.org/places/413272",
+    "barrington_ref": "BAtlas 42 F2 Potentia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 413272; BAtlas 42 F2 Potentia",
+    "notes": "Legate of Pope Zosimus and of his successor Boniface. He brought the instructions that quoted canons of Serdica as canons of Nicaea.",
+    "party": "roman",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: legate of the pope."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49169,
+     41.88987
+    ]
+   },
+   "properties": {
+    "id": "C419-020",
+    "list_number": "20",
+    "name_english": "Philip",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Presbyter",
+    "council_role": "Legate of the pope",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88987,
+    "longitude": 12.49169,
+    "pleiades_id": "423025",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 423025; BAtlas 43 B2 Roma",
+    "notes": "Legate of the pope together with Faustinus.",
+    "party": "roman",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: legate of the pope."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C419-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49169,
+     41.88987
+    ]
+   },
+   "properties": {
+    "id": "C419-021",
+    "list_number": "21",
+    "name_english": "Asellus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Presbyter",
+    "council_role": "Legate of the pope",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Italy",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88987,
+    "longitude": 12.49169,
+    "pleiades_id": "423025",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, pp. 441 and 503–504; Pleiades 423025; BAtlas 43 B2 Roma",
+    "notes": "Legate of the pope together with Faustinus.",
+    "party": "roman",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: legate of the pope."
+   }
+  }
+ ]
+}

@@ -2,8 +2,8 @@
 
 The home page, the unified map and the council pages, built with React, TypeScript, Vite and MapLibre. Together they are the live site.
 
-- `index.html`: the home page, with all 50 councils on one line of time, the three saints, how sure the places are, and the data
-- `nicaea-325.html` and 49 more, one for each council: who took part, where they came from and how sure the place is. All 50 share one design
+- `index.html`: the home page, with all 58 councils on one line of time, the three saints, how sure the places are, and the data
+- `nicaea-325.html` and 57 more, one for each council: who took part, where they came from and how sure the place is. All 58 share one design
 - `ephesus-431-acts.html`, `chalcedon-451-acts.html` and `lateran-649-acts.html`: the acts of these three councils, step by step
 - `atlas.html`: one map across time. It holds three saints so far: St. Maximus the Confessor, with six councils from 636 to 681 and his three exiles; St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
 - `method.html`: how the atlas is made, every work cited and every correction. Its lists are in `data/site/method.json`, written by `node scripts/make_method_data.mjs`; changes of wording are added by hand to `data/site/changes.json`
@@ -30,7 +30,7 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 
 | Folder | Contents |
 | --- | --- |
-| `data/attestations/councils` | All 50 council files (4,978 records). The first 36 were converted from `../data/uncorrected`: do not edit those by hand. The 14 added in December 2026 were made here from the sources each one names. |
+| `data/attestations/councils` | All 58 council files (5,807 records). The first 36 were converted from `../data/uncorrected`: do not edit those by hand. The 22 added in December 2026 were made here from the sources each one names. |
 | `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files, and `scripts/make_downloads.py` writes the same result to the public files in `../data` |
 | `data/attestations/edition-checks.json` | The lists that have been compared with their printed edition, and what that changed in the names that cannot be placed. It also turns “not yet checked against the edition” into the date of the check |
 | `data/councils` | How a council page is shown: filters, colours, views, names on the map |
@@ -46,12 +46,12 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 | `data/palamas/life.json` | The life of Palamas in chapters, as a list of claims. The text and its pages are in `life-claims.json` |
 | `data/athanasius` | The same files for St. Athanasius, kept apart from those of Palamas, with his own people, places, sources and disputes. `exiles.json` holds the exiles and the claims they rest on. Every record is a `candidate`: drafted from the sources and not yet reviewed |
 | `data/ecumenical` | What the councils of 381, 431, 451, 553 and 787 decided, and their canons, from Percival's translation (NPNF2-14) |
-| `data/western`, `data/persian`, `data/byzantine` | The same for the 39 councils that belong to none of the saints: the Latin councils from 256 to 1418, the synods of the Church of the East and of the Armenians from 410 to 607, and the councils of the Christian East from 268 to 1672. Their sources are in `council-sources.json` and their places in `council-places.json` |
+| `data/western`, `data/persian`, `data/byzantine` | The same for the 47 councils that belong to none of the saints: the Latin councils from 256 to 1870, the synods of the Church of the East and of the Armenians from 410 to 607, and the councils of the Christian East from 268 to 1672. Their sources are in `council-sources.json` and their places in `council-places.json` |
 | `data/maximus` | The same for St. Maximus the Confessor. Every record is a `candidate`, and he has no idea pages yet. `node tests/maximus-check.mjs` walks through his map. |
 | `src/studies` | One file for each saint: which data belongs to them, their words, their years and their view of the map. `src/studies.ts` lists them in order of time. To add a saint, add a data folder, a file here and a line there |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |
-| `scripts/make_relief.py` | Paints the relief in `src/relief` (`wide` for the whole empire, `relief` for the eastern half, `aegean` close up) and cuts the coastlines |
+| `scripts/make_relief.py` | Paints the relief in `src/relief` (`world` for councils that drew bishops from every continent, `wide` for the whole empire, `relief` for the eastern half, `aegean` close up) and cuts the coastlines |
 | `scripts/make_downloads.py` | Writes the GeoJSON files people download, from the converted records and `corrections.json`. `--check` says whether they are up to date, and `npm test` compares them with the pages |
 | `scripts/normalize.py` | Converts `../data/uncorrected`, then rebuilds every original file and compares it byte for byte |
 | `scripts/check_converted.py` | Compares a fresh conversion with `data/attestations`, and allows only the councils in `added-councils.json` beside it. GitHub runs it on every push |

@@ -94,5 +94,29 @@
   "category": "event",
   "subtype": "council",
   "name": "Council of Constance, 1414–1418"
+ },
+ {
+  "id": "event:carthage-419",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Carthage, 419"
+ },
+ {
+  "id": "event:orange-529",
+  "category": "event",
+  "subtype": "council",
+  "name": "Second Council of Orange, 529"
+ },
+ {
+  "id": "event:trent-1545",
+  "category": "event",
+  "subtype": "council",
+  "name": "Council of Trent, 1545 to 1563"
+ },
+ {
+  "id": "event:vatican-1869",
+  "category": "event",
+  "subtype": "council",
+  "name": "First Vatican Council, 1869 to 1870"
  }
 ]

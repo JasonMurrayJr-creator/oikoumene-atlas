@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import roman from "../data/geography/roman-325.json";
 import type { Acts } from "./acts";
 import { BaseMap, onScreen, type Padding, type Target, type View } from "./BaseMap";
+import { WORLD } from "./ground";
 import { field, fits, isPlaced, type Bounds, type Coloring, type CouncilModel, type CouncilRecord, type Group, type PlacedRecord } from "./council-model";
 import { Edges } from "./Edges";
 import { CouncilStrip } from "./CouncilStrip";
@@ -94,7 +95,7 @@ export function CouncilPage({ council, stories }: Props) {
       <SiteBar page="councils" />
       <main className={open ? "with-panel" : undefined}>
         <h1 className="visually-hidden">{config.title}, {config.when}</h1>
-        <BaseMap limits={WAY_OUT} target={target} padding={padding} seen={seen} onBackground={() => { if (selected) select(null); }}>
+        <BaseMap world={config.world} limits={WAY_OUT} target={target} padding={padding} seen={seen} onBackground={() => { if (selected) select(null); }}>
           {(view) => <Sees view={view} council={council} rows={visible} selected={record} layers={layers} colorOf={(r) => colour(council.groupOf(r, coloring))} colour={colour} onSelect={select} />}
         </BaseMap>
 
@@ -164,7 +165,7 @@ export function CouncilPage({ council, stories }: Props) {
           <div className="views" role="group" aria-label="Part of the map">
             {config.views.map((v) => <button key={v.id} type="button" aria-pressed={viewId === v.id && !asList} onClick={() => { setAsList(false); setViewId(v.id); setTarget({ bounds: v.bounds as Bounds }); }}>{v.label}</button>)}
           </div>
-          <p className="count" aria-live="polite">{visible.length === records.length ? `${records.length} records` : `${visible.length} of ${records.length} records`}</p>
+          <p className="count" aria-live="polite">{visible.length === records.length ? `${records.length} ${records.length === 1 ? "record" : "records"}` : `${visible.length} of ${records.length} records`}</p>
           <button type="button" aria-pressed={asList} onClick={() => { setAsList(!asList); if (isPhone()) setOpen(false); }}>{asList ? "Show the map" : "Show as a list"}</button>
           <CouncilStrip current={config.id} />
         </section>
@@ -271,7 +272,7 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
     <>
       <svg width={view.width} height={view.height} role="group" aria-label="The sees on the map. The list shows the same records.">
         <defs><radialGradient id="glow"><stop offset="0" stopColor="var(--gold)" stopOpacity="0.6" /><stop offset="1" stopColor="var(--gold)" stopOpacity="0" /></radialGradient></defs>
-        <Edges view={view} />
+        <Edges view={view} tiles={config.world ? WORLD : undefined} />
         <g className="map-names">{regions.map(({ n, x, y }) => <text key={n.text} x={x} y={y} className={n.sea ? "sea" : undefined}>{n.text}</text>)}</g>
         {layers.frontier && <g className="frontier">{roman.frontier.map((l, i) => <path key={i} d={path(l)} />)}</g>}
         {layers.roads && <g className="roads">{roman.roads.map((l, i) => <path key={i} d={path(l)} />)}</g>}

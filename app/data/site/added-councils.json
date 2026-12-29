@@ -248,5 +248,157 @@
   "note": "counted as the sixteenth ecumenical council by the Catholic Church, which does not accept its decree that a council stands above the pope; the Orthodox do not receive it",
   "data": "constance_1414_sees.geojson",
   "group": "latin"
+ },
+ {
+  "id": "neocaesarea-315",
+  "year": 315,
+  "name": "Council of Neocaesarea",
+  "where": "Neocaesarea · about 315",
+  "text": "A small council in Pontus, a few years before Nicaea. It is known for fifteen canons on marriage, ordination and baptism. Its list of bishops survives only in Latin and is doubted.",
+  "host": [
+   37.02,
+   40.59
+  ],
+  "receivedLabel": "Its canons received by",
+  "received": [
+   "eo",
+   "cath",
+   "oo"
+  ],
+  "note": null,
+  "data": "neocaesarea_315_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "gangra-355",
+  "year": 355,
+  "name": "Council of Gangra",
+  "where": "Gangra · about 355",
+  "text": "Thirteen bishops defended marriage and the ordinary life of the Church against the followers of Eustathius. The year is disputed, and the bishops’ towns are not recorded.",
+  "host": [
+   33.62,
+   40.6
+  ],
+  "receivedLabel": "Its canons received by",
+  "received": [
+   "eo",
+   "cath",
+   "oo"
+  ],
+  "note": null,
+  "data": "gangra_355_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "laodicea-364",
+  "year": 364,
+  "name": "Council of Laodicea",
+  "where": "Laodicea in Phrygia · about 364",
+  "text": "A council in Phrygia known only from its sixty canons on worship, fasting and the clergy. Neither its year nor the names of its bishops are recorded.",
+  "host": [
+   29.11,
+   37.84
+  ],
+  "receivedLabel": "Its canons received by",
+  "received": [
+   "eo",
+   "cath",
+   "oo"
+  ],
+  "note": "whether the list of biblical books in canon 60 belongs to the council is doubted",
+  "data": "laodicea_364_sees.geojson",
+  "group": "early"
+ },
+ {
+  "id": "carthage-419",
+  "year": 419,
+  "name": "Council of Carthage, 419",
+  "where": "Carthage · 419",
+  "text": "The great council of the African church in the time of St. Augustine. It questioned appeals to Rome and gathered 138 canons and letters, known as the African Code.",
+  "host": [
+   10.32,
+   36.85
+  ],
+  "receivedLabel": "Its canons received by",
+  "received": [
+   "eo",
+   "cath"
+  ],
+  "note": null,
+  "data": "carthage_419_sees.geojson",
+  "group": "latin"
+ },
+ {
+  "id": "orange-529",
+  "year": 529,
+  "name": "Second Council of Orange",
+  "where": "Orange · 529",
+  "text": "A small council with a long influence. Its chapters on grace and free will, drawn mostly from St. Augustine, were confirmed by Pope Boniface II.",
+  "host": [
+   4.81,
+   44.14
+  ],
+  "receivedLabel": "Its teaching received by",
+  "received": [
+   "cath"
+  ],
+  "note": "it was little known in the Middle Ages and came back into use in the sixteenth century",
+  "data": "orange_529_sees.geojson",
+  "group": "latin"
+ },
+ {
+  "id": "constantinople-843",
+  "year": 843,
+  "name": "Council of Constantinople, 843",
+  "where": "Constantinople · 843",
+  "text": "The council that ended iconoclasm for good. Its acts are lost, and the Synodikon read on the Sunday of Orthodoxy goes back to it.",
+  "host": [
+   28.97,
+   41.01
+  ],
+  "receivedLabel": "Its decision received by",
+  "received": [
+   "eo",
+   "cath"
+  ],
+  "note": null,
+  "data": "constantinople_843_sees.geojson",
+  "group": "byzantine"
+ },
+ {
+  "id": "trent-1545",
+  "year": 1545,
+  "name": "Council of Trent",
+  "where": "Trent · 1545 to 1563",
+  "text": "The council that answered the Reformation and reshaped the Roman Catholic Church. The map shows the fathers of its last period, most of them Italian.",
+  "host": [
+   11.12,
+   46.07
+  ],
+  "receivedLabel": "Received by",
+  "received": [
+   "cath"
+  ],
+  "note": null,
+  "data": "trent_1545_sees.geojson",
+  "group": "latin"
+ },
+ {
+  "id": "vatican-1869",
+  "year": 1869,
+  "name": "First Vatican Council",
+  "where": "Rome · 1869 to 1870",
+  "text": "The council that defined papal infallibility. The map shows who voted for it, the two who voted no, and the bishops who left Rome the day before.",
+  "host": [
+   12.45,
+   41.9
+  ],
+  "receivedLabel": "Received by",
+  "received": [
+   "cath"
+  ],
+  "note": null,
+  "data": "vatican_1869_sees.geojson",
+  "group": "latin"
  }
 ]

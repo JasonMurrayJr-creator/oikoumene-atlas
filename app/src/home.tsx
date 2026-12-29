@@ -7,7 +7,7 @@ import points from "../data/site/points.json";
 import { between, ease, frame, progress } from "./camera";
 import { CouncilStrip } from "./CouncilStrip";
 import { Edges } from "./Edges";
-import { extent, mercator, onScreen, relief, RELIEF, still, theme, wide, WIDE, type View } from "./ground";
+import { extent, mercator, onScreen, relief, RELIEF, still, theme, wide, WIDE, world, WORLD, type View } from "./ground";
 import { Journey } from "./Journey";
 import { Painting } from "./Painting";
 import athanasius from "./portraits/athanasius.webp";
@@ -15,10 +15,15 @@ import maximus from "./portraits/maximus.webp";
 import palamas from "./portraits/gregory-palamas.webp";
 import smallDark from "./relief/small-dark.webp";
 import smallLight from "./relief/small-light.webp";
+import smallWorldDark from "./relief/small-world-dark.webp";
+import smallWorldLight from "./relief/small-world-light.webp";
 import { churchOf, collections, councilById, councils, LIVE_SITE, pageOf, tally, tiers, type CouncilEntry } from "./site";
 import { SiteBar } from "./SiteBar";
 
 const seesOf = (id: string) => (points as unknown as Record<string, [number, number][]>)[id]!;
+/* A council whose bishops came from beyond the wide painting is shown on the whole world. */
+const EDGE = extent(WIDE);
+const groundOf = (c: CouncilEntry) => (seesOf(c.id).every((at) => { const [x, y] = mercator(...at); return x > EDGE.x0 && x < EDGE.x1 && y > EDGE.y0 && y < EDGE.y1; }) ? WIDE : WORLD);
 const total = councils.reduce((n, c) => n + c.count, 0);
 const undrawn = councils.reduce((n, c) => n + c.count - c.placed, 0);
 const unplaced = councils.reduce((n, c) => n + c.unplaced, 0);
@@ -89,7 +94,7 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
       <Ground council={current} shade={shade} />
       <div className="opening">
         <h2 id="hero-title">Go through the councils yourself</h2>
-        <p>The map holds the names on the lists of fifty councils and synods between 256 and 1672, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
+        <p>The map holds the names on the lists of fifty-eight councils and synods between 256 and 1870, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
         <p className="doors"><a className="door quiet" href="#maps">Find a council</a></p>
       </div>
       <article className="glass now-showing" aria-live={playing ? "off" : "polite"}>
@@ -111,7 +116,7 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
 
 /* All the sees of a council, clear of the words. */
 const aim = (c: CouncilEntry, width: number, height: number) =>
-  frame([...seesOf(c.id), c.host], width, height, width > 860 ? { left: Math.min(560, width * 0.4), right: 70, top: 50, bottom: 210 } : { left: 24, right: 24, top: 30, bottom: 30 });
+  frame([...seesOf(c.id), c.host], width, height, width > 860 ? { left: Math.min(560, width * 0.4), right: 70, top: 50, bottom: 210 } : { left: 24, right: 24, top: 30, bottom: 30 }, 6.3, groundOf(c));
 
 function Ground({ council, shade }: { council: CouncilEntry; shade: "dark" | "light" }) {
   const box = useRef<HTMLDivElement>(null);
@@ -128,7 +133,7 @@ function Ground({ council, shade }: { council: CouncilEntry; shade: "dark" | "li
     const start = performance.now();
     let next = requestAnimationFrame(function step(now) {
       const t = progress(now - start, 0, 1100);
-      setView(between(from, to, ease(t)));
+      setView(between(from, to, ease(t), t < 1 && from.k < 512 * 2 ** 2.4 ? WORLD : groundOf(c)));
       if (t < 1) next = requestAnimationFrame(step);
     });
     return () => cancelAnimationFrame(next);
@@ -145,14 +150,17 @@ function Ground({ council, shade }: { council: CouncilEntry; shade: "dark" | "li
     return () => watch.disconnect();
   }, [council, go]);
 
+  const far = view && view.k < 512 * 2 ** 2.4;
+  const all = far || groundOf(council) === WORLD;
   const marks = useMemo(() => seesOf(council.id).map(([lon, lat]) => ({ lon, lat })), [council]);
   return (
     <div className="ground plate" ref={box} role="img" aria-label={`Map of the sees of the ${council.name}, ${council.year}`}>
       {view && (
         <>
-          <Painting view={view} tiles={WIDE} src={wide[shade]} />
-          <Painting view={view} tiles={RELIEF} src={relief[shade]} />
-          <svg width={view.width} height={view.height} aria-hidden="true"><Edges view={view} /></svg>
+          {all && [-1, 0, 1].map((turn) => <Painting key={turn} view={{ ...view, left: view.left + turn * view.k }} tiles={WORLD} src={world[shade]} />)}
+          {!far && <Painting view={view} tiles={WIDE} src={wide[shade]} />}
+          {!far && <Painting view={view} tiles={RELIEF} src={relief[shade]} />}
+          <svg width={view.width} height={view.height} aria-hidden="true"><Edges view={view} tiles={all ? WORLD : WIDE} /></svg>
           <Lit key={council.id} view={view} marks={marks} host={council.host} name={council.where.split(/[,·]/)[0]!.trim()} />
         </>
       )}
@@ -203,10 +211,10 @@ function Lives() {
 }
 
 function Councils({ shade }: { shade: "dark" | "light" }) {
-  const small = shade === "light" ? smallLight : smallDark;
+  const small = shade === "light" ? [smallLight, smallWorldLight] as const : [smallDark, smallWorldDark] as const;
   return (
     <section className="band deep" id="maps" aria-labelledby="maps-title">
-      <h2 id="maps-title">Fifty councils and synods</h2>
+      <h2 id="maps-title">Fifty-eight councils and synods</h2>
       <p className="under">They are grouped by the churches whose history they belong to. Each opens on a map of its own, where you can look up any bishop and town.</p>
       <p className="jump">{collections.map((c) => <a key={c.id} href={`#${c.id}`}>{c.title}</a>)}</p>
       {collections.map((c) => (
@@ -226,10 +234,10 @@ function Councils({ shade }: { shade: "dark" | "light" }) {
 }
 
 const UNIT = 10000;
-const ALL = extent(WIDE);
 
-function Card({ council: c, small }: { council: CouncilEntry; small: string }) {
-  const { box, dots, host } = useMemo(() => {
+function Card({ council: c, small }: { council: CouncilEntry; small: readonly [string, string] }) {
+  const { box, dots, host, ALL } = useMemo(() => {
+    const ALL = extent(groundOf(c));
     const at = seesOf(c.id).map(([lon, lat]) => mercator(lon, lat).map((v) => v * UNIT) as [number, number]);
     const host = mercator(...c.host).map((v) => v * UNIT) as [number, number];
     const [xs, ys] = [[...at, host].map((p) => p[0]), [...at, host].map((p) => p[1])];
@@ -238,13 +246,13 @@ function Card({ council: c, small }: { council: CouncilEntry; small: string }) {
     const h = (w * 9) / 16;
     const hold = (v: number, low: number, high: number) => Math.min(high * UNIT, Math.max(low * UNIT, v));
     const box = [hold((x0 + x1 - w) / 2, ALL.x0, ALL.x1 - w / UNIT), hold((y0 + y1 - h) / 2, ALL.y0, ALL.y1 - h / UNIT), w, h];
-    return { box, host, dots: at.map(([x, y]) => `M${x.toFixed(1)},${y.toFixed(1)}h0`).join("") };
+    return { ALL, box, host, dots: at.map(([x, y]) => `M${x.toFixed(1)},${y.toFixed(1)}h0`).join("") };
   }, [c]);
   return (
     <li className="card">
       <a href={pageOf(c.id)}>
         <svg viewBox={box.map((v) => v.toFixed(1)).join(" ")} aria-hidden="true">
-          <image href={small} x={ALL.x0 * UNIT} y={ALL.y0 * UNIT} width={(ALL.x1 - ALL.x0) * UNIT} height={(ALL.y1 - ALL.y0) * UNIT} preserveAspectRatio="none" />
+          <image href={small[groundOf(c) === WORLD ? 1 : 0]} x={ALL.x0 * UNIT} y={ALL.y0 * UNIT} width={(ALL.x1 - ALL.x0) * UNIT} height={(ALL.y1 - ALL.y0) * UNIT} preserveAspectRatio="none" />
           <path className="card-dots" d={dots} /><circle className="card-host" cx={host[0]} cy={host[1]} r={box[2]! / 52} />
         </svg>
         <b className="year">{c.year}</b>

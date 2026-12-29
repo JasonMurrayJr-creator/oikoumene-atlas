@@ -1,0 +1,699 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Constantinople, 843 (March 843)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 16,
+  "total_representatives": 16,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 12,
+   "Tier B - Probable Identification": 4,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 14,
+  "party_counts": {
+   "took": 5,
+   "court": 5,
+   "deposed": 1,
+   "consulted": 1,
+   "remembered": 4
+  },
+  "primary_textual_basis": "G. P. Bithos, Methodios I, Patriarch of Constantinople (doctoral thesis, University of Durham, 2001), pp. 82–172. Theophanes Continuatus 4.2–11, in Patrologia Graeca 109, cols. 163–175. C. J. Hefele and H. Leclercq, Histoire des conciles IV.1 (1911), pp. 111–115. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each person by what the chronicles, the saints’ lives and the Synodikon say.",
+  "unmapped_entries": [
+   {
+    "name": "Arsakios",
+    "see_as_written": "a hermit",
+    "list_no": "",
+    "note": "Consulted together with St. Ioannikios. Where he lived is not said in the sources used here."
+   },
+   {
+    "name": "Isaiah",
+    "see_as_written": "a hermit",
+    "list_no": "",
+    "note": "Consulted together with St. Ioannikios. Where he lived is not said in the sources used here."
+   },
+   {
+    "name": "St. Theodore the Studite",
+    "see_as_written": "Stoudios monastery",
+    "list_no": "",
+    "note": "He died in 826 and is honoured in the Synodikon."
+   },
+   {
+    "name": "Sts. Germanos, Tarasios and Nikephoros",
+    "see_as_written": "Constantinople",
+    "list_no": "",
+    "note": "Earlier patriarchs, honoured in the Synodikon."
+   },
+   {
+    "name": "Hilarion",
+    "see_as_written": "Dalmatos monastery",
+    "list_no": "",
+    "note": "An abbot honoured in the Synodikon."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "C843-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-001",
+    "list_number": "1",
+    "name_english": "St. Methodios I of Constantinople",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Took part",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "A Sicilian monk who had been imprisoned under Michael II and Theophilos. He was made patriarch in March 843 in place of John.",
+    "party": "took",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took part."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-002",
+    "list_number": "2",
+    "name_english": "St. Theodora the Empress",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Empress",
+    "council_role": "At the imperial court",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "Regent for her son Michael III. She called the bishops and monks together, and asked them to pray for the forgiveness of her late husband Theophilos.",
+    "party": "court",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: imperial court."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-003",
+    "list_number": "3",
+    "name_english": "Theoktistos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Minister and regent",
+    "council_role": "At the imperial court",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "One of the guardians of the young emperor. He pressed for the icons to be restored.",
+    "party": "court",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: imperial court."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-004",
+    "list_number": "4",
+    "name_english": "Bardas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Brother of the empress",
+    "council_role": "At the imperial court",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "He was sent to look into the wound of the patriarch John.",
+    "party": "court",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: imperial court."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-005",
+    "list_number": "5",
+    "name_english": "Petronas",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Brother of the empress",
+    "council_role": "At the imperial court",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "Named among those at court who favoured the change.",
+    "party": "court",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: imperial court."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-006",
+    "list_number": "6",
+    "name_english": "Sergios Niketiates",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Courtier",
+    "council_role": "At the imperial court",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "Named among those at court who favoured the change.",
+    "party": "court",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: imperial court."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-007",
+    "list_number": "7",
+    "name_english": "St. Michael the Synkellos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Monk and synkellos",
+    "council_role": "Took part",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "A monk from Palestine who had been jailed for the icons. Afterwards he was abbot of the Chora monastery.",
+    "party": "took",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took part."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.97,
+     41.01
+    ]
+   },
+   "properties": {
+    "id": "C843-008",
+    "list_number": "8",
+    "name_english": "John VII the Grammarian",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Patriarch",
+    "council_role": "Deposed",
+    "contested_or_dual_claim": "",
+    "see": "Constantinople",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Constantinople",
+    "region": "Constantinople",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 41.01,
+    "longitude": 28.97,
+    "pleiades_id": "520985",
+    "pleiades_uri": "https://pleiades.stoa.org/places/520985",
+    "barrington_ref": "BAtlas 53 A2 Byzantium",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 520985; BAtlas 53 A2 Byzantium",
+    "notes": "The iconoclast patriarch. He would not agree to restore the icons, and was removed and sent away from the city.",
+    "party": "deposed",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: deposed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.71468,
+     40.42909
+    ]
+   },
+   "properties": {
+    "id": "C843-009",
+    "list_number": "9",
+    "name_english": "St. Theophanes Graptos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Took part",
+    "contested_or_dual_claim": "Identification: the chronicle read here calls him bishop of Smyrna. He is usually given as bishop of Nicaea, and is shown there.",
+    "see": "Nicaea",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.42909,
+    "longitude": 29.71468,
+    "pleiades_id": "511268",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511268",
+    "barrington_ref": "BAtlas 52 F4 Helikore/Nicaea",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 511268; BAtlas 52 F4 Helikore/Nicaea",
+    "notes": "A confessor whose face had been branded with verses under Theophilos. After the restoration he was made a metropolitan.",
+    "party": "took",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took part."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.22,
+     40.09
+    ]
+   },
+   "properties": {
+    "id": "C843-010",
+    "list_number": "10",
+    "name_english": "St. Ioannikios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Hermit",
+    "council_role": "Asked for advice",
+    "contested_or_dual_claim": "",
+    "see": "Mount Olympus in Bithynia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.09,
+    "longitude": 29.22,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175",
+    "notes": "The empress’s side asked his advice, and he named Methodios for patriarch.",
+    "party": "consulted",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: asked for advice."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.04029,
+     38.48831
+    ]
+   },
+   "properties": {
+    "id": "C843-011",
+    "list_number": "11",
+    "name_english": "Euthymios",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Honoured in the Synodikon, not present",
+    "contested_or_dual_claim": "",
+    "see": "Sardis",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 38.48831,
+    "longitude": 28.04029,
+    "pleiades_id": "550867",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550867",
+    "barrington_ref": "BAtlas 56 G5 Sardis/Hyde?",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 550867; BAtlas 56 G5 Sardis/Hyde?",
+    "notes": "He had died for the icons in 831. The Synodikon honours him.",
+    "party": "remembered",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: already dead, honoured in the Synodikon."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3424,
+     37.94016
+    ]
+   },
+   "properties": {
+    "id": "C843-012",
+    "list_number": "12",
+    "name_english": "Theophilos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Honoured in the Synodikon, not present",
+    "contested_or_dual_claim": "",
+    "see": "Ephesus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 37.94016,
+    "longitude": 27.3424,
+    "pleiades_id": "599612",
+    "pleiades_uri": "https://pleiades.stoa.org/places/599612",
+    "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "notes": "A confessor for the icons, honoured in the Synodikon.",
+    "party": "remembered",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: already dead, honoured in the Synodikon."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.88319,
+     40.38556
+    ]
+   },
+   "properties": {
+    "id": "C843-013",
+    "list_number": "13",
+    "name_english": "Emilianos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Metropolitan",
+    "council_role": "Honoured in the Synodikon, not present",
+    "contested_or_dual_claim": "",
+    "see": "Cyzicus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.38556,
+    "longitude": 27.88319,
+    "pleiades_id": "511218",
+    "pleiades_uri": "https://pleiades.stoa.org/places/511218",
+    "barrington_ref": "BAtlas 52 B4 Cyzicus",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 511218; BAtlas 52 B4 Cyzicus",
+    "notes": "A confessor for the icons, honoured in the Synodikon.",
+    "party": "remembered",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: already dead, honoured in the Synodikon."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.55,
+     40.37
+    ]
+   },
+   "properties": {
+    "id": "C843-014",
+    "list_number": "14",
+    "name_english": "St. Theophanes the Confessor",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Abbot and chronicler",
+    "council_role": "Honoured in the Synodikon, not present",
+    "contested_or_dual_claim": "",
+    "see": "Megas Agros",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Asia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.37,
+    "longitude": 28.55,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175",
+    "notes": "He died in exile in 818. The Synodikon honours him.",
+    "party": "remembered",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: already dead, honoured in the Synodikon."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.54705,
+     39.11048
+    ]
+   },
+   "properties": {
+    "id": "C843-015",
+    "list_number": "15",
+    "name_english": "St. Symeon of Lesbos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Monk",
+    "council_role": "Took part",
+    "contested_or_dual_claim": "",
+    "see": "Mytilene",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Aegean",
+    "region": "The Aegean",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.11048,
+    "longitude": 26.54705,
+    "pleiades_id": "550763",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550763",
+    "barrington_ref": "BAtlas 56 D3 Mytilene",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 550763; BAtlas 56 D3 Mytilene",
+    "notes": "A stylite of Lesbos and defender of the icons. His Life gives him a part in choosing Methodios. He held no see and is shown at the chief town of his island.",
+    "party": "took",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took part."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "C843-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.54705,
+     39.11048
+    ]
+   },
+   "properties": {
+    "id": "C843-016",
+    "list_number": "16",
+    "name_english": "St. George of Lesbos",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Took part",
+    "contested_or_dual_claim": "",
+    "see": "Mytilene",
+    "see_variants": "No variant recorded",
+    "province_or_country": "The Aegean",
+    "region": "The Aegean",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Greece",
+    "latitude": 39.11048,
+    "longitude": 26.54705,
+    "pleiades_id": "550763",
+    "pleiades_uri": "https://pleiades.stoa.org/places/550763",
+    "barrington_ref": "BAtlas 56 D3 Mytilene",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175; Pleiades 550763; BAtlas 56 D3 Mytilene",
+    "notes": "Brother of St. Symeon and, by the usual account, bishop of Mytilene after the restoration. One of the Lives names him among those who worked for the icons.",
+    "party": "took",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: took part."
+   }
+  }
+ ]
+}

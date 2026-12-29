@@ -8,7 +8,8 @@ the Natural Earth 1:10m files ne_10m_land, ne_10m_minor_islands, ne_10m_lakes an
 ne_10m_rivers_lake_centerlines (.geojson, from github.com/nvkelso/natural-earth-vector).
 Elevation tiles are fetched into WORK_DIR/tiles from Terrain Tiles on AWS.
 
-Writes src/relief/*.webp and data/geography/atlas-lines.json. Modern reservoirs are left out.
+Writes src/relief/*.webp, data/geography/atlas-lines.json and data/geography/world-lines.json.
+Modern reservoirs are left out. To make only some of the paintings, name them after WORK_DIR.
 """
 import json
 import math
@@ -26,7 +27,9 @@ APP = Path(__file__).resolve().parent.parent
 TILES = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium"
 # name: zoom, first column, first row, columns, rows, width of the soft edge. src/BaseMap.tsx repeats these.
 # "wide" lies under the others and reaches from Britain to Aksum.
-PAINTINGS = {"wide": (6, 25, 18, 19, 13, 0), "relief": (7, 66, 44, 16, 10, 240), "aegean": (9, 286, 189, 14, 8, 200)}
+PAINTINGS = {"wide": (6, 25, 18, 19, 13, 0), "relief": (7, 66, 44, 16, 10, 240), "aegean": (9, 286, 189, 14, 8, 200),
+             # "world" is only loaded by councils whose bishops came from every continent.
+             "world": (4, 0, 2, 16, 10, 0)}
 
 
 def elevation(work, z, x0, y0, nx, ny):
@@ -64,6 +67,7 @@ def features(work, name):
 
 def land_mask(work, z, x0, y0, w, h):
     world = 256 * 2 ** z
+    everywhere = w == world
 
     def pixel(p):
         lat = math.radians(max(-84, min(84, p[1])))
@@ -78,7 +82,7 @@ def land_mask(work, z, x0, y0, w, h):
                 continue
             for polygon in g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]:
                 xs, ys = [p[0] for p in polygon[0]], [p[1] for p in polygon[0]]
-                if max(xs) < -41 or min(xs) > 69 or max(ys) < 4 or min(ys) > 63:
+                if not everywhere and (max(xs) < -41 or min(xs) > 69 or max(ys) < 4 or min(ys) > 63):
                     continue
                 draw.polygon([pixel(p) for p in polygon[0]], fill=value)
                 for hole in polygon[1:]:
@@ -117,7 +121,7 @@ def paint(work, name):
         gx, gy, a = gx / metres * lift, gy / metres * lift, math.radians(azimuth)
         return (-gx * math.sin(a) * 0.7071 + gy * math.cos(a) * 0.7071 + 0.7071) / np.sqrt(1 + gx * gx + gy * gy)
 
-    lift = 3.0 if fine else 4.2
+    lift = 3.0 if fine else 4.2 if z > 5 else 10.0
     light = 0.55 * shade(land, 315, lift) + 0.2 * shade(land, 270, lift) + 0.25 * shade(blur(land, 14 if fine else 5), 330, lift * 1.8) - 0.7071
     depth = blur(np.minimum(dem, 0), 14 if fine else 4)
     shore = np.clip(blur(mask, 50 if fine else 14) * 1.9, 0, 1)[..., None]
@@ -141,7 +145,18 @@ def paint(work, name):
             across, down = (np.minimum(np.arange(n), np.arange(n)[::-1]) / edge for n in (w, h))
             alpha = np.clip(np.minimum(across[None], down[:, None]), 0, 1)
             image.putalpha(Image.fromarray((alpha * alpha * (3 - 2 * alpha) * 255).astype(np.uint8)))
-        image.save(APP / "src" / "relief" / f"{name}-{theme}.webp", quality=80 if theme == "dark" else 78, method=4)
+        image.save(APP / "src" / "relief" / f"{name}-{theme}.webp", quality=(80 if theme == "dark" else 78) - (8 if name == "world" else 0), method=4)
+        if name == "world":  # The small picture behind the card of the home page.
+            image.convert("RGB").resize((960, 600), Image.LANCZOS).save(APP / "src" / "relief" / f"small-world-{theme}.webp", quality=70, method=6)
+
+
+def cut_world_lines(work):
+    """The coasts beyond the reach of atlas-lines.json, cut coarsely, for the map of the whole world."""
+    area = box(-179.99, -62, 179.99, 78).difference(box(-39, 5.7, 67, 61.5))
+    ground = unary_union([shape(f["geometry"]).buffer(0) for f in features(work, "land")]).intersection(area)
+    coast = ground.boundary.difference(area.boundary.buffer(1e-6)).simplify(0.05)
+    rows = [[[round(x, 2), round(y, 2)] for x, y in g.coords] for g in getattr(coast, "geoms", [coast]) if g.length > 1]
+    (APP / "data" / "geography" / "world-lines.json").write_text(json.dumps({"coast": rows}, separators=(",", ":")))
 
 
 def cut_lines(work):
@@ -167,10 +182,14 @@ def cut_lines(work):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    if len(sys.argv) < 2:
         sys.exit(__doc__)
     folder = Path(sys.argv[1])
     (APP / "src" / "relief").mkdir(exist_ok=True)
-    cut_lines(folder)
-    for painting in PAINTINGS:
+    wanted = sys.argv[2:] or list(PAINTINGS)
+    if not sys.argv[2:]:
+        cut_lines(folder)
+    if "world" in wanted:
+        cut_world_lines(folder)
+    for painting in wanted:
         paint(folder, painting)

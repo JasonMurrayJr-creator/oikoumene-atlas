@@ -2,10 +2,13 @@
    It knows nothing of MapLibre, so the home page can use it without loading that library. */
 import wideDark from "./relief/wide-dark.webp";
 import wideLight from "./relief/wide-light.webp";
+import worldDark from "./relief/world-dark.webp";
+import worldLight from "./relief/world-light.webp";
 import reliefDark from "./relief/relief-dark.webp";
 import reliefLight from "./relief/relief-light.webp";
 
 export const wide = { dark: wideDark, light: wideLight };
+export const world = { dark: worldDark, light: worldLight };
 export const relief = { dark: reliefDark, light: reliefLight };
 export const theme = (): "dark" | "light" => (document.documentElement.dataset.theme === "light" ? "light" : "dark");
 export const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -25,7 +28,9 @@ export const onScreen = (v: View, p: { lon: number; lat: number }): [number, num
 export const WIDE = [6, 25, 18, 19, 13] as const;
 export const RELIEF = [7, 66, 44, 16, 10] as const;
 export const AEGEAN = [9, 286, 189, 14, 8] as const;
-export type Tiles = typeof WIDE | typeof RELIEF | typeof AEGEAN;
+/* Lies under the others, only on the maps of councils that drew bishops from every continent. */
+export const WORLD = [4, 0, 2, 16, 10] as const;
+export type Tiles = typeof WORLD | typeof WIDE | typeof RELIEF | typeof AEGEAN;
 export const extent = ([z, x, y, w, h]: Tiles) => ({ x0: x / 2 ** z, y0: y / 2 ** z, x1: (x + w) / 2 ** z, y1: (y + h) / 2 ** z });
 export const lngLat = (x: number, y: number): [number, number] => [x * 360 - 180, (Math.atan(Math.sinh(Math.PI * (1 - 2 * y))) * 180) / Math.PI];
 export const corners = (tiles: Tiles) => {

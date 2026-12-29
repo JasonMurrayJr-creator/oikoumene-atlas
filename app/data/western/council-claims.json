@@ -366,5 +366,104 @@
     "says": "Sessions ran from 16 November 1414 to 22 April 1418, after the opening on 5 November 1414."
    }
   ]
+ },
+ {
+  "id": "claim:carthage-419-took-place",
+  "entity": "event:carthage-419",
+  "attribute": "took_place",
+  "place": "place:carthage",
+  "time": {
+   "from": 419.39,
+   "to": 419.92,
+   "label": "25 and 30 May 419"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:percival-1900",
+    "locator": "pp. 441–505",
+    "role": "supports",
+    "access": "read",
+    "says": "The two sessions were on 25 and 30 May 419, and the letters to Pope Boniface go on to 26 November."
+   }
+  ]
+ },
+ {
+  "id": "claim:orange-529-took-place",
+  "entity": "event:orange-529",
+  "attribute": "took_place",
+  "place": "place:orange",
+  "time": {
+   "from": 529.5,
+   "to": 529.51,
+   "label": "3 July 529"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:maassen-1893",
+    "locator": "p. 53",
+    "role": "supports",
+    "access": "read",
+    "says": "St. Caesarius dates his signature 3 July, in the consulship of Decius the younger, which is 529."
+   }
+  ]
+ },
+ {
+  "id": "claim:trent-1545-took-place",
+  "entity": "event:trent-1545",
+  "attribute": "took_place",
+  "place": "place:trent",
+  "time": {
+   "from": 1545.95,
+   "to": 1563.93,
+   "label": "13 December 1545 to 4 December 1563"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:hefele-leclercq-9-1",
+    "locator": "p. 222",
+    "role": "supports",
+    "access": "read",
+    "says": "The council opened on 13 December 1545."
+   },
+   {
+    "source": "source:canones-tridentini-1854",
+    "locator": "pp. 205–208",
+    "role": "supports",
+    "access": "read",
+    "says": "It closed on 4 December 1563."
+   }
+  ]
+ },
+ {
+  "id": "claim:vatican-1869-took-place",
+  "entity": "event:vatican-1869",
+  "attribute": "took_place",
+  "place": "place:vatican",
+  "time": {
+   "from": 1869.94,
+   "to": 1870.8,
+   "label": "8 December 1869 to 20 October 1870"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:collectio-lacensis-7",
+    "locator": "cols. 482–497",
+    "role": "supports",
+    "access": "read",
+    "says": "The council opened on 8 December 1869, held its last solemn session on 18 July 1870 and was suspended on 20 October."
+   }
+  ]
  }
 ]

@@ -246,6 +246,54 @@
   "citation": "Bishop Ukhtanes of Sebastia, History of Armenia, Part II: History of the Severance of the Georgians from the Armenians, trans. Z. Arzoumanian (Fort Lauderdale, 1985)."
  },
  {
+  "id": "source:mansi-2",
+  "kind": "primary",
+  "short": "Mansi II",
+  "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (Florence, 1759). Greek and Latin text."
+ },
+ {
+  "id": "source:fourth-century-gangra",
+  "kind": "scholarship",
+  "short": "Council of Gangra (fourthcentury.com)",
+  "citation": "Council of Gangra (AD 355), in Fourth Century Christianity, a website of Wisconsin Lutheran College and Asia-Pacific Theological Seminary, www.fourthcentury.com. It reports T. D. Barnes, The Date of the Council of Gangra, Journal of Theological Studies 40 (1989), 121-124, which was not read for this atlas."
+ },
+ {
+  "id": "source:canones-tridentini-1854",
+  "kind": "primary",
+  "short": "Canons and Decrees of Trent",
+  "citation": "Canones et decreta sacrosancti oecumenici Concilii Tridentini, 5th stereotype ed. (Leipzig: Bernhard Tauchnitz, 1854). Latin text."
+ },
+ {
+  "id": "source:hefele-leclercq-9-1",
+  "kind": "scholarship",
+  "short": "Histoire des conciles IX.1",
+  "citation": "C. J. Hefele and H. Leclercq, Histoire des conciles, vol. IX, part 1, Concile de Trente, by P. Richard (Paris: Letouzey et Ané, 1930). In French."
+ },
+ {
+  "id": "source:hefele-leclercq-10-1",
+  "kind": "scholarship",
+  "short": "Histoire des conciles X.1",
+  "citation": "C. J. Hefele and H. Leclercq, Histoire des conciles, vol. X, part 1, Les décrets du concile de Trente, by A. Michel (Paris: Letouzey et Ané, 1938). In French."
+ },
+ {
+  "id": "source:collectio-lacensis-7",
+  "kind": "primary",
+  "short": "Acts of the First Vatican Council",
+  "citation": "Acta et decreta sacrosancti oecumenici Concilii Vaticani, Acta et decreta sacrorum conciliorum recentiorum, Collectio Lacensis 7 (Freiburg im Breisgau: Herder, 1892). Latin text."
+ },
+ {
+  "id": "source:pg-109-theophanes-continuatus",
+  "kind": "primary",
+  "short": "Theophanes Continuatus (Migne)",
+  "citation": "Theophanes Continuatus, Chronographia, ed. J.-P. Migne, Patrologia Graeca 109 (Paris, 1863). Greek and Latin text."
+ },
+ {
+  "id": "source:bithos-2001",
+  "kind": "scholarship",
+  "short": "Bithos, Methodios I",
+  "citation": "G. P. Bithos, Methodios I, Patriarch of Constantinople: Churchman, Politician and Confessor for the Faith (doctoral thesis, University of Durham, 2001). etheses.durham.ac.uk/id/eprint/4239."
+ },
+ {
   "id": "source:garitte-1952",
   "kind": "scholarship",
   "short": "Garitte, La Narratio de rebus Armeniae",

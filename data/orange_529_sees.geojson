@@ -1,0 +1,601 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Second Council of Orange (3 July 529)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 13,
+  "total_representatives": 13,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 11,
+   "Tier B - Probable Identification": 2,
+   "Tier C - Unidentified / Regional Placement": 0
+  },
+  "pleiades_verified": 12,
+  "party_counts": {
+   "president": 1,
+   "bishop": 11,
+   "lay": 1
+  },
+  "primary_textual_basis": "F. Maassen, Concilia aevi Merovingici, Monumenta Germaniae Historica, Concilia 1 (Hanover: Hahn, 1893), pp. 44–54, with the editor’s notes for the sees. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each person by his signature.",
+  "unmapped_entries": [
+   {
+    "name": "Eucherius",
+    "see_as_written": "not known",
+    "list_no": "9",
+    "note": "A second bishop of this name. Two of the manuscript families leave him out."
+   },
+   {
+    "name": "Principius",
+    "see_as_written": "not known",
+    "list_no": "13",
+    "note": "The edition gives no see for him."
+   },
+   {
+    "name": "Syagrius",
+    "see_as_written": "layman",
+    "list_no": "",
+    "note": "A nobleman who signed after the bishops."
+   },
+   {
+    "name": "Cariattho",
+    "see_as_written": "layman",
+    "list_no": "",
+    "note": "A nobleman who signed after the bishops."
+   },
+   {
+    "name": "Opilio",
+    "see_as_written": "layman",
+    "list_no": "",
+    "note": "A nobleman who signed after the bishops."
+   },
+   {
+    "name": "Marcellus",
+    "see_as_written": "layman",
+    "list_no": "",
+    "note": "A nobleman who signed after the bishops."
+   },
+   {
+    "name": "Pantagathus",
+    "see_as_written": "layman",
+    "list_no": "",
+    "note": "A nobleman who signed after the bishops."
+   },
+   {
+    "name": "Namatius",
+    "see_as_written": "layman",
+    "list_no": "",
+    "note": "A nobleman who signed after the bishops."
+   },
+   {
+    "name": "Deodatus",
+    "see_as_written": "layman",
+    "list_no": "",
+    "note": "A nobleman who signed after the bishops."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "O529-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6308,
+     43.67762
+    ]
+   },
+   "properties": {
+    "id": "O529-001",
+    "list_number": "1",
+    "name_english": "St. Caesarius of Arles",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Presided",
+    "contested_or_dual_claim": "",
+    "see": "Arles",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.67762,
+    "longitude": 4.6308,
+    "pleiades_id": "148217",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148217",
+    "barrington_ref": "BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 148217; BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "notes": "He presided, wrote the closing statement of faith, and kept the original in the archive of his church.",
+    "party": "president",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: president."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.04756,
+     44.05206
+    ]
+   },
+   "properties": {
+    "id": "O529-002",
+    "list_number": "2",
+    "name_english": "Julianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Carpentras",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.05206,
+    "longitude": 5.04756,
+    "pleiades_id": "148036",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148036",
+    "barrington_ref": "BAtlas 15 E1 Carpentorate/*Forum Neronis",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 148036; BAtlas 15 E1 Carpentorate/*Forum Neronis",
+    "notes": "He signs as “Julianus, a sinner”.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.93103,
+     43.1251
+    ]
+   },
+   "properties": {
+    "id": "O529-003",
+    "list_number": "3",
+    "name_english": "St. Cyprian of Toulon",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Toulon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.1251,
+    "longitude": 5.93103,
+    "pleiades_id": "157936",
+    "pleiades_uri": "https://pleiades.stoa.org/places/157936",
+    "barrington_ref": "BAtlas 16 A3 Telo Martius",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 157936; BAtlas 16 A3 Telo Martius",
+    "notes": "The Life of St. Caesarius praises his defence of the teaching on grace at Valence.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.03417,
+     43.82988
+    ]
+   },
+   "properties": {
+    "id": "O529-004",
+    "list_number": "4",
+    "name_english": "Fylagrius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Cavaillon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.82988,
+    "longitude": 5.03417,
+    "pleiades_id": "148027",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148027",
+    "barrington_ref": "BAtlas 15 E2 Cabellio",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 148027; BAtlas 15 E2 Cabellio",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.809,
+     43.948
+    ]
+   },
+   "properties": {
+    "id": "O529-005",
+    "list_number": "5",
+    "name_english": "Eucherius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Avignon",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.948,
+    "longitude": 4.809,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54",
+    "notes": "Two bishops called Eucherius sign one after the other. The see of the second is unknown.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.07335,
+     44.24039
+    ]
+   },
+   "properties": {
+    "id": "O529-006",
+    "list_number": "6",
+    "name_english": "Alethius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Vaison",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.24039,
+    "longitude": 5.07335,
+    "pleiades_id": "148228",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148228",
+    "barrington_ref": "BAtlas 15 E1 Vasio",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 148228; BAtlas 15 E1 Vasio",
+    "notes": "Vaison held its own council later in the same year.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.76699,
+     44.34954
+    ]
+   },
+   "properties": {
+    "id": "O529-007",
+    "list_number": "7",
+    "name_english": "Heraclius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Saint-Paul-Trois-Châteaux",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.34954,
+    "longitude": 4.76699,
+    "pleiades_id": "167855",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167855",
+    "barrington_ref": "BAtlas 17 D5 Noiomagos/Col. Augusta Tricastinorum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 167855; BAtlas 17 D5 Noiomagos/Col. Augusta Tricastinorum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.80792,
+     44.13679
+    ]
+   },
+   "properties": {
+    "id": "O529-008",
+    "list_number": "8",
+    "name_english": "Vindimialis",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Orange",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Viennensis",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.13679,
+    "longitude": 4.80792,
+    "pleiades_id": "148054",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148054",
+    "barrington_ref": "BAtlas 15 D1 Col. Arausio",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 148054; BAtlas 15 D1 Col. Arausio",
+    "notes": "Bishop of the city where the council met.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0759,
+     44.55988
+    ]
+   },
+   "properties": {
+    "id": "O529-009",
+    "list_number": "9",
+    "name_english": "Constantius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Gap",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Narbonensis Secunda",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 44.55988,
+    "longitude": 6.0759,
+    "pleiades_id": "167954",
+    "pleiades_uri": "https://pleiades.stoa.org/places/167954",
+    "barrington_ref": "BAtlas 17 G4 Vappincum",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 167954; BAtlas 17 G4 Vappincum",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.44541,
+     43.52623
+    ]
+   },
+   "properties": {
+    "id": "O529-010",
+    "list_number": "10",
+    "name_english": "Maximus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Aix-en-Provence",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Narbonensis Secunda",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.52623,
+    "longitude": 5.44541,
+    "pleiades_id": "148053",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148053",
+    "barrington_ref": "BAtlas 15 E2 Col. Aquae Sextiae",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 148053; BAtlas 15 E2 Col. Aquae Sextiae",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39368,
+     43.87657
+    ]
+   },
+   "properties": {
+    "id": "O529-011",
+    "list_number": "11",
+    "name_english": "Praetextatus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Apt",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Narbonensis Secunda",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.87657,
+    "longitude": 5.39368,
+    "pleiades_id": "147993",
+    "pleiades_uri": "https://pleiades.stoa.org/places/147993",
+    "barrington_ref": "BAtlas 15 E2 Apta Iulia",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 147993; BAtlas 15 E2 Apta Iulia",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.73603,
+     43.43283
+    ]
+   },
+   "properties": {
+    "id": "O529-012",
+    "list_number": "12",
+    "name_english": "Lupercianus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Signed",
+    "contested_or_dual_claim": "",
+    "see": "Fréjus",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Narbonensis Secunda",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.43283,
+    "longitude": 6.73603,
+    "pleiades_id": "157836",
+    "pleiades_uri": "https://pleiades.stoa.org/places/157836",
+    "barrington_ref": "BAtlas 16 C3 Col. Forum Iulii",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 157836; BAtlas 16 C3 Col. Forum Iulii",
+    "notes": "No further note on this signer in the sources used for this map.",
+    "party": "bishop",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: bishop who signed."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "O529-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6308,
+     43.67762
+    ]
+   },
+   "properties": {
+    "id": "O529-013",
+    "list_number": "13",
+    "name_english": "Liberius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Praetorian prefect of Gaul",
+    "council_role": "Signed as a layman",
+    "contested_or_dual_claim": "",
+    "see": "Arles",
+    "see_variants": "Petrus Marcellinus Felix Liberius",
+    "province_or_country": "Prefecture of Gaul",
+    "region": "Provence and the lower Rhône",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "France",
+    "latitude": 43.67762,
+    "longitude": 4.6308,
+    "pleiades_id": "148217",
+    "pleiades_uri": "https://pleiades.stoa.org/places/148217",
+    "barrington_ref": "BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "Maassen, Concilia aevi Merovingici, pp. 53–54; Pleiades 148217; BAtlas 15 D2 Theline/Col. Arelate/Constantina",
+    "notes": "He built the church whose dedication brought the bishops together. Shown at Arles, the seat of his office.",
+    "party": "lay",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: layman who signed."
+   }
+  }
+ ]
+}

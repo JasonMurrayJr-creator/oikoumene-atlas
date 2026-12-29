@@ -1,22 +1,22 @@
 {
  "claims": {
-  "total": 2079,
+  "total": 2578,
   "status": {
-   "candidate": 1583,
+   "candidate": 2082,
    "under_review": 496
   },
   "assessment": {
-   "attested": 1886,
-   "uncertain": 53,
+   "attested": 2384,
+   "uncertain": 54,
    "inferred": 59,
    "disputed": 66,
    "strongly_supported": 15
   }
  },
  "evidence": {
-  "total": 2455,
+  "total": 2976,
   "access": {
-   "read": 2431,
+   "read": 2952,
    "cited_via": 21,
    "catalogue_only": 2,
    "legacy_unchecked": 1
@@ -54,6 +54,10 @@
   {
    "kind": "critical_edition",
    "citation": "A. Werminghoff, ed., Concilia aevi Karolini, part 1, Monumenta Germaniae Historica, Concilia 2.1 (Hanover and Leipzig: Hahn, 1906). Latin text."
+  },
+  {
+   "kind": "primary",
+   "citation": "Acta et decreta sacrosancti oecumenici Concilii Vaticani, Acta et decreta sacrorum conciliorum recentiorum, Collectio Lacensis 7 (Freiburg im Breisgau: Herder, 1892). Latin text."
   },
   {
    "kind": "scholarship",
@@ -173,6 +177,14 @@
   },
   {
    "kind": "scholarship",
+   "citation": "C. J. Hefele and H. Leclercq, Histoire des conciles, vol. IX, part 1, Concile de Trente, by P. Richard (Paris: Letouzey et Ané, 1930). In French."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "C. J. Hefele and H. Leclercq, Histoire des conciles, vol. X, part 1, Les décrets du concile de Trente, by A. Michel (Paris: Letouzey et Ané, 1938). In French."
+  },
+  {
+   "kind": "scholarship",
    "citation": "C. J. Hefele, A History of the Christian Councils, vol. 1, to the Close of the Council of Nicaea, A.D. 325, trans. W. R. Clark, 2nd ed. (Edinburgh: T. & T. Clark, 1894). Public domain."
   },
   {
@@ -224,6 +236,10 @@
    "citation": "C. Kappes, \"Mark of Ephesus, the Council of Florence, and the Roman Papacy\", in J. Chryssavgis, ed., Primacy in the Church, vol. 1 (Yonkers, NY: St Vladimir's Seminary Press, 2016), pp. 109-150."
   },
   {
+   "kind": "primary",
+   "citation": "Canones et decreta sacrosancti oecumenici Concilii Tridentini, 5th stereotype ed. (Leipzig: Bernhard Tauchnitz, 1854). Latin text."
+  },
+  {
    "kind": "scholarship",
    "citation": "Charles Kannengiesser, “Arius and the Arians,” Theological Studies 44 (1983), pp. 456-475."
   },
@@ -242,6 +258,10 @@
   {
    "kind": "reference",
    "citation": "Coptic Synaxarium, commemorations for 7 Tout and 7 Mesra, https://copticchurch.net/synaxarium/1_7.html and https://copticchurch.net/synaxarium/12_7.html."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "Council of Gangra (AD 355), in Fourth Century Christianity, a website of Wisconsin Lutheran College and Asia-Pacific Theological Seminary, www.fourthcentury.com. It reports T. D. Barnes, The Date of the Council of Gangra, Journal of Theological Studies 40 (1989), 121-124, which was not read for this atlas."
   },
   {
    "kind": "scholarship",
@@ -294,6 +314,10 @@
   {
    "kind": "scholarship",
    "citation": "G. Garitte, ed., La Narratio de rebus Armeniae, Corpus Scriptorum Christianorum Orientalium 132, Subsidia 4 (Louvain, 1952). In French."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "G. P. Bithos, Methodios I, Patriarch of Constantinople: Churchman, Politician and Confessor for the Faith (doctoral thesis, University of Durham, 2001). etheses.durham.ac.uk/id/eprint/4239."
   },
   {
    "kind": "translation",
@@ -362,6 +386,10 @@
   {
    "kind": "primary",
    "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 11 (Florence, 1765). Greek and Latin text."
+  },
+  {
+   "kind": "primary",
+   "citation": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (Florence, 1759). Greek and Latin text."
   },
   {
    "kind": "primary",
@@ -609,6 +637,10 @@
   },
   {
    "kind": "primary",
+   "citation": "Theophanes Continuatus, Chronographia, ed. J.-P. Migne, Patrologia Graeca 109 (Paris, 1863). Greek and Latin text."
+  },
+  {
+   "kind": "primary",
    "citation": "Third Council of Toledo, in the Collectio canonum ascribed to St. Isidore, ed. J.-P. Migne, Patrologia Latina 84 (Paris, 1850), cols. 341-364. Latin text."
   },
   {
@@ -662,6 +694,12 @@
    "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), read church by church by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas."
   },
   {
+   "id": "neocaesarea-315",
+   "name": "Council of Neocaesarea",
+   "year": 315,
+   "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (1759), col. 548, for the names. H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 79–86, and C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 222–230, for the canons and the date. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "nicaea-325",
    "name": "First Council of Nicaea",
    "year": 325,
@@ -680,6 +718,12 @@
    "basis": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops); and Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis); read name by name by this atlas, with the corrections of corrupt names in Migne's notes, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas."
   },
   {
+   "id": "gangra-355",
+   "name": "Council of Gangra",
+   "year": 355,
+   "basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The towns are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "ariminum-359",
    "name": "Council of Ariminum",
    "year": 359,
@@ -690,6 +734,12 @@
    "name": "Council of Seleucia",
    "year": 359,
    "basis": "St. Epiphanius, Panarion 73.26 (ed. Holl, GCS 37, pp. 299–301; trans. F. Williams), for the signers of the creed of Acacius. Socrates, Church History 2.39–42, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 261–271, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
+   "id": "laodicea-364",
+   "name": "Council of Laodicea",
+   "year": 364,
+   "basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 123–160, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 295–325. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "constantinople-381",
@@ -708,6 +758,12 @@
    "name": "Conference of Carthage",
    "year": 411,
    "basis": "Gesta collationis Carthaginensis, first session, roll calls of both sides, with the notes of L. E. Du Pin, in J.-P. Migne, Patrologia Latina 11 (Paris 1845), read name by name by this atlas, with Du Pin's identifications, which are marked where uncertain. Places from the Pleiades Gazetteer and the Barrington Atlas; sees whose site is not known are listed and not placed."
+  },
+  {
+   "id": "carthage-419",
+   "name": "Council of Carthage, 419",
+   "year": 419,
+   "basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 437–510, with the list of deputies on pp. 503–504, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 462–481. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "dadisho-424",
@@ -768,6 +824,12 @@
    "name": "Council of Epaone",
    "year": 517,
    "basis": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, read name by name by this atlas. Places from the Pleiades Gazetteer and the Barrington Atlas; sees that cannot be identified are listed and not placed."
+  },
+  {
+   "id": "orange-529",
+   "name": "Second Council of Orange",
+   "year": 529,
+   "basis": "F. Maassen, Concilia aevi Merovingici, Monumenta Germaniae Historica, Concilia 1 (Hanover: Hahn, 1893), pp. 44–54, with the editor’s notes for the sees. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
    "id": "orleans-549",
@@ -872,6 +934,12 @@
    "basis": "A. Werminghoff, ed., Concilia aevi Karolini, MGH Concilia 2.1 (Hanover and Leipzig 1906), pp. 110–171, with C. J. Hefele and H. Leclercq, Histoire des conciles III.2 (Paris 1910), pp. 1045–1060. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
   },
   {
+   "id": "constantinople-843",
+   "name": "Council of Constantinople, 843",
+   "year": 843,
+   "basis": "G. P. Bithos, Methodios I, Patriarch of Constantinople (doctoral thesis, University of Durham, 2001), pp. 82–172. Theophanes Continuatus 4.2–11, in Patrologia Graeca 109, cols. 163–175. C. J. Hefele and H. Leclercq, Histoire des conciles IV.1 (1911), pp. 111–115. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
    "id": "constantinople-869",
    "name": "Council of Constantinople",
    "year": 869,
@@ -920,6 +988,12 @@
    "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI, bishops only, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset."
   },
   {
+   "id": "trent-1545",
+   "name": "Council of Trent",
+   "year": 1545,
+   "basis": "Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig: Tauchnitz, 1854), catalogue on pp. 329–338, with C. J. Hefele and H. Leclercq, Histoire des conciles IX.1 and X.1, for the course of the council. The catalogue is in Latin. The names are given here in the man’s own language where that is known. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town. Modern towns are placed from GeoNames (CC BY 4.0)."
+  },
+  {
    "id": "constantinople-1590",
    "name": "Synod of Constantinople",
    "year": 1590,
@@ -936,6 +1010,12 @@
    "name": "Synod of Jerusalem",
    "year": 1672,
    "basis": "J. N. W. B. Robertson, trans., The Acts and Decrees of the Synod of Jerusalem (London 1899), pp. 173–181, read signature by signature by this atlas. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town."
+  },
+  {
+   "id": "vatican-1869",
+   "name": "First Vatican Council",
+   "year": 1869,
+   "basis": "Acta et decreta sacrosancti oecumenici Concilii Vaticani, Collectio Lacensis 7 (Freiburg: Herder, 1892), cols. 488–496, for those at the fourth session, and cols. 994–995 for the letter of 17 July 1870. J. D. Mansi and others, Sacrorum conciliorum nova et amplissima collectio, vol. 53 (Arnhem and Leipzig, 1927), for what seven of the bishops did before and after the vote. The other short notes on a man’s life or on where he lived are background and do not come from these lists. The names are Latin in the source and are given here in the man’s own language where that is known. Mission bishops are shown at a chief town of their mission. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town. Modern towns are placed from GeoNames (CC BY 4.0)."
   }
  ],
  "corrections": [

@@ -1,0 +1,314 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Council of Gangra (Date disputed, about 340 to 376)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 6,
+  "total_representatives": 6,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 1,
+   "Tier B - Probable Identification": 0,
+   "Tier C - Unidentified / Regional Placement": 5
+  },
+  "pleiades_verified": 6,
+  "party_counts": {
+   "match": 5,
+   "judged": 1
+  },
+  "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The towns are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "party_method": "Each person by what the council’s letter says.",
+  "unmapped_entries": [
+   {
+    "name": "Eusebius",
+    "see_as_written": "none given",
+    "list_no": "1",
+    "note": "First of the senders. Often thought to be Eusebius of Nicomedia, which would put the council before the end of 341."
+   },
+   {
+    "name": "Aelian",
+    "see_as_written": "none given",
+    "list_no": "2",
+    "note": "A sender of the council’s letter."
+   },
+   {
+    "name": "Eugenius",
+    "see_as_written": "none given",
+    "list_no": "3",
+    "note": "A sender of the council’s letter."
+   },
+   {
+    "name": "Olympius",
+    "see_as_written": "none given",
+    "list_no": "4",
+    "note": "A sender of the council’s letter."
+   },
+   {
+    "name": "Gregory",
+    "see_as_written": "none given",
+    "list_no": "6",
+    "note": "A sender of the council’s letter."
+   },
+   {
+    "name": "Pappus",
+    "see_as_written": "none given",
+    "list_no": "8",
+    "note": "A sender of the council’s letter."
+   },
+   {
+    "name": "Hypatius",
+    "see_as_written": "none given",
+    "list_no": "10",
+    "note": "A sender of the council’s letter."
+   },
+   {
+    "name": "Bassus",
+    "see_as_written": "none given",
+    "list_no": "13",
+    "note": "A sender of the council’s letter."
+   }
+  ],
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "G355-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.14304,
+     42.02578
+    ]
+   },
+   "properties": {
+    "id": "G355-001",
+    "list_number": "1",
+    "name_english": "Proaeresius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "see": "Sinope",
+    "see_variants": "Prohaeresius",
+    "province_or_country": "Paphlagonia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 42.02578,
+    "longitude": 35.14304,
+    "pleiades_id": "857321",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857321",
+    "barrington_ref": "BAtlas 87 A2 Sinope",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Percival, NPNF 2nd series 14, p. 91; Hefele, History of the Councils 2, pp. 325–327; Pleiades 857321; BAtlas 87 A2 Sinope",
+    "notes": "A sender of the council’s letter. The letter gives no sees. A Prohaeresius of Sinope stands among the eastern bishops of 343.",
+    "party": "match",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: sender of the letter, town uncertain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "G355-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.16492,
+     40.8121
+    ]
+   },
+   "properties": {
+    "id": "G355-002",
+    "list_number": "2",
+    "name_english": "Philetus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "Identification: a match by name only, and the list of 343 has two bishops called Philetus, at Cratia and at Iuliopolis.",
+    "see": "Cratia",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Paphlagonia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.8121,
+    "longitude": 32.16492,
+    "pleiades_id": "844991",
+    "pleiades_uri": "https://pleiades.stoa.org/places/844991",
+    "barrington_ref": "BAtlas 86 C3 Krateia/Flaviopolis/*Agrippeia?",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Percival, NPNF 2nd series 14, p. 91; Hefele, History of the Councils 2, pp. 325–327; Pleiades 844991; BAtlas 86 C3 Krateia/Flaviopolis/*Agrippeia?",
+    "notes": "A sender of the council’s letter. The letter gives no sees. The list of 343 has a Philetus of Cratia and another of Iuliopolis in Galatia, so either could be meant.",
+    "party": "match",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: sender of the letter, town uncertain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "G355-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.89019,
+     40.30388
+    ]
+   },
+   "properties": {
+    "id": "G355-003",
+    "list_number": "3",
+    "name_english": "Bithynicus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "see": "Zela",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Pontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.30388,
+    "longitude": 35.89019,
+    "pleiades_id": "857382",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857382",
+    "barrington_ref": "BAtlas 87 A4 Zela",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Percival, NPNF 2nd series 14, p. 91; Hefele, History of the Councils 2, pp. 325–327; Pleiades 857382; BAtlas 87 A4 Zela",
+    "notes": "A sender of the council’s letter. The letter gives no sees. A Bithynicus of Zela stands among the eastern bishops of 343, and the name is rare.",
+    "party": "match",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: sender of the letter, town uncertain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "G355-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.82794,
+     40.66681
+    ]
+   },
+   "properties": {
+    "id": "G355-004",
+    "list_number": "4",
+    "name_english": "Eulalius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "see": "Amasea",
+    "see_variants": "Amaseia",
+    "province_or_country": "Pontus",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 40.66681,
+    "longitude": 35.82794,
+    "pleiades_id": "857018",
+    "pleiades_uri": "https://pleiades.stoa.org/places/857018",
+    "barrington_ref": "BAtlas 87 A4 Amaseia",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Percival, NPNF 2nd series 14, p. 91; Hefele, History of the Councils 2, pp. 325–327; Pleiades 857018; BAtlas 87 A4 Amaseia",
+    "notes": "A sender of the council’s letter. The letter gives no sees. A Eulalius of Amasea stands among the eastern bishops of 343.",
+    "party": "match",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: sender of the letter, town uncertain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "G355-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.85933,
+     39.94379
+    ]
+   },
+   "properties": {
+    "id": "G355-005",
+    "list_number": "5",
+    "name_english": "Basil",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sent the council’s letter",
+    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "see": "Ancyra",
+    "see_variants": "No variant recorded",
+    "province_or_country": "Galatia",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.94379,
+    "longitude": 32.85933,
+    "pleiades_id": "619103",
+    "pleiades_uri": "https://pleiades.stoa.org/places/619103",
+    "barrington_ref": "BAtlas 63 B1 Ancyra",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "Percival, NPNF 2nd series 14, p. 91; Hefele, History of the Councils 2, pp. 325–327; Pleiades 619103; BAtlas 63 B1 Ancyra",
+    "notes": "A sender of the council’s letter. The letter gives no sees. Basil of Ancyra was a leading bishop of the time, but the name is common.",
+    "party": "match",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: sender of the letter, town uncertain."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "G355-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.01661,
+     39.74902
+    ]
+   },
+   "properties": {
+    "id": "G355-006",
+    "list_number": "6",
+    "name_english": "Eustathius",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "His followers were condemned",
+    "contested_or_dual_claim": "",
+    "see": "Sebaste in Armenia",
+    "see_variants": "Sebastea",
+    "province_or_country": "Armenia Minor",
+    "region": "Asia Minor",
+    "region_macro": "East",
+    "primary_language": "Greek",
+    "modern_locality": "",
+    "modern_country": "Turkey",
+    "latitude": 39.74902,
+    "longitude": 37.01661,
+    "pleiades_id": "629075",
+    "pleiades_uri": "https://pleiades.stoa.org/places/629075",
+    "barrington_ref": "BAtlas 64 E1 Sebasteia/Megalopolis?/Talaura?",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Percival, NPNF 2nd series 14, p. 91; Hefele, History of the Councils 2, pp. 325–327; Pleiades 629075; BAtlas 64 E1 Sebasteia/Megalopolis?/Talaura?",
+    "notes": "The council was called because of his followers. It wrote to the bishops of Armenia against them. The letter says only “Eustathius”, and nearly all scholars take him to be the bishop of Sebaste.",
+    "party": "judged",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his followers were condemned."
+   }
+  }
+ ]
+}

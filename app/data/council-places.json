@@ -158,5 +158,65 @@
   "tier": "A",
   "pleiades": null,
   "basis": "Position of the minster, where the general sessions were held."
+ },
+ {
+  "id": "place:neocaesarea",
+  "name": "Neocaesarea",
+  "modern": "Niksar, Turkey",
+  "lat": 40.58921,
+  "lon": 37.02012,
+  "tier": "A",
+  "pleiades": "857177",
+  "basis": "Coordinates of atlas record NIC-124."
+ },
+ {
+  "id": "place:gangra",
+  "name": "Gangra",
+  "modern": "Çankırı, Turkey",
+  "lat": 40.60134,
+  "lon": 33.61342,
+  "tier": "A",
+  "pleiades": "844926",
+  "basis": "Pleiades 844926."
+ },
+ {
+  "id": "place:laodicea-lycus",
+  "name": "Laodicea in Phrygia",
+  "modern": "Near Denizli, Turkey",
+  "lat": 37.83594,
+  "lon": 29.10739,
+  "tier": "A",
+  "pleiades": "638955",
+  "basis": "Coordinates of atlas record NIC-159."
+ },
+ {
+  "id": "place:orange",
+  "name": "Orange",
+  "modern": "Orange, France",
+  "lat": 44.13679,
+  "lon": 4.80792,
+  "tier": "A",
+  "pleiades": "148054",
+  "basis": "Coordinates of atlas record E517-019."
+ },
+ {
+  "id": "place:trent",
+  "name": "Trent",
+  "modern": "Trento, Italy",
+  "lat": 46.068,
+  "lon": 11.121,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Position of the old town."
+ },
+ {
+  "id": "place:vatican",
+  "name": "Vatican Basilica",
+  "modern": "Vatican City",
+  "lat": 41.9022,
+  "lon": 12.4539,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Position of St. Peter’s Basilica, where the sessions were held."
  }
 ]

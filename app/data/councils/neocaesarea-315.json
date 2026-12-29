@@ -1,0 +1,199 @@
+{
+ "id": "neocaesarea-315",
+ "event": "event:neocaesarea-315",
+ "title": "Council of Neocaesarea",
+ "when": "Between 314 and 325",
+ "where": "Neocaesarea in Pontus (Niksar)",
+ "host": "N315-010",
+ "story": {
+  "study": "byzantine",
+  "events": [
+   "event:neocaesarea-315"
+  ]
+ },
+ "lead": "A small council in Pontus between the end of the persecutions and Nicaea. It left fifteen canons on marriage, ordination and baptism that both East and West took into their law.",
+ "presided": "Not recorded. Vitalis of Antioch heads the list.",
+ "represented": "13 bishops with a known town, from a Latin list whose worth is doubted. One late source gives 24 bishops.",
+ "list": "The list survives only with one old Latin translation of the canons. The Greek manuscripts do not have it, and some scholars reject it. The names do agree well with the lists of Ancyra in 314 and Nicaea in 325.",
+ "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (1759), col. 548, for the names. H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 79–86, and C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 222–230, for the canons and the date. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+ "numbers": [
+  [
+   "Number in this list",
+   "list.number"
+  ]
+ ],
+ "facts": [
+  [
+   "Region",
+   "see.region"
+  ],
+  [
+   "Province or church",
+   "see.province"
+  ],
+  [
+   "Language",
+   "primary_language"
+  ]
+ ],
+ "regions": {
+  "label": "Region",
+  "field": "see.region"
+ },
+ "standing": "council_role",
+ "party": {
+  "label": "Where else the bishop is listed",
+  "names": {
+   "both": "Also at Ancyra in 314",
+   "later": "Also at Nicaea in 325, not at Ancyra"
+  },
+  "method": "Each bishop by whether his name and town also stand in the atlas lists of Ancyra, 314, and Nicaea, 325. Some stand in all three."
+ },
+ "badges": [],
+ "filters": [
+  {
+   "id": "both",
+   "label": "Also at Ancyra in 314",
+   "when": {
+    "field": "stance.party",
+    "is": "both"
+   }
+  },
+  {
+   "id": "later",
+   "label": "Also at Nicaea in 325, not at Ancyra",
+   "when": {
+    "field": "stance.party",
+    "is": "later"
+   }
+  }
+ ],
+ "colorings": [
+  {
+   "id": "standing",
+   "label": "Where else the bishop is listed",
+   "groups": [
+    {
+     "label": "Also at Ancyra in 314",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "stance.party",
+      "is": "both"
+     }
+    },
+    {
+     "label": "Also at Nicaea in 325, not at Ancyra",
+     "dark": "#82aef5",
+     "light": "#2b569c",
+     "when": {
+      "field": "stance.party",
+      "is": "later"
+     }
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "label": "Region",
+   "groups": [
+    {
+     "label": "Syria and Mesopotamia",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {
+      "field": "see.region",
+      "is": "Syria and Mesopotamia"
+     }
+    },
+    {
+     "label": "Palestine",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "see.region",
+      "is": "Palestine"
+     }
+    },
+    {
+     "label": "Asia Minor",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "see.region",
+      "is": "Asia Minor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {
+     "label": "Firmly placed",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "location.tier",
+      "is": "A"
+     }
+    }
+   ]
+  }
+ ],
+ "rings": [],
+ "weights": [
+  {
+   "weight": 80,
+   "when": {
+    "field": "id",
+    "any": true
+   }
+  }
+ ],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [],
+ "views": [
+  {
+   "id": "full",
+   "label": "Whole council",
+   "bounds": [
+    33.32,
+    31.38,
+    38.22,
+    41.51
+   ]
+  },
+  {
+   "id": "area0",
+   "label": "Syria and Mesopotamia",
+   "bounds": [
+    34.98,
+    34.43,
+    38.13,
+    38.42
+   ]
+  }
+ ],
+ "mapNames": [
+  {
+   "text": "Black Sea",
+   "at": [
+    34,
+    43.2
+   ],
+   "sea": true
+  },
+  {
+   "text": "Mediterranean Sea",
+   "at": [
+    31,
+    35.2
+   ],
+   "sea": true
+  }
+ ]
+}
