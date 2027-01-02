@@ -116,8 +116,8 @@ export function SpreadPage() {
         </div>
 
         <section className={`layers${drawer ? " open" : ""}`} aria-label="What the map shows">
-          <h2>Colour the towns by</h2>
-          <div className="which" role="group" aria-label="Colour the towns by">
+          <h2>Colour the cities by</h2>
+          <div className="which" role="group" aria-label="Colour the cities by">
             <button type="button" aria-pressed={mode === "church"} onClick={() => setMode("church")}>Patriarchate</button>
             <button type="button" aria-pressed={mode === "when"} onClick={() => setMode("when")}>First record</button>
           </div>
@@ -126,14 +126,14 @@ export function SpreadPage() {
           <ul>
             <Switch id="shading" on={layers.shading} set={(shading) => setLayers({ ...layers, shading })}>Soft shading</Switch>
             <Switch id="ties" on={layers.ties} set={(ties) => setLayers({ ...layers, ties })}>Ties and breaks between sees</Switch>
-            <Switch id="names" on={layers.names} set={(names) => setLayers({ ...layers, names })}>Names of towns</Switch>
+            <Switch id="names" on={layers.names} set={(names) => setLayers({ ...layers, names })}>Names of cities</Switch>
           </ul>
           {layers.ties && (
             <div className="tie-key">
               {([["leads", "Authority"], ["apart", "A break, or no appeal"], ["disputed", "A disputed claim"]] as const).map(([k, label]) => <span key={k}><svg width="30" height="8" aria-hidden="true"><path className={k} d="M1,4H29" /></svg>{label}</span>)}
             </div>
           )}
-          <p className="hint">No source draws these borders. The colour reaches at most {REACH} km from a town on record and stops halfway to a town of another patriarchate. Stripes mark a disputed claim.</p>
+          <p className="hint">No source draws these borders. The colour reaches at most {REACH} km from a city on record and stops halfway to a city of another patriarchate. Stripes mark a disputed claim.</p>
           <ul className="shapes">
             <li><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d={CIRCLE(5)} /></svg>Firmly placed</li>
             <li><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d={SQUARE(4.6)} /></svg>Placed within its district</li>
@@ -143,7 +143,7 @@ export function SpreadPage() {
         </section>
 
         {graph && (
-          <section className="glass roll graph" aria-label="Graph of towns on record">
+          <section className="glass roll graph" aria-label="Graph of cities on record">
             <Graph year={year} shade={shade} onYear={jump} onPick={pick} />
           </section>
         )}
@@ -163,7 +163,7 @@ export function SpreadPage() {
           <button type="button" className="play" aria-label={playing ? "Pause" : "Play"} onClick={() => { if (!playing && year >= LAST) setYear(FIRST); setPlaying(!playing); }}>
             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d={playing ? "M3 2h4v12H3zM9 2h4v12H9z" : "M4 2l10 6-10 6z"} /></svg>
           </button>
-          <p className="now-year"><b>AD {year}</b><span>{upTo(year).length.toLocaleString("en-US")} towns on record{moment && `. ${moment.title}, ${moment.year}`}</span></p>
+          <p className="now-year"><b>AD {year}</b><span>{upTo(year).length.toLocaleString("en-US")} cities on record{moment && `. ${moment.title}, ${moment.year}`}</span></p>
           <div className="steps-bar">
             <button type="button" disabled={at <= 0 && year <= (moments[0]?.year ?? 0)} onClick={() => jump(moments.findLast((m) => m.year < year)?.year ?? FIRST)}>Earlier</button>
             <button type="button" disabled={at === moments.length - 1} onClick={() => jump(moments.find((m) => m.year > year)?.year ?? LAST)}>Later</button>
@@ -191,7 +191,7 @@ function Switch({ id, on, set, children }: { id: string; on: boolean; set: (on: 
 function Key({ year, shade, picked, onPick }: { year: number; shade: Shade; picked: string | null; onPick: (id: string | null) => void }) {
   const here = upTo(year);
   const count = (id: string | null) => here.filter((t) => (ruleOf(t, year)?.who ?? null) === id).length;
-  if (year < RULED) return <p className="hint">Nicaea, in {RULED}, is the first council to name the great sees and their rights. Until then every town has one colour.</p>;
+  if (year < RULED) return <p className="hint">Nicaea, in {RULED}, is the first council to name the great sees and their rights. Until then every city has one colour.</p>;
   const none = count(null);
   return (
     <ul className="church-list">
@@ -214,11 +214,11 @@ function Search({ onPick }: { onPick: (t: Town) => void }) {
   const choose = (t: Town) => { setQuery(""); onPick(t); };
   return (
     <form className="find" role="search" onSubmit={(e) => { e.preventDefault(); if (hits[0]) choose(hits[0]); }} onKeyDown={(e) => e.key === "Escape" && setQuery("")}>
-      <input id="search" type="search" aria-label="Search towns, old and modern names" placeholder="Town, old or modern name" autoComplete="off" value={query} onChange={(e) => setQuery(e.target.value)} />
+      <input id="search" type="search" aria-label="Search cities, old and modern names" placeholder="City, old or modern name" autoComplete="off" value={query} onChange={(e) => setQuery(e.target.value)} />
       {query.trim() && (
         <ul>
           {hits.map((t) => <li key={t.id}><button type="button" onClick={() => choose(t)}><b>{t.name}</b><span>{[t.modern, `by ${t.first}`].filter(Boolean).join(", ")}</span></button></li>)}
-          {!hits.length && <li className="none">No town matches “{query.trim()}”.</li>}
+          {!hits.length && <li className="none">No city matches “{query.trim()}”.</li>}
         </ul>
       )}
     </form>
@@ -294,7 +294,7 @@ function Towns({ view, year, mode, shade, layers, church, town, onPick }: TownsP
   return (
     <>
       {layers.shading && <Shading view={view} all={firm} tint={(t) => (inside(t) ? coloursOf(t) : [])} look={look} />}
-      <svg width={view.width} height={view.height} role="group" aria-label="Towns with Christians on record. The search finds the same towns.">
+      <svg width={view.width} height={view.height} role="group" aria-label="Cities with Christians on record. The search finds the same cities.">
         <Edges view={view} />
         <g className="church-names">{labels.map(({ c, x, y }) => <text key={c.id} x={x} y={y}>{c.label!.text}</text>)}</g>
         <g className="towns" onClick={(e) => { const id = (e.target as Element).closest("[data-town]")?.getAttribute("data-town"); if (id) onPick(id); }}>
@@ -370,9 +370,9 @@ function YearCard({ year, shade, onPick }: { year: number; shade: Shade; onPick:
       {list.length > 0 && <section><h3>How they stood to one another</h3><Ties list={list} /></section>}
       <section>
         <h3>What this map can and cannot show</h3>
-        <p>It shows {towns.length.toLocaleString("en-US")} towns that a source names by {LAST}. “On record by {year}” does not say when the first Christians came, and a town without a record may have had many.</p>
-        <p className="gap">Towns before 325 come from Harnack’s lists. Later ones come from the lists of bishops at councils, so the map fills in jumps when such a list survives, as it does for Africa in 256 and 411. Gaul and Spain look thin before the sixth century for the same reason. Some towns whose place is uncertain may be counted twice under two spellings.</p>
-        <p className="gap">The colour of a town follows its province and the year. The sources give rulings on provinces and not on each town.</p>
+        <p>It shows {towns.length.toLocaleString("en-US")} cities that a source names by {LAST}. “On record by {year}” does not say when the first Christians came, and a city without a record may have had many.</p>
+        <p className="gap">Cities before 325 come from Harnack’s lists. Later ones come from the lists of bishops at councils, so the map fills in jumps when such a list survives, as it does for Africa in 256 and 411. Gaul and Spain look thin before the sixth century for the same reason. Some cities whose place is uncertain may be counted twice under two spellings.</p>
+        <p className="gap">The colour of a city follows its province and the year. The sources give rulings on provinces and not on each city.</p>
       </section>
       <p className="proof">Relief: Terrain Tiles on AWS (Mapzen and its data providers). Coasts and rivers: Natural Earth.</p>
     </article>
@@ -387,10 +387,10 @@ function ChurchCard({ church: c, year, shade, onPick }: { church: Church; year: 
   return (
     <article>
       <header><h2 className="church-name"><i style={{ background: c[shade] }} />{c.name}</h2>
-        <p>{year < c.from ? `The map colours it from ${c.from}` : `${count(c.id)} towns on record by ${year}${claimed ? `, and ${claimed} more that it claimed` : ""}`}</p></header>
+        <p>{year < c.from ? `The map colours it from ${c.from}` : `${count(c.id)} cities on record by ${year}${claimed ? `, and ${claimed} more that it claimed` : ""}`}</p></header>
       <p className="lead">{c.about}</p>
       {c.under && <p>Part of the patriarchate of <button type="button" className="plain" onClick={() => onPick(c.under!)}>{churchById.get(c.under)!.short}</button>.</p>}
-      {under.length > 0 && year >= RULED && <section><h3>Also in its patriarchate</h3><ul className="in-lists">{under.map((u) => <li key={u.id}><button type="button" className="plain church-name" onClick={() => onPick(u.id)}><i style={{ background: u[shade] }} />{u.name}</button> {count(u.id)} towns</li>)}</ul></section>}
+      {under.length > 0 && year >= RULED && <section><h3>Also in its patriarchate</h3><ul className="in-lists">{under.map((u) => <li key={u.id}><button type="button" className="plain church-name" onClick={() => onPick(u.id)}><i style={{ background: u[shade] }} />{u.name}</button> {count(u.id)} cities</li>)}</ul></section>}
       <section><h3>What this rests on</h3><Proofs of={c.evidence} /></section>
       {mine.length > 0 && <section><h3>How it stood to others in {year}</h3><Ties list={mine} /></section>}
     </article>
@@ -408,7 +408,7 @@ function TownCard({ town: t, year, shade, onPick, onYear, onZoom }: { town: Town
       <div className="ways"><button type="button" onClick={onZoom}>Zoom here</button></div>
       <article>
         <header><h2>{t.name}</h2><p>{t.modern}</p></header>
-        {year < t.first ? <p className="lead">No source used here names this town by {year}. It is first on record by {t.first}. <button type="button" className="plain" onClick={() => onYear(t.first)}>Go to {t.first}</button></p> : (
+        {year < t.first ? <p className="lead">No source used here names this city by {year}. It is first on record by {t.first}. <button type="button" className="plain" onClick={() => onYear(t.first)}>Go to {t.first}</button></p> : (
           <p className="lead">First on record by {t.first}.{silent(t, year) && ` No list used here names it in the ${SILENT} years before ${year}, which does not mean that its Christians were gone.`}</p>
         )}
         {rule && (
@@ -447,8 +447,8 @@ function Graph({ year, shade, onYear, onPick }: { year: number; shade: Shade; on
   const yearOf = (e: React.PointerEvent | React.MouseEvent) => { const r = e.currentTarget.getBoundingClientRect(); return within(FIRST + ((e.clientX - r.left) / r.width) * SPAN); };
   return (
     <>
-      <h2>Towns on record, by patriarchate</h2>
-      <p>The numbers only grow when a new list of bishops survives, so a jump shows the evidence and not a wave of conversions. A town that two sees claimed counts for the one it was taken from. The thin lines are the turning points.</p>
+      <h2>Cities on record, by patriarchate</h2>
+      <p>The numbers only grow when a new list of bishops survives, so a jump shows the evidence and not a wave of conversions. A city that two sees claimed counts for the one it was taken from. The thin lines are the turning points.</p>
       <div className="rows" onPointerLeave={() => setOver(null)}>
         {history.map((l) => {
           const c = l.id ? churchById.get(l.id)! : null;
@@ -460,7 +460,7 @@ function Graph({ year, shade, onYear, onPick }: { year: number; shade: Shade; on
           return (
             <div key={l.id ?? "none"} className="row">
               {c ? <button type="button" onClick={() => onPick(c.id)}><i style={{ background: ink }} />{c.short}</button> : <button type="button" disabled><i style={{ background: ink }} />No patriarch named</button>}
-              <svg viewBox={`0 0 ${SPAN} ${height}`} height={height} preserveAspectRatio="none" role="img" aria-label={`${c?.name ?? "No patriarch named"}: ${countAt(l.points)} towns on record by ${now}`} onPointerMove={(e) => setOver(yearOf(e))} onClick={(e) => onYear(yearOf(e))}>
+              <svg viewBox={`0 0 ${SPAN} ${height}`} height={height} preserveAspectRatio="none" role="img" aria-label={`${c?.name ?? "No patriarch named"}: ${countAt(l.points)} cities on record by ${now}`} onPointerMove={(e) => setOver(yearOf(e))} onClick={(e) => onYear(yearOf(e))}>
                 <rect width={SPAN} height={height} fill="transparent" />
                 {moments.map((m) => <line key={m.year} className="moment-line" x1={m.year - FIRST} x2={m.year - FIRST} y1="0" y2={height} />)}
                 <path d={`${path}V${height}Z`} fill={ink} opacity="0.3" />

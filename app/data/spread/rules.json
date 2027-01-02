@@ -280,7 +280,7 @@
    {
     "from": 543,
     "who": "alexandria",
-    "text": "From the sixth century two bishops claimed this patriarchate, one who accepted Chalcedon and one who did not. The lists used here do not say which line most towns followed, so the map does not divide them.",
+    "text": "From the sixth century two bishops claimed this patriarchate, one who accepted Chalcedon and one who did not. The lists used here do not say which line most cities followed, so the map does not divide them.",
     "evidence": [
      "claim:act-chalcedon-451-reception-21",
      "claim:act-chalcedon-451-reception-23"
@@ -330,7 +330,7 @@
    {
     "from": 543,
     "who": "antioch",
-    "text": "From the sixth century two bishops claimed this patriarchate, one who accepted Chalcedon and one who did not. The lists used here do not say which line most towns followed, so the map does not divide them.",
+    "text": "From the sixth century two bishops claimed this patriarchate, one who accepted Chalcedon and one who did not. The lists used here do not say which line most cities followed, so the map does not divide them.",
     "evidence": [
      "claim:act-chalcedon-451-reception-20",
      "claim:act-chalcedon-451-reception-23"
@@ -409,7 +409,7 @@
    {
     "from": 325,
     "who": null,
-    "text": "At this date the town stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
+    "text": "At this date the city stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
     "evidence": [
      "claim:act-constantinople-381-10"
     ]
@@ -427,7 +427,7 @@
    {
     "from": 325,
     "who": null,
-    "text": "At this date the town stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
+    "text": "At this date the city stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
     "evidence": [
      "claim:act-constantinople-381-10"
     ]
@@ -445,7 +445,7 @@
    {
     "from": 325,
     "who": null,
-    "text": "At this date the town stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
+    "text": "At this date the city stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
     "evidence": [
      "claim:act-constantinople-381-10"
     ]
@@ -871,7 +871,7 @@
   {
    "year": 98,
    "title": "The end of the first century",
-   "text": "The Apocalypse adds more towns of Asia Minor. Christians now live in about forty known towns, and most of these lie in the Greek East.",
+   "text": "The Apocalypse adds more cities of Asia Minor. Christians now live in about forty known cities, and most of these lie in the Greek East.",
    "evidence": [
     {
      "source": "source:harnack-1908",
@@ -904,7 +904,7 @@
   {
    "year": 325,
    "title": "Nicaea",
-   "text": "The council confirms what Alexandria, Rome and Antioch already held. From this year the map colours towns by the see they looked to. Asia, Pontus and Thrace still have no patriarch.",
+   "text": "The council confirms what Alexandria, Rome and Antioch already held. From this year the map colours cities by the see they looked to. Asia, Pontus and Thrace still have no patriarch.",
    "evidence": [
     "claim:act-nicaea-325-canon-6",
     "claim:act-nicaea-325-canon-7"
