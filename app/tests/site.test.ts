@@ -5,7 +5,7 @@ import { methodData } from "../scripts/make_method_data.mjs";
 import { createCouncil, field, type CouncilConfig } from "../src/council-model";
 import { mercator } from "../src/ground";
 import { sources } from "../src/sources";
-import { cellsOf, churchById, churches, LAST, moments, proofs, ranks, RULED, ruleOf, rules, search, ties, towns } from "../src/spread-model";
+import { cellsOf, churchById, churches, LAST, moments, proofs, ranks, RULED, ruleOf, rules, search, shareOf, shares, ties, towns } from "../src/spread-model";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
 const site = json("site/councils.json");
@@ -65,7 +65,7 @@ for (const id of ["nicaea-325", ...json("site/added-councils.json").map((c: { id
 }
 
 describe("the map of the patriarchates", () => {
-  const all = [...Object.values(rules).flat(), ...churches, ...moments, ...ties, ...ranks].flatMap((x) => x.evidence);
+  const all = [...Object.values(rules).flat(), ...[...shares.values()].flat(), ...churches, ...moments, ...ties, ...ranks].flatMap((x) => x.evidence);
   test("every statement has a source the site knows", () => {
     for (const c of proofs(all)) for (const e of c.evidence) expect(sources.has(e.source), e.source).toBe(true);
     for (const t of towns) if (t.early) expect(sources.has(t.early.source), t.name).toBe(true);
@@ -85,6 +85,14 @@ describe("the map of the patriarchates", () => {
     expect(who("Thessalonica", 733)).toBe("rome+constantinople");
     expect(who("Carthage", 500)).toBe("africa");
     expect(churchById.get("africa")!.under).toBe("rome");
+  });
+  test("the shading says how many were Christian", () => {
+    const level = (name: string, year: number) => shareOf(towns.find((t) => t.name === name)!, year).level;
+    for (const t of towns) for (const y of [t.first, LAST]) expect(shareOf(t, y), `${t.name} ${y}`).toBeDefined();
+    expect([200, 325, 423].map((y) => level("Ephesus", y))).toEqual([1, 3, 3]);
+    expect([200, 325, 423].map((y) => level("Alexandria", y))).toEqual([1, 2, 3]);
+    expect([444, 461, 560].map((y) => level("Armagh", y))).toEqual([1, 2, 3]);
+    expect(level("Seleucia-Ctesiphon", LAST)).toBe(2);
   });
   test("the shading stays close to its town and does not overlap", () => {
     const few = towns.filter((t) => t.tier !== "C" && t.first <= 325);

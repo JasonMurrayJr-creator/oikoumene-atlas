@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import land from "../data/geography/land.json";
 import { mercator, type View } from "./ground";
-import { cellsOf, type Town } from "./spread-model";
+import { cellsOf, type Level, type Town } from "./spread-model";
 
 /* The soft colour around the towns. It is painted once for each step in time and then moves with the map.
    It is our drawing: no source gives these edges. */
@@ -40,18 +40,35 @@ function striped(a: string, b: string): CanvasPattern {
   return g.createPattern(tile, "repeat")!;
 }
 
-/* `all` shapes the cells. `tint` gives the colours of one town, or none if it is not to be shaded. */
-export function Shading({ view, all, tint, look }: { view: View; all: readonly Town[]; tint: (t: Town) => string[]; look: string }) {
+/* Small dots on a faint ground, where Christians were few. */
+function dotted(g: CanvasRenderingContext2D, colour: string | CanvasPattern) {
+  g.globalCompositeOperation = "source-over";
+  g.fillStyle = colour;
+  g.beginPath();
+  for (let y = 0, row = 0; y < HEIGHT; y += 9, row++) for (let x = row % 2 ? 5.5 : 0; x < WIDTH; x += 11) { g.moveTo(x + 2.5, y); g.arc(x, y, 2.5, 0, 7); }
+  g.fill();
+}
+
+const sheetOf = () => {
+  const c = document.createElement("canvas");
+  c.width = WIDTH;
+  c.height = HEIGHT;
+  return c;
+};
+
+/* `all` shapes the cells. `tint` gives the colours of one town, or none if it is not to be shaded. `level` says how strong to draw it. */
+export function Shading({ view, all, tint, level, look }: { view: View; all: readonly Town[]; tint: (t: Town) => string[]; level: (t: Town) => Level; look: string }) {
   const sheet = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
-    const paint = document.createElement("canvas");
-    paint.width = WIDTH;
-    paint.height = HEIGHT;
+    const paint = sheetOf();
+    const specks = sheetOf();
+    const s = specks.getContext("2d")!;
     const g = paint.getContext("2d")!;
     const groups = new Map<string, Path2D>();
     cellsOf(all).forEach((cell, i) => {
-      const key = tint(all[i]!).join(" ");
-      if (!key || cell.length < 3) return;
+      const colours = tint(all[i]!).join(" ");
+      const key = `${level(all[i]!)} ${colours}`;
+      if (!colours || cell.length < 3) return;
       const path = groups.get(key) ?? new Path2D();
       groups.set(key, path);
       cell.forEach(([x, y], k) => path[k ? "lineTo" : "moveTo"]((x - X0) * SCALE, (y - Y0) * SCALE));
@@ -59,9 +76,18 @@ export function Shading({ view, all, tint, look }: { view: View; all: readonly T
     });
     g.lineJoin = "round";
     for (const [key, path] of groups) {
-      const [a, b] = key.split(" ");
-      g.fillStyle = g.strokeStyle = b ? striped(a!, b) : a!;
+      const [strength, a, b] = key.split(" ");
+      const ink = b ? striped(a!, b) : a!;
+      if (strength === "1") {
+        s.save();
+        s.clip(path);
+        dotted(s, ink);
+        s.restore();
+      }
+      g.globalAlpha = strength === "1" ? 0.2 : strength === "2" ? 0.58 : 1;
+      g.fillStyle = g.strokeStyle = ink;
       g.fill(path);
+      if (strength !== "3") continue;
       /* Without this line the cells of one colour would show as tiles. */
       g.lineWidth = 1.2;
       g.stroke(path);
@@ -73,6 +99,8 @@ export function Shading({ view, all, tint, look }: { view: View; all: readonly T
     out.clip(ground(), "evenodd");
     out.filter = "blur(5px)";
     out.drawImage(paint, 0, 0);
+    out.filter = "none";
+    out.drawImage(specks, 0, 0);
     out.restore();
     // `look` stands for everything that decides the colours.
     // eslint-disable-next-line react-hooks/exhaustive-deps

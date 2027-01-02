@@ -70,6 +70,27 @@ def same(a, b):
     return any({a["name"], b["name"]} <= pair for pair in ONE_TOWN) or (not numbered and (bool(bare(a) & bare(b)) or a["tier"] == b["tier"] == "A"))
 
 
+def share_of(out):
+    """Which region of data/spread/share.json each city stands in. The first region that fits is taken.
+    A city without a province follows the nearest city of its zone that has one. A coast is within 20 km of the sea."""
+    regions = load("spread/share.json")
+    shore = [(ring[i], ring[i + 1]) for ring in load("geography/land.json") for i in range(0, len(ring), 2)]
+    for t in out:
+        province = t["province"]
+        if not province:
+            known = [o for o in out if o["zone"] == t["zone"] and o["province"]]
+            province = min(known, key=lambda o: near(o, t))["province"] if known else ""
+        for r in regions:
+            if t["zone"] not in r["zones"] or ("names" in r and t["name"] not in r["names"]) or ("provinces" in r and not re.search(r["provinces"], province)):
+                continue
+            if r.get("coast") and not any(abs(y - t["lat"]) < 0.2 and abs(x - t["lon"]) < 0.4 and near({"lat": y, "lon": x}, t) < 20 for x, y in shore):
+                continue
+            t["share"] = r["id"]
+            break
+        else:
+            raise SystemExit(f"{t['name']}: no region for zone {t['zone']}")
+
+
 def main():
     councils = {c["data"].replace("_sees.geojson", ".json"): c for c in load("site/councils.json")["councils"]}
     sets = {c["record"]: c["set"] for c in load("attestations/corrections.json")}
@@ -138,6 +159,7 @@ def main():
         if t.get("hand"): row["hand"] = True
         out.append(row)
     out.sort(key=lambda t: (t["first"], t["name"]))
+    share_of(out)
     wanted = set(re.findall(r'"(claim:[^"]+)"', (DATA / "spread/rules.json").read_text()))
     claims = {c["id"]: c for f in DATA.glob("*/council-act-claims.json") for c in json.loads(f.read_text()) if c["id"] in wanted}
     if missing := wanted - set(claims):

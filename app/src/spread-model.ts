@@ -1,3 +1,4 @@
+import shareFile from "../data/spread/share.json";
 import rulesFile from "../data/spread/rules.json";
 import built from "../data/site/spread.json";
 import { mercator } from "./ground";
@@ -9,7 +10,7 @@ import { councilById } from "./site";
 
 export type Tier = "A" | "B" | "C";
 export interface Town {
-  id: string; name: string; modern: string; lat: number; lon: number; tier: Tier; zone: string; province: string | null;
+  id: string; name: string; modern: string; lat: number; lon: number; tier: Tier; zone: string; province: string | null; share: string;
   first: number; lists: [council: string, record: string][]; other?: string[]; hand?: boolean;
   early?: { by: number; source: string; locator: string; note?: string; doubt?: string };
 }
@@ -20,10 +21,14 @@ export interface Church { id: string; name: string; short: string; under?: strin
 export interface Rule { from: number; who: string | null; text: string; evidence: Proofs; also?: string; disputed?: boolean; rival?: boolean }
 export interface Moment { year: number; title: string; text: string; evidence: Proofs; council?: string }
 export interface Tie { between: [string | Seat, string | Seat]; from: number; to: number; kind: "leads" | "apart" | "disputed"; title: string; text: string; evidence: Proofs }
+/* How large a part of the people were Christian. 1: few, or not known. 2: many, but not the majority. 3: about half, or more. */
+export type Level = 1 | 2 | 3;
+export interface Stage { from: number; level: Level; text: string; evidence: Proofs }
 interface Rank { from: number; order: string[]; text: string; evidence: Proofs }
 
 const file = rulesFile as unknown as { churches: Church[]; rules: Record<string, Rule[]>; moments: Moment[]; ties: Tie[]; ranks: Rank[] };
 export const { churches, rules, moments, ties, ranks } = file;
+export const shares = new Map((shareFile as unknown as { id: string; stages: Stage[] }[]).map((r) => [r.id, r.stages]));
 const data = built as unknown as { towns: Town[]; claims: Record<string, Claim> };
 export const towns = data.towns;
 export const churchById = new Map(churches.map((c) => [c.id, c]));
@@ -46,11 +51,12 @@ const yearOf = (council: string) => councilById.get(council)!.year;
 export const seenBy = (t: Town, year: number) => Math.max(t.first, ...t.lists.map(([c]) => yearOf(c)).filter((y) => y <= year));
 export const silent = (t: Town, year: number) => year - seenBy(t, year) > SILENT;
 export const ruleOf = (t: Town, year: number): Rule | null => (year < RULED ? null : rules[t.zone]!.findLast((r) => r.from <= year) ?? null);
+export const shareOf = (t: Town, year: number): Stage => shares.get(t.share)!.findLast((s) => s.from <= year)!;
 export const upTo = (year: number) => towns.filter((t) => t.first <= year);
 export const momentOf = (year: number) => moments.findLast((m) => m.year <= year);
 export const tiesIn = (year: number) => ties.filter((t) => t.from <= year && year < t.to + (t.to === LAST ? 1 : 0));
 /* The map changes only in these years, so the shading is worked out once for each. */
-const changes = [...new Set([...towns.map((t) => t.first), ...Object.values(rules).flatMap((r) => r.map((x) => x.from)), RULED])].sort((a, b) => a - b);
+const changes = [...new Set([...towns.map((t) => t.first), ...Object.values(rules).flatMap((r) => r.map((x) => x.from)), ...[...shares.values()].flatMap((s) => s.map((x) => x.from)), RULED])].sort((a, b) => a - b);
 export const stepOf = (year: number) => changes.findLast((y) => y <= year) ?? FIRST;
 
 /* How many towns each church had on record, for every year in which the number could change. */

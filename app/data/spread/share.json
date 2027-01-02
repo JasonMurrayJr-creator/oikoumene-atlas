@@ -1,0 +1,1420 @@
+[
+ {
+  "id": "asia-minor",
+  "zones": [
+   "asia",
+   "pontus",
+   "isauria"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 3,
+    "text": "By about 300 nearly half of the people here were Christian, or Christianity was the most widespread religion.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "pp. 327–328",
+      "says": "His first group takes in the whole of Asia Minor except some remote districts."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cilicia",
+  "zones": [
+   "east"
+  ],
+  "provinces": "Cilicia",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 3,
+    "text": "By about 300 nearly half of the people here were Christian, or Christianity was the most widespread religion.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "pp. 327–328",
+      "says": "His first group takes in the whole of modern Asia Minor except some remote districts."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "europa",
+  "zones": [
+   "thrace",
+   "constantinople"
+  ],
+  "provinces": "Europa|Constantinople",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 3,
+    "text": "By about 300 nearly half of the people here were Christian, or Christianity was the most widespread religion.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 328",
+      "says": "His first group includes the part of Thrace called Europa, opposite Bithynia."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "thrace",
+  "zones": [
+   "thrace"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "Harnack counts Moesia among the lands where Christians were thinly spread about the year 300. He does not place the rest of inland Thrace, and the map shows it in the same way.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "Moesia belongs to his third group, where Christianity was thinly scattered."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "armenia",
+  "zones": [
+   "armenia"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 3,
+    "text": "By about 300 Christianity had become the official religion of Armenia. How far the people had followed cannot be measured.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 328",
+      "says": "The royal house was Christian. The actual spread in the country cannot be estimated."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cyprus",
+  "zones": [
+   "cyprus"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 3,
+    "text": "By about 300 nearly half of the people here were Christian, or Christianity was the most widespread religion.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 328",
+      "says": "Cyprus stands in his first group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "edessa",
+  "zones": [
+   "east"
+  ],
+  "names": [
+   "Edessa"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 3,
+    "text": "By about 300 Edessa was a Christian city.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 328",
+      "says": "Eusebius calls Edessa entirely Christian."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syria",
+  "zones": [
+   "east"
+  ],
+  "provinces": "Syria|Euphratensis",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 328",
+      "says": "Antioch and Coele-Syria stand in his second group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syrian-east",
+  "zones": [
+   "east"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 Christians were thinly spread here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "Phoenicia, Arabia and certain districts of Mesopotamia stand in his third group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "palestine",
+  "zones": [
+   "palestine"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 Christians were thinly spread here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "The country as a whole resisted Christianity strongly, though cities such as Caesarea had a considerable number of Christians."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "libya",
+  "zones": [
+   "egypt"
+  ],
+  "provinces": "Libya",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "Harnack gives no estimate for this region about the year 300. The map shows it with the lightest shading.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 331",
+      "says": "He ventures no opinion on Cyrenaica."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "egypt",
+  "zones": [
+   "egypt"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "pp. 328–329",
+      "says": "Alexandria, Egypt and the Thebaid stand in his second group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crete",
+  "zones": [
+   "macedonia"
+  ],
+  "provinces": "Crete",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "Harnack gives no estimate for this region about the year 300. The map shows it with the lightest shading.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 331",
+      "says": "He ventures no opinion on Crete."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "greek-coast",
+  "zones": [
+   "macedonia"
+  ],
+  "coast": true,
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "The coasts of Achaia, Thessaly and Macedonia and the islands probably belong in his second group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "greek-inland",
+  "zones": [
+   "macedonia"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 Christians were thinly spread here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "The interior of Achaia, Macedonia and Thessaly, with Epirus, stands in his third group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "balkans",
+  "zones": [
+   "dacia",
+   "danube"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 Christians were thinly spread here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "Dardania, Dalmatia, Moesia and Pannonia stand in his third group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "italy-south",
+  "zones": [
+   "south"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 329",
+      "says": "Lower Italy stands in his second group. Christians were more numerous in the coastal cities of Lower Italy and Sicily."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "italy-islands",
+  "zones": [
+   "italy"
+  ],
+  "provinces": "Sardinia|Corsica",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "Harnack gives no estimate for this region about the year 300. The map shows it with the lightest shading.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "pp. 329–331",
+      "says": "Sardinia and Corsica are not placed in any of his four groups."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "italy-rome",
+  "zones": [
+   "italy"
+  ],
+  "provinces": "Rome|Campania|Latium|Lucania|Apulia|Samnium",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 329",
+      "says": "Rome, Lower Italy and the coasts of Middle Italy stand in his second group. Most of the upper classes of Rome still held aloof."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "italy-middle",
+  "zones": [
+   "italy"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 Christians were thinly spread here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "The northern districts of Middle Italy stand in his third group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "italy-north",
+  "zones": [
+   "northitaly"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 there were few Christians here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "pp. 330–331",
+      "says": "Eastern Upper Italy stands in his third group and western Upper Italy in his fourth."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mauretania",
+  "zones": [
+   "africa"
+  ],
+  "provinces": "Mauretania|Tripolitan",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 Christians were thinly spread here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "Mauretania and Tripolitana stand in his third group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "africa",
+  "zones": [
+   "africa"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "pp. 329–330",
+      "says": "Proconsular Africa and Numidia stand in his second group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spain",
+  "zones": [
+   "spain"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "He puts Spain in his second group, though he says he is not quite certain."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gaul-coast",
+  "zones": [
+   "gaul"
+  ],
+  "coast": true,
+  "provinces": "Narbonensis|Viennensis|Maritimae",
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 2,
+    "text": "By about 300 Christians were an important part of the people here, but not the majority.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 330",
+      "says": "The southern coast of Gaul probably belongs in his second group."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gaul",
+  "zones": [
+   "gaul"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 there were very few Christians here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 331",
+      "says": "Middle and Upper Gaul, Belgica, Germany and Raetia stand in his fourth group. He reckons no more than 10,000 Christians in all of them."
+     }
+    ]
+   },
+   {
+    "from": 423,
+    "level": 3,
+    "text": "The map takes 423 as the year by which most people in the empire counted as Christian. That year an emperor could claim that no pagans were left, which Bury calls a gross exaggeration. The change came earlier in some places and later in others, and the year is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-empire-1923",
+      "locator": "pp. 371–372",
+      "says": "In a hundred years the empire had passed from an immense pagan majority to a state in which an emperor could say, with gross exaggeration but without manifest absurdity, that not a pagan survived."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "britain",
+  "zones": [
+   "britain"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "Harnack gives no estimate for this region about the year 300. The map shows it with the lightest shading.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 331",
+      "says": "He ventures no opinion on Britain."
+     }
+    ]
+   },
+   {
+    "from": 450,
+    "level": 1,
+    "text": "The Anglo-Saxons who conquered eastern Britain were not Christian. Their conversion began with the missions from Rome in 597 and from Iona in 635. The year 450 is only a round date for the conquest.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "p. 5",
+      "says": "The paganism of the conquerors took the place of Roman Christianity in the lands they held."
+     },
+     {
+      "source": "source:bede-sellar-1907",
+      "locator": "p. 139",
+      "says": "St. Aidan made Lindisfarne his see, and many Irish monks came to preach."
+     }
+    ]
+   },
+   {
+    "from": 686,
+    "level": 3,
+    "text": "By 686 all the kingdoms of the English had received the faith. That tells us about kings and peoples as a whole and gives no count of believers.",
+    "evidence": [
+     {
+      "source": "source:bede-sellar-1907",
+      "locator": "p. 253",
+      "says": "The Isle of Wight received the faith after all the provinces of Britain had done so."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ireland",
+  "zones": [
+   "ireland"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 431,
+    "level": 1,
+    "text": "There were Christians in Ireland before St. Patrick, but most of the island was still pagan.",
+    "evidence": [
+     {
+      "source": "source:bury-patrick-1905",
+      "locator": "pp. 212–213",
+      "says": "Christian communities existed before St. Patrick. He organised them and converted kingdoms that were still pagan, especially in the west."
+     }
+    ]
+   },
+   {
+    "from": 461,
+    "level": 2,
+    "text": "When St. Patrick died in 461 he had founded many churches, but he had not converted all the pagans of the island.",
+    "evidence": [
+     {
+      "source": "source:gougaud-1911",
+      "locator": "p. 57",
+      "says": "He did not manage to convert all the pagans, but he won very many and founded many churches."
+     },
+     {
+      "source": "source:bury-patrick-1905",
+      "locator": "pp. 206–213",
+      "says": "He died in 461. Before him paganism was predominant."
+     }
+    ]
+   },
+   {
+    "from": 560,
+    "level": 3,
+    "text": "By about 560 great monasteries stood in most parts of Ireland. Bury says that Christianity became the religion of Ireland after St. Patrick and gives no year, so the year on this map is our choice.",
+    "evidence": [
+     {
+      "source": "source:bury-patrick-1905",
+      "locator": "p. 213",
+      "says": "After him Christianity became the religion of Ireland, though paganism did not disappear."
+     },
+     {
+      "source": "source:gougaud-1911",
+      "locator": "pp. 75–77",
+      "says": "The great monasteries were founded between about 520 and 560."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "persia",
+  "zones": [
+   "persia",
+   "nisibis"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 there were very few Christians here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 331",
+      "says": "Persia stands in his fourth group, though western Persia may belong in the third."
+     }
+    ]
+   },
+   {
+    "from": 340,
+    "level": 2,
+    "text": "Christians were numerous in the lands along the Tigris, but the Persian kings held to the religion of Zoroaster. No source read for this map says that Christians were the majority, so the shading never becomes full here.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 15–16",
+      "says": "Missionaries from Edessa little by little converted the pagans along the Tigris and in Chaldea. To convert followers of the Persian religion was forbidden."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crimea",
+  "zones": [
+   "crimea"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 300,
+    "level": 1,
+    "text": "About the year 300 there were very few Christians here.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 331",
+      "says": "The north coast of the Black Sea stands in his fourth group. No later estimate was found for this map."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ethiopia",
+  "zones": [
+   "ethiopia"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 500,
+    "level": 3,
+    "text": "The king and most of the people became Christian about the beginning of the sixth century.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "p. 19",
+      "says": "The conversion of the king and of the bulk of the nation came about the beginning of the sixth century."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nubia",
+  "zones": [
+   "nubia"
+  ],
+  "stages": [
+   {
+    "from": 30,
+    "level": 1,
+    "text": "Christians were still a small part of the people everywhere.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "p. 326",
+      "says": "Origen, who had travelled far, still found Christians very few beside the whole population in the time of Philip the Arabian (244 to 249)."
+     }
+    ]
+   },
+   {
+    "from": 569,
+    "level": 2,
+    "text": "The kings of the Nobades and the Alodes were baptized in the later sixth century. No source read for this map says how soon most of the people followed.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 186–188",
+      "says": "The kings accepted baptism from the missions sent from Egypt and Constantinople."
+     }
+    ]
+   }
+  ]
+ }
+]

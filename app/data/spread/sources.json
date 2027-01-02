@@ -22,5 +22,29 @@
   "kind": "scholarship",
   "short": "Anastos, Constantinople and Rome",
   "citation": "M. V. Anastos, “Constantinople and Rome: A Survey of the Relations between the Byzantine and the Roman Churches”, in Aspects of the Mind of Byzantium (Aldershot: Ashgate Variorum, 2001), ch. 12. Read online at myriobiblos.gr/texts/english/milton1_12.html, which gives no page numbers."
+ },
+ {
+  "id": "source:bede-sellar-1907",
+  "kind": "primary",
+  "short": "Bede, Ecclesiastical History (Sellar)",
+  "citation": "Bede, Ecclesiastical History of England, rev. trans. with notes by A. M. Sellar (London: George Bell and Sons, 1907). Public domain. Read in the scan at archive.org/details/ecclesiasticalhrevbedeuoft."
+ },
+ {
+  "id": "source:bury-patrick-1905",
+  "kind": "scholarship",
+  "short": "Bury, Life of St. Patrick",
+  "citation": "J. B. Bury, The Life of St. Patrick and His Place in History (London: Macmillan, 1905). Public domain. Read in the scan at archive.org/details/lifeofstpatrickh00bury."
+ },
+ {
+  "id": "source:gougaud-1911",
+  "kind": "scholarship",
+  "short": "Gougaud, Les chrétientés celtiques",
+  "citation": "L. Gougaud, Les chrétientés celtiques (Paris, 1911). Public domain. Read in the scan at archive.org/details/leschrtients00goug."
+ },
+ {
+  "id": "source:bury-empire-1923",
+  "kind": "scholarship",
+  "short": "Bury, Later Roman Empire 1",
+  "citation": "J. B. Bury, History of the Later Roman Empire from the Death of Theodosius I to the Death of Justinian, vol. 1 (London: Macmillan, 1923). Read in the scan at archive.org/details/historyoflaterro01buryuoft."
  }
 ]

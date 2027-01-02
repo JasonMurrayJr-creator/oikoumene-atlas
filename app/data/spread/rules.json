@@ -35,7 +35,7 @@
    "dark": "#b9909b",
    "light": "#b98390",
    "from": 325,
-   "about": "Northern Italy, Gaul, Spain, Britain and the upper Danube stood in the Roman patriarchate. Their own metropolitans and councils ran their affairs.",
+   "about": "Northern Italy, Gaul, Spain, Britain and the upper Danube stood in the Roman patriarchate, and from the fifth century Ireland did too. Their own bishops, councils and abbots ran their affairs.",
    "evidence": [
     {
      "source": "source:duchesne-1910",
@@ -56,6 +56,11 @@
      "source": "source:duchesne-1910",
      "locator": "p. 44",
      "says": "The pope was understood to speak for all the western churches on dogma and general discipline."
+    },
+    {
+     "source": "source:bury-patrick-1905",
+     "locator": "pp. 212–213",
+     "says": "St. Patrick brought Ireland into connexion with the Church of the Empire and made it formally part of universal Christendom."
     }
    ],
    "label": {
@@ -841,6 +846,30 @@
      "claim:act-dvin-506-5"
     ]
    }
+  ],
+  "ireland": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "Ireland belonged to the Latin West, though it had never been in the Roman Empire. It had no metropolitans at first, and the great monasteries often held more authority than the bishops.",
+    "evidence": [
+     {
+      "source": "source:bede-sellar-1907",
+      "locator": "pp. 26–27",
+      "says": "Pope Celestine sent Palladius to the Irish who believed in Christ, to be their first bishop."
+     },
+     {
+      "source": "source:bury-patrick-1905",
+      "locator": "pp. 212–213",
+      "says": "St. Patrick brought Ireland into connexion with the Church of the Empire and made it formally part of universal Christendom."
+     },
+     {
+      "source": "source:gougaud-1911",
+      "locator": "p. 74",
+      "says": "Ireland had no towns. Monasteries became centres of the life of the people, and very often a bishop had his see in one."
+     }
+    ]
+   }
   ]
  },
  "moments": [
@@ -933,10 +962,15 @@
   },
   {
    "year": 431,
-   "title": "Ephesus and Cyprus",
-   "text": "Cyprus is allowed to ordain its own bishops without Antioch.",
+   "title": "Ephesus, Cyprus and Ireland",
+   "text": "Cyprus is allowed to ordain its own bishops without Antioch. In the same year Pope Celestine sends Palladius as first bishop to the Irish who already believe.",
    "evidence": [
-    "claim:act-ephesus-431-17"
+    "claim:act-ephesus-431-17",
+    {
+     "source": "source:bury-patrick-1905",
+     "locator": "p. 54",
+     "says": "Celestine consecrated Palladius in 431. His first concern was for the Christians already in Ireland."
+    }
    ],
    "council": "ephesus-431"
   },
@@ -1319,6 +1353,43 @@
      "source": "source:duchesne-1907",
      "locator": "pp. 186, 190",
      "says": "Longinus was sent to Nubia by Theodosius of Alexandria."
+    }
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    {
+     "name": "Armagh",
+     "lat": 54.3482,
+     "lon": -6.6563
+    }
+   ],
+   "from": 431,
+   "to": 787,
+   "kind": "leads",
+   "title": "Rome and the Irish",
+   "text": "Pope Celestine sent the first bishop in 431. The Irish kept an older way of reckoning Easter. The south took the Roman date about 630, most of the north followed about the end of the seventh century, and Iona followed in 716.",
+   "evidence": [
+    {
+     "source": "source:bede-sellar-1907",
+     "locator": "pp. 26–27",
+     "says": "Pope Celestine sent Palladius to the Irish who believed in Christ, to be their first bishop."
+    },
+    {
+     "source": "source:gougaud-1911",
+     "locator": "pp. 183–186",
+     "says": "The south of Ireland accepted the common date of Easter after the synod of Magh Lene, held in 628 or 629, and a mission to Rome."
+    },
+    {
+     "source": "source:bede-sellar-1907",
+     "locator": "pp. 336–337",
+     "says": "In the time of Adamnan a great part of the Irish adopted the Roman date."
+    },
+    {
+     "source": "source:bede-sellar-1907",
+     "locator": "pp. 374–375",
+     "says": "The monks of Iona adopted it in 716."
     }
    ]
   }

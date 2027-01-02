@@ -93,3 +93,11 @@
   .rows .row > button { font-size: 13px; min-height: 40px; gap: 6px; }
   .spread-map .reopen { top: 68px; }
 }
+
+.share-key { display: grid; gap: 4px; margin: 2px 0 8px; color: var(--soft); }
+.share-key h3 { margin: 0; font-size: 13px; font-weight: 600; color: var(--ink, inherit); }
+.share-key span { display: flex; align-items: center; gap: 8px; }
+.share-key i { width: 30px; height: 13px; border-radius: 4px; background-color: color-mix(in srgb, var(--gold) 12%, transparent); }
+.share-key .share-1 { background-image: radial-gradient(circle, var(--gold) 1.2px, transparent 1.5px); background-size: 5px 5px; }
+.share-key .share-2 { background-color: color-mix(in srgb, var(--gold) 38%, transparent); }
+.share-key .share-3 { background-color: color-mix(in srgb, var(--gold) 80%, transparent); }

@@ -7,8 +7,8 @@ import { councilById, pageOf, withYear } from "./site";
 import { SiteBar } from "./SiteBar";
 import { sources } from "./sources";
 import {
-  churchById, churches, FIRST, history, LAST, momentOf, moments, proofs, ranks, REACH, RULED, ruleOf, rules, search, silent, SILENT,
-  stepOf, tiesIn, townById, towns, upTo, type Church, type Seat, type Tie, type Town,
+  churchById, churches, FIRST, history, LAST, momentOf, moments, proofs, ranks, REACH, RULED, ruleOf, rules, search, shareOf, silent, SILENT,
+  stepOf, tiesIn, townById, towns, upTo, type Church, type Level, type Seat, type Stage, type Tie, type Town,
 } from "./spread-model";
 import { useTheme } from "./use-theme";
 
@@ -30,6 +30,7 @@ const AGES: { to: number; label: string; dark: string; light: string }[] = [
 const ageOf = (t: Town) => AGES.find((a) => t.first <= a.to)!;
 const EARLY = { dark: "#e3bd6b", light: "#a8741a" };
 const NONE = { dark: "#9aa3ab", light: "#7d7668" };
+const LEVELS: Record<Level, string> = { 1: "Few, or not known", 2: "Many, but a minority", 3: "About half, or more" };
 const TIERS = { A: "Firmly placed", B: "Placed within its district", C: "Uncertain or disputed" };
 
 const isPhone = () => matchMedia("(max-width: 860px)").matches;
@@ -128,6 +129,12 @@ export function SpreadPage() {
             <Switch id="ties" on={layers.ties} set={(ties) => setLayers({ ...layers, ties })}>Ties and breaks between sees</Switch>
             <Switch id="names" on={layers.names} set={(names) => setLayers({ ...layers, names })}>Names of cities</Switch>
           </ul>
+          {layers.shading && (
+            <div className="share-key">
+              <h3>How many were Christian</h3>
+              {([1, 2, 3] as const).map((l) => <span key={l}><i className={`share-${l}`} />{LEVELS[l]}</span>)}
+            </div>
+          )}
           {layers.ties && (
             <div className="tie-key">
               {([["leads", "Authority"], ["apart", "A break, or no appeal"], ["disputed", "A disputed claim"]] as const).map(([k, label]) => <span key={k}><svg width="30" height="8" aria-hidden="true"><path className={k} d="M1,4H29" /></svg>{label}</span>)}
@@ -293,7 +300,7 @@ function Towns({ view, year, mode, shade, layers, church, town, onPick }: TownsP
   const hovered = tip ? dots.find((d) => d.t.id === tip) : undefined;
   return (
     <>
-      {layers.shading && <Shading view={view} all={firm} tint={(t) => (inside(t) ? coloursOf(t) : [])} look={look} />}
+      {layers.shading && <Shading view={view} all={firm} tint={(t) => (inside(t) ? coloursOf(t) : [])} level={(t) => shareOf(t, step).level} look={look} />}
       <svg width={view.width} height={view.height} role="group" aria-label="Cities with Christians on record. The search finds the same cities.">
         <Edges view={view} />
         <g className="church-names">{labels.map(({ c, x, y }) => <text key={c.id} x={x} y={y}>{c.label!.text}</text>)}</g>
@@ -325,6 +332,7 @@ function Towns({ view, year, mode, shade, layers, church, town, onPick }: TownsP
           {hovered.t.modern && <span>{hovered.t.modern}</span>}
           <span>First on record by {hovered.t.first}</span>
           {year >= RULED && <span>{standing(hovered.t, year)}</span>}
+          <span>Christians in the region: {LEVELS[shareOf(hovered.t, year).level].toLowerCase()}</span>
         </div>
       )}
     </>
@@ -344,6 +352,8 @@ const Proofs = ({ of, plain }: { of: Parameters<typeof proofs>[0]; plain?: boole
 function Ties({ list }: { list: Tie[] }) {
   return <>{list.map((t) => <details key={t.title + t.from} className="tie"><summary>{t.title}<span>{t.kind === "leads" ? "Authority" : t.kind === "apart" ? "Apart" : "Disputed"}, {t.to === LAST ? `from ${t.from}` : `${t.from} to ${t.to}`}</span></summary><p>{t.text}</p><Proofs of={t.evidence} /></details>)}</>;
 }
+
+const Share = ({ of, year }: { of: Stage; year: number }) => <section><h3>Christians in the region in {year}: {LEVELS[of.level].toLowerCase()}</h3><p>{of.text}</p><Proofs of={of.evidence} /></section>;
 
 function YearCard({ year, shade, onPick }: { year: number; shade: Shade; onPick: (id: string) => void }) {
   const m = momentOf(year);
@@ -372,6 +382,8 @@ function YearCard({ year, shade, onPick }: { year: number; shade: Shade; onPick:
         <h3>What this map can and cannot show</h3>
         <p>It shows {towns.length.toLocaleString("en-US")} cities that a source names by {LAST}. “On record by {year}” does not say when the first Christians came, and a city without a record may have had many.</p>
         <p className="gap">Cities before 325 come from Harnack’s lists. Later ones come from the lists of bishops at councils, so the map fills in jumps when such a list survives, as it does for Africa in 256 and 411. Gaul and Spain look thin before the sixth century for the same reason. Some cities whose place is uncertain may be counted twice under two spellings.</p>
+        <p className="gap">The strength of the shading shows how many people in a region were Christian. About the year 300 it follows Harnack’s four groups of provinces. Nobody counted believers, so later changes are broad judgements, and each city’s card gives the source.</p>
+        <p className="gap">Ireland had no cities then. Its marks, and those of Iona and Lindisfarne, stand for churches and monasteries.</p>
         <p className="gap">The colour of a city follows its province and the year. The sources give rulings on provinces and not on each city.</p>
       </section>
       <p className="proof">Relief: Terrain Tiles on AWS (Mapzen and its data providers). Coasts and rivers: Natural Earth.</p>
@@ -418,6 +430,7 @@ function TownCard({ town: t, year, shade, onPick, onYear, onZoom }: { town: Town
             <div><Proofs of={rule.evidence} />{rule.disputed && <p className="proof"><em>{ASSESSMENT.disputed}</em></p>}</div>
           </section>
         )}
+        {year >= t.first && <Share of={shareOf(t, year)} year={year} />}
         {changes.length > 1 && (
           <section><h3>Changes on this map</h3><ul className="in-lists">{changes.map((r) => <li key={r.from}><button type="button" className="plain" onClick={() => onYear(r.from)}>{r.from}</button> {r.who ? [r.who, r.also].filter(Boolean).map((id) => churchById.get(id!)!.short).join(", claimed by ") : "No patriarch named"}{r.rival && ", with two rival lines of bishops"}</li>)}</ul></section>
         )}
