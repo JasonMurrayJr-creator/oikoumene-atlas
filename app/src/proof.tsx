@@ -10,6 +10,9 @@ export const ASSESSMENT: Record<Claim["assessment"], string> = {
 };
 const ACCESS: Record<Evidence["access"], string> = { read: "", cited_via: "", catalogue_only: "Not opened.", legacy_unchecked: "Page not reopened." };
 
+/* A statement can be linked to: chalcedon-451.html#act-chalcedon-451-4. */
+const anchor = (c: Claim) => c.id.slice(c.id.indexOf(":") + 1);
+
 /* How far the atlas itself has checked a statement. This is a different question from how certain the history is. */
 const reviewOf = (c: Claim) => (c.status === "approved" || c.status === "published" ? `Reviewed by ${c.approvedBy}, ${c.approvedOn}` : c.status === "under_review" ? "Under review" : "Not yet reviewed");
 
@@ -32,7 +35,7 @@ export function Proof({ claim, plain = false }: { claim: Claim; plain?: boolean 
 }
 
 export function WhatItDid({ acts, open = false }: { acts: Acts; open?: boolean }) {
-  const list = (rows: Titled[]) => rows.map((r) => <div key={r.claim.id} className="statement"><h4>{r.name}</h4><Proof claim={r.claim} /></div>);
+  const list = (rows: Titled[]) => rows.map((r) => <div key={r.claim.id} id={anchor(r.claim)} className="statement"><h4>{r.name}</h4><Proof claim={r.claim} /></div>);
   const part = (title: string, count: string, body: ReactNode) => (
     <details className="part" open={open}>
       <summary>{title} <span>{count}</span></summary>
@@ -42,7 +45,7 @@ export function WhatItDid({ acts, open = false }: { acts: Acts; open?: boolean }
   return (
     <section className="acts">
       <h3>What happened</h3>
-      {acts.synopsis.map((c) => <div key={c.id} className="statement"><Proof claim={c} /></div>)}
+      {acts.synopsis.map((c) => <div key={c.id} id={anchor(c)} className="statement"><Proof claim={c} /></div>)}
       <div className="parts">
         {part("Decisions", String(acts.decisions.length), list(acts.decisions))}
         {part("Definitions", acts.definitions.length ? String(acts.definitions.length) : "none known", <>{acts.definitionNote && <p className="reasoning">{acts.definitionNote}</p>}{list(acts.definitions)}</>)}
@@ -72,7 +75,7 @@ export function HowReceived({ reception: r }: { reception: Reception }) {
         {r.episodes.map((e, i) => (
           <details key={e.name} className="part" open={i === 0}>
             <summary>{e.name} <span>{e.when}</span></summary>
-            {e.accounts.map((a) => <div key={a.claim.id} className={`statement ${a.voice}`}><h4>{VOICES[a.voice]}</h4><Proof claim={a.claim} /></div>)}
+            {e.accounts.map((a) => <div key={a.claim.id} id={anchor(a.claim)} className={`statement ${a.voice}`}><h4>{VOICES[a.voice]}</h4><Proof claim={a.claim} /></div>)}
           </details>
         ))}
       </div>

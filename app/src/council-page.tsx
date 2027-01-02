@@ -10,6 +10,7 @@ import { HowReceived, Proof, WhatItDid } from "./proof";
 import type { Claim } from "./schema";
 import { churchOf, councilById, councils, LIVE_SITE, pageOf, withYear } from "./site";
 import { SiteBar } from "./SiteBar";
+import { Wider } from "./SiteSearch";
 import { useTheme } from "./use-theme";
 
 /* The page of one council, in the look of the unified map: the painted ground, glass cards on it,
@@ -45,6 +46,8 @@ export function CouncilPage({ council, stories }: Props) {
     return r && isPlaced(r) ? around(r) : { bounds: config.views[0]!.bounds };
   });
   const [padding, setPadding] = useState(room);
+  /* A statement or an unplaced name that the address leads to. */
+  const [found, setFound] = useState(() => (fromAddress() ? "" : location.hash.slice(1)));
   const seen = useRef<View | null>(null);
   const panel = useRef<HTMLElement>(null);
   const shade = useTheme();
@@ -82,6 +85,7 @@ export function CouncilPage({ council, stories }: Props) {
     const follow = () => {
       const id = fromAddress();
       if (id) goTo(byId.get(id)!);
+      else if (location.hash.length > 1) { setSelected(null); setOpen(true); setAsList(false); setDrawer(false); setFound(location.hash.slice(1)); }
     };
     addEventListener("hashchange", follow);
     return () => removeEventListener("hashchange", follow);
@@ -154,7 +158,7 @@ export function CouncilPage({ council, stories }: Props) {
             {record ? (
               <Record key={record.id} council={council} record={record} nearby={nearby} coloring={coloring} colour={colour} onPick={(id) => select(id, nearby)} onZoom={(r) => { setAsList(false); setViewId(""); setTarget(around(r)); }} onBack={() => select(null)} />
             ) : (
-              <About council={council} stories={stories} />
+              <About council={council} stories={stories} found={found} />
             )}
           </aside>
         ) : (
@@ -198,7 +202,8 @@ function Search({ council, onPick }: { council: CouncilModel; onPick: (r: Counci
       {query.trim() && (
         <ul>
           {hits.map((r) => <li key={r.id}><button type="button" onClick={() => pick(r)}><b>{r.see.name}</b><span>{[r.person.name, r.location.modern_locality].filter(Boolean).join(", ")}</span></button></li>)}
-          {!hits.length && <li className="none">No record matches “{query.trim()}”.</li>}
+          {!hits.length && <li className="none">No record of this council matches “{query.trim()}”.</li>}
+          <Wider query={query} onOpen={() => setQuery("")} />
         </ul>
       )}
     </form>
@@ -313,15 +318,22 @@ function Sees({ view, council, rows, selected, layers, colorOf, colour, onSelect
   );
 }
 
-function About({ council: { config, unplaced }, stories }: { council: CouncilModel; stories: Story[] }) {
+function About({ council: { config, unplaced }, stories, found }: { council: CouncilModel; stories: Story[]; found: string }) {
   const entry = councilById.get(config.id)!;
   const at = councils.indexOf(entry);
   const [before, after] = [councils[at - 1], councils[at + 1]];
   const presided = config.presided ?? stories[0]?.presided;
   const received = stories.some((s) => s.acts.reception);
   const toReception = () => document.getElementById("reception")?.scrollIntoView();
-  /* An address that ends in #reception opens the page there. */
-  useEffect(() => { if (location.hash === "#reception") toReception(); }, []);
+  /* An address can end in #reception, in one statement such as #act-chalcedon-451-4, or in one name that cannot be placed. The page opens there. */
+  useEffect(() => {
+    const at = found && document.getElementById(found);
+    if (!at) return;
+    for (let up: HTMLElement | null = at; up; up = up.parentElement) if (up instanceof HTMLDetailsElement) up.open = true;
+    at.scrollIntoView({ block: found === "reception" ? "start" : "center" });
+    at.classList.add("found");
+    return () => at.classList.remove("found");
+  }, [found]);
   return (
     <article>
       <header>
@@ -349,7 +361,7 @@ function About({ council: { config, unplaced }, stories }: { council: CouncilMod
         {unplaced.length > 0 && (
           <details className="part unplaced">
             <summary>Names that cannot be placed <span>{unplaced.length}</span></summary>
-            <ul>{unplaced.map((u, i) => <li key={i}><b>{u.name}</b>{u.see_as_written && u.see_as_written !== "—" && `, ${u.see_as_written}`}{u.list_no && ` (${u.list_no})`}<span>{u.note}</span></li>)}</ul>
+            <ul>{unplaced.map((u, i) => <li key={i} id={`unplaced-${i}`}><b>{u.name}</b>{u.see_as_written && u.see_as_written !== "—" && `, ${u.see_as_written}`}{u.list_no && ` (${u.list_no})`}<span>{u.note}</span></li>)}</ul>
           </details>
         )}
         {config.differs && (
@@ -439,6 +451,7 @@ function Record({ council, record: r, nearby, coloring, colour, onPick, onZoom, 
             <p className="proof">{r.stance?.party ? `${r.stance.certainty}. ${basisOf(r)}` : "The sources used for this map do not say where this person stood."}</p>
           </section>
         )}
+        <OtherLists record={r.id} />
         {r.notes && <p className="lead">{r.notes}</p>}
         {r.dispute.note && <section className="contested"><h3>Contested or dual claim</h3><p>{r.dispute.note}</p></section>}
         <dl>
@@ -454,6 +467,36 @@ function Record({ council, record: r, nearby, coloring, colour, onPick, onZoom, 
         <section><h3>Sources</h3><p className="proof">{r.sources.text}.{r.sources.references && ` ${r.sources.references.join("; ")}.`}</p></section>
       </article>
     </>
+  );
+}
+
+/* The other councils where the same man is listed, and those where he may be. The file is made by scripts/make_search_data.mjs. */
+interface InList { record: string; council: string; name: string | null; see: string }
+interface Same { with: InList[]; steps: { record: string; stated: boolean; why: string }[]; perhaps: (InList & { why: string })[] }
+const sameMan = () => import("../data/site/same-man.json").then((m) => m.default as unknown as Record<string, Same>);
+
+function OtherLists({ record }: { record: string }) {
+  const [same, setSame] = useState<Same>();
+  useEffect(() => {
+    let here = true;
+    void sameMan().then((all) => { if (here) setSame(all[record]); });
+    return () => { here = false; };
+  }, [record]);
+  if (!same) return null;
+  const link = (o: InList) => <a href={`${pageOf(o.council)}#${o.record}`}>{withYear(councilById.get(o.council)!)}</a>;
+  const sure = same.steps.every((s) => s.stated);
+  return (
+    <section className="other-lists">
+      {same.with.length > 0 && <>
+        <h3>{sure ? "The same man at other councils" : "Probably the same man at other councils"}</h3>
+        <ul>{same.with.map((o) => <li key={o.record}>{link(o)}, as {o.name} of {o.see}</li>)}</ul>
+        {[...new Set(same.steps.map((s) => s.why))].map((why) => <p key={why} className="proof">{why}</p>)}
+      </>}
+      {same.perhaps.length > 0 && <>
+        <h3>Perhaps the same man</h3>
+        <ul>{same.perhaps.map((o) => <li key={o.record}>{link(o)}, as {o.name} of {o.see}<p className="proof">{o.why}</p></li>)}</ul>
+      </>}
+    </section>
   );
 }
 

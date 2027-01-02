@@ -401,3 +401,5 @@
   .ripple:not(.still) { animation: ripple 2.4s ease-out infinite; }
   @keyframes ripple { from { transform: scale(0.2); opacity: 1; } to { transform: scale(1.7); opacity: 0; } }
 }
+.find .wider a { display: block; padding: 10px 13px; border-top: 1px solid var(--line); text-decoration: none; }
+.find .wider a:hover { background: var(--line); }

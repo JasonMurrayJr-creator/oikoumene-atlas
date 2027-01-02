@@ -2,6 +2,7 @@ import { useState } from "react";
 import navigation from "../data/navigation.json";
 import name from "./brand/halo-name.svg?raw";
 import { pageOf } from "./site";
+import { SiteSearch } from "./SiteSearch";
 
 type Theme = "dark" | "light";
 const current = () => (document.documentElement.dataset.theme === "light" ? "light" : "dark");
@@ -18,7 +19,7 @@ export function setTheme(theme: Theme) {
 }
 
 /* The same bar on every page. */
-export function SiteBar({ page }: { page?: "home" | "atlas" | "patriarchates" | "councils" | "method" }) {
+export function SiteBar({ page }: { page?: "home" | "atlas" | "patriarchates" | "councils" | "method" | "search" }) {
   const [theme, set] = useState<Theme>(current);
   const next = theme === "dark" ? "light" : "dark";
   return (
@@ -44,6 +45,7 @@ export function SiteBar({ page }: { page?: "home" | "atlas" | "patriarchates" | 
           </div>
         </details>
         <a href="./method.html" aria-current={page === "method" ? "page" : undefined}>Method</a>
+        {page !== "search" && <SiteSearch />}
         <button type="button" onClick={() => { setTheme(next); set(next); }}>
           {next === "light" ? "Vellum" : "Midnight"}
         </button>

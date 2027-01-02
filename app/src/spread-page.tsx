@@ -5,6 +5,7 @@ import { ASSESSMENT, Proof } from "./proof";
 import { Shading } from "./Shading";
 import { councilById, pageOf, withYear } from "./site";
 import { SiteBar } from "./SiteBar";
+import { Wider } from "./SiteSearch";
 import { sources } from "./sources";
 import {
   churchById, churches, FIRST, history, LAST, momentOf, moments, proofs, ranks, REACH, RULED, ruleOf, rules, search, shareOf, silent, SILENT,
@@ -226,6 +227,7 @@ function Search({ onPick }: { onPick: (t: Town) => void }) {
         <ul>
           {hits.map((t) => <li key={t.id}><button type="button" onClick={() => choose(t)}><b>{t.name}</b><span>{[t.modern, `by ${t.first}`].filter(Boolean).join(", ")}</span></button></li>)}
           {!hits.length && <li className="none">No city matches “{query.trim()}”.</li>}
+          <Wider query={query} onOpen={() => setQuery("")} />
         </ul>
       )}
     </form>

@@ -98,3 +98,6 @@ main:not(.with-panel) .roll { right: 180px; }
 .reception .upheld, .reception .refused { padding-left: 12px; border-left: 2px solid var(--gold); }
 .reception .refused { border-left-color: var(--crimson); }
 .reception .statement > p + p:not(.proof, .reasoning) { margin-top: 7px; }
+.other-lists ul { display: grid; gap: 5px; margin: 0 0 6px; }
+.other-lists h3 + ul { margin-top: 4px; }
+.found { scroll-margin-top: 20px; margin-inline: -10px; padding: 8px 10px; border-radius: 6px; background: color-mix(in srgb, var(--gold) 15%, transparent); }

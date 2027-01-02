@@ -20,6 +20,7 @@ import { linksFrom } from "./saint-links";
 import type { Claim } from "./schema";
 import { SPEEDS } from "./playback";
 import { SiteBar } from "./SiteBar";
+import { Wider } from "./SiteSearch";
 
 const homeOf = (study: Study): Target => ({ bounds: study.home, maxZoom: study.homeZoom });
 
@@ -331,6 +332,7 @@ function Search({ onPick }: { onPick: (s: Selection & { study: Study }) => void 
             <li key={h.study.id + h.type + h.id + (h.work ?? "")}><button type="button" onClick={() => { onPick(h); setQuery(""); }}>{h.name}<span>{h.detail}{h.type === "see" && `, ${h.study.words.name}`}</span></button></li>
           ))}
           {!hits.length && <li className="none">Nothing on this map matches.</li>}
+          <Wider query={query} onOpen={() => setQuery("")} />
         </ul>
       )}
     </form>

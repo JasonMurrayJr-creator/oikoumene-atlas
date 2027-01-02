@@ -4,6 +4,7 @@ import "./fonts";
 import "./look.css";
 import "./method.css";
 import changes from "../data/site/changes.json";
+import joined from "../data/site/same-man-counts.json";
 import method from "../data/site/method.json";
 import { councilById, councils, pageOf, tiers, withYear } from "./site";
 import { SiteBar } from "./SiteBar";
@@ -31,7 +32,7 @@ function Page() {
         <header>
           <h1>Method and sources</h1>
           <p>How the atlas records what it says, how far it has been checked, and what has been corrected.</p>
-          <nav aria-label="On this page"><a href="#records">What is recorded</a><a href="#review">Certainty and review</a><a href="#places">Places</a><a href="#works">Works cited</a><a href="#lists">Council lists</a><a href="#corrections">Corrections</a></nav>
+          <nav aria-label="On this page"><a href="#records">What is recorded</a><a href="#review">Certainty and review</a><a href="#places">Places</a><a href="#works">Works cited</a><a href="#lists">Council lists</a><a href="#joined">Bishops in several lists</a><a href="#corrections">Corrections</a></nav>
         </header>
 
         <section id="records">
@@ -70,6 +71,17 @@ function Page() {
           <h2>Where each council list comes from</h2>
           <p>Each list follows the edition named here. Some were read name by name, and others were taken from an open dataset and have not been checked against the printed edition.</p>
           <details><summary>The {lists.length} lists <span>{lists.length}</span></summary><ul>{lists.map((l) => <li key={l.id}><a href={pageOf(l.id)}>{withYear(l)}</a><p>{l.basis}</p></li>)}</ul></details>
+        </section>
+
+        <section id="joined">
+          <h2>How bishops are joined across councils</h2>
+          <p>The lists of different councils often name the same bishop. The search shows such entries as one man: {n(joined.entries)} entries for {n(joined.joined)} men. Each step from one council to the next has its own degree of certainty.</p>
+          <dl>
+            <div><dt>The same man, {n(joined.stated)} times</dt><dd>A record of the atlas says so, such as the note of who at Chalcedon had also been at Ephesus in 449.</dd></div>
+            <div><dt>Probably the same man, {n(joined.probable)} times</dt><dd>The name and the city are the same, and no more than {joined.likely} years lie between the councils. No source read for this atlas says it, and a few may be two men of one name.</dd></div>
+            <div><dt>Perhaps the same man, {n(joined.doubtful)} times</dt><dd>Up to {joined.farthest} years lie between, or another bishop held the city in the meantime, or the name or the city is in doubt. These entries stay apart, and each points to the other.</dd></div>
+          </dl>
+          <p>A bishop who moved to another city is joined only where a record says that he moved, so some are still missing. No specialist has checked these joins yet. The judgements made by hand are in <a href={`${REPO}/blob/main/app/data/search/same-man.json`}>one file</a>.</p>
         </section>
 
         <section id="corrections">

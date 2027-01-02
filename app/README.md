@@ -7,6 +7,7 @@ The home page, the unified map and the council pages, built with React, TypeScri
 - `ephesus-431-acts.html`, `chalcedon-451-acts.html` and `lateran-649-acts.html`: the acts of these three councils, step by step
 - `patriarchates.html`: the towns with Christians on record from the first community to 787, and the see each one looked to in a given year. `data/spread/rules.json` holds the rules, turning points and ties, each with its source, `data/spread/early-places.json` the places before 325 and the early Irish churches, and `data/spread/share.json` how large a part of each region was Christian, which sets the strength of the shading. After a change to these or to a council list, run `python3 scripts/make_spread_data.py`. The shading is our drawing: 90 km around a town, and never past the halfway line to the next one
 - `atlas.html`: one map across time. It holds three saints so far: St. Maximus the Confessor, with six councils from 636 to 681 and his three exiles; St. Gregory Palamas, with the councils of 1341 to 1368, and St. Athanasius of Alexandria, with fourteen councils from Nicaea in 325 to Alexandria in 362 and his five exiles. A strip of centuries above the timeline leads from one to the other
+- `search.html`: all the results of one search, at an address such as `search.html?q=theodoret`. The Search button in the bar opens the same search over any page, and so do `/` and Ctrl+K
 - `method.html`: how the atlas is made, every work cited and every correction. Its lists are in `data/site/method.json`, written by `node scripts/make_method_data.mjs`; changes of wording are added by hand to `data/site/changes.json`
 - `palamas-death-date.html`: the dispute over the year Gregory Palamas died
 
@@ -52,6 +53,7 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 | `data/maximus` | The same for St. Maximus the Confessor. Every record is a `candidate`, and he has no idea pages yet. `node tests/maximus-check.mjs` walks through his map. |
 | `src/studies` | One file for each saint: which data belongs to them, their words, their years and their view of the map. `src/studies.ts` lists them in order of time. To add a saint, add a data folder, a file here and a line there |
 | `data/attestations/palamite` | Names from the Tomoi of 1347 (four lists) and 1368. `later` marks a name added after the council |
+| `data/search/same-man.json` | Which entries in different council lists are the same man, where the rule cannot know: what the records state, one name in two spellings, doubtful cases, and entries the rule must keep apart. `people` ties the people on the maps of the saints to their entries |
 | `data/places.json` | Coordinates, how certain they are (A, B, C) and where they come from |
 | `scripts/make_relief.py` | Paints the relief in `src/relief` (`world` for councils that drew bishops from every continent, `wide` for the whole empire, `relief` for the eastern half, `aegean` close up) and cuts the coastlines |
 | `scripts/make_downloads.py` | Writes the GeoJSON files people download, from the converted records and `corrections.json`. `--check` says whether they are up to date, and `npm test` compares them with the pages |
@@ -60,6 +62,14 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 | `src/schema.ts` | The rules the data must pass |
 
 After a change in `corrections.json`: `python3 scripts/make_downloads.py`, then `node scripts/make_home_data.mjs` and `node scripts/make_method_data.mjs`. To convert again after a change in `../data/uncorrected`, first run `python3 scripts/normalize.py ../data/uncorrected data/attestations`. It also writes `report.json`, which is not kept.
+
+After any change to a council, a city, a person, a work, an idea or a correction, also run `node scripts/make_search_data.mjs`, last of all. It writes what the search reads (`search.json`, `search-texts.json` and `same-man.json` in `data/site`), and `npm test` fails if they are out of date.
+
+## The search of the whole site
+
+`src/search-model.ts` finds and ranks, `src/SearchResults.tsx` shows, and `src/SiteSearch.tsx` is the button and the window in the bar. The data is loaded only when the search is opened. Accents, case and the usual Greek, Latin and English spellings do not matter.
+
+Entries of different councils are joined into one man by `scripts/make_search_data.mjs`. A step from one council to the next is *stated* when a record says so, *probable* when the name and the city are the same and at most 25 years lie between, and *doubtful* up to 45 years, or when another bishop stands between, or the name or city is in doubt. Doubtful entries are never joined: each points to the other with the reason. `chalcedon-451.html#act-…` opens one statement, and `#unplaced-3` one name that cannot be placed. `node tests/search-check.mjs` walks through it in a browser.
 
 ## The shared look
 
@@ -72,7 +82,7 @@ After a change in `corrections.json`: `python3 scripts/make_downloads.py`, then 
 ## Adding or changing a council page
 
 1. The records are in `data/attestations/councils/<id>.json`, and `data/councils/<id>.json` says how to show them: the facts, filters, colours, views and names on the map. The filters and colours name fields in the records, so no code changes. `src/council-model.ts` describes every field.
-2. Add the council to `data/site/added-councils.json`, run `python3 scripts/make_downloads.py` and `node scripts/make_home_data.mjs`, then run `node scripts/make_council_pages.mjs`, which writes the HTML files. A council that met where no bishop on the map had his see has `seat` in place of `host`. The build, the home page and the line of councils pick it up from there.
+2. Add the council to `data/site/added-councils.json`, run `python3 scripts/make_downloads.py` and `node scripts/make_home_data.mjs`, then run `node scripts/make_council_pages.mjs`, which writes the HTML files. A council that met where no bishop on the map had his see has `seat` in place of `host`. The build, the home page and the line of councils pick it up from there. Run `node scripts/make_search_data.mjs` last.
 3. A mistake in one record is corrected in `data/attestations/corrections.json`. A wording used in many records, such as the name of a modern country, is settled in `data/attestations/wording-rules.json`. The pages and the downloads follow both.
 4. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical`, `data/western`, `data/persian` or `data/byzantine`, or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
 5. The three pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`, which also chooses what stands beside the map: `seating` for the nave of Chalcedon, `accused` for the men on trial in 649, and otherwise the two councils of Ephesus.
