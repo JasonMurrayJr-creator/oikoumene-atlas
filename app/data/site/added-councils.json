@@ -400,5 +400,95 @@
   "note": null,
   "data": "vatican_1869_sees.geojson",
   "group": "latin"
+ },
+ {
+  "id": "yahbalaha-420",
+  "year": 420,
+  "name": "Synod of Yahbalaha I",
+  "where": "Seleucia-Ctesiphon · 419 or 420",
+  "text": "The synod that received the canons of Nicaea and five other councils of the Roman empire, with an envoy of the emperor present. Seven of the twelve names under the act have a see.",
+  "host": [
+   44.52,
+   33.1
+  ],
+  "receivedLabel": "Synod of",
+  "received": [
+   "coe"
+  ],
+  "note": null,
+  "data": "yahbalaha_420_sees.geojson",
+  "group": "east"
+ },
+ {
+  "id": "aba-544",
+  "year": 544,
+  "name": "Synod of Aba I",
+  "where": "Seleucia-Ctesiphon · 540 to 544",
+  "text": "The letters and forty canons of Mar Aba I, who ended a double line of bishops in the Church of the East. The bishops signed the letters as they were sent round, and no single meeting was held.",
+  "host": [
+   44.52,
+   33.1
+  ],
+  "receivedLabel": "Synod of",
+  "received": [
+   "coe"
+  ],
+  "note": null,
+  "data": "aba_544_sees.geojson",
+  "group": "east"
+ },
+ {
+  "id": "sabrisho-596",
+  "year": 596,
+  "name": "Synod of Sabrishoʿ I",
+  "where": "Seleucia-Ctesiphon · May 596",
+  "text": "A synod that defended the teaching of Theodore of Mopsuestia. The names of its bishops are lost, so the map shows only the catholicos and four bishops who sealed a related document in 598.",
+  "host": [
+   44.52,
+   33.1
+  ],
+  "receivedLabel": "Synod of",
+  "received": [
+   "coe"
+  ],
+  "note": null,
+  "data": "sabrisho_596_sees.geojson",
+  "group": "east"
+ },
+ {
+  "id": "george-676",
+  "year": 676,
+  "name": "Synod of George I",
+  "where": "Darin in the Gulf · May 676",
+  "text": "A synod on the island of Darin in the Gulf, held under Arab rule. Its nineteen canons deal with daily church life, marriage, burial and the tax on bishops.",
+  "host": [
+   50.08,
+   26.55
+  ],
+  "receivedLabel": "Synod of",
+  "received": [
+   "coe"
+  ],
+  "note": null,
+  "data": "george_676_sees.geojson",
+  "group": "east"
+ },
+ {
+  "id": "henanisho-775",
+  "year": 775,
+  "name": "Synod of Henanishoʿ II",
+  "where": "Baghdad · 775 or 776",
+  "text": "The disputed election of Henanishoʿ II at Baghdad, under the caliph al-Mahdi, and the peace made with the church of Kashkar. Only two of the bishops are named.",
+  "host": [
+   44.39,
+   33.34
+  ],
+  "receivedLabel": "Synod of",
+  "received": [
+   "coe"
+  ],
+  "note": null,
+  "data": "henanisho_775_sees.geojson",
+  "group": "east"
  }
 ]

@@ -1,0 +1,186 @@
+{
+ "id": "henanisho-775",
+ "event": "event:henanisho-775",
+ "title": "Synod of Henanishoʿ II",
+ "when": "775 or 776",
+ "where": "Baghdad",
+ "seat": {
+  "name": "Baghdad",
+  "lon": 44.39,
+  "lat": 33.34
+ },
+ "story": {
+  "study": "persian",
+  "events": [
+   "event:henanisho-775"
+  ]
+ },
+ "lead": "The election of Henanishoʿ II under the caliph al-Mahdi, and the quarrel with the church of Kashkar that followed. The list of bishops is lost, so the map shows only the two whose sees are named.",
+ "presided": "The caliph sent an officer, Muhziz son of Ibrahim, to preside as judge over the election. Henanishoʿ II led the bishops in the settlement.",
+ "represented": "2 bishops whose sees are named. The names of the others do not survive.",
+ "list": "The other bishops are mentioned without names.",
+ "basis": "The people named in the act, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 515-523, read name by name by this atlas. The names were compared with the German translation of O. Braun, Das Buch der Synhados (Stuttgart and Vienna 1900). Places are those of this atlas’s maps of the other synods, with new ones explained in the notes. Sees whose site is not known are marked as uncertain.",
+ "numbers": [
+  [
+   "Number in this list",
+   "list.number"
+  ]
+ ],
+ "facts": [
+  [
+   "Area",
+   "see.region"
+  ],
+  [
+   "Region (Syriac name)",
+   "see.province"
+  ],
+  [
+   "Language",
+   "primary_language"
+  ]
+ ],
+ "regions": {
+  "label": "Area",
+  "field": "see.region"
+ },
+ "standing": "council_role",
+ "party": {
+  "label": "What he did",
+  "names": {
+   "presided": "Chosen as catholicos",
+   "opposed": "Called the bishops and was left out of the election"
+  },
+  "method": "Every person one by one, from his place in the acts."
+ },
+ "badges": [],
+ "filters": [],
+ "colorings": [
+  {
+   "id": "standing",
+   "label": "Part in the council",
+   "groups": [
+    {
+     "label": "Chosen as catholicos",
+     "dark": "#f0c05a",
+     "light": "#a8660a",
+     "when": {
+      "field": "stance.party",
+      "is": "presided"
+     }
+    },
+    {
+     "label": "Called the bishops and was left out of the election",
+     "dark": "#ee7b6c",
+     "light": "#a52f24",
+     "when": {
+      "field": "stance.party",
+      "is": "opposed"
+     }
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "label": "Area",
+   "groups": [
+    {
+     "label": "Lower Mesopotamia",
+     "dark": "#82aef5",
+     "light": "#2b569c",
+     "when": {
+      "field": "see.region",
+      "is": "Lower Mesopotamia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tier",
+   "label": "How sure the place is",
+   "groups": [
+    {
+     "label": "Firmly placed",
+     "dark": "#5fd0bd",
+     "light": "#12695c",
+     "when": {
+      "field": "location.tier",
+      "is": "A"
+     }
+    }
+   ]
+  }
+ ],
+ "rings": [],
+ "weights": [
+  {
+   "weight": 95,
+   "when": {
+    "field": "rank",
+    "is": "Catholicos"
+   }
+  },
+  {
+   "weight": 80,
+   "when": {
+    "field": "rank",
+    "is": "Metropolitan"
+   }
+  }
+ ],
+ "foremost": [],
+ "shortLabels": {},
+ "people": {},
+ "links": [],
+ "views": [
+  {
+   "id": "full",
+   "label": "Whole council",
+   "bounds": [
+    42.5,
+    31.3,
+    47.5,
+    35
+   ]
+  }
+ ],
+ "mapNames": [
+  {
+   "text": "Persian Gulf",
+   "at": [
+    51.5,
+    27
+   ],
+   "sea": true
+  },
+  {
+   "text": "Caspian Sea",
+   "at": [
+    51,
+    39.6
+   ],
+   "sea": true
+  },
+  {
+   "text": "Caliphate",
+   "at": [
+    43.5,
+    31
+   ]
+  },
+  {
+   "text": "Arabia",
+   "at": [
+    45,
+    26
+   ]
+  },
+  {
+   "text": "Persia",
+   "at": [
+    53.5,
+    31
+   ]
+  }
+ ]
+}

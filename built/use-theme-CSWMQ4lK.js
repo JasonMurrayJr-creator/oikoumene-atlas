@@ -1,1 +1,0 @@
-import{g as e}from"./SiteBar-cFU70s1_.js";import{f as t}from"./ground-Bw6KCk1g.js";var n=e();function r(){let[e,r]=n.useState(t);return n.useEffect(()=>{let e=()=>r(t());return addEventListener(`themechange`,e),()=>removeEventListener(`themechange`,e)},[]),e}export{r as t};

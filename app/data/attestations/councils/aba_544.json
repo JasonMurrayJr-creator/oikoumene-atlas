@@ -1,0 +1,2125 @@
+{
+ "source_file": "aba_544_sees.geojson",
+ "province_as_of_year": null,
+ "header": {
+  "type": "FeatureCollection",
+  "metadata": {
+   "title": "Synod of Aba I (540 to 544)",
+   "crs": "WGS 84 (EPSG:4326)",
+   "total_features": 41,
+   "total_representatives": 41,
+   "tier_breakdown": {
+    "Tier A - Firmly Localized": 16,
+    "Tier B - Probable Identification": 17,
+    "Tier C - Unidentified / Regional Placement": 8
+   },
+   "pleiades_verified": 28,
+   "party_counts": {
+    "presided": 1,
+    "signed": 15,
+    "wrote": 1,
+    "earlier": 5,
+    "agreed": 5,
+    "named": 6,
+    "removed": 8
+   },
+   "primary_textual_basis": "The signatures and names in the letters, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555, read name by name by this atlas. The names were compared with the German translation of O. Braun, Das Buch der Synhados (Stuttgart and Vienna 1900). Places are those of this atlas’s maps of the other synods, with new ones explained in the notes. Sees whose site is not known are marked as uncertain.",
+   "party_method": "Every person one by one, from his place in the acts.",
+   "unmapped_entries": [
+    {
+     "name": "Moses",
+     "see_as_written": null,
+     "list_no": "7",
+     "note": "He signed the letter on church government as bishop, without a see. Chabot thinks he was the man who carried it."
+    },
+    {
+     "name": "Paul",
+     "see_as_written": null,
+     "list_no": "7 (letter to Segestan)",
+     "note": "Bishop of Barhis(?), who agreed to the letter to Segestan. The place has not been found."
+    },
+    {
+     "name": "A lost name",
+     "see_as_written": null,
+     "list_no": null,
+     "note": "One name in the list at the end of the sixth letter cannot be read."
+    }
+   ],
+   "note": "People whose see is not given or not known are listed under unmapped_entries and are not drawn on the map."
+  }
+ },
+ "original_layout": {
+  "fields": [
+   "id",
+   "list_number",
+   "name_english",
+   "name_original",
+   "delegate_count",
+   "rank",
+   "council_role",
+   "contested_or_dual_claim",
+   "see",
+   "see_variants",
+   "province_or_country",
+   "region",
+   "region_macro",
+   "primary_language",
+   "modern_locality",
+   "modern_country",
+   "latitude",
+   "longitude",
+   "pleiades_id",
+   "pleiades_uri",
+   "barrington_ref",
+   "confidence_tier",
+   "sources",
+   "notes",
+   "party",
+   "party_certainty",
+   "party_basis"
+  ],
+  "indent": 1,
+  "end": ""
+ },
+ "records": [
+  {
+   "id": "S544-001",
+   "list": {
+    "number": "1"
+   },
+   "person": {
+    "name": "Aba I",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Catholicos",
+   "council_role": "President",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Seleucia-Ctesiphon",
+    "variants": "Kokhe; Veh-Ardashir; Mahoze; al-Madaʾin",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 33.0952,
+    "lon": 44.521,
+    "pleiades_id": "894178",
+    "barrington_ref": "BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 894178; BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’"
+   },
+   "notes": "He wrote the letters that the bishops signed. The Church of the East honours him as a saint.",
+   "stance": {
+    "party": "presided",
+    "certainty": "Documented",
+    "basis": "Documented: the acts name him at the head of the bishops."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:894178"
+  },
+  {
+   "id": "S544-002",
+   "list": {
+    "number": "2"
+   },
+   "person": {
+    "name": "Yohannan",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Prat d-Maishan",
+    "variants": "Forat; Bahman-Ardashir",
+    "province": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 30.7827,
+    "lon": 47.7011,
+    "pleiades_id": "912899",
+    "barrington_ref": "BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912899; BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?"
+   },
+   "notes": "He was made metropolitan in 540 in place of Taimai. He signs as bishop of Wahman-Ardashir, the Persian name of Prat. Its site, near later Basra, is not certain. Pleiades places it at Maghlub with a query.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912899"
+  },
+  {
+   "id": "S544-003",
+   "list": {
+    "number": "3"
+   },
+   "person": {
+    "name": "Hnana",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Arbela",
+    "variants": "Arbil; Erbil",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 36.1913,
+    "lon": 44.0094,
+    "pleiades_id": "874341",
+    "barrington_ref": "BAtlas 89 G4 Arbela/Arba-ilu",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 874341; BAtlas 89 G4 Arbela/Arba-ilu"
+   },
+   "notes": "He also agreed to the letter to Segestan.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:874341"
+  },
+  {
+   "id": "S544-004",
+   "list": {
+    "number": "4"
+   },
+   "person": {
+    "name": "Dairaya",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Karka d-Beth Slokh",
+    "variants": "Kirkuk; Arrapha",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.4694,
+    "lon": 44.3956,
+    "pleiades_id": "893941",
+    "barrington_ref": "BAtlas 91 F2 Arrapha/Karkha de Beth Seluk",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 893941; BAtlas 91 F2 Arrapha/Karkha de Beth Seluk"
+   },
+   "notes": "He also agreed to the letter to Segestan.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:893941"
+  },
+  {
+   "id": "S544-005",
+   "list": {
+    "number": "5"
+   },
+   "person": {
+    "name": "Maʿna",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Signed by letter",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rev-Ardashir",
+    "variants": "Rishahr",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 28.9119,
+    "lon": 50.8367,
+    "pleiades_id": "922711",
+    "barrington_ref": "BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 922711; BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?"
+   },
+   "notes": "He was made metropolitan during the journey of 540 and signed the sentence given at Beth Lapat. He agreed to the letter on church government by a letter of his own. Placed at Rishahr near Bushehr.",
+   "stance": {
+    "party": "wrote",
+    "certainty": "Documented",
+    "basis": "Documented: the list of signatures notes his letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:922711"
+  },
+  {
+   "id": "S544-006",
+   "list": {
+    "number": "6"
+   },
+   "person": {
+    "name": "Samuel",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Kashkar",
+    "variants": "Kaskar",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 32.4605,
+    "lon": 46.0823,
+    "pleiades_id": "912880",
+    "barrington_ref": "BAtlas 93 C1 Kas(h)kar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912880; BAtlas 93 C1 Kas(h)kar"
+   },
+   "notes": "He was chosen bishop in 540, when two rivals gave up the see.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912880"
+  },
+  {
+   "id": "S544-007",
+   "list": {
+    "number": "7"
+   },
+   "person": {
+    "name": "Silai",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": "Identification: The manuscripts have “Kashkar of Maishan”. Chabot and Braun read Karka d-Maishan, because Samuel signs as bishop of Kashkar."
+   },
+   "see": {
+    "name": "Karka d-Maishan",
+    "variants": "Charax Spasinou; Astarabad-Ardashir",
+    "province": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 30.8093,
+    "lon": 47.5628,
+    "pleiades_id": "912872",
+    "barrington_ref": "BAtlas 93 D3 Jebel Khayabir/Alexandria?/Antiochia?/Spasinou Charax?/Karkh Maisan?/[Astarabad Ardashir]?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912872; BAtlas 93 D3 Jebel Khayabir/Alexandria?/Antiochia?/Spasinou Charax?/Karkh Maisan?/[Astarabad Ardashir]?"
+   },
+   "notes": "The manuscripts call him bishop of Kashkar of Maishan. Usually identified with Charax Spasinou at Jebel Khayabir. Pleiades gives the identification with a query.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:912872"
+  },
+  {
+   "id": "S544-008",
+   "list": {
+    "number": "8"
+   },
+   "person": {
+    "name": "Abraham",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": "Identification: A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk."
+   },
+   "see": {
+    "name": "Seharqart",
+    "variants": "Shahrgard; Shahrqart",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.75,
+    "lon": 44.55,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-008"
+  },
+  {
+   "id": "S544-009",
+   "list": {
+    "number": "9"
+   },
+   "person": {
+    "name": "Sila",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Hormizd-Ardashir",
+    "variants": "Suq al-Ahwaz; Ahvaz",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 31.3167,
+    "lon": 48.6844,
+    "pleiades_id": "912865",
+    "barrington_ref": "BAtlas 93 E2 Hurmizd Ardashir/[Suq al-Ahwaz]",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912865; BAtlas 93 E2 Hurmizd Ardashir/[Suq al-Ahwaz]"
+   },
+   "notes": "He travelled with Mar Aba in 540 and also signed the sentence given at Beth Lapat.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912865"
+  },
+  {
+   "id": "S544-010",
+   "list": {
+    "number": "10"
+   },
+   "person": {
+    "name": "Abraham",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rima",
+    "variants": "Beth Rima; Nahr al-Dayr",
+    "province": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 30.8,
+    "lon": 47.58,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He joined Mar Aba on the journey of 540 and also signed the sentence given at Beth Lapat. A district north of Basra.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-010"
+  },
+  {
+   "id": "S544-011",
+   "list": {
+    "number": "11"
+   },
+   "person": {
+    "name": "Moses",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": "Identification: A mountain district of the upper Great Zab whose seat is not known; placed as on this atlas's map of 424."
+   },
+   "see": {
+    "name": "Beth Bagash",
+    "variants": "Beth Bgash",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Turkey",
+    "lat": 37.5744,
+    "lon": 43.7408,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He also agreed to the letter to Segestan. A mountain district of the upper Great Zab whose seat is not known; placed as on this atlas's map of 424.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-011"
+  },
+  {
+   "id": "S544-012",
+   "list": {
+    "number": "12"
+   },
+   "person": {
+    "name": "Joseph",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Lashom",
+    "variants": "Lasom",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.0596,
+    "lon": 44.3517,
+    "pleiades_id": "894034",
+    "barrington_ref": "BAtlas 91 F2 Lashom",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 894034; BAtlas 91 F2 Lashom"
+   },
+   "notes": "He also agreed to the letter to Segestan.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:894034"
+  },
+  {
+   "id": "S544-013",
+   "list": {
+    "number": "13"
+   },
+   "person": {
+    "name": "Mihrnarseh",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Zabe",
+    "variants": "al-Zawabi; the Zab canals",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 32.5508,
+    "lon": 45.4141,
+    "pleiades_id": "894053",
+    "barrington_ref": "BAtlas 91 G5 [Nu'maniya]",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 894053; BAtlas 91 G5 [Nu'maniya]"
+   },
+   "notes": "He travelled with Mar Aba in 540 and also signed the sentence given at Beth Lapat. A district on the Zab canals, placed at al-Nuʿmaniya.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:894053"
+  },
+  {
+   "id": "S544-014",
+   "list": {
+    "number": "14"
+   },
+   "person": {
+    "name": "Elisha",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Shushter",
+    "variants": "Shushtar; Tustar",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.05,
+    "lon": 48.85,
+    "pleiades_id": "912941",
+    "barrington_ref": "BAtlas 93 E1 Sostrate/Shushtar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912941; BAtlas 93 E1 Sostrate/Shushtar"
+   },
+   "notes": "He travelled with Mar Aba in 540 and also signed the sentence given at Beth Lapat. He is not the Elisha who had claimed to be catholicos.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912941"
+  },
+  {
+   "id": "S544-015",
+   "list": {
+    "number": "15"
+   },
+   "person": {
+    "name": "Simeon",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Maʿalta",
+    "variants": "Maltai",
+    "province": "Adiabene",
+    "region": "Adiabene and Nineveh",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 36.83,
+    "lon": 42.95,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He also agreed to the letter to Segestan. Placed at Maltai, south of Dohuk, with which it is usually identified.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-015"
+  },
+  {
+   "id": "S544-016",
+   "list": {
+    "number": "16"
+   },
+   "person": {
+    "name": "Bokhtishoʿ",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": "Identification: The site is not known; placed as on this atlas's map of 424."
+   },
+   "see": {
+    "name": "Harbath Gelal",
+    "variants": "Ḥarbath Glal",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 35.65,
+    "lon": 44.75,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "The site is not known; placed as on this atlas's map of 424.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-016"
+  },
+  {
+   "id": "S544-017",
+   "list": {
+    "number": "17"
+   },
+   "person": {
+    "name": "Marcus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signatory",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Beth Daraye",
+    "variants": "Badaraya; Badra",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 33.1167,
+    "lon": 45.9333,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He also stands in the broken list at the end of the sixth letter. A district on the eastern edge of the plain, placed near Badra.",
+   "stance": {
+    "party": "signed",
+    "certainty": "Documented",
+    "basis": "Documented: his name stands among the signatures."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-017"
+  },
+  {
+   "id": "S544-018",
+   "list": {
+    "number": "18"
+   },
+   "person": {
+    "name": "Paul",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Signed the sentence of 540",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Beth Lapat",
+    "variants": "Gundeshapur; Veh-Andiyok-Shapur",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.2805,
+    "lon": 48.5177,
+    "pleiades_id": "912873",
+    "barrington_ref": "BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912873; BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron"
+   },
+   "notes": "He travelled with Mar Aba in 540 and signed the sentence against Abraham son of Audmihr. He had died before the letter on church government was written.",
+   "stance": {
+    "party": "earlier",
+    "certainty": "Documented",
+    "basis": "Documented: his signature stands under the sentence given at Beth Lapat in October 540."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912873"
+  },
+  {
+   "id": "S544-019",
+   "list": {
+    "number": "19"
+   },
+   "person": {
+    "name": "Salmai",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the sentence of 540",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Karka d-Ledan",
+    "variants": "Eran-Khwarrah-Shapur; Eyvan-e Karkheh",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.35,
+    "lon": 48.15,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He travelled with Mar Aba in 540. Placed at the ruins of Eyvan-e Karkheh, north-west of Susa, with which it is usually identified.",
+   "stance": {
+    "party": "earlier",
+    "certainty": "Documented",
+    "basis": "Documented: his signature stands under the sentence given at Beth Lapat in October 540."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-019"
+  },
+  {
+   "id": "S544-020",
+   "list": {
+    "number": "20"
+   },
+   "person": {
+    "name": "Simeon",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the sentence of 540",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Peroz-Shabur",
+    "variants": "Anbar; Pumbedita",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 33.3786,
+    "lon": 43.7158,
+    "pleiades_id": "894043",
+    "barrington_ref": "BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 894043; BAtlas 91 E4 Misiche/Peroz-Shapur/Anbar/Pumbedita/Pallughtha"
+   },
+   "notes": "He joined the bishops at Beth Lapat.",
+   "stance": {
+    "party": "earlier",
+    "certainty": "Documented",
+    "basis": "Documented: his signature stands under the sentence given at Beth Lapat in October 540."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:894043"
+  },
+  {
+   "id": "S544-021",
+   "list": {
+    "number": "21"
+   },
+   "person": {
+    "name": "Khosrau",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the sentence of 540",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Susa",
+    "variants": "Shush",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.1899,
+    "lon": 48.2535,
+    "pleiades_id": "912936",
+    "barrington_ref": "BAtlas 93 E1 Shusha(n)/Susa/Seleucia ad Eulaeum/Shush-i er-Kar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912936; BAtlas 93 E1 Shusha(n)/Susa/Seleucia ad Eulaeum/Shush-i er-Kar"
+   },
+   "notes": "He travelled with Mar Aba in 540.",
+   "stance": {
+    "party": "earlier",
+    "certainty": "Documented",
+    "basis": "Documented: his signature stands under the sentence given at Beth Lapat in October 540."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912936"
+  },
+  {
+   "id": "S544-022",
+   "list": {
+    "number": "22"
+   },
+   "person": {
+    "name": "Qardag",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Signed the sentence of 540",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Ardashir-Khurrah",
+    "variants": "Gor; Firuzabad",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 28.8528,
+    "lon": 52.5325,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He joined the bishops in Persia in 540 and went on with them to Beth Lapat.",
+   "stance": {
+    "party": "earlier",
+    "certainty": "Documented",
+    "basis": "Documented: his signature stands under the sentence given at Beth Lapat in October 540."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-022"
+  },
+  {
+   "id": "S544-023",
+   "list": {
+    "number": "23"
+   },
+   "person": {
+    "name": "Bar Nun",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Agreed to another of the letters",
+   "dispute": {
+    "note": "Identification: A district on the Tigris around Samarra whose seat is not known; placed at Samarra."
+   },
+   "see": {
+    "name": "Tirhan",
+    "variants": "Ṭirhan",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 34.2001,
+    "lon": 43.8767,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He agreed to the letter to Segestan. A district on the Tigris around Samarra whose seat is not known; placed at Samarra.",
+   "stance": {
+    "party": "agreed",
+    "certainty": "Documented",
+    "basis": "Documented: he is listed among those who agreed to the letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-023"
+  },
+  {
+   "id": "S544-024",
+   "list": {
+    "number": "24"
+   },
+   "person": {
+    "name": "Marutha",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Agreed to another of the letters",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Tahal",
+    "variants": "Taḥal",
+    "province": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 34.95,
+    "lon": 44.85,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He agreed to the letter to Segestan. A district in southern Beth Garmai.",
+   "stance": {
+    "party": "agreed",
+    "certainty": "Documented",
+    "basis": "Documented: he is listed among those who agreed to the letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-024"
+  },
+  {
+   "id": "S544-025",
+   "list": {
+    "number": "25"
+   },
+   "person": {
+    "name": "Jacob",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Agreed to another of the letters",
+   "dispute": {
+    "note": "Identification: A district north of the Araxes; placed at the Pleiades point for Paytakaran."
+   },
+   "see": {
+    "name": "Paidangaran",
+    "variants": "Paytakaran",
+    "province": "Adurbaigan",
+    "region": "Northern Iran and Adurbaigan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Azerbaijan",
+    "lat": 39.2496,
+    "lon": 47.5262,
+    "pleiades_id": "884169",
+    "barrington_ref": "BAtlas 90 C1 Kaspiane/Paytakaran",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 884169; BAtlas 90 C1 Kaspiane/Paytakaran"
+   },
+   "notes": "He agreed to the letter to Segestan. A district north of the Araxes; placed at the Pleiades point for Paytakaran.",
+   "stance": {
+    "party": "agreed",
+    "certainty": "Documented",
+    "basis": "Documented: he is listed among those who agreed to the letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:884169"
+  },
+  {
+   "id": "S544-026",
+   "list": {
+    "number": "26"
+   },
+   "person": {
+    "name": "Yohannan",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Agreed to another of the letters",
+   "dispute": {
+    "note": "Identification: The see of Adurbaigan; placed at the Pleiades point for Ganzak, whose site is itself uncertain (Takht-e Soleyman has also been proposed)."
+   },
+   "see": {
+    "name": "Ganzak",
+    "variants": "Adurbaigan; Gazaca",
+    "province": "Adurbaigan",
+    "region": "Northern Iran and Adurbaigan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 37.0123,
+    "lon": 46.2019,
+    "pleiades_id": "884148",
+    "barrington_ref": "BAtlas 90 B3 Ganzak?/Gazaca?/Gazae?",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 884148; BAtlas 90 B3 Ganzak?/Gazaca?/Gazae?"
+   },
+   "notes": "Bishop of Adurbaigan. He agreed to the letter to Segestan. Chabot adds, from the Life of Mar Aba, that he was with Mar Aba when he fled back to the capital. The see of Adurbaigan; placed at the Pleiades point for Ganzak, whose site is itself uncertain (Takht-e Soleyman has also been proposed).",
+   "stance": {
+    "party": "agreed",
+    "certainty": "Documented",
+    "basis": "Documented: he is listed among those who agreed to the letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:884148"
+  },
+  {
+   "id": "S544-027",
+   "list": {
+    "number": "27"
+   },
+   "person": {
+    "name": "Acacius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Agreed to another of the letters",
+   "dispute": {
+    "note": "Identification: The bishop of the Medes; his seat is not given, and this atlas places him at Hamadan (Ecbatana), the chief city of Media."
+   },
+   "see": {
+    "name": "Beth Madaye",
+    "variants": "Media",
+    "province": "Media",
+    "region": "Media and the Zagros",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 34.8056,
+    "lon": 48.5164,
+    "pleiades_id": "903021",
+    "barrington_ref": "BAtlas 92 D2 Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 903021; BAtlas 92 D2 Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan"
+   },
+   "notes": "He stands in the broken list at the end of the sixth letter, on the choice of a patriarch. The bishop of the Medes; his seat is not given, and this atlas places him at Hamadan (Ecbatana), the chief city of Media.",
+   "stance": {
+    "party": "agreed",
+    "certainty": "Documented",
+    "basis": "Documented: he is listed among those who agreed to the letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:903021"
+  },
+  {
+   "id": "S544-028",
+   "list": {
+    "number": "28"
+   },
+   "person": {
+    "name": "Abraham",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Named in the letters",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Bih-Shabur",
+    "variants": "Bishapur",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 29.777,
+    "lon": 51.571,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He joined Mar Aba in Persia in 540 and went home before the bishops reached Shushter. Placed at the ruins of Bishapur, near Kazerun.",
+   "stance": {
+    "party": "named",
+    "certainty": "Documented",
+    "basis": "Documented: he is named in the account or in a letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-028"
+  },
+  {
+   "id": "S544-029",
+   "list": {
+    "number": "29"
+   },
+   "person": {
+    "name": "David",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Named in the letters",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Qish",
+    "variants": "Kish",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 26.56,
+    "lon": 53.98,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He joined Mar Aba at Rev-Ardashir in 540 and then went back to his own country. Taken as the island of Kish in the Gulf, which keeps the name.",
+   "stance": {
+    "party": "named",
+    "certainty": "Documented",
+    "basis": "Documented: he is named in the account or in a letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-029"
+  },
+  {
+   "id": "S544-030",
+   "list": {
+    "number": "30"
+   },
+   "person": {
+    "name": "David",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Named in the letters",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Mazon",
+    "variants": "Mazun; Oman",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Oman",
+    "lat": 24.378,
+    "lon": 56.732,
+    "pleiades_id": "29766",
+    "barrington_ref": "BAtlas 3 G5 [Sohar]",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 29766; BAtlas 3 G5 [Sohar]"
+   },
+   "notes": "He is named as a witness to the confession that Abraham son of Audmihr signed in February 540. The see of Oman, placed at Sohar.",
+   "stance": {
+    "party": "named",
+    "certainty": "Documented",
+    "basis": "Documented: he is named in the account or in a letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:29766"
+  },
+  {
+   "id": "S544-031",
+   "list": {
+    "number": "31"
+   },
+   "person": {
+    "name": "Yohannan",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Named in the letters",
+   "dispute": {
+    "note": "Identification: A district north of the Araxes; placed at the Pleiades point for Paytakaran."
+   },
+   "see": {
+    "name": "Paidangaran",
+    "variants": "Paytakaran",
+    "province": "Adurbaigan",
+    "region": "Northern Iran and Adurbaigan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Azerbaijan",
+    "lat": 39.2496,
+    "lon": 47.5262,
+    "pleiades_id": "884169",
+    "barrington_ref": "BAtlas 90 C1 Kaspiane/Paytakaran",
+    "tier_label": "Tier C - Unidentified / Regional Placement",
+    "tier": "C"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 884169; BAtlas 90 C1 Kaspiane/Paytakaran"
+   },
+   "notes": "He is named as a witness to the confession that Abraham son of Audmihr signed in February 540. Jacob held the see when the letter to Segestan was signed. A district north of the Araxes; placed at the Pleiades point for Paytakaran.",
+   "stance": {
+    "party": "named",
+    "certainty": "Documented",
+    "basis": "Documented: he is named in the account or in a letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": ""
+   },
+   "place": "pleiades:884169"
+  },
+  {
+   "id": "S544-032",
+   "list": {
+    "number": "32"
+   },
+   "person": {
+    "name": "Yazdaphrid",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Named in the letters",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Segestan",
+    "variants": "Sistan; Zarang",
+    "province": "Segestan",
+    "region": "Khorasan and Segestan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Afghanistan",
+    "lat": 30.9989,
+    "lon": 61.849,
+    "pleiades_id": "29678",
+    "barrington_ref": "BAtlas 3 H3 Nad-i Ali/Zarang?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 29678; BAtlas 3 H3 Nad-i Ali/Zarang?"
+   },
+   "notes": "He was confirmed as bishop of Zarang, Pharah and Qash, because he had been ordained first. Placed at Nad-i Ali, which Pleiades takes as possibly Zarang.",
+   "stance": {
+    "party": "named",
+    "certainty": "Documented",
+    "basis": "Documented: he is named in the account or in a letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:29678"
+  },
+  {
+   "id": "S544-033",
+   "list": {
+    "number": "33"
+   },
+   "person": {
+    "name": "Sergius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Named in the letters",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Bist",
+    "variants": "Bust; Rukut; Rukhkhaj",
+    "province": "Segestan",
+    "region": "Khorasan and Segestan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Afghanistan",
+    "lat": 31.5,
+    "lon": 64.355,
+    "pleiades_id": null,
+    "barrington_ref": null,
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555"
+   },
+   "notes": "He was ordained bishop for Segestan against the rules and came to Mar Aba to ask for pardon. He was given Bist and Rukut, if the people there would have him. Placed at the ruins of Bust, by Lashkar Gah in Afghanistan.",
+   "stance": {
+    "party": "named",
+    "certainty": "Documented",
+    "basis": "Documented: he is named in the account or in a letter."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": "",
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": ""
+   },
+   "place": "local:S544-033"
+  },
+  {
+   "id": "S544-034",
+   "list": {
+    "number": "34"
+   },
+   "person": {
+    "name": "Taimai",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Prat d-Maishan",
+    "variants": "Forat; Bahman-Ardashir",
+    "province": "Maishan",
+    "region": "Maishan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 30.7827,
+    "lon": 47.7011,
+    "pleiades_id": "912899",
+    "barrington_ref": "BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912899; BAtlas 93 D3 Maghlub/Forat?/Perat de Meshan?/Bahman Ardashir?/‘Oratha’?/Furat al-Basra?"
+   },
+   "notes": "He was deposed in 540 and barred from communion until he repented. Its site, near later Basra, is not certain. Pleiades places it at Maghlub with a query.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912899"
+  },
+  {
+   "id": "S544-035",
+   "list": {
+    "number": "35"
+   },
+   "person": {
+    "name": "Isaac",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rev-Ardashir",
+    "variants": "Rishahr",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 28.9119,
+    "lon": 50.8367,
+    "pleiades_id": "922711",
+    "barrington_ref": "BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 922711; BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?"
+   },
+   "notes": "He had already been deposed, and the bishops confirmed it in 540. Placed at Rishahr near Bushehr.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:922711"
+  },
+  {
+   "id": "S544-036",
+   "list": {
+    "number": "36"
+   },
+   "person": {
+    "name": "Ishoʿbokht",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rev-Ardashir",
+    "variants": "Rishahr",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 28.9119,
+    "lon": 50.8367,
+    "pleiades_id": "922711",
+    "barrington_ref": "BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 922711; BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?"
+   },
+   "notes": "He had made himself bishop after Isaac. He agreed in writing to give up the title and was received back. Placed at Rishahr near Bushehr.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:922711"
+  },
+  {
+   "id": "S544-037",
+   "list": {
+    "number": "37"
+   },
+   "person": {
+    "name": "Acacius",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Metropolitan",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rev-Ardashir",
+    "variants": "Rishahr",
+    "province": "Persia",
+    "region": "Persia and the Gulf",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 28.9119,
+    "lon": 50.8367,
+    "pleiades_id": "922711",
+    "barrington_ref": "BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?",
+    "tier_label": "Tier B - Probable Identification",
+    "tier": "B"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 922711; BAtlas 94 A5 [Rishahr]/Rev Ardashir?/Ionaka?"
+   },
+   "notes": "He was removed in 540 and Maʿna was ordained in his place. Placed at Rishahr near Bushehr.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:922711"
+  },
+  {
+   "id": "S544-038",
+   "list": {
+    "number": "38"
+   },
+   "person": {
+    "name": "Abraham son of Audmihr",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Beth Lapat",
+    "variants": "Gundeshapur; Veh-Andiyok-Shapur",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.2805,
+    "lon": 48.5177,
+    "pleiades_id": "912873",
+    "barrington_ref": "BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912873; BAtlas 93 E1 [Jundishapur]/Veh-Andiyok-Shapur/Beth Lapat/Bendosaboron"
+   },
+   "notes": "He had made himself bishop of Beth Lapat. He signed a confession in February 540, went back on it, and was condemned in October.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912873"
+  },
+  {
+   "id": "S544-039",
+   "list": {
+    "number": "39"
+   },
+   "person": {
+    "name": "Simeon of Nisibis",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Priest",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Shushter",
+    "variants": "Shushtar; Tustar",
+    "province": "Beth Huzaye",
+    "region": "Khuzistan",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iran",
+    "lat": 32.05,
+    "lon": 48.85,
+    "pleiades_id": "912941",
+    "barrington_ref": "BAtlas 93 E1 Sostrate/Shushtar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912941; BAtlas 93 E1 Sostrate/Shushtar"
+   },
+   "notes": "He came from Nisibis and had acted as bishop around Shushter and Ram-Hormizd without being ordained. He was received as a priest under Elisha and signed the sentence given at Beth Lapat.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912941"
+  },
+  {
+   "id": "S544-040",
+   "list": {
+    "number": "40"
+   },
+   "person": {
+    "name": "Masharshiya",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Kashkar",
+    "variants": "Kaskar",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 32.4605,
+    "lon": 46.0823,
+    "pleiades_id": "912880",
+    "barrington_ref": "BAtlas 93 C1 Kas(h)kar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912880; BAtlas 93 C1 Kas(h)kar"
+   },
+   "notes": "One of two rivals for the see who gave way to Samuel in 540 and served under him as priests.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912880"
+  },
+  {
+   "id": "S544-041",
+   "list": {
+    "number": "41"
+   },
+   "person": {
+    "name": "Samuel, the rival bishop",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Bishop",
+   "council_role": "Deposed or stepped down",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Kashkar",
+    "variants": "Kaskar",
+    "province": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East"
+   },
+   "primary_language": "Syriac",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Iraq",
+    "lat": 32.4605,
+    "lon": 46.0823,
+    "pleiades_id": "912880",
+    "barrington_ref": "BAtlas 93 C1 Kas(h)kar",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 319-351 and 555; Pleiades 912880; BAtlas 93 C1 Kas(h)kar"
+   },
+   "notes": "One of two rivals for the see who gave way in 540 to another man called Samuel and served under him as priests.",
+   "stance": {
+    "party": "removed",
+    "certainty": "Documented",
+    "basis": "Documented: the account says that he was removed or gave up the office."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "modern_locality": "",
+    "contested_or_dual_claim": ""
+   },
+   "place": "pleiades:912880"
+  }
+ ]
+}

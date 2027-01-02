@@ -60,7 +60,7 @@ const collections = COLLS.map((c) => ({
   groups: c.groups ? c.groups.map((g) => ({ title: plain(g.h), councils: g.items.map(idOf) })) : [{ title: null, councils: c.years.map(idOf) }],
   ...wording.collections[c.id],
 }));
-const headings = { early: ["latin-byzantine", 0], byzantine: ["latin-byzantine", 1], latin: ["latin-byzantine", 2], oriental: ["oriental", 0] };
+const headings = { early: ["latin-byzantine", 0], byzantine: ["latin-byzantine", 1], latin: ["latin-byzantine", 2], oriental: ["oriental", 0], east: ["east", 0] };
 const yearOf = (id) => all.find((c) => c.id === id).year;
 for (const { id, group } of added) {
   const [collection, n] = headings[group];

@@ -249,5 +249,120 @@
     "says": "Garitte discusses the dating."
    }
   ]
+ },
+ {
+  "id": "claim:yahbalaha-420-took-place",
+  "entity": "event:yahbalaha-420",
+  "attribute": "took_place",
+  "place": "place:seleucia-ctesiphon",
+  "time": {
+   "from": 419.61,
+   "to": 420.6,
+   "label": "419 or 420"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 276–277",
+    "role": "supports",
+    "access": "read",
+    "says": "The acts date the meeting to the 21st year of King Yazdgerd I, his last, which began in August 419. The bishops came together while an envoy of the Roman emperor was at the king’s residence at Beh-Ardashir, a part of Seleucia-Ctesiphon."
+   }
+  ]
+ },
+ {
+  "id": "claim:aba-544-took-place",
+  "entity": "event:aba-544",
+  "attribute": "took_place",
+  "place": "place:seleucia-ctesiphon",
+  "time": {
+   "from": 543.92,
+   "to": 544.08,
+   "label": "December 543 or January 544"
+  },
+  "interpretation": null,
+  "assessment": "uncertain",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 318",
+    "role": "supports",
+    "access": "read",
+    "says": "The collection is dated to a month that falls in December and January, in the 13th year of King Khosrow I and the fifth of Mar Aba. It does not say where he was."
+   }
+  ]
+ },
+ {
+  "id": "claim:sabrisho-596-took-place",
+  "entity": "event:sabrisho-596",
+  "attribute": "took_place",
+  "place": "place:seleucia-ctesiphon",
+  "time": {
+   "from": 596.33,
+   "to": 596.42,
+   "label": "May 596"
+  },
+  "interpretation": null,
+  "assessment": "uncertain",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 456",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod is dated to May in the sixth year of King Khosrow II. The bishops met before the catholicos. The act does not name the city."
+   }
+  ]
+ },
+ {
+  "id": "claim:george-676-took-place",
+  "entity": "event:george-676",
+  "attribute": "took_place",
+  "place": "place:darin",
+  "time": {
+   "from": 676.33,
+   "to": 676.42,
+   "label": "May 676"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "p. 482",
+    "role": "supports",
+    "access": "read",
+    "says": "The synod met in the church on the island of Darin in May of the 57th year of Arab rule, which is 676."
+   }
+  ]
+ },
+ {
+  "id": "claim:henanisho-775-took-place",
+  "entity": "event:henanisho-775",
+  "attribute": "took_place",
+  "place": "place:baghdad",
+  "time": {
+   "from": 775.83,
+   "to": 776.75,
+   "label": "775 or 776"
+  },
+  "interpretation": null,
+  "assessment": "attested",
+  "status": "candidate",
+  "evidence": [
+   {
+    "source": "source:chabot-1902",
+    "locator": "pp. 515–516",
+    "role": "supports",
+    "access": "read",
+    "says": "The act is dated to the year 1087 of the Greeks and 159 of the Muslim era, which overlap from the end of October 775 to September 776. The bishops first gathered for the election in Baghdad. The last part says only that they were at the patriarch’s residence."
+   }
+  ]
  }
 ]

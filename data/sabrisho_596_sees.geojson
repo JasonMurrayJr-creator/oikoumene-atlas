@@ -1,0 +1,232 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "title": "Synod of Sabrishoʿ I (May 596)",
+  "crs": "WGS 84 (EPSG:4326)",
+  "total_features": 5,
+  "total_representatives": 5,
+  "tier_breakdown": {
+   "Tier A - Firmly Localized": 2,
+   "Tier B - Probable Identification": 2,
+   "Tier C - Unidentified / Regional Placement": 1
+  },
+  "pleiades_verified": 3,
+  "party_counts": {
+   "presided": 1,
+   "pact": 4
+  },
+  "primary_textual_basis": "The act of 596 and the seals under the monks’ promise of 598, in J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 456-465, read name by name by this atlas. The names were compared with the German translation of O. Braun, Das Buch der Synhados (Stuttgart and Vienna 1900). Places are those of this atlas’s maps of the other synods, with new ones explained in the notes. Sees whose site is not known are marked as uncertain.",
+  "party_method": "Every person one by one, from his place in the acts.",
+  "unmapped_entries": [
+   {
+    "name": "The bishops who sealed the act of May 596",
+    "see_as_written": null,
+    "list_no": null,
+    "note": "The act says that they set their seals to it, but no copy of their names survives."
+   }
+  ],
+  "note": "People whose see is not given or not known are listed under unmapped_entries and are not drawn on the map."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "S596-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.521,
+     33.0952
+    ]
+   },
+   "properties": {
+    "id": "S596-001",
+    "list_number": "1",
+    "name_english": "Sabrishoʿ I",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Catholicos",
+    "council_role": "President",
+    "contested_or_dual_claim": "",
+    "see": "Seleucia-Ctesiphon",
+    "see_variants": "Kokhe; Veh-Ardashir; Mahoze; al-Madaʾin",
+    "province_or_country": "Beth Aramaye",
+    "region": "Lower Mesopotamia",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 33.0952,
+    "longitude": 44.521,
+    "pleiades_id": "894178",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894178",
+    "barrington_ref": "BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 456-465; Pleiades 894178; BAtlas 91 F4 Veh Ardashir/Coche/Mahoza/‘Seleucia’",
+    "notes": "He had been bishop of Lashom and became catholicos in 596. The Church of the East honours him as a saint.",
+    "party": "presided",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: the acts name him at the head of the bishops."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S596-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.55,
+     35.75
+    ]
+   },
+   "properties": {
+    "id": "S596-002",
+    "list_number": "2",
+    "name_english": "Surin",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sealed the pact of 598",
+    "contested_or_dual_claim": "Identification: A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk.",
+    "see": "Seharqart",
+    "see_variants": "Shahrgard; Shahrqart",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 35.75,
+    "longitude": 44.55,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 456-465",
+    "notes": "He sealed the promise of the monks of Bar-Qaiti in March 598. A see of Beth Garmai whose site is not known; placed by this atlas at a regional point north of Kirkuk.",
+    "party": "pact",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his seal is recorded under the promise of March 598."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S596-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3517,
+     35.0596
+    ]
+   },
+   "properties": {
+    "id": "S596-003",
+    "list_number": "3",
+    "name_english": "Ahishema",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sealed the pact of 598",
+    "contested_or_dual_claim": "",
+    "see": "Lashom",
+    "see_variants": "Lasom",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 35.0596,
+    "longitude": 44.3517,
+    "pleiades_id": "894034",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894034",
+    "barrington_ref": "BAtlas 91 F2 Lashom",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 456-465; Pleiades 894034; BAtlas 91 F2 Lashom",
+    "notes": "He sealed the promise of the monks of Bar-Qaiti in March 598.",
+    "party": "pact",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his seal is recorded under the promise of March 598."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S596-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.85,
+     34.95
+    ]
+   },
+   "properties": {
+    "id": "S596-004",
+    "list_number": "4",
+    "name_english": "Qasha",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sealed the pact of 598",
+    "contested_or_dual_claim": "",
+    "see": "Tahal",
+    "see_variants": "Taḥal",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 34.95,
+    "longitude": 44.85,
+    "pleiades_id": "",
+    "pleiades_uri": "",
+    "barrington_ref": "",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 456-465",
+    "notes": "He sealed the promise of the monks of Bar-Qaiti in March 598. A district in southern Beth Garmai.",
+    "party": "pact",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his seal is recorded under the promise of March 598."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S596-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.4194,
+     35.2252
+    ]
+   },
+   "properties": {
+    "id": "S596-005",
+    "list_number": "5",
+    "name_english": "Miles",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Bishop",
+    "council_role": "Sealed the pact of 598",
+    "contested_or_dual_claim": "",
+    "see": "Shenna",
+    "see_variants": "al-Sinn",
+    "province_or_country": "Beth Garmai",
+    "region": "Beth Garmai",
+    "region_macro": "East",
+    "primary_language": "Syriac",
+    "modern_locality": "",
+    "modern_country": "Iraq",
+    "latitude": 35.2252,
+    "longitude": 43.4194,
+    "pleiades_id": "894088",
+    "pleiades_uri": "https://pleiades.stoa.org/places/894088",
+    "barrington_ref": "BAtlas 91 E2 Shjara/[al-Sinn?]",
+    "confidence_tier": "Tier B - Probable Identification",
+    "sources": "J.-B. Chabot, Synodicon orientale (Paris 1902), French translation, p. 456-465; Pleiades 894088; BAtlas 91 E2 Shjara/[al-Sinn?]",
+    "notes": "He sealed the promise of the monks of Bar-Qaiti in March 598. At the mouth of the Lesser Zab, the later al-Sinn. Pleiades gives the identification with a query.",
+    "party": "pact",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: his seal is recorded under the promise of March 598."
+   }
+  }
+ ]
+}

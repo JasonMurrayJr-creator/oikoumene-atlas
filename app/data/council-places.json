@@ -218,5 +218,25 @@
   "tier": "A",
   "pleiades": null,
   "basis": "Position of St. Peter’s Basilica, where the sessions were held."
+ },
+ {
+  "id": "place:darin",
+  "name": "Darin",
+  "modern": "Darin, Tarut Island, Saudi Arabia",
+  "lat": 26.547,
+  "lon": 50.075,
+  "tier": "B",
+  "pleiades": null,
+  "basis": "Coordinates of atlas record S676-003. The island of Tarut keeps the name. Chabot took Darin for the largest island of Bahrain."
+ },
+ {
+  "id": "place:baghdad",
+  "name": "Baghdad",
+  "modern": "Baghdad, Iraq",
+  "lat": 33.34,
+  "lon": 44.39,
+  "tier": "A",
+  "pleiades": null,
+  "basis": "Position of the old city. The act does not say where in Baghdad the bishops met."
  }
 ]

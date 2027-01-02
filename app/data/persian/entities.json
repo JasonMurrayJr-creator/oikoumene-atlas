@@ -58,5 +58,35 @@
   "category": "event",
   "subtype": "council",
   "name": "Council of Dvin, 607"
+ },
+ {
+  "id": "event:yahbalaha-420",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Mar Yahbalaha I, 420"
+ },
+ {
+  "id": "event:aba-544",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Mar Aba I, 544"
+ },
+ {
+  "id": "event:sabrisho-596",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Mar Sabrishoʿ I, 596"
+ },
+ {
+  "id": "event:george-676",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Mar George I, 676"
+ },
+ {
+  "id": "event:henanisho-775",
+  "category": "event",
+  "subtype": "council",
+  "name": "Synod of Mar Henanishoʿ II, 775"
  }
 ]

@@ -94,7 +94,7 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
       <Ground council={current} shade={shade} />
       <div className="opening">
         <h2 id="hero-title">Go through the councils yourself</h2>
-        <p>The map holds the names on the lists of fifty-eight councils and synods between 256 and 1870, each with the sources for the name and the city. Press play, or pick a council on the line.</p>
+        <p>The map holds the names on the lists of sixty-three councils and synods between 256 and 1870, each with the sources for the name and the city. Press play, or pick a council on the line.</p>
         <p className="doors"><a className="door quiet" href="#maps">Find a council</a></p>
       </div>
       <article className="glass now-showing" aria-live={playing ? "off" : "polite"}>

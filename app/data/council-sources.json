@@ -298,5 +298,11 @@
   "kind": "scholarship",
   "short": "Garitte, La Narratio de rebus Armeniae",
   "citation": "G. Garitte, ed., La Narratio de rebus Armeniae, Corpus Scriptorum Christianorum Orientalium 132, Subsidia 4 (Louvain, 1952). In French."
+ },
+ {
+  "id": "source:braun-1900",
+  "kind": "translation",
+  "short": "Braun, Das Buch der Synhados",
+  "citation": "O. Braun, trans., Das Buch der Synhados, oder Synodicon orientale (Stuttgart and Vienna, 1900; reprinted Amsterdam: Philo Press, 1975). German translation from the Syriac manuscript. Read in the reprint."
  }
 ]
