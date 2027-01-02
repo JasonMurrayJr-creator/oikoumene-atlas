@@ -1,0 +1,113 @@
+{
+ "id": "nicaea",
+ "name": "Nicaea",
+ "places": [
+  "pleiades:511268"
+ ],
+ "also": [
+  "FLO-072"
+ ],
+ "lon": 29.71468,
+ "lat": 40.42909,
+ "modern": "İznik in north-western Turkey",
+ "lead": "Two ecumenical councils met in Nicaea, in 325 and 787. Its bishop was under Nicomedia at first, and was later a metropolitan himself.",
+ "entries": [
+  {
+   "record": "NIC-135",
+   "part": "took",
+   "text": "The council met in his city. He signed the creed but not the condemnation of Arius, and was sent into exile in Gaul that autumn. He was back by 328.",
+   "person": "Theognis"
+  },
+  {
+   "record": "CON-135",
+   "part": "took",
+   "text": "He signed the council’s list."
+  },
+  {
+   "record": "CHA-016",
+   "part": "sent",
+   "text": "Two priests, Constantine and Eusebius, stood in for him and signed."
+  },
+  {
+   "record": "C553-017",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  {
+   "record": "C681-097",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session."
+  },
+  {
+   "record": "Q692-124",
+   "part": "took",
+   "text": "He signed the canons."
+  },
+  {
+   "record": "N787-251",
+   "part": "took",
+   "text": "The council met in his city. He had been against the icons, and was received back at the third session. He signed the decree that restored them."
+  },
+  {
+   "record": "C843-009",
+   "part": "took",
+   "text": "A monk whose face had been branded with verses for his defence of the icons. He was made a metropolitan afterwards, usually said to be of Nicaea, though one chronicle says Smyrna.",
+   "saint": "11 October"
+  },
+  {
+   "record": "C869-014",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius."
+  },
+  {
+   "record": "C879-008",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch."
+  },
+  {
+   "record": "L1274-009",
+   "part": "took",
+   "text": "He came as one of the envoys of the emperor Michael VIII, to make the union with Rome."
+  },
+  {
+   "record": "B1285-007",
+   "part": "took",
+   "text": "He signed the tomos of Patriarch Gregory II on the procession of the Holy Spirit."
+  },
+  {
+   "record": "FLO-072",
+   "part": "took",
+   "text": "He read the decree of union aloud in Greek. He was later made a cardinal and lived in Italy."
+  },
+  {
+   "record": "C1590-010",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  },
+  {
+   "record": "M1666-005",
+   "part": "took",
+   "text": "He was one of the Greek bishops at the council that deposed Patriarch Nikon."
+  }
+ ],
+ "missing": {
+  "quote": "Amphion received that of Nicomedia, and Chrestus that of Nicæa.",
+  "who": "The historian Sozomen, on the bishops put in place of the exiles of 325",
+  "source": "Church History 1.21, trans. Hartranft, NPNF II.2",
+  "after": "Chrestus is on no list. He gave way when Theognis returned."
+ },
+ "links": [
+  {
+   "text": "The First Council of Nicaea, 325",
+   "href": "./nicaea-325.html"
+  },
+  {
+   "text": "The Second Council of Nicaea, 787",
+   "href": "./nicaea-787.html"
+  },
+  {
+   "text": "The map of St. Athanasius",
+   "href": "./atlas.html#map--athanasius"
+  }
+ ]
+}

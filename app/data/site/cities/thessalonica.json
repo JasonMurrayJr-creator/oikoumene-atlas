@@ -1,0 +1,202 @@
+{
+ "id": "thessalonica",
+ "name": "Thessalonica",
+ "lon": 22.95289,
+ "lat": 40.62834,
+ "modern": "Thessaloniki in northern Greece",
+ "lead": "The bishop of Thessalonica led the bishops of Macedonia, and for a long time acted for the pope in the Balkans.",
+ "links": [
+  {
+   "text": "The map of St. Gregory Palamas",
+   "href": "./atlas.html#map"
+  },
+  {
+   "text": "The council of 1351",
+   "href": "./constantinople-1351.html"
+  },
+  {
+   "text": "The council of 381",
+   "href": "./constantinople-381.html"
+  }
+ ],
+ "home": null,
+ "places": {
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "serdica": {
+   "name": "Serdica",
+   "lon": 23.34,
+   "lat": 42.72
+  }
+ },
+ "gaps": [
+  {
+   "after": 343,
+   "before": 449,
+   "text": "The atlas holds 11 councils from these years, from Gangra in 355 to Ephesus in 431. None of their lists in the atlas has a bishop of Thessalonica."
+  },
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Thessalonica."
+  },
+  {
+   "after": 553,
+   "before": 681,
+   "text": "The atlas holds 12 councils from these years, from Seleucia-Ctesiphon in 554 to Rome in 680. None of their lists in the atlas has a bishop of Thessalonica."
+  },
+  {
+   "after": 681,
+   "before": 869,
+   "text": "At the Quinisext council of 691–692 a place was left for the bishop of Thessalonica. It stayed blank. The 6 councils the atlas holds from these years met in Constantinople, Hieria, Baghdad, Nicaea and Frankfurt. None of their lists in the atlas has a bishop of Thessalonica."
+  },
+  {
+   "after": 879,
+   "before": 1285,
+   "text": "The two councils the atlas holds from these years met in Rome and Lyons. Neither of their lists has a bishop of Thessalonica."
+  },
+  {
+   "after": 1351,
+   "before": 1590,
+   "text": "The 3 councils the atlas holds from these years met in Constance, Florence and Trent. None of their lists in the atlas has a bishop of Thessalonica."
+  }
+ ],
+ "missing": {
+  "quote": "… the emperor was most gladly baptized by the bishop Ascholius.",
+  "who": "Socrates, on the emperor Theodosius, who fell ill at Thessalonica",
+  "source": "Church History 5.6, trans. Zenos, NPNF II.2",
+  "after": "Socrates says that Ascholius also came to the council of 381 (5.8). The surviving list of that council does not have him."
+ },
+ "men": 10,
+ "atLeast": true,
+ "councils": 11,
+ "entries": [
+  {
+   "council": "nicaea-325",
+   "person": "Alexander",
+   "source": "GHC p. lxiii no. 190; Honigmann 1939, 47; Athan. Apol. sec. 66, 80; Le Quien OC II, 29",
+   "record": "NIC-196",
+   "part": "took",
+   "text": "He was a friend of St. Alexander of Alexandria and later stood by St. Athanasius.",
+   "at": "nicaea"
+  },
+  {
+   "council": "serdica-343",
+   "person": "Aetius",
+   "source": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 27",
+   "record": "S343-025",
+   "part": "took",
+   "text": "He sat with the western bishops, who upheld St. Athanasius.",
+   "at": "serdica"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Anastasius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 13; signatures to the deposition of Flavian and Eusebius (I.1067), no. 10, 28; index of bishops",
+   "record": "E449-012",
+   "part": "sent",
+   "text": "He was not there. Quintillus of Heraclea sat for him and signed.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Anastasius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 7; Dionysius Exiguus' Latin list (VI.9D), no. 5; Session I attendance (I.3), no. 4; index of bishops",
+   "record": "CHA-006",
+   "part": "sent",
+   "text": "The same man. Quintillus signed the definition for him.",
+   "same": "E449-012",
+   "at": "constantinople"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Euxitheus",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): index of bishops",
+   "record": "CHA-389",
+   "part": "sent",
+   "text": "A second name for the same see, found only in the Latin version of the list of the third session. His priest Andrew signed for him.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "Elias",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 7; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 128",
+   "record": "C553-149",
+   "part": "sent",
+   "text": "Benignus of Heraclea Lyncestis signed for him.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "John",
+   "source": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, no. 8; Greek and Latin text checked against the edition",
+   "record": "C681-013",
+   "part": "took",
+   "text": "He signed as vicar of the see of Rome.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-869",
+   "person": "Theodore",
+   "source": "Subscriptions and attendance lists of the Latin acts, Mansi XVI, no. 18; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C869-018",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-879",
+   "person": "Theodore",
+   "source": "Attendance list of the first session, Mansi XVII, no. 82; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C879-079",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch. He may be the same Theodore as ten years before.",
+   "maybe": "C869-018",
+   "at": "constantinople"
+  },
+  {
+   "council": "blachernae-1285",
+   "person": "Ignatios",
+   "source": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 7",
+   "record": "B1285-008",
+   "part": "took",
+   "text": "He signed the tomos of Patriarch Gregory II. He was a monk who had been imprisoned for opposing the union with Rome.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1351",
+   "person": "St. Gregory Palamas",
+   "source": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+   "record": "PAL-003",
+   "part": "took",
+   "text": "The council confirmed his teaching on the energies of God. He had been metropolitan since 1347.",
+   "link": {
+    "text": "The map of St. Gregory Palamas",
+    "href": "./atlas.html#map"
+   },
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1590",
+   "person": "Metrophanes",
+   "source": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C1590-012",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow.",
+   "at": "constantinople"
+  }
+ ]
+}

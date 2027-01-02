@@ -1,0 +1,89 @@
+/* One city through time. */
+.city .soft { color: var(--soft); }
+.city-top { position: relative; height: clamp(560px, calc(100vh - 53px), 820px); overflow: hidden; background: var(--sea); border-bottom: 1px solid var(--line); }
+.city-top .ground { position: absolute; inset: 0; pointer-events: auto; }
+.city-top .ground > img { position: absolute; max-width: none; transform-origin: 0 0; user-select: none; pointer-events: none; left: 0; top: 0; }
+.city-card { position: absolute; left: 24px; top: 24px; width: min(390px, 34vw); padding: 24px 26px; display: grid; gap: 12px; }
+.city-card h1 { font: 400 clamp(46px, 5.6vw, 72px)/0.98 var(--display); }
+.city-card h1.long { font-size: clamp(40px, 4.3vw, 62px); }
+.city-card > p { font: 18px/1.5 var(--serif); }
+.city-card > .soft { font: 15px/1.4 var(--sans); margin-top: -6px; }
+.key { display: grid; gap: 5px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 14px; }
+.key li { display: flex; align-items: center; gap: 8px; }
+.key span { margin-left: auto; font-variant-numeric: tabular-nums; }
+.mark { flex: none; stroke-width: 2; fill: var(--gold); stroke: var(--gold); }
+.mark.sent { fill: none; }
+.mark.opposed { fill: var(--opponent); stroke: var(--opponent); }
+.mark.absent { fill: none; stroke: var(--soft); }
+
+.way { fill: none; stroke: var(--gold); opacity: 0.62; }
+.way.letter { stroke-dasharray: 2 7; stroke-linecap: round; }
+.way.lit { opacity: 1; filter: drop-shadow(0 0 5px var(--gold)); }
+.spot { cursor: pointer; }
+.spot .dot { fill: var(--ink); stroke: var(--halo); stroke-width: 1.5; }
+.spot.home .dot, .spot.lit .dot { fill: var(--gold); }
+.plate .spot text { font-size: 15px; }
+.plate .spot.home text { font-size: 21px; font-weight: 600; fill: var(--gold); }
+.plate .spot.lit text { fill: var(--gold); }
+.plate .spot tspan { fill: var(--gold); font: 600 13px var(--sans); }
+.spot:focus-visible { outline: none; }
+.spot:focus-visible .dot { stroke: var(--gold); stroke-width: 4; }
+
+.city-years { position: absolute; left: 24px; right: 24px; bottom: 20px; padding: 14px 22px 9px; }
+.city-years > p { font-size: 13px; }
+.line { position: relative; height: 52px; }
+.line::before { content: ""; position: absolute; inset: 24px 0 auto; border-top: 1px solid var(--line); }
+.line i { position: absolute; top: 19px; height: 10px; border-left: 1px solid var(--soft); opacity: 0.6; }
+.line span { position: absolute; top: 31px; translate: -50%; font-size: 13px; color: var(--soft); }
+.line button { position: absolute; top: 3px; width: 13px; height: 13px; min-height: 0; margin-left: -6.5px; padding: 0; border-radius: 50%; border: 2px solid var(--gold); background: var(--gold); }
+.line button::after { content: ""; position: absolute; inset: -6px -3px; }
+.line button.sent { background: var(--panel-solid); }
+.line button.opposed { background: var(--opponent); border-color: var(--opponent); }
+.line button.absent { background: var(--panel-solid); border-color: var(--soft); border-radius: 2px; rotate: 45deg; scale: 0.86; }
+.line button.lit, .line button:hover { scale: 1.4; z-index: 1; }
+
+.city-body { max-width: 1180px; margin: 0 auto; padding: 52px 24px 90px; display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 64px; }
+.city-body h2 { font-size: 28px; }
+.bishops { margin-top: 22px; }
+.bishops > li { display: grid; grid-template-columns: 86px minmax(0, 1fr); padding: 18px 14px 18px 0; border-top: 1px solid var(--line); scroll-margin: 90px; }
+.bishops > .lit { background: linear-gradient(90deg, color-mix(in srgb, var(--gold) 13%, transparent), transparent); }
+.bishops .year { font: 400 34px/1 var(--display); color: var(--gold); padding-left: 8px; }
+.bishops h3 { font-size: 22px; }
+.bishops li > div { display: grid; gap: 6px; }
+.bishops li > div > p { font: 17px/1.5 var(--serif); }
+.bishops li > div > .how { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 7px; font: 14px/1.5 var(--sans); color: var(--soft); }
+.bishops details { font-size: 14px; color: var(--soft); overflow-wrap: anywhere; }
+.bishops summary { cursor: pointer; width: max-content; }
+.bishops > .gap-years { display: block; padding: 16px 14px 16px 86px; background: repeating-linear-gradient(135deg, transparent 0 7px, color-mix(in srgb, var(--line) 38%, transparent) 7px 8px); }
+.gap-years p { color: var(--soft); }
+aside { display: grid; gap: 34px; align-content: start; }
+aside section > p { margin-top: 12px; font: 17px/1.5 var(--serif); }
+blockquote { margin: 20px 0; padding: 0; }
+blockquote p { font: italic 400 25px/1.25 var(--display); color: var(--gold); }
+blockquote footer { margin-top: 9px; font-size: 14px; }
+blockquote span { color: var(--soft); }
+.onward { display: grid; gap: 9px; margin-top: 12px; }
+
+@media (max-width: 980px) { .city-body { grid-template-columns: minmax(0, 1fr); gap: 44px; } }
+@media (max-width: 860px) {
+  .city-top { height: auto; display: grid; }
+  .city-card { position: static; order: -1; width: auto; border-radius: 0; border-width: 0 0 1px; padding: 22px 18px; box-shadow: none; }
+  .city-top .ground { position: relative; inset: auto; height: 330px; }
+  .city-years { position: static; border-radius: 0; border-width: 1px 0 0; padding: 14px 20px 12px; }
+  .city-body { padding: 34px 16px 60px; }
+  .bishops > li { grid-template-columns: 62px minmax(0, 1fr); padding-right: 0; }
+  .bishops .year { font-size: 27px; padding-left: 0; }
+  .bishops > .gap-years { padding-left: 62px; }
+  .plate .spot text { font-size: 14px; }
+  .line button { width: 10px; height: 10px; margin-left: -5px; }
+}
+
+/* The list of all the cities. */
+.cities { max-width: 1180px; margin: 0 auto; padding: 44px 24px 90px; display: grid; gap: 28px; }
+.cities h1 { font: 400 clamp(46px, 5.6vw, 72px)/0.98 var(--display); }
+.cities > p { max-width: 62ch; font: 18px/1.5 var(--serif); }
+.cities ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 34px; }
+.cities li a { display: grid; gap: 2px; padding: 15px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+.cities li b { font: 400 27px/1.1 var(--display); color: var(--gold); }
+.cities li span { font-size: 14px; color: var(--soft); }
+.cities li a:hover b { text-decoration: underline; text-underline-offset: 4px; }

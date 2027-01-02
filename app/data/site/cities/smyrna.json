@@ -1,0 +1,207 @@
+{
+ "id": "smyrna",
+ "name": "Smyrna",
+ "lon": 27.14139,
+ "lat": 38.4172,
+ "modern": "İzmir in western Turkey",
+ "lead": "Smyrna is one of the seven churches addressed in the Book of Revelation. Its bishop was at first under Ephesus.",
+ "links": [
+  {
+   "text": "Ephesus, the chief see of the province",
+   "href": "./city-ephesus.html"
+  },
+  {
+   "text": "Lyons, the see of St. Irenaeus",
+   "href": "./city-lyons.html"
+  },
+  {
+   "text": "The council of 879, which recognised Photius",
+   "href": "./constantinople-879.html"
+  }
+ ],
+ "home": null,
+ "places": {
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "lyons": {
+   "name": "Lyons",
+   "lon": 4.82,
+   "lat": 45.76
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  }
+ },
+ "gaps": [
+  {
+   "after": 325,
+   "before": 431,
+   "text": "The atlas holds 12 councils from these years, from Antioch in 341 to Markabta of the Arabs in 424. None of their lists in the atlas has a bishop of Smyrna."
+  },
+  {
+   "after": 451,
+   "before": 692,
+   "text": "The atlas holds 23 councils from these years, from Carthage in 484 to Constantinople in 681. None of their lists in the atlas has a bishop of Smyrna."
+  },
+  {
+   "after": 692,
+   "before": 787,
+   "text": "The two councils the atlas holds from these years met in Hieria and Baghdad. Neither of their lists has a bishop of Smyrna."
+  },
+  {
+   "after": 787,
+   "before": 869,
+   "text": "The two councils the atlas holds from these years met in Frankfurt and Constantinople. Neither of their lists has a bishop of Smyrna."
+  },
+  {
+   "after": 879,
+   "before": 1274,
+   "text": "The atlas holds one council from these years, which met in Rome in 1215. It has no bishop of Smyrna there."
+  },
+  {
+   "after": 1285,
+   "before": 1590,
+   "text": "The 4 councils the atlas holds from these years met in Constantinople, Constance, Florence and Trent. None of their lists in the atlas has a bishop of Smyrna."
+  },
+  {
+   "after": 1590,
+   "before": 1869,
+   "text": "The two councils the atlas holds from these years met in Moscow and Bethlehem. Neither of their lists has a bishop of Smyrna."
+  }
+ ],
+ "missing": {
+  "quote": "But Polycarp also was not only instructed by apostles, and conversed with many who had seen Christ, but was also, by apostles in Asia, appointed bishop of the Church in Smyrna, whom I also saw in my early youth …",
+  "who": "St. Irenaeus of Lyons, about 180",
+  "source": "Against Heresies 3.3.4, trans. Roberts and Rambaut, ANF 1",
+  "after": "St. Polycarp was burned to death in the city in the middle of the second century."
+ },
+ "men": 11,
+ "atLeast": false,
+ "councils": 12,
+ "entries": [
+  {
+   "council": "nicaea-325",
+   "person": "Eutychius",
+   "source": "GHC p. lxii no. 115; Honigmann 1939, 46; Le Quien OC I, 739",
+   "record": "NIC-148",
+   "part": "took",
+   "text": "He signed at Nicaea. The list of this council was put together from later copies, because the original signatures are lost.",
+   "at": "nicaea"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Idduas",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): subscriptions to the deposition of Nestorius, 22 June (doc. 39) [p. 288 no. 149]; subscriptions of the \"session\" of 22 July (doc. 86) [p. 480 no. 27]; mandate of Cyril's council to its envoys, September (doc. 108) [p. 547 no. 16]; index of bishops (p. 676-86)",
+   "record": "EPH-250",
+   "part": "took",
+   "text": "He was not at the session of 22 June. He joined St. Cyril’s council later, or signed afterwards.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Aetherichus",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 82; signatures to the deposition of Flavian and Eusebius (I.1067), no. 99; index of bishops",
+   "record": "E449-082",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Aetherichus",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 178; Dionysius Exiguus' Latin list (VI.9D), no. 217; Session I attendance (I.3), no. 195; index of bishops",
+   "record": "CHA-169",
+   "part": "sent",
+   "text": "The same man. Another signed the definition for him.",
+   "same": "E449-082",
+   "at": "constantinople"
+  },
+  {
+   "council": "quinisext-692",
+   "person": "Stephen",
+   "source": "Subscriptions to the canons, ed. H. Ohme (1990), no. 34; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "Q692-021",
+   "part": "took",
+   "text": "He signed the canons.",
+   "at": "constantinople"
+  },
+  {
+   "council": "nicaea-787",
+   "person": "Antony",
+   "source": "Subscriptions to the horos of session VII, ed. E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), no. 57; trans. R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018), p. 569; Latin version, Mansi XIII cols. 379-398, no. 62",
+   "record": "N787-096",
+   "part": "sent",
+   "text": "A monk signed the decree on the icons for him.",
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-869",
+   "person": "Metrophanes",
+   "source": "Subscriptions and attendance lists of the Latin acts, Mansi XVI, no. 28; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C869-028",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-879",
+   "person": "Nicetas",
+   "source": "Attendance list of the first session, Mansi XVII, no. 27; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition; Hefele and Leclercq, Histoire des conciles IV.1 (Paris 1911), p. 600",
+   "record": "C879-027",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch. His predecessor Metrophanes would not accept Photius and was excluded.",
+   "at": "constantinople"
+  },
+  {
+   "council": "lyons-1274",
+   "person": "Name not recorded",
+   "source": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+   "record": "L1274-022",
+   "part": "absent",
+   "text": "He was not at Lyons. His see seems to be named in a letter of Greek bishops in favour of the union. The Latin copy reads “Sinnica”.",
+   "at": "lyons"
+  },
+  {
+   "council": "blachernae-1285",
+   "person": "Thomas",
+   "source": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 33",
+   "record": "B1285-034",
+   "part": "took",
+   "text": "He signed the tomos of Patriarch Gregory II on the procession of the Holy Spirit.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1590",
+   "person": "Macarius",
+   "source": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C1590-049",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow.",
+   "at": "constantinople"
+  },
+  {
+   "council": "vatican-1869",
+   "person": "Vincenzo Spaccapietra, Latin archbishop",
+   "source": "Acta et decreta Concilii Vaticani, Collectio Lacensis 7, cols. 488–496 and 994–995",
+   "record": "V1869-343",
+   "part": "took",
+   "text": "He voted for the decree on the pope.",
+   "at": "rome"
+  }
+ ]
+}

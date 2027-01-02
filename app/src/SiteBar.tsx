@@ -19,7 +19,7 @@ export function setTheme(theme: Theme) {
 }
 
 /* The same bar on every page. */
-export function SiteBar({ page }: { page?: "home" | "atlas" | "patriarchates" | "councils" | "method" | "search" }) {
+export function SiteBar({ page }: { page?: "home" | "atlas" | "patriarchates" | "councils" | "cities" | "method" | "search" }) {
   const [theme, set] = useState<Theme>(current);
   const next = theme === "dark" ? "light" : "dark";
   return (
@@ -44,6 +44,7 @@ export function SiteBar({ page }: { page?: "home" | "atlas" | "patriarchates" | 
             ))}
           </div>
         </details>
+        <a href="./cities.html" aria-current={page === "cities" ? "page" : undefined}>Cities</a>
         <a href="./method.html" aria-current={page === "method" ? "page" : undefined}>Method</a>
         {page !== "search" && <SiteSearch />}
         <button type="button" onClick={() => { setTheme(next); set(next); }}>

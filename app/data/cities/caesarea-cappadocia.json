@@ -1,0 +1,126 @@
+{
+ "id": "caesarea-cappadocia",
+ "name": "Caesarea in Cappadocia",
+ "places": [
+  "pleiades:629035"
+ ],
+ "also": [],
+ "lon": 35.47436,
+ "lat": 38.7264,
+ "modern": "Kayseri in central Turkey",
+ "lead": "Caesarea was the chief city of Cappadocia. Its most famous bishop, St. Basil the Great, held the see from 370 and is on none of these lists.",
+ "entries": [
+  {
+   "record": "A268-008",
+   "part": "took",
+   "text": "He came to the earlier meetings about Paul of Samosata, and hoped that Paul would mend his teaching. He died at Tarsus on the way to the last one.",
+   "saint": "28 October"
+  },
+  {
+   "record": "A314-003",
+   "part": "took",
+   "text": "He signed. The list says only “Caesarea”, and this is the usual reading."
+  },
+  {
+   "record": "N315-009",
+   "part": "took",
+   "text": "He is in the Latin list, which some scholars doubt."
+  },
+  {
+   "record": "NIC-109",
+   "part": "took",
+   "text": "The same man. His priest Hermogenes is said to have written out the creed.",
+   "person": "Leontius",
+   "same": "N315-009"
+  },
+  {
+   "record": "A341-010",
+   "part": "took",
+   "text": "The historian Sozomen names him among the leading bishops present."
+  },
+  {
+   "record": "S343-062",
+   "part": "took",
+   "text": "The same man. He signed with the eastern bishops, who had left Serdica and met at Philippopolis.",
+   "same": "A341-010",
+   "at": "philippopolis"
+  },
+  {
+   "record": "CON-058",
+   "part": "took",
+   "text": "He was the bishop after St. Basil. An imperial law of the same year named him among the bishops whose communion marked the true faith."
+  },
+  {
+   "record": "EPH-012",
+   "part": "took",
+   "text": "He sat with St. Cyril of Alexandria, and was among the envoys the council sent to the emperor."
+  },
+  {
+   "record": "E449-007",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople."
+  },
+  {
+   "record": "CHA-008",
+   "part": "took",
+   "text": "The same man. He had helped Dioscorus to lead the council of 449. He signed the definition and kept his see.",
+   "same": "E449-007"
+  },
+  {
+   "record": "C553-028",
+   "part": "took",
+   "text": "Theodore Askidas, a theologian at the court. He had urged Justinian to condemn the Three Chapters."
+  },
+  {
+   "record": "C681-118",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session."
+  },
+  {
+   "record": "Q692-147",
+   "part": "took",
+   "text": "He signed the canons."
+  },
+  {
+   "record": "N787-275",
+   "part": "took",
+   "text": "He signed the decree that restored the icons."
+  },
+  {
+   "record": "C879-003",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch."
+  },
+  {
+   "record": "C1590-004",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  },
+  {
+   "record": "V1869-342",
+   "part": "took",
+   "text": "Bishop of the Armenian Catholics of the city. He voted for the decree on the pope.",
+   "person": "Hovhannes Hagian, Armenian Catholic bishop"
+  }
+ ],
+ "missing": {
+  "quote": "‘Why, perhaps,’ said Basil, ‘you have not met with a Bishop …’",
+  "who": "St. Basil’s answer to the prefect Modestus, who had said that no one ever spoke to him so boldly",
+  "source": "St. Gregory of Nazianzus, Oration 43.50, trans. Browne and Swallow, NPNF II.7",
+  "after": "St. Basil was bishop from 370 until his death, between two councils that the atlas holds."
+ },
+ "links": [
+  {
+   "text": "The council of 381, soon after the death of St. Basil",
+   "href": "./constantinople-381.html"
+  },
+  {
+   "text": "The Second Council of Constantinople in 553",
+   "href": "./constantinople-553.html"
+  },
+  {
+   "text": "Caesarea in Palestine, a different city",
+   "href": "./city-caesarea-palestine.html"
+  }
+ ]
+}

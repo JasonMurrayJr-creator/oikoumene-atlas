@@ -1,0 +1,102 @@
+{
+ "id": "nicomedia",
+ "name": "Nicomedia",
+ "places": [
+  "pleiades:511337"
+ ],
+ "also": [],
+ "lon": 29.91989,
+ "lat": 40.76519,
+ "modern": "İzmit in north-western Turkey",
+ "lead": "Nicomedia was the capital of Bithynia, and the emperor Diocletian lived there before Constantinople was founded.",
+ "entries": [
+  {
+   "record": "A314-007",
+   "part": "took",
+   "text": "His name stands in the list of those who signed."
+  },
+  {
+   "record": "NIC-134",
+   "part": "took",
+   "text": "The chief defender of Arius. He signed the creed but would not condemn Arius, and was sent into exile that autumn. He came back, baptized Constantine in 337 and moved to Constantinople."
+  },
+  {
+   "record": "CON-134",
+   "part": "took",
+   "text": "He signed the council’s list."
+  },
+  {
+   "record": "EPH-231",
+   "part": "opposed",
+   "text": "He sided with John of Antioch, and signed the deposition of St. Cyril and of Memnon of Ephesus."
+  },
+  {
+   "record": "E449-133",
+   "part": "sent",
+   "text": "He was not there. The priest Ariston sat and signed for him."
+  },
+  {
+   "record": "CHA-015",
+   "part": "took",
+   "text": "The same man. This time he signed the definition of faith.",
+   "same": "E449-133"
+  },
+  {
+   "record": "C553-016",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  {
+   "record": "C681-096",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session."
+  },
+  {
+   "record": "Q692-123",
+   "part": "took",
+   "text": "He signed the canons. He may be the same Peter, eleven years later.",
+   "maybe": "C681-096"
+  },
+  {
+   "record": "N787-250",
+   "part": "took",
+   "text": "He signed the decree that restored the icons. He is a later Peter."
+  },
+  {
+   "record": "C879-011",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch."
+  },
+  {
+   "record": "B1285-006",
+   "part": "took",
+   "text": "He signed, but both copies leave a gap where his name should be. The editor, V. Laurent, suggests Karakalos, who was metropolitan in 1289.",
+   "person": "Name lost"
+  },
+  {
+   "record": "C1590-008",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow. His name is there twice."
+  }
+ ],
+ "missing": {
+  "quote": "At this time Anthimus, who then presided over the church in Nicomedia, was beheaded for his testimony to Christ.",
+  "who": "Eusebius of Caesarea, on the persecution of Diocletian",
+  "source": "Church History 8.6.6, trans. McGiffert, NPNF II.1",
+  "after": "An earthquake destroyed the city on 28 August 358, and its bishop Cecropius died in it. A council had been planned there, and it met at Seleucia in 359 instead (Socrates, Church History 2.39; Sozomen 4.16)."
+ },
+ "links": [
+  {
+   "text": "The Council of Seleucia in 359",
+   "href": "./seleucia-359.html"
+  },
+  {
+   "text": "The Council of Nicaea in 325",
+   "href": "./nicaea-325.html"
+  },
+  {
+   "text": "The map of St. Athanasius",
+   "href": "./atlas.html#map--athanasius"
+  }
+ ]
+}

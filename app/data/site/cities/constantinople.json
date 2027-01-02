@@ -1,0 +1,325 @@
+{
+ "id": "constantinople",
+ "name": "Constantinople",
+ "lon": 28.9654,
+ "lat": 41.0072,
+ "modern": "Istanbul in Turkey",
+ "lead": "Constantine made the old city of Byzantium his capital in 330. Its bishop became the patriarch, second in honour after Rome.",
+ "links": [
+  {
+   "text": "The council of 381, which gave the city its rank",
+   "href": "./constantinople-381.html"
+  },
+  {
+   "text": "The Quinisext council of 692",
+   "href": "./quinisext-692.html"
+  },
+  {
+   "text": "The map of St. Gregory Palamas",
+   "href": "./atlas.html#map"
+  }
+ ],
+ "home": "constantinople",
+ "places": {
+  "antioch": {
+   "name": "Antioch",
+   "lon": 36.17684,
+   "lat": 36.21589
+  },
+  "constance": {
+   "name": "Constance",
+   "lon": 9.18,
+   "lat": 47.66
+  },
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "lyons": {
+   "name": "Lyons",
+   "lon": 4.82,
+   "lat": 45.76
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
+  "seleucia": {
+   "name": "Seleucia in Isauria",
+   "lon": 33.92,
+   "lat": 36.38
+  }
+ },
+ "gaps": [
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Constantinople."
+  },
+  {
+   "after": 553,
+   "before": 681,
+   "text": "The atlas holds 12 councils from these years, from Seleucia-Ctesiphon in 554 to Rome in 680. None of their lists in the atlas has a bishop of Constantinople."
+  },
+  {
+   "after": 692,
+   "before": 787,
+   "text": "There was no patriarch at the council of Hieria in 754. Theodosius of Ephesus presided. The two councils the atlas holds from these years met in Hieria and Baghdad. Neither of their lists has a bishop of Constantinople."
+  },
+  {
+   "after": 879,
+   "before": 1215,
+   "text": "The atlas holds no council from these years."
+  },
+  {
+   "after": 1414,
+   "before": 1590,
+   "text": "Patriarch Joseph II went to Florence and died there on 10 June 1439, before the union was signed. The two councils the atlas holds from these years met in Florence and Trent. Neither of their lists has a bishop of Constantinople."
+  },
+  {
+   "after": 1590,
+   "before": 1869,
+   "text": "The two councils the atlas holds from these years met in Moscow and Bethlehem. Neither of their lists has a bishop of Constantinople."
+  }
+ ],
+ "missing": {
+  "quote": "The Bishop of Constantinople, however, shall have the prerogative of honour after the Bishop of Rome; because Constantinople is New Rome.",
+  "who": "Canon 3 of the council of 381",
+  "source": "trans. Percival, NPNF II.14",
+  "after": "The patriarchs of the Greek church are the main line on this page. Latin patriarchs held the city from 1204 to 1261 and kept the title afterwards."
+ },
+ "men": 23,
+ "atLeast": false,
+ "councils": 20,
+ "entries": [
+  {
+   "council": "antioch-341",
+   "person": "Eusebius",
+   "source": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80",
+   "record": "A341-014",
+   "part": "took",
+   "text": "He had moved here from Nicomedia. He was the leading man among the bishops who opposed St. Athanasius.",
+   "at": "antioch"
+  },
+  {
+   "council": "seleucia-359",
+   "person": "Macedonius",
+   "source": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271",
+   "record": "SE359-008",
+   "part": "took",
+   "text": "He excused himself from the first session as ill, and sided with the majority. A council at Constantinople deposed him the next year.",
+   "at": "seleucia"
+  },
+  {
+   "council": "constantinople-381",
+   "person": "St. Gregory of Nazianzus",
+   "source": "Cowper 1861 (Syriac list, BL Add. 14528, AD 501), no. 63",
+   "record": "CON-063",
+   "part": "took",
+   "text": "He presided after the death of St. Meletius. Some bishops objected that he had been moved from another see, and he resigned and left before the end.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-381",
+   "person": "St. Nectarius",
+   "source": "Collectio Hispana Gallica Augustodunensis, Synodus Constantinopolitana (MGH); CTh 16.1.3 (30 July 381); Socr. HE 5.8; Soz. HE 7.8",
+   "record": "CON-001",
+   "part": "took",
+   "text": "He was chosen during the council, while he was still an unbaptized layman. He presided over the rest of it.",
+   "at": "constantinople"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Nestorius",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): passim; report of Nestorius and his supporters to Theodosius II (doc. 49), p. 311 no. 1",
+   "record": "EPH-008",
+   "part": "opposed",
+   "text": "He was in Ephesus but refused the summons to the session of 22 June, which deposed him in his absence.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "St. Flavian",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 5; index of bishops",
+   "record": "E449-005",
+   "part": "opposed",
+   "text": "The council deposed him, and he died soon afterwards. Chalcedon honoured him as orthodox two years later.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "St. Anatolius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 4; index of bishops",
+   "record": "CHA-003",
+   "part": "took",
+   "text": "He signed the council’s definition of faith.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "St. Eutychius",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 1; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 126",
+   "record": "C553-001",
+   "part": "took",
+   "text": "He presided and signed first.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "St. George I",
+   "source": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, no. 4; Greek and Latin text checked against the edition",
+   "record": "C681-009",
+   "part": "took",
+   "text": "He accepted the letter of Pope St. Agatho during the council, and signed the definition.",
+   "at": "constantinople"
+  },
+  {
+   "council": "quinisext-692",
+   "person": "St. Paul III",
+   "source": "Subscriptions to the canons, ed. H. Ohme (1990), no. 1; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "Q692-001",
+   "part": "took",
+   "text": "He signed first after the emperor Justinian II, in the domed hall of the palace.",
+   "at": "constantinople"
+  },
+  {
+   "council": "nicaea-787",
+   "person": "St. Tarasius",
+   "source": "Subscriptions to the horos of session VII, ed. E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), head of the list; Latin version, Mansi XIII cols. 379-398, no. 3; trans. R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018), p. 566",
+   "record": "N787-003",
+   "part": "took",
+   "text": "He presided, and signed first after the legates of the pope.",
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-843",
+   "person": "John VII the Grammarian",
+   "source": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175",
+   "record": "C843-008",
+   "part": "opposed",
+   "text": "He would not agree to restore the icons. He was removed and sent away from the city.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-843",
+   "person": "St. Methodios I",
+   "source": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175",
+   "record": "C843-001",
+   "part": "took",
+   "text": "A Sicilian monk who had been imprisoned for the icons. He was made patriarch in John’s place. The empress St. Theodora had called the bishops and monks together.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-869",
+   "person": "St. Ignatius",
+   "source": "Subscriptions and attendance lists of the Latin acts, Mansi XVI, no. 4; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C869-004",
+   "part": "took",
+   "text": "The emperor Basil I had brought him back as patriarch in 867, when he removed Photius.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-879",
+   "person": "St. Photius",
+   "source": "Attendance list of the first session, Mansi XVII, no. 1; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C879-001",
+   "part": "took",
+   "text": "He presided. He had become patriarch again after the death of St. Ignatius, and the council recognised him.",
+   "at": "constantinople"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "The Latin patriarch",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 67; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-067",
+   "part": "took",
+   "text": "Crusaders had held the city since 1204, and this is their patriarch. The list does not give his name.",
+   "at": "rome"
+  },
+  {
+   "council": "lyons-1274",
+   "person": "Pantaleon, Latin patriarch",
+   "source": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+   "record": "L1274-006",
+   "part": "took",
+   "text": "The city had been Greek again since 1261, so he was a patriarch in exile.",
+   "at": "lyons"
+  },
+  {
+   "council": "lyons-1274",
+   "person": "Germanos III, former patriarch",
+   "source": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+   "record": "L1274-008",
+   "part": "took",
+   "text": "He led the envoys of the emperor Michael VIII. He had been patriarch for a short time in 1265 and 1266.",
+   "at": "lyons"
+  },
+  {
+   "council": "blachernae-1285",
+   "person": "Gregory II of Cyprus",
+   "source": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, head of the list",
+   "record": "B1285-001",
+   "part": "took",
+   "text": "He wrote the tomos of this council and signed it after the emperor.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1351",
+   "person": "John XIV Kalekas",
+   "source": "Tome of 1341, signatures as preserved in the copy, PG 151, 691; Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel); Russell 2020, p. 230",
+   "record": "PAL-038",
+   "part": "took",
+   "text": "He signed the Tome of the council of June 1341, which the atlas keeps on one page with that of 1351. He later turned against St. Gregory Palamas and was deposed in 1347.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1351",
+   "person": "St. Kallistos I",
+   "source": "Tome of 1351, signatures, PG 151, 761-763 (Migne, reprinting the text of Combefis); Read from the PG text by this atlas; not yet checked against the critical edition (Hunger and Kresten, Das Register des Patriarchats von Konstantinopel)",
+   "record": "PAL-001",
+   "part": "took",
+   "text": "He presided in 1351. Only the two emperors signed above him.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constance-1414",
+   "person": "Jean de Rochetaillée, Latin patriarch",
+   "source": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4",
+   "record": "K1414-030",
+   "part": "took",
+   "text": "A Latin title, held by a man who did not live in the city. He sat with the French and voted in the election of Pope Martin V.",
+   "at": "constance"
+  },
+  {
+   "council": "constantinople-1590",
+   "person": "Jeremias II",
+   "source": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C1590-001",
+   "part": "took",
+   "text": "He presided. He had installed Job as the first patriarch of Moscow in January 1589, and the council confirmed it.",
+   "at": "constantinople"
+  },
+  {
+   "council": "vatican-1869",
+   "person": "Antun Bedros IX Hassun, Armenian Catholic patriarch",
+   "source": "Acta et decreta Concilii Vaticani, Collectio Lacensis 7, cols. 488–496 and 994–995",
+   "record": "V1869-341",
+   "part": "took",
+   "text": "Patriarch of the Armenian Catholics, who lived in the city. He voted for the decree on the pope.",
+   "none": true,
+   "at": "rome"
+  }
+ ]
+}

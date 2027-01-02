@@ -1,0 +1,141 @@
+{
+ "id": "lyons",
+ "name": "Lyons",
+ "lon": 4.81948,
+ "lat": 45.75887,
+ "modern": "Lyon in France",
+ "lead": "The church of Lyons is known from the persecution of 177. Its bishop was a metropolitan, and the second council named after the city met there in 1274.",
+ "links": [
+  {
+   "text": "The Second Council of Lyons, 1274",
+   "href": "./lyons-1274.html"
+  },
+  {
+   "text": "The Council of Epaone in 517",
+   "href": "./epaone-517.html"
+  },
+  {
+   "text": "Smyrna, where St. Irenaeus heard St. Polycarp",
+   "href": "./city-smyrna.html"
+  }
+ ],
+ "home": "lyons",
+ "places": {
+  "arles": {
+   "name": "Arles",
+   "lon": 4.63,
+   "lat": 43.68
+  },
+  "epaone": {
+   "name": "Epaone",
+   "lon": 4.85,
+   "lat": 45.25
+  },
+  "orleans": {
+   "name": "Orléans",
+   "lon": 1.9,
+   "lat": 47.9
+  },
+  "paris": {
+   "name": "Paris, with Clichy",
+   "lon": 2.35,
+   "lat": 48.85
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
+  "serdica": {
+   "name": "Serdica",
+   "lon": 23.34,
+   "lat": 42.72
+  }
+ },
+ "gaps": [
+  {
+   "after": 343,
+   "before": 517,
+   "text": "The atlas holds 18 councils from these years, from Gangra in 355 to Orléans in 511. None of their lists in the atlas has a bishop of Lyons."
+  },
+  {
+   "after": 627,
+   "before": 1869,
+   "text": "The atlas holds 22 councils from these years, from Rome in 649 to Bethlehem in 1672. None of their lists in the atlas has a bishop of Lyons."
+  }
+ ],
+ "missing": {
+  "quote": "Pothinus having died with the other martyrs in Gaul at ninety years of age, Irenæus succeeded him in the episcopate of the church at Lyons.",
+  "who": "Eusebius of Caesarea, on the persecution of 177",
+  "source": "Church History 5.5.8, trans. McGiffert, NPNF II.1",
+  "after": "St. Irenaeus had heard St. Polycarp of Smyrna when he was young. The atlas has no name yet for the archbishop of Lyons at the council of 1274."
+ },
+ "men": 7,
+ "atLeast": false,
+ "councils": 7,
+ "entries": [
+  {
+   "council": "arles-314",
+   "person": "Vocius",
+   "source": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 17",
+   "record": "AR314-017",
+   "part": "took",
+   "text": "He came with an exorcist named Petulinus.",
+   "at": "arles"
+  },
+  {
+   "council": "serdica-343",
+   "person": "Verissimus",
+   "source": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 53",
+   "record": "S343-044",
+   "part": "took",
+   "text": "He is in the list of the western council, which upheld St. Athanasius.",
+   "at": "serdica"
+  },
+  {
+   "council": "epaone-517",
+   "person": "St. Viventiolus",
+   "source": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 29-30, no. 2",
+   "record": "E517-002",
+   "part": "took",
+   "text": "He and St. Avitus of Vienne called the bishops of the Burgundian kingdom together.",
+   "at": "epaone"
+  },
+  {
+   "council": "orleans-549",
+   "person": "St. Sacerdos",
+   "source": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 108-112, no. 1",
+   "record": "O549-001",
+   "part": "took",
+   "text": "He signed first and gave the date, 28 October, in the thirty-eighth year of King Childebert.",
+   "at": "orleans"
+  },
+  {
+   "council": "paris-614",
+   "person": "Aridius",
+   "source": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 190-192, no. 1",
+   "record": "P614-001",
+   "part": "took",
+   "text": "He signed at Paris with the bishops of the newly united Frankish kingdom.",
+   "at": "paris"
+  },
+  {
+   "council": "clichy-627",
+   "person": "Treticus",
+   "source": "F. Maassen, Concilia aevi Merovingici, MGH Concilia 1 (Hanover 1893), pp. 200-201, no. 1",
+   "record": "C627-001",
+   "part": "took",
+   "text": "He signed at Clichy, near Paris.",
+   "at": "paris"
+  },
+  {
+   "council": "vatican-1869",
+   "person": "Jacques Ginoulhiac",
+   "source": "Acta et decreta Concilii Vaticani, Collectio Lacensis 7, cols. 488–496 and 994–995",
+   "record": "V1869-204",
+   "part": "opposed",
+   "text": "He signed the letter of 17 July 1870 against the decree on the pope, and left before the vote.",
+   "at": "rome"
+  }
+ ]
+}

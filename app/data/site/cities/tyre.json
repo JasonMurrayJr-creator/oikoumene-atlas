@@ -1,0 +1,174 @@
+{
+ "id": "tyre",
+ "name": "Tyre",
+ "lon": 35.20183,
+ "lat": 33.26934,
+ "modern": "Tyre in southern Lebanon",
+ "lead": "Tyre was the chief city of Roman Phoenicia, and its bishop was the metropolitan. St. Athanasius was tried at a council there in 335.",
+ "links": [
+  {
+   "text": "St. Athanasius, who was tried at Tyre, on the map",
+   "href": "./atlas.html#map--athanasius"
+  },
+  {
+   "text": "The Second Council of Ephesus in 449",
+   "href": "./ephesus-449.html"
+  },
+  {
+   "text": "The Council of Seleucia in 359",
+   "href": "./seleucia-359.html"
+  }
+ ],
+ "home": null,
+ "places": {
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "philippopolis": {
+   "name": "Philippopolis",
+   "lon": 24.75,
+   "lat": 42.15
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
+  "seleucia": {
+   "name": "Seleucia in Isauria",
+   "lon": 33.92,
+   "lat": 36.38
+  }
+ },
+ "gaps": [
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Tyre."
+  },
+  {
+   "after": 553,
+   "before": 869,
+   "text": "The atlas holds 19 councils from these years, from Seleucia-Ctesiphon in 554 to Constantinople in 843. None of their lists in the atlas has a bishop of Tyre."
+  },
+  {
+   "after": 869,
+   "before": 1869,
+   "text": "The atlas holds 11 councils from these years, from Constantinople in 879 to Bethlehem in 1672. None of their lists in the atlas has a bishop of Tyre."
+  }
+ ],
+ "missing": {
+  "quote": "Tyrannion, bishop of the church of Tyre",
+  "who": "Eusebius of Caesarea, naming first the martyrs of Phoenicia under Diocletian",
+  "source": "Church History 8.13.3, trans. McGiffert, NPNF II.1",
+  "after": "Tyrannion died at Antioch. Eusebius preached at the opening of the new church that Paulinus built at Tyre when the persecution was over (10.4)."
+ },
+ "men": 9,
+ "atLeast": false,
+ "councils": 10,
+ "entries": [
+  {
+   "council": "nicaea-325",
+   "person": "Zeno",
+   "source": "GHC p. lx no. 37; Honigmann 1939, 44; Le Quien OC II, 804",
+   "record": "NIC-041",
+   "part": "took",
+   "text": "He came after Paulinus, who had moved from Tyre to Antioch.",
+   "at": "nicaea"
+  },
+  {
+   "council": "serdica-343",
+   "person": "Vitalis",
+   "source": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 18",
+   "record": "S343-063",
+   "part": "took",
+   "text": "He signed with the eastern bishops, who had left Serdica and met at Philippopolis.",
+   "at": "philippopolis"
+  },
+  {
+   "council": "seleucia-359",
+   "person": "Uranius",
+   "source": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271",
+   "record": "SE359-014",
+   "part": "opposed",
+   "text": "He signed the creed of Acacius, and the majority deposed him.",
+   "at": "seleucia"
+  },
+  {
+   "council": "constantinople-381",
+   "person": "Zeno",
+   "source": "Cowper 1861 (Syriac list, BL Add. 14528, AD 501), no. 11; Collectio Hispana Gallica Augustodunensis, Synodus Constantinopolitana (MGH)",
+   "record": "CON-013",
+   "part": "took",
+   "text": "He signed the council’s list. He is a later Zeno.",
+   "at": "constantinople"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Cyrus",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): report of Nestorius and his supporters to Theodosius II (doc. 49) [p. 312 no. 14]; Easterners' session of 26 June deposing Cyril and Memnon (doc. 53) [p. 328 no. 14]; later lists of John's party (docs 61-63) [p. 350 no. 7]; Easterners' mandate to their envoys (doc. 109) [p. 549]; letter of the Easterners still at Ephesus, mid-September (doc. 114) [p. 558 no. 7]; index of bishops (p. 676-86)",
+   "record": "EPH-266",
+   "part": "opposed",
+   "text": "He sided with John of Antioch and signed the deposition of St. Cyril and of Memnon of Ephesus.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Photius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 23; signatures to the deposition of Flavian and Eusebius (I.1067), no. 16; index of bishops",
+   "record": "E449-023",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople. Irenaeus, the bishop before him, had been removed by the emperor in 448 and was condemned again here.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Photius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 25; Dionysius Exiguus' Latin list (VI.9D), no. 67; Session I attendance (I.3), no. 26; index of bishops",
+   "record": "CHA-025",
+   "part": "took",
+   "text": "The same man. He signed the definition of faith.",
+   "same": "E449-023",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "Eusebius",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 14; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 130",
+   "record": "C553-127",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-869",
+   "person": "Thomas",
+   "source": "Subscriptions and attendance lists of the Latin acts, Mansi XVI, no. 6; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C869-006",
+   "part": "took",
+   "text": "He came as the vicar of the see of Antioch.",
+   "at": "constantinople"
+  },
+  {
+   "council": "vatican-1869",
+   "person": "Athanasios Khawam, Melkite Catholic archbishop",
+   "source": "Acta et decreta Concilii Vaticani, Collectio Lacensis 7, cols. 488–496 and 994–995",
+   "record": "V1869-338",
+   "part": "took",
+   "text": "Archbishop of the Melkite Catholics. He voted for the decree on the pope.",
+   "at": "rome"
+  }
+ ]
+}

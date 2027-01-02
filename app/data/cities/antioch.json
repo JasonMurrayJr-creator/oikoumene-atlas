@@ -1,0 +1,163 @@
+{
+ "id": "antioch",
+ "name": "Antioch",
+ "places": [
+  "pleiades:658381"
+ ],
+ "also": [
+  "C869-006",
+  "LAT4-085"
+ ],
+ "lon": 36.17684,
+ "lat": 36.21589,
+ "modern": "Antakya in southern Turkey",
+ "lead": "The bishop of Antioch was the first among the bishops of Syria and the lands around it, and later a patriarch.",
+ "entries": [
+  {
+   "record": "A268-001",
+   "part": "opposed",
+   "text": "The council was called to judge him, and deposed him. Malchion, a priest of the city, had shown in a debate that he was in error. Domnus was chosen in his place.",
+   "with": [
+    "A268-002"
+   ]
+  },
+  {
+   "record": "A314-001",
+   "part": "took",
+   "text": "His name stands first in the list."
+  },
+  {
+   "record": "N315-001",
+   "part": "took",
+   "text": "The same man. He heads this list too, and died before Nicaea.",
+   "same": "A314-001"
+  },
+  {
+   "record": "NIC-050",
+   "part": "took",
+   "text": "He spoke against Arius. A few years later a synod in his own city deposed him, and the Christians of Antioch were divided for decades.",
+   "person": "St. Eustathius",
+   "saint": "21 February"
+  },
+  {
+   "record": "A341-001",
+   "part": "took",
+   "text": "The council met in his city, and he probably presided. He is also called Placetus."
+  },
+  {
+   "record": "S343-049",
+   "part": "took",
+   "text": "He came first among the eastern bishops, who had left Serdica and met at Philippopolis. The western council deposed him.",
+   "at": "philippopolis"
+  },
+  {
+   "record": "SE359-027",
+   "part": "opposed",
+   "text": "He signed the creed of Acacius. The majority deposed him and chose a priest of Antioch, Annianus, who was sent into exile at once."
+  },
+  {
+   "record": "CON-022",
+   "part": "took",
+   "text": "He presided at the opening and died while the council was sitting. Flavian, a priest who signed for Antioch, was made bishop after him. Rome and Alexandria recognised a rival, Paulinus.",
+   "person": "St. Meletius",
+   "saint": "12 February"
+  },
+  {
+   "record": "EPH-007",
+   "part": "opposed",
+   "text": "He arrived after Nestorius had been deposed. He met with his own bishops and deposed St. Cyril and Memnon of Ephesus."
+  },
+  {
+   "record": "E449-004",
+   "part": "took",
+   "text": "He signed the deposition of Flavian. At a later session, which he did not attend, the council deposed him too."
+  },
+  {
+   "record": "CHA-004",
+   "part": "took",
+   "text": "He had been made bishop in place of Domnus. He signed the definition, and the council let him keep the see."
+  },
+  {
+   "record": "C553-094",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  {
+   "record": "C681-166",
+   "part": "opposed",
+   "text": "He lived in Constantinople and told the council that Christ has one will. He would not give way, and was deposed in March 681."
+  },
+  {
+   "record": "C681-011",
+   "part": "took",
+   "text": "He was made patriarch during the council in place of Macarius, and signed the definition."
+  },
+  {
+   "record": "Q692-004",
+   "part": "took",
+   "text": "He signed the canons."
+  },
+  {
+   "record": "N787-004",
+   "part": "sent",
+   "text": "The monks John and Thomas came from the East for the patriarchs of Alexandria, Antioch and Jerusalem, whose cities were under Arab rule.",
+   "person": "John, a monk, for the patriarch",
+   "none": true
+  },
+  {
+   "record": "C869-006",
+   "part": "sent",
+   "text": "Thomas, metropolitan of Tyre, came for the see of Antioch.",
+   "person": "Thomas of Tyre, for the see",
+   "none": true
+  },
+  {
+   "record": "LAT4-085",
+   "part": "sent",
+   "text": "Crusaders had held the city since 1098. The vicar of their patriarch came. The list gives neither name.",
+   "person": "The Latin patriarch"
+  },
+  {
+   "record": "L1274-007",
+   "part": "took",
+   "text": "The city had fallen to the Mamluks in 1268, so he was a patriarch in exile.",
+   "person": "Opizo, Latin patriarch"
+  },
+  {
+   "record": "K1414-031",
+   "part": "took",
+   "text": "A Latin title, held by a man who did not live in the city. He spoke for the French when John XXIII was deposed.",
+   "person": "Jean Mauroux, Latin patriarch"
+  },
+  {
+   "record": "C1590-002",
+   "part": "took",
+   "text": "He signed as patriarch “of the great city of Antioch and all the East”. By then the patriarchs lived at Damascus."
+  },
+  {
+   "record": "M1666-003",
+   "part": "took",
+   "text": "He came from Damascus to Moscow with the patriarch of Alexandria. They judged Patriarch Nikon, who was deposed."
+  }
+ ],
+ "missing": {
+  "quote": "At this time Ignatius was known as the second bishop of Antioch, Evodius having been the first.",
+  "who": "Eusebius of Caesarea, on the years around 100",
+  "source": "Church History 3.22, trans. McGiffert, NPNF II.1",
+  "after": "After Chalcedon the Syriac Orthodox came to have a patriarch of Antioch of their own. From 553 onwards this page follows the patriarchs who accepted the council, and the Latin patriarchs of the crusaders."
+ },
+ "links": [
+  {
+   "text": "The councils that judged Paul of Samosata",
+   "href": "./antioch-268.html"
+  },
+  {
+   "text": "The Council of Ephesus in 431, session by session",
+   "href": "./ephesus-431-acts.html"
+  },
+  {
+   "text": "How Chalcedon was received",
+   "href": "./chalcedon-451.html#reception"
+  }
+ ]
+}

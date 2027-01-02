@@ -1,0 +1,72 @@
+{
+ "id": "corinth",
+ "name": "Corinth",
+ "places": [
+  "pleiades:570182"
+ ],
+ "also": [],
+ "lon": 22.87861,
+ "lat": 37.90564,
+ "modern": "Beside modern Corinth in southern Greece",
+ "lead": "St. Paul wrote two letters to the church of Corinth. Its bishop was the metropolitan of southern Greece.",
+ "entries": [
+  {
+   "record": "EPH-014",
+   "part": "took",
+   "text": "He sat with St. Cyril, and spoke and signed for the deposition of Nestorius."
+  },
+  {
+   "record": "E449-011",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople."
+  },
+  {
+   "record": "CHA-013",
+   "part": "took",
+   "text": "He crossed the floor from the side of Dioscorus during the first session, and later signed the definition of faith."
+  },
+  {
+   "record": "C681-014",
+   "part": "took",
+   "text": "He signed as a legate of the synod that Pope St. Agatho had held at Rome."
+  },
+  {
+   "record": "C869-024",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius."
+  },
+  {
+   "record": "C879-049",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch."
+  },
+  {
+   "record": "C1590-076",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  }
+ ],
+ "gapNotes": {
+  "681-869": "At the Quinisext council of 691–692 a place was left for the bishop of Corinth. It stayed blank."
+ },
+ "missing": {
+  "quote": "And the church of Corinth continued in the true faith until Primus was bishop in Corinth. I conversed with them on my way to Rome, and abode with the Corinthians many days …",
+  "who": "Hegesippus, a traveller of the second century",
+  "source": "Quoted by Eusebius, Church History 4.22, trans. McGiffert, NPNF II.1",
+  "after": "Corinth is missing from the lists of Nicaea and of Constantinople in 381, though it was the chief city of its province. Eusebius also writes of its bishop Dionysius, whose letters were read in many churches (4.23)."
+ },
+ "links": [
+  {
+   "text": "Chalcedon in 451, session by session",
+   "href": "./chalcedon-451-acts.html"
+  },
+  {
+   "text": "The Third Council of Constantinople, 680–681",
+   "href": "./constantinople-681.html"
+  },
+  {
+   "text": "The Quinisext council, where Corinth’s place stayed blank",
+   "href": "./quinisext-692.html"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "id": "edessa",
+ "name": "Edessa",
+ "lon": 38.7867,
+ "lat": 37.14863,
+ "modern": "Şanlıurfa in south-eastern Turkey",
+ "lead": "Edessa was a centre of Christians who spoke Syriac. Its bishop was the metropolitan of the province of Osrhoene.",
+ "links": [
+  {
+   "text": "The Second Council of Ephesus in 449",
+   "href": "./ephesus-449.html"
+  },
+  {
+   "text": "Chalcedon in 451, where Ibas was heard",
+   "href": "./chalcedon-451-acts.html"
+  },
+  {
+   "text": "The Second Council of Constantinople in 553",
+   "href": "./constantinople-553.html"
+  }
+ ],
+ "home": null,
+ "places": {
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  }
+ },
+ "gaps": [
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Edessa."
+  }
+ ],
+ "missing": {
+  "quote": "And from that time down to the present the whole city of the Edessenes has been devoted to the name of Christ …",
+  "who": "Eusebius of Caesarea, in the early fourth century",
+  "source": "Church History 2.1.7, trans. McGiffert, NPNF II.1",
+  "after": "Eusebius is telling the old story that King Abgar of Edessa wrote to Jesus. Most historians take it as a legend. About 542 Jacob, for whom the Syriac Orthodox were once called Jacobites, was made bishop of Edessa for those who rejected Chalcedon."
+ },
+ "men": 6,
+ "atLeast": false,
+ "councils": 6,
+ "entries": [
+  {
+   "council": "nicaea-325",
+   "person": "Aithallaha",
+   "source": "GHC p. lxi no. 73; Honigmann 1939, 45; Chron. Edess. XII–XV; Le Quien OC II, 959",
+   "record": "NIC-077",
+   "part": "took",
+   "text": "He built the great church of the city in these years.",
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-381",
+   "person": "St. Eulogius",
+   "source": "Cowper 1861 (Syriac list, BL Add. 14528, AD 501), no. 39; Thdt. HE 5.8; Theodoret, Church History 4.15, trans. Jackson, NPNF II.3",
+   "record": "CON-039",
+   "part": "took",
+   "text": "The emperor Valens had driven him into exile for his faith when he was still a priest.",
+   "at": "constantinople"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Rabbula",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): Easterners' session of 26 June deposing Cyril and Memnon (doc. 53) [p. 330 no. 52]; later lists of John's party (docs 61-63) [p. 350 no. 17]; letter of the Easterners still at Ephesus, mid-September (doc. 114) [p. 558 no. 8]; index of bishops (p. 676-86)",
+   "record": "EPH-197",
+   "part": "opposed",
+   "text": "He is in the lists of the party of John of Antioch. The translators of the acts doubt that he was there, and think his name may have been added.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Ibas",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Introduction, on the later session of Ephesus II as recorded in the Syriac acts; index of bishops",
+   "record": "E449-148",
+   "part": "absent",
+   "text": "He was in prison at the time, and the council deposed him.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Nonnus",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 28; Dionysius Exiguus' Latin list (VI.9D), no. 101; Session I attendance (I.3), no. 29; index of bishops",
+   "record": "CHA-028",
+   "part": "took",
+   "text": "He had been put in the place of Ibas. Both men signed the definition.",
+   "at": "constantinople"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Ibas",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 86; Dionysius Exiguus' Latin list (VI.9D), no. 101; index of bishops",
+   "record": "CHA-081",
+   "part": "took",
+   "text": "The council gave him back his see, and he signed the definition.",
+   "same": "E449-148",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "Amazonius",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 22; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 132",
+   "record": "C553-110",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session. It condemned a letter that bore the name of Ibas.",
+   "at": "constantinople"
+  }
+ ]
+}

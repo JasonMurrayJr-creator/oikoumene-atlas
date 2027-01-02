@@ -1,0 +1,159 @@
+{
+ "id": "carthage",
+ "name": "Carthage",
+ "lon": 10.32306,
+ "lat": 36.85306,
+ "modern": "On the coast beside Tunis",
+ "lead": "The bishop of Carthage was the first among the bishops of Roman Africa.",
+ "links": [
+  {
+   "text": "The conference of 411 between Catholics and Donatists",
+   "href": "./carthage-411.html"
+  },
+  {
+   "text": "The council of St. Cyprian in 256",
+   "href": "./carthage-256.html"
+  },
+  {
+   "text": "The council of 419 and its canons",
+   "href": "./carthage-419.html"
+  }
+ ],
+ "home": "carthage",
+ "places": {
+  "ariminum": {
+   "name": "Ariminum",
+   "lon": 12.57,
+   "lat": 44.06
+  },
+  "arles": {
+   "name": "Arles",
+   "lon": 4.63,
+   "lat": 43.68
+  },
+  "carthage": {
+   "name": "Carthage",
+   "lon": 10.32306,
+   "lat": 36.85306
+  },
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  }
+ },
+ "gaps": [],
+ "missing": {
+  "quote": "Agrippinus also, a man of worthy memory, with his other fellow-bishops, who at that time governed the Lord’s Church in the province of Africa and Numidia",
+  "who": "St. Cyprian, on a bishop of Carthage before him",
+  "source": "Letter 70.4 (71 in other editions), trans. Wallis, ANF 5",
+  "after": "The Arabs took the city in 698. The atlas has no bishop of Carthage in the lists after 553."
+ },
+ "men": 8,
+ "atLeast": false,
+ "councils": 9,
+ "entries": [
+  {
+   "council": "carthage-256",
+   "person": "St. Cyprian",
+   "source": "W. Hartel, S. Thasci Caecili Cypriani opera omnia, CSEL 3.1 (Vienna 1868), pp. 435-461 (Sententiae episcoporum numero LXXXVII), no. 87",
+   "record": "C256-060",
+   "part": "took",
+   "text": "He presided over the council, which held that heretics must be baptized again, and gave his opinion last.",
+   "at": "carthage"
+  },
+  {
+   "council": "arles-314",
+   "person": "Caecilian",
+   "source": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 34",
+   "record": "AR314-033",
+   "part": "took",
+   "text": "The council had been called because the Donatists rejected his ordination. It decided for him.",
+   "at": "arles"
+  },
+  {
+   "council": "nicaea-325",
+   "person": "Caecilian",
+   "source": "GHC p. lxiv no. 209; Turner EOMIA I.1.1, 84; Eus. VC 3.7; Mandouze PCBE 1, 165–175",
+   "record": "NIC-203",
+   "part": "took",
+   "text": "The same man, and the only bishop from Africa at Nicaea.",
+   "same": "AR314-033",
+   "at": "nicaea"
+  },
+  {
+   "council": "ariminum-359",
+   "person": "Restitutus",
+   "source": "Hefele, History of the Councils 2, pp. 251–261",
+   "record": "AR359-001",
+   "part": "took",
+   "text": "He probably presided over the bishops who held to Nicaea. Later that year, as one of their deputies, he signed a creed that set it aside.",
+   "at": "ariminum"
+  },
+  {
+   "council": "carthage-411",
+   "person": "St. Aurelius",
+   "source": "Gesta collationis Carthaginensis, first session, roll calls of both sides, with the notes of L. E. Du Pin, in J.-P. Migne, Patrologia Latina 11 (Paris 1845), catholic roll call no. 1",
+   "record": "C411-001",
+   "part": "took",
+   "text": "He led the Catholic side in the conference between the two churches of Africa.",
+   "at": "carthage"
+  },
+  {
+   "council": "carthage-411",
+   "person": "Primianus, Donatist bishop",
+   "source": "Gesta collationis Carthaginensis, first session, roll calls of both sides, with the notes of L. E. Du Pin, in J.-P. Migne, Patrologia Latina 11 (Paris 1845), donatist roll call no. 2",
+   "record": "C411-115",
+   "part": "took",
+   "text": "The Donatist bishop of the same city, and the leader of his side at the conference.",
+   "at": "carthage"
+  },
+  {
+   "council": "carthage-419",
+   "person": "St. Aurelius",
+   "source": "Percival, NPNF 2nd series 14, pp. 441 and 503–504",
+   "record": "C419-001",
+   "part": "took",
+   "text": "The same Aurelius. He presided over both sessions.",
+   "same": "C411-001",
+   "at": "carthage"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Capreolus",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): attendance list of 22 June p. 226 no. 155; pp. 446 no. 154, 485 no. 191, 547 no. 64",
+   "record": "EPH-004",
+   "part": "sent",
+   "text": "He could not come. His deacon Bessulas brought his letter.",
+   "at": "ephesus"
+  },
+  {
+   "council": "carthage-484",
+   "person": "St. Eugenius",
+   "source": "Notitia provinciarum et civitatum Africae, ed. C. Halm, Victoris Vitensis historia persecutionis Africanae provinciae, MGH Auctores antiquissimi 3.1 (Berlin 1879), pp. 63-71, Proconsularis, no. 1",
+   "record": "C484-001",
+   "part": "took",
+   "text": "He spoke for the Catholic bishops before the Vandal king Huneric. The list marks him as exiled to Tamalleni.",
+   "at": "carthage"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "Primosus",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 10; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 129",
+   "record": "C553-157",
+   "part": "sent",
+   "text": "Sextilianus of Tunis signed for him and for the bishops of his province.",
+   "at": "constantinople"
+  }
+ ]
+}

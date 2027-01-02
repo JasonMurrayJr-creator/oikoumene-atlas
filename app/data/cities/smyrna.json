@@ -1,0 +1,98 @@
+{
+ "id": "smyrna",
+ "name": "Smyrna",
+ "places": [
+  "pleiades:550893"
+ ],
+ "also": [],
+ "lon": 27.14139,
+ "lat": 38.4172,
+ "modern": "İzmir in western Turkey",
+ "lead": "Smyrna is one of the seven churches addressed in the Book of Revelation. Its bishop was at first under Ephesus.",
+ "entries": [
+  {
+   "record": "NIC-148",
+   "part": "took",
+   "text": "He signed at Nicaea. The list of this council was put together from later copies, because the original signatures are lost."
+  },
+  {
+   "record": "EPH-250",
+   "part": "took",
+   "text": "He was not at the session of 22 June. He joined St. Cyril’s council later, or signed afterwards."
+  },
+  {
+   "record": "E449-082",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople."
+  },
+  {
+   "record": "CHA-169",
+   "part": "sent",
+   "text": "The same man. Another signed the definition for him.",
+   "same": "E449-082"
+  },
+  {
+   "record": "Q692-021",
+   "part": "took",
+   "text": "He signed the canons."
+  },
+  {
+   "record": "N787-096",
+   "part": "sent",
+   "text": "A monk signed the decree on the icons for him."
+  },
+  {
+   "record": "C869-028",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius."
+  },
+  {
+   "record": "C879-027",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch. His predecessor Metrophanes would not accept Photius and was excluded.",
+   "source": "Hefele and Leclercq, Histoire des conciles IV.1 (Paris 1911), p. 600"
+  },
+  {
+   "record": "L1274-022",
+   "part": "absent",
+   "text": "He was not at Lyons. His see seems to be named in a letter of Greek bishops in favour of the union. The Latin copy reads “Sinnica”.",
+   "person": "Name not recorded"
+  },
+  {
+   "record": "B1285-034",
+   "part": "took",
+   "text": "He signed the tomos of Patriarch Gregory II on the procession of the Holy Spirit."
+  },
+  {
+   "record": "C1590-049",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  },
+  {
+   "record": "V1869-343",
+   "part": "took",
+   "text": "He voted for the decree on the pope.",
+   "person": "Vincenzo Spaccapietra, Latin archbishop"
+  }
+ ],
+ "missing": {
+  "quote": "But Polycarp also was not only instructed by apostles, and conversed with many who had seen Christ, but was also, by apostles in Asia, appointed bishop of the Church in Smyrna, whom I also saw in my early youth …",
+  "who": "St. Irenaeus of Lyons, about 180",
+  "source": "Against Heresies 3.3.4, trans. Roberts and Rambaut, ANF 1",
+  "after": "St. Polycarp was burned to death in the city in the middle of the second century."
+ },
+ "links": [
+  {
+   "text": "Ephesus, the chief see of the province",
+   "href": "./city-ephesus.html"
+  },
+  {
+   "text": "Lyons, the see of St. Irenaeus",
+   "href": "./city-lyons.html"
+  },
+  {
+   "text": "The council of 879, which recognised Photius",
+   "href": "./constantinople-879.html"
+  }
+ ]
+}

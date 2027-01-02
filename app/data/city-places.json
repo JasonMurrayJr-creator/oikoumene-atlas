@@ -1,0 +1,187 @@
+{
+ "places": {
+  "ancyra": {
+   "name": "Ancyra",
+   "lon": 32.86,
+   "lat": 39.94
+  },
+  "antioch": {
+   "name": "Antioch",
+   "lon": 36.17684,
+   "lat": 36.21589
+  },
+  "ariminum": {
+   "name": "Ariminum",
+   "lon": 12.57,
+   "lat": 44.06
+  },
+  "arles": {
+   "name": "Arles",
+   "lon": 4.63,
+   "lat": 43.68
+  },
+  "baghdad": {
+   "name": "Baghdad",
+   "lon": 44.39,
+   "lat": 33.34
+  },
+  "carthage": {
+   "name": "Carthage",
+   "lon": 10.32306,
+   "lat": 36.85306
+  },
+  "constance": {
+   "name": "Constance",
+   "lon": 9.18,
+   "lat": 47.66
+  },
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "darin": {
+   "name": "Darin, in the Gulf",
+   "lon": 50.08,
+   "lat": 26.55
+  },
+  "dvin": {
+   "name": "Dvin",
+   "lon": 44.58,
+   "lat": 40.01
+  },
+  "epaone": {
+   "name": "Epaone",
+   "lon": 4.85,
+   "lat": 45.25
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "florence": {
+   "name": "Florence",
+   "lon": 11.26,
+   "lat": 43.77
+  },
+  "frankfurt": {
+   "name": "Frankfurt",
+   "lon": 8.68,
+   "lat": 50.11
+  },
+  "gangra": {
+   "name": "Gangra",
+   "lon": 33.62,
+   "lat": 40.6
+  },
+  "jerusalem": {
+   "name": "Jerusalem, with Bethlehem",
+   "lon": 35.23498,
+   "lat": 31.77719
+  },
+  "laodicea": {
+   "name": "Laodicea",
+   "lon": 29.11,
+   "lat": 37.84
+  },
+  "lyons": {
+   "name": "Lyons",
+   "lon": 4.82,
+   "lat": 45.76
+  },
+  "markabta": {
+   "name": "Markabta of the Arabs, a place not found",
+   "lon": 44.34,
+   "lat": 31.93
+  },
+  "moscow": {
+   "name": "Moscow",
+   "lon": 37.62,
+   "lat": 55.75
+  },
+  "neocaesarea": {
+   "name": "Neocaesarea",
+   "lon": 37.02,
+   "lat": 40.59
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "orange": {
+   "name": "Orange",
+   "lon": 4.81,
+   "lat": 44.14
+  },
+  "orleans": {
+   "name": "Orléans",
+   "lon": 1.9,
+   "lat": 47.9
+  },
+  "paris": {
+   "name": "Paris, with Clichy",
+   "lon": 2.35,
+   "lat": 48.85
+  },
+  "philippopolis": {
+   "name": "Philippopolis",
+   "lon": 24.75,
+   "lat": 42.15
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
+  "seleucia": {
+   "name": "Seleucia in Isauria",
+   "lon": 33.92,
+   "lat": 36.38
+  },
+  "seleucia-ctesiphon": {
+   "name": "Seleucia-Ctesiphon",
+   "lon": 44.521,
+   "lat": 33.0952
+  },
+  "serdica": {
+   "name": "Serdica",
+   "lon": 23.34,
+   "lat": 42.72
+  },
+  "toledo": {
+   "name": "Toledo",
+   "lon": -4.02,
+   "lat": 39.86
+  },
+  "trent": {
+   "name": "Trent",
+   "lon": 11.12,
+   "lat": 46.07
+  }
+ },
+ "councils": {
+  "chalcedon-451": "constantinople",
+  "quinisext-692": "constantinople",
+  "hieria-754": "constantinople",
+  "blachernae-1285": "constantinople",
+  "isaac-410": "seleucia-ctesiphon",
+  "acacius-486": "seleucia-ctesiphon",
+  "babai-497": "seleucia-ctesiphon",
+  "joseph-554": "seleucia-ctesiphon",
+  "ezekiel-576": "seleucia-ctesiphon",
+  "ishoyahb-585": "seleucia-ctesiphon",
+  "gregory-605": "seleucia-ctesiphon",
+  "dadisho-424": "markabta",
+  "clichy-627": "paris",
+  "lateran-649": "rome",
+  "lateran-1215": "rome",
+  "vatican-1869": "rome",
+  "yahbalaha-420": "seleucia-ctesiphon",
+  "aba-544": "seleucia-ctesiphon",
+  "sabrisho-596": "seleucia-ctesiphon",
+  "george-676": "darin",
+  "henanisho-775": "baghdad"
+ }
+}

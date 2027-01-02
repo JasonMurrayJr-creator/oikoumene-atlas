@@ -1,0 +1,112 @@
+{
+ "id": "thessalonica",
+ "name": "Thessalonica",
+ "places": [
+  "pleiades:491741"
+ ],
+ "also": [
+  "E449-013",
+  "C553-149"
+ ],
+ "lon": 22.95289,
+ "lat": 40.62834,
+ "modern": "Thessaloniki in northern Greece",
+ "lead": "The bishop of Thessalonica led the bishops of Macedonia, and for a long time acted for the pope in the Balkans.",
+ "entries": [
+  {
+   "record": "NIC-196",
+   "part": "took",
+   "text": "He was a friend of St. Alexander of Alexandria and later stood by St. Athanasius."
+  },
+  {
+   "record": "S343-025",
+   "part": "took",
+   "text": "He sat with the western bishops, who upheld St. Athanasius."
+  },
+  {
+   "record": "E449-012",
+   "part": "sent",
+   "text": "He was not there. Quintillus of Heraclea sat for him and signed.",
+   "with": [
+    "E449-013"
+   ]
+  },
+  {
+   "record": "CHA-006",
+   "part": "sent",
+   "text": "The same man. Quintillus signed the definition for him.",
+   "same": "E449-012"
+  },
+  {
+   "record": "CHA-389",
+   "part": "sent",
+   "text": "A second name for the same see, found only in the Latin version of the list of the third session. His priest Andrew signed for him."
+  },
+  {
+   "record": "C553-149",
+   "part": "sent",
+   "text": "Benignus of Heraclea Lyncestis signed for him.",
+   "person": "Elias"
+  },
+  {
+   "record": "C681-013",
+   "part": "took",
+   "text": "He signed as vicar of the see of Rome."
+  },
+  {
+   "record": "C869-018",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius."
+  },
+  {
+   "record": "C879-079",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch. He may be the same Theodore as ten years before.",
+   "maybe": "C869-018"
+  },
+  {
+   "record": "B1285-008",
+   "part": "took",
+   "text": "He signed the tomos of Patriarch Gregory II. He was a monk who had been imprisoned for opposing the union with Rome."
+  },
+  {
+   "record": "PAL-003",
+   "part": "took",
+   "text": "The council confirmed his teaching on the energies of God. He had been metropolitan since 1347.",
+   "person": "St. Gregory Palamas",
+   "link": {
+    "text": "The map of St. Gregory Palamas",
+    "href": "./atlas.html#map"
+   },
+   "saint": "14 November"
+  },
+  {
+   "record": "C1590-012",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  }
+ ],
+ "gapNotes": {
+  "681-869": "At the Quinisext council of 691–692 a place was left for the bishop of Thessalonica. It stayed blank."
+ },
+ "missing": {
+  "quote": "… the emperor was most gladly baptized by the bishop Ascholius.",
+  "who": "Socrates, on the emperor Theodosius, who fell ill at Thessalonica",
+  "source": "Church History 5.6, trans. Zenos, NPNF II.2",
+  "after": "Socrates says that Ascholius also came to the council of 381 (5.8). The surviving list of that council does not have him."
+ },
+ "links": [
+  {
+   "text": "The map of St. Gregory Palamas",
+   "href": "./atlas.html#map"
+  },
+  {
+   "text": "The council of 1351",
+   "href": "./constantinople-1351.html"
+  },
+  {
+   "text": "The council of 381",
+   "href": "./constantinople-381.html"
+  }
+ ]
+}

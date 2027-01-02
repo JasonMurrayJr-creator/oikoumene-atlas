@@ -1,0 +1,207 @@
+{
+ "id": "nicomedia",
+ "name": "Nicomedia",
+ "lon": 29.91989,
+ "lat": 40.76519,
+ "modern": "İzmit in north-western Turkey",
+ "lead": "Nicomedia was the capital of Bithynia, and the emperor Diocletian lived there before Constantinople was founded.",
+ "links": [
+  {
+   "text": "The Council of Seleucia in 359",
+   "href": "./seleucia-359.html"
+  },
+  {
+   "text": "The Council of Nicaea in 325",
+   "href": "./nicaea-325.html"
+  },
+  {
+   "text": "The map of St. Athanasius",
+   "href": "./atlas.html#map--athanasius"
+  }
+ ],
+ "home": null,
+ "places": {
+  "ancyra": {
+   "name": "Ancyra",
+   "lon": 32.86,
+   "lat": 39.94
+  },
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  }
+ },
+ "gaps": [
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Nicomedia."
+  },
+  {
+   "after": 553,
+   "before": 681,
+   "text": "The atlas holds 12 councils from these years, from Seleucia-Ctesiphon in 554 to Rome in 680. None of their lists in the atlas has a bishop of Nicomedia."
+  },
+  {
+   "after": 692,
+   "before": 787,
+   "text": "The two councils the atlas holds from these years met in Hieria and Baghdad. Neither of their lists has a bishop of Nicomedia."
+  },
+  {
+   "after": 787,
+   "before": 879,
+   "text": "The 3 councils the atlas holds from these years met in Frankfurt and Constantinople. None of their lists in the atlas has a bishop of Nicomedia."
+  },
+  {
+   "after": 879,
+   "before": 1285,
+   "text": "The two councils the atlas holds from these years met in Rome and Lyons. Neither of their lists has a bishop of Nicomedia."
+  },
+  {
+   "after": 1285,
+   "before": 1590,
+   "text": "The 4 councils the atlas holds from these years met in Constantinople, Constance, Florence and Trent. None of their lists in the atlas has a bishop of Nicomedia."
+  }
+ ],
+ "missing": {
+  "quote": "At this time Anthimus, who then presided over the church in Nicomedia, was beheaded for his testimony to Christ.",
+  "who": "Eusebius of Caesarea, on the persecution of Diocletian",
+  "source": "Church History 8.6.6, trans. McGiffert, NPNF II.1",
+  "after": "An earthquake destroyed the city on 28 August 358, and its bishop Cecropius died in it. A council had been planned there, and it met at Seleucia in 359 instead (Socrates, Church History 2.39; Sozomen 4.16)."
+ },
+ "men": 11,
+ "atLeast": true,
+ "councils": 13,
+ "entries": [
+  {
+   "council": "ancyra-314",
+   "person": "Eustolus",
+   "source": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 7",
+   "record": "A314-007",
+   "part": "took",
+   "text": "His name stands in the list of those who signed.",
+   "at": "ancyra"
+  },
+  {
+   "council": "nicaea-325",
+   "person": "Eusebius",
+   "source": "GHC p. lxiii no. 175; Honigmann 1939, 47; Socr. HE 1.8, 14; Soz. HE 1.21, 2.16; Gwynn 2007",
+   "record": "NIC-134",
+   "part": "took",
+   "text": "The chief defender of Arius. He signed the creed but would not condemn Arius, and was sent into exile that autumn. He came back, baptized Constantine in 337 and moved to Constantinople.",
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-381",
+   "person": "Euphronius",
+   "source": "Cowper 1861 (Syriac list, BL Add. 14528, AD 501), no. 134",
+   "record": "CON-134",
+   "part": "took",
+   "text": "He signed the council’s list.",
+   "at": "constantinople"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Himerius",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): protest of 21 June against opening the council (doc. 37) [p. 211 no. 6]; report of Nestorius and his supporters to Theodosius II (doc. 49) [p. 311 no. 7]; Easterners' session of 26 June deposing Cyril and Memnon (doc. 53) [p. 329 no. 5]; later lists of John's party (docs 61-63) [p. 350 no. 8]; Cyrillian council's list of those it had written against, 1 July (doc. 66) [p. 362 no. 28]; Cyrillian council's condemnations of 16-17 July and encyclical (docs 73-74) [p. 397 no. 6, p. 399 no. Gk 5, Lat 28]; Easterners' mandate to their envoys (doc. 109) [p. 549]; index of bishops (p. 676-86)",
+   "record": "EPH-231",
+   "part": "opposed",
+   "text": "He sided with John of Antioch, and signed the deposition of St. Cyril and of Memnon of Ephesus.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Eunomius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 134; signatures to the deposition of Flavian and Eusebius (I.1067), no. 136; index of bishops",
+   "record": "E449-133",
+   "part": "sent",
+   "text": "He was not there. The priest Ariston sat and signed for him.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Eunomius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 15; Dionysius Exiguus' Latin list (VI.9D), no. 151; Session I attendance (I.3), no. 16; index of bishops",
+   "record": "CHA-015",
+   "part": "took",
+   "text": "The same man. This time he signed the definition of faith.",
+   "same": "E449-133",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "John",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 15; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 130",
+   "record": "C553-016",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "Peter",
+   "source": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, no. 22; Greek and Latin text checked against the edition",
+   "record": "C681-096",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session.",
+   "at": "constantinople"
+  },
+  {
+   "council": "quinisext-692",
+   "person": "Peter",
+   "source": "Subscriptions to the canons, ed. H. Ohme (1990), no. 11; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "Q692-123",
+   "part": "took",
+   "text": "He signed the canons. He may be the same Peter, eleven years later.",
+   "maybe": "C681-096",
+   "at": "constantinople"
+  },
+  {
+   "council": "nicaea-787",
+   "person": "Peter",
+   "source": "Subscriptions to the horos of session VII, ed. E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), no. 8; trans. R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018), p. 567; Latin version, Mansi XIII cols. 379-398, no. 13",
+   "record": "N787-250",
+   "part": "took",
+   "text": "He signed the decree that restored the icons. He is a later Peter.",
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-879",
+   "person": "George",
+   "source": "Attendance list of the first session, Mansi XVII, no. 11; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C879-011",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch.",
+   "at": "constantinople"
+  },
+  {
+   "council": "blachernae-1285",
+   "person": "Name lost",
+   "source": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 5",
+   "record": "B1285-006",
+   "part": "took",
+   "text": "He signed, but both copies leave a gap where his name should be. The editor, V. Laurent, suggests Karakalos, who was metropolitan in 1289.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1590",
+   "person": "Sisinius",
+   "source": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C1590-008",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow. His name is there twice.",
+   "at": "constantinople"
+  }
+ ]
+}

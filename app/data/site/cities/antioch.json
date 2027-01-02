@@ -1,0 +1,334 @@
+{
+ "id": "antioch",
+ "name": "Antioch",
+ "lon": 36.17684,
+ "lat": 36.21589,
+ "modern": "Antakya in southern Turkey",
+ "lead": "The bishop of Antioch was the first among the bishops of Syria and the lands around it, and later a patriarch.",
+ "links": [
+  {
+   "text": "The councils that judged Paul of Samosata",
+   "href": "./antioch-268.html"
+  },
+  {
+   "text": "The Council of Ephesus in 431, session by session",
+   "href": "./ephesus-431-acts.html"
+  },
+  {
+   "text": "How Chalcedon was received",
+   "href": "./chalcedon-451.html#reception"
+  }
+ ],
+ "home": "antioch",
+ "places": {
+  "ancyra": {
+   "name": "Ancyra",
+   "lon": 32.86,
+   "lat": 39.94
+  },
+  "antioch": {
+   "name": "Antioch",
+   "lon": 36.17684,
+   "lat": 36.21589
+  },
+  "constance": {
+   "name": "Constance",
+   "lon": 9.18,
+   "lat": 47.66
+  },
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "lyons": {
+   "name": "Lyons",
+   "lon": 4.82,
+   "lat": 45.76
+  },
+  "moscow": {
+   "name": "Moscow",
+   "lon": 37.62,
+   "lat": 55.75
+  },
+  "neocaesarea": {
+   "name": "Neocaesarea",
+   "lon": 37.02,
+   "lat": 40.59
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "philippopolis": {
+   "name": "Philippopolis",
+   "lon": 24.75,
+   "lat": 42.15
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
+  "seleucia": {
+   "name": "Seleucia in Isauria",
+   "lon": 33.92,
+   "lat": 36.38
+  }
+ },
+ "gaps": [
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Antioch."
+  },
+  {
+   "after": 553,
+   "before": 681,
+   "text": "The atlas holds 12 councils from these years, from Seleucia-Ctesiphon in 554 to Rome in 680. None of their lists in the atlas has a bishop of Antioch."
+  },
+  {
+   "after": 692,
+   "before": 787,
+   "text": "The two councils the atlas holds from these years met in Hieria and Baghdad. Neither of their lists has a bishop of Antioch."
+  },
+  {
+   "after": 787,
+   "before": 869,
+   "text": "The two councils the atlas holds from these years met in Frankfurt and Constantinople. Neither of their lists has a bishop of Antioch."
+  },
+  {
+   "after": 869,
+   "before": 1215,
+   "text": "The atlas holds one council from these years, which met in Constantinople in 879. It has no bishop of Antioch there."
+  },
+  {
+   "after": 1274,
+   "before": 1414,
+   "text": "The two councils the atlas holds from these years met in Constantinople. Neither of their lists has a bishop of Antioch."
+  },
+  {
+   "after": 1414,
+   "before": 1590,
+   "text": "The two councils the atlas holds from these years met in Florence and Trent. Neither of their lists has a bishop of Antioch."
+  }
+ ],
+ "missing": {
+  "quote": "At this time Ignatius was known as the second bishop of Antioch, Evodius having been the first.",
+  "who": "Eusebius of Caesarea, on the years around 100",
+  "source": "Church History 3.22, trans. McGiffert, NPNF II.1",
+  "after": "After Chalcedon the Syriac Orthodox came to have a patriarch of Antioch of their own. From 553 onwards this page follows the patriarchs who accepted the council, and the Latin patriarchs of the crusaders."
+ },
+ "men": 19,
+ "atLeast": false,
+ "councils": 21,
+ "entries": [
+  {
+   "council": "antioch-268",
+   "person": "Paul of Samosata",
+   "source": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126",
+   "record": "A268-001",
+   "part": "opposed",
+   "text": "The council was called to judge him, and deposed him. Malchion, a priest of the city, had shown in a debate that he was in error. Domnus was chosen in his place.",
+   "at": "antioch"
+  },
+  {
+   "council": "ancyra-314",
+   "person": "Vitalis",
+   "source": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 1",
+   "record": "A314-001",
+   "part": "took",
+   "text": "His name stands first in the list.",
+   "at": "ancyra"
+  },
+  {
+   "council": "neocaesarea-315",
+   "person": "Vitalis",
+   "source": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86",
+   "record": "N315-001",
+   "part": "took",
+   "text": "The same man. He heads this list too, and died before Nicaea.",
+   "same": "A314-001",
+   "at": "neocaesarea"
+  },
+  {
+   "council": "nicaea-325",
+   "person": "St. Eustathius",
+   "source": "GHC p. lx no. 46; Honigmann 1939, 44; Thdt. HE 1.8; Socr. HE 1.24; Soz. HE 2.19; Chadwick 1948",
+   "record": "NIC-050",
+   "part": "took",
+   "text": "He spoke against Arius. A few years later a synod in his own city deposed him, and the Christians of Antioch were divided for decades.",
+   "at": "nicaea"
+  },
+  {
+   "council": "antioch-341",
+   "person": "Flacillus",
+   "source": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80",
+   "record": "A341-001",
+   "part": "took",
+   "text": "The council met in his city, and he probably presided. He is also called Placetus.",
+   "at": "antioch"
+  },
+  {
+   "council": "serdica-343",
+   "person": "Stephanus",
+   "source": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 1",
+   "record": "S343-049",
+   "part": "took",
+   "text": "He came first among the eastern bishops, who had left Serdica and met at Philippopolis. The western council deposed him.",
+   "at": "philippopolis"
+  },
+  {
+   "council": "seleucia-359",
+   "person": "Eudoxius",
+   "source": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271",
+   "record": "SE359-027",
+   "part": "opposed",
+   "text": "He signed the creed of Acacius. The majority deposed him and chose a priest of Antioch, Annianus, who was sent into exile at once.",
+   "at": "seleucia"
+  },
+  {
+   "council": "constantinople-381",
+   "person": "St. Meletius",
+   "source": "Cowper 1861 (Syriac list, BL Add. 14528, AD 501), no. 20; Socr. HE 5.9; Soz. HE 7.11; Thdt. HE 5.8",
+   "record": "CON-022",
+   "part": "took",
+   "text": "He presided at the opening and died while the council was sitting. Flavian, a priest who signed for Antioch, was made bishop after him. Rome and Alexandria recognised a rival, Paulinus.",
+   "at": "constantinople"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "John",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): passim; Easterners' session of 26 June (doc. 53), pp. 324-31",
+   "record": "EPH-007",
+   "part": "opposed",
+   "text": "He arrived after Nestorius had been deposed. He met with his own bishops and deposed St. Cyril and Memnon of Ephesus.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Domnus",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 4; signatures to the deposition of Flavian and Eusebius (I.1067), no. 3; index of bishops",
+   "record": "E449-004",
+   "part": "took",
+   "text": "He signed the deposition of Flavian. At a later session, which he did not attend, the council deposed him too.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Maximus",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 5; Dionysius Exiguus' Latin list (VI.9D), no. 32; Session I attendance (I.3), no. 6; index of bishops",
+   "record": "CHA-004",
+   "part": "took",
+   "text": "He had been made bishop in place of Domnus. He signed the definition, and the council let him keep the see.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "Domninus",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 3; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 127",
+   "record": "C553-094",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "Macarius",
+   "source": "Acts of the council, sessions VIII-IX, ed. R. Riedinger, ACO ser. 2 II.1; Hefele, A History of the Councils of the Church V (Edinburgh 1896)",
+   "record": "C681-166",
+   "part": "opposed",
+   "text": "He lived in Constantinople and told the council that Christ has one will. He would not give way, and was deposed in March 681.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "Theophanes",
+   "source": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, no. 6; Greek and Latin text checked against the edition",
+   "record": "C681-011",
+   "part": "took",
+   "text": "He was made patriarch during the council in place of Macarius, and signed the definition.",
+   "at": "constantinople"
+  },
+  {
+   "council": "quinisext-692",
+   "person": "George",
+   "source": "Subscriptions to the canons, ed. H. Ohme (1990), no. 4; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "Q692-004",
+   "part": "took",
+   "text": "He signed the canons.",
+   "at": "constantinople"
+  },
+  {
+   "council": "nicaea-787",
+   "person": "John, a monk, for the patriarch",
+   "source": "Subscriptions to the horos of session VII, ed. E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), head of the list; Latin version, Mansi XIII cols. 379-398, no. 4; trans. R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018), p. 566",
+   "record": "N787-004",
+   "part": "sent",
+   "text": "The monks John and Thomas came from the East for the patriarchs of Alexandria, Antioch and Jerusalem, whose cities were under Arab rule.",
+   "none": true,
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-869",
+   "person": "Thomas of Tyre, for the see",
+   "source": "Subscriptions and attendance lists of the Latin acts, Mansi XVI, no. 6; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C869-006",
+   "part": "sent",
+   "text": "Thomas, metropolitan of Tyre, came for the see of Antioch.",
+   "none": true,
+   "at": "constantinople"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "The Latin patriarch",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 86; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-085",
+   "part": "sent",
+   "text": "Crusaders had held the city since 1098. The vicar of their patriarch came. The list gives neither name.",
+   "at": "rome"
+  },
+  {
+   "council": "lyons-1274",
+   "person": "Opizo, Latin patriarch",
+   "source": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+   "record": "L1274-007",
+   "part": "took",
+   "text": "The city had fallen to the Mamluks in 1268, so he was a patriarch in exile.",
+   "at": "lyons"
+  },
+  {
+   "council": "constance-1414",
+   "person": "Jean Mauroux, Latin patriarch",
+   "source": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4",
+   "record": "K1414-031",
+   "part": "took",
+   "text": "A Latin title, held by a man who did not live in the city. He spoke for the French when John XXIII was deposed.",
+   "at": "constance"
+  },
+  {
+   "council": "constantinople-1590",
+   "person": "Joachim",
+   "source": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C1590-002",
+   "part": "took",
+   "text": "He signed as patriarch “of the great city of Antioch and all the East”. By then the patriarchs lived at Damascus.",
+   "at": "constantinople"
+  },
+  {
+   "council": "moscow-1666",
+   "person": "Macarius III",
+   "source": "Palmer, The Patriarch and the Tsar 3, p. 439; Subbotin, Materialy 2 (1876)",
+   "record": "M1666-003",
+   "part": "took",
+   "text": "He came from Damascus to Moscow with the patriarch of Alexandria. They judged Patriarch Nikon, who was deposed.",
+   "at": "moscow"
+  }
+ ]
+}

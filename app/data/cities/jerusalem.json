@@ -1,0 +1,188 @@
+{
+ "id": "jerusalem",
+ "name": "Jerusalem",
+ "places": [
+  "pleiades:687928",
+  "pleiades:811589743"
+ ],
+ "also": [
+  "C553-124",
+  "C553-125",
+  "C553-126",
+  "LAT4-087",
+  "FLO-010",
+  "FLO-069"
+ ],
+ "lon": 35.23498,
+ "lat": 31.77719,
+ "modern": "The Old City of Jerusalem",
+ "lead": "Jerusalem was under the bishop of Caesarea until Chalcedon confirmed its authority over the three provinces of Palestine in 451.",
+ "entries": [
+  {
+   "record": "A268-004",
+   "part": "took",
+   "text": "He was among the bishops who sent out the letter of the council."
+  },
+  {
+   "record": "NIC-023",
+   "part": "took",
+   "text": "He signed first among the bishops of Palestine, although Caesarea was the chief see. The city appears in the list under its Roman name, Aelia.",
+   "person": "St. Macarius",
+   "saint": "10 March"
+  },
+  {
+   "record": "A341-008",
+   "part": "absent",
+   "text": "He stayed away on purpose. The historian Socrates says he was sorry that he had been led to sign against St. Athanasius at Tyre.",
+   "person": "St. Maximus"
+  },
+  {
+   "record": "SE359-010",
+   "part": "took",
+   "text": "Acacius of Caesarea had deposed him, and he brought his case to the council. He sat with the majority.",
+   "person": "St. Cyril",
+   "saint": "18 March"
+  },
+  {
+   "record": "CON-004",
+   "part": "took",
+   "text": "The same man. A letter of the eastern bishops in 382 told the West that he had been lawfully ordained.",
+   "person": "St. Cyril",
+   "same": "SE359-010"
+  },
+  {
+   "record": "EPH-009",
+   "part": "took",
+   "text": "He sat with St. Cyril of Alexandria and signed the deposition of Nestorius.",
+   "person": "St. Juvenal",
+   "saint": "2 July"
+  },
+  {
+   "record": "E449-003",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople.",
+   "person": "St. Juvenal",
+   "same": "EPH-009"
+  },
+  {
+   "record": "CHA-005",
+   "part": "took",
+   "text": "He was first suspended for his part in the council of 449, and then took his seat again and signed. The council confirmed his authority over the three Palestines.",
+   "person": "St. Juvenal",
+   "same": "EPH-009"
+  },
+  {
+   "record": "C553-124",
+   "part": "sent",
+   "text": "He did not attend. Three bishops of Palestine, Stephen of Raphia, George of Tiberias and Damian of Sozusa, signed for him.",
+   "person": "Eustochius",
+   "with": [
+    "C553-125",
+    "C553-126"
+   ]
+  },
+  {
+   "record": "C681-012",
+   "part": "sent",
+   "text": "The city was under Arab rule. A priest, Theodore, held the place of the see, and the priest George signed for him.",
+   "person": "George, a priest, for the see",
+   "none": true
+  },
+  {
+   "record": "Q692-003",
+   "part": "took",
+   "text": "He signed the canons."
+  },
+  {
+   "record": "C869-007",
+   "part": "sent",
+   "text": "The priest Elias came for the see.",
+   "person": "Elias, a priest, for the see",
+   "none": true
+  },
+  {
+   "record": "C879-002",
+   "part": "sent",
+   "text": "The priest Elias came for him.",
+   "person": "Patriarch Theodosius"
+  },
+  {
+   "record": "LAT4-087",
+   "part": "took",
+   "text": "Crusaders had taken the city in 1099 and lost it in 1187. Their patriarch lived at Acre. The list does not give his name.",
+   "person": "The Latin patriarch"
+  },
+  {
+   "record": "FLO-010",
+   "part": "took",
+   "text": "A Latin title. The printed list calls him Basil, but he is probably Biagio Molino, who held it from 1434 to 1447.",
+   "person": "Basil, Latin patriarch"
+  },
+  {
+   "record": "FLO-069",
+   "part": "sent",
+   "text": "Dositheus of Monemvasia signed the union for the Greek see of Jerusalem. The record does not name the patriarch.",
+   "person": "The Greek patriarch"
+  },
+  {
+   "record": "C1590-003",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  },
+  {
+   "record": "J1672-001",
+   "part": "took",
+   "text": "He called the synod, presided over it and wrote its acts into the book of the patriarchate. The atlas lists sixteen others who signed for Jerusalem, among them abbots, deacons and officers of the Holy Sepulchre.",
+   "with": [
+    "J1672-009",
+    "J1672-011",
+    "J1672-012",
+    "J1672-014",
+    "J1672-018",
+    "J1672-019",
+    "J1672-020",
+    "J1672-021",
+    "J1672-022",
+    "J1672-032",
+    "J1672-044",
+    "J1672-045",
+    "J1672-046",
+    "J1672-047",
+    "J1672-048",
+    "J1672-050"
+   ]
+  },
+  {
+   "record": "J1672-049",
+   "part": "took",
+   "text": "He had been patriarch before Dositheus, and signed after him.",
+   "person": "Nectarius, former patriarch"
+  },
+  {
+   "record": "V1869-336",
+   "part": "took",
+   "text": "He voted for the decree on the pope.",
+   "person": "Giuseppe Valerga, Latin patriarch"
+  }
+ ],
+ "missing": {
+  "quote": "Since custom and ancient tradition have prevailed that the Bishop of Ælia should be honoured, let him, saving its due dignity to the Metropolis, have the next place of honour.",
+  "who": "Canon 7 of Nicaea, 325",
+  "source": "trans. Percival, NPNF II.14",
+  "after": "The metropolis in this canon is Caesarea. Ælia was the Roman name of Jerusalem."
+ },
+ "links": [
+  {
+   "text": "The synod of 1672 at Bethlehem and Jerusalem",
+   "href": "./jerusalem-1672.html"
+  },
+  {
+   "text": "Chalcedon in 451, session by session",
+   "href": "./chalcedon-451-acts.html"
+  },
+  {
+   "text": "Caesarea in Palestine, once the chief see",
+   "href": "./city-caesarea-palestine.html"
+  }
+ ]
+}

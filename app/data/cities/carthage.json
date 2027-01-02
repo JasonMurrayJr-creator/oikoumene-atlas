@@ -1,0 +1,100 @@
+{
+ "id": "carthage",
+ "name": "Carthage",
+ "places": [
+  "pleiades:314921"
+ ],
+ "also": [
+  "C553-157"
+ ],
+ "lon": 10.32306,
+ "lat": 36.85306,
+ "modern": "On the coast beside Tunis",
+ "lead": "The bishop of Carthage was the first among the bishops of Roman Africa.",
+ "entries": [
+  {
+   "record": "C256-060",
+   "part": "took",
+   "text": "He presided over the council, which held that heretics must be baptized again, and gave his opinion last.",
+   "person": "St. Cyprian",
+   "saint": "16 September; 31 August in the Orthodox calendar"
+  },
+  {
+   "record": "AR314-033",
+   "part": "took",
+   "text": "The council had been called because the Donatists rejected his ordination. It decided for him.",
+   "person": "Caecilian"
+  },
+  {
+   "record": "NIC-203",
+   "part": "took",
+   "text": "The same man, and the only bishop from Africa at Nicaea.",
+   "person": "Caecilian",
+   "same": "AR314-033"
+  },
+  {
+   "record": "AR359-001",
+   "part": "took",
+   "text": "He probably presided over the bishops who held to Nicaea. Later that year, as one of their deputies, he signed a creed that set it aside."
+  },
+  {
+   "record": "C411-001",
+   "part": "took",
+   "text": "He led the Catholic side in the conference between the two churches of Africa.",
+   "person": "St. Aurelius",
+   "saint": "20 July"
+  },
+  {
+   "record": "C411-115",
+   "part": "took",
+   "text": "The Donatist bishop of the same city, and the leader of his side at the conference.",
+   "person": "Primianus, Donatist bishop"
+  },
+  {
+   "record": "C419-001",
+   "part": "took",
+   "text": "The same Aurelius. He presided over both sessions.",
+   "person": "St. Aurelius",
+   "same": "C411-001"
+  },
+  {
+   "record": "EPH-004",
+   "part": "sent",
+   "text": "He could not come. His deacon Bessulas brought his letter.",
+   "person": "Capreolus"
+  },
+  {
+   "record": "C484-001",
+   "part": "took",
+   "text": "He spoke for the Catholic bishops before the Vandal king Huneric. The list marks him as exiled to Tamalleni.",
+   "person": "St. Eugenius",
+   "saint": "13 July"
+  },
+  {
+   "record": "C553-157",
+   "part": "sent",
+   "text": "Sextilianus of Tunis signed for him and for the bishops of his province.",
+   "person": "Primosus"
+  }
+ ],
+ "missing": {
+  "quote": "Agrippinus also, a man of worthy memory, with his other fellow-bishops, who at that time governed the Lord’s Church in the province of Africa and Numidia",
+  "who": "St. Cyprian, on a bishop of Carthage before him",
+  "source": "Letter 70.4 (71 in other editions), trans. Wallis, ANF 5",
+  "after": "The Arabs took the city in 698. The atlas has no bishop of Carthage in the lists after 553."
+ },
+ "links": [
+  {
+   "text": "The conference of 411 between Catholics and Donatists",
+   "href": "./carthage-411.html"
+  },
+  {
+   "text": "The council of St. Cyprian in 256",
+   "href": "./carthage-256.html"
+  },
+  {
+   "text": "The council of 419 and its canons",
+   "href": "./carthage-419.html"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "ephesus",
+ "name": "Ephesus",
+ "lon": 27.3424,
+ "lat": 37.9402,
+ "modern": "Beside Selçuk in western Turkey",
+ "lead": "The bishop of Ephesus was the metropolitan of the Roman province of Asia.",
+ "links": [
+  {
+   "text": "The Council of Ephesus in 431, session by session",
+   "href": "./ephesus-431-acts.html"
+  },
+  {
+   "text": "The Second Council of Ephesus in 449",
+   "href": "./ephesus-449.html"
+  },
+  {
+   "text": "Chalcedon in 451, where the case of Stephen and Bassianus was heard",
+   "href": "./chalcedon-451-acts.html"
+  }
+ ],
+ "home": "ephesus",
+ "places": {
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "florence": {
+   "name": "Florence",
+   "lon": 11.26,
+   "lat": 43.77
+  },
+  "lyons": {
+   "name": "Lyons",
+   "lon": 4.82,
+   "lat": 45.76
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "philippopolis": {
+   "name": "Philippopolis",
+   "lon": 24.75,
+   "lat": 42.15
+  }
+ },
+ "gaps": [
+  {
+   "after": 343,
+   "before": 431,
+   "text": "Ephesus is missing from the lists of Seleucia in 359 and Constantinople in 381. The first names only 47 of about 160 bishops, and the second has nobody from the province of Asia. The atlas holds 10 councils from these years, from Gangra in 355 to Markabta of the Arabs in 424. None of their lists in the atlas has a bishop of Ephesus."
+  },
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Ephesus."
+  },
+  {
+   "after": 553,
+   "before": 681,
+   "text": "The atlas holds 12 councils from these years, from Seleucia-Ctesiphon in 554 to Rome in 680. None of their lists in the atlas has a bishop of Ephesus."
+  },
+  {
+   "after": 879,
+   "before": 1274,
+   "text": "The atlas holds one council from these years, which met in Rome in 1215. It has no bishop of Ephesus there."
+  },
+  {
+   "after": 1351,
+   "before": 1439,
+   "text": "The atlas holds one council from these years, which met in Constance in 1414. It has no bishop of Ephesus there."
+  },
+  {
+   "after": 1439,
+   "before": 1590,
+   "text": "The atlas holds one council from these years, which met in Trent in 1545. It has no bishop of Ephesus there."
+  }
+ ],
+ "missing": {
+  "quote": "From Saint Timothy till now there have been twenty-seven bishops.",
+  "who": "Leontius, bishop of Magnesia, at Chalcedon on 29 October 451",
+  "source": "Session XI. 57, trans. Price and Gaddis, vol. 3, p. 16",
+  "after": "Up to that day the atlas can name four: Menophantus, Memnon, Stephen and his rival Bassianus, who is in the acts but on no list."
+ },
+ "men": 16,
+ "atLeast": false,
+ "councils": 18,
+ "entries": [
+  {
+   "council": "nicaea-325",
+   "person": "Menophantus",
+   "source": "GHC p. lxii no. 113; Honigmann 1939, 46; Thdt. HE 1.7.14; Philostorg. HE 2.14; Parvis 2006, 42, 46",
+   "record": "NIC-146",
+   "part": "took",
+   "text": "He stood close to Eusebius of Nicomedia. The list of this council was put together from later copies, because the original signatures are lost.",
+   "at": "nicaea"
+  },
+  {
+   "council": "serdica-343",
+   "person": "Menophantus",
+   "source": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 4",
+   "record": "S343-051",
+   "part": "took",
+   "text": "The same man, eighteen years later. He signed with the eastern bishops, who had left Serdica and met at Philippopolis. The western bishops deposed him.",
+   "same": "NIC-146",
+   "at": "philippopolis"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Memnon",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): passim; attendance list of 22 June p. 223 no. 3",
+   "record": "EPH-006",
+   "part": "took",
+   "text": "The council met in his own city, and he was the chief ally of St. Cyril there. The rival synod of John of Antioch deposed them both on 26 June.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Stephen",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 6; signatures to the deposition of Flavian and Eusebius (I.1067), no. 4; index of bishops",
+   "record": "E449-006",
+   "part": "took",
+   "text": "A second council in the city. Stephen signed the deposition of Flavian of Constantinople.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Stephen",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 9; Dionysius Exiguus' Latin list (VI.9D), no. 216; Session I attendance (I.3), no. 10; index of bishops",
+   "record": "CHA-009",
+   "part": "took",
+   "text": "The same Stephen. He signed the council’s definition of faith. Days later the council removed both him and his rival Bassianus, because each had been installed against the canons.",
+   "same": "E449-006",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "Andrew",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 9; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 129",
+   "record": "C553-042",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "Theodore",
+   "source": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, no. 17; Greek and Latin text checked against the edition",
+   "record": "C681-028",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session.",
+   "at": "constantinople"
+  },
+  {
+   "council": "quinisext-692",
+   "person": "Stephen",
+   "source": "Subscriptions to the canons, ed. H. Ohme (1990), no. 7; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "Q692-020",
+   "part": "took",
+   "text": "He signed the canons. This is a different Stephen. Mansi’s text reads “Caesarea” at this signature, and Ohme’s edition reads Ephesus.",
+   "at": "constantinople"
+  },
+  {
+   "council": "hieria-754",
+   "person": "Theodosius",
+   "source": "Hefele, History of the Councils 5, pp. 307–315",
+   "record": "H754-001",
+   "part": "took",
+   "text": "He presided over this council, which condemned icons. He was a son of the former emperor Tiberius III.",
+   "at": "constantinople"
+  },
+  {
+   "council": "nicaea-787",
+   "person": "John",
+   "source": "Subscriptions to the horos of session VII, ed. E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), no. 2; trans. R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018), p. 567; Latin version, Mansi XIII cols. 379-398, no. 7",
+   "record": "N787-094",
+   "part": "took",
+   "text": "He signed the decree that restored the icons.",
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-843",
+   "person": "Theophilos",
+   "source": "Bithos, Methodios I, pp. 82–95 and 148–151; Theophanes Continuatus 4.2–11, PG 109, cols. 163–175",
+   "record": "C843-012",
+   "part": "absent",
+   "text": "He had already died. The Synodikon honours him as a confessor for the icons.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-869",
+   "person": "Basil",
+   "source": "Subscriptions and attendance lists of the Latin acts, Mansi XVI, no. 8; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C869-008",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-879",
+   "person": "Gregory",
+   "source": "Attendance list of the first session, Mansi XVII, no. 4; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C879-004",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch.",
+   "at": "constantinople"
+  },
+  {
+   "council": "lyons-1274",
+   "person": "Name not recorded",
+   "source": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+   "record": "L1274-010",
+   "part": "absent",
+   "text": "He was not at Lyons. His see is named in a letter of Greek bishops in favour of the union, which gives their sees without their names.",
+   "at": "lyons"
+  },
+  {
+   "council": "blachernae-1285",
+   "person": "John Chilas",
+   "source": "V. Laurent, “Les signataires du second synode des Blakhernes (été 1285)”, Échos d’Orient 26 (1927) 129-149, pp. 143-148, no. 1",
+   "record": "B1285-002",
+   "part": "took",
+   "text": "He signed. He had been a pupil of Patriarch Gregory II, but later led the opposition to him and was deposed.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1351",
+   "person": "Matthew",
+   "source": "Tome of 1351, PG 151, 731A; Russell 2020, p. 324; Russell 2020, p. 324",
+   "record": "PAL-036",
+   "part": "opposed",
+   "text": "He led the bishops who opposed St. Gregory Palamas, and the council deposed him.",
+   "link": {
+    "text": "Matthew on the map of St. Gregory Palamas",
+    "href": "./atlas.html#person-matthew-ephesus"
+   },
+   "at": "constantinople"
+  },
+  {
+   "council": "florence-1439",
+   "person": "St. Mark Eugenikos",
+   "source": "Not among the signatures of the decree of union, Mansi XXXI, cols. 1033-1040; his refusal: Syropoulos (Creyghton 1660), pp. 292, 294; Added in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated)",
+   "record": "FLO-084",
+   "part": "opposed",
+   "text": "He was at the council and refused to sign the union with Rome. He then led the opposition to it at home.",
+   "at": "florence"
+  },
+  {
+   "council": "constantinople-1590",
+   "person": "Sophronius",
+   "source": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C1590-005",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow.",
+   "at": "constantinople"
+  }
+ ]
+}

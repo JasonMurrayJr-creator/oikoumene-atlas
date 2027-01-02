@@ -1,0 +1,75 @@
+{
+ "id": "edessa",
+ "name": "Edessa",
+ "places": [
+  "pleiades:658457"
+ ],
+ "also": [],
+ "lon": 38.7867,
+ "lat": 37.14863,
+ "modern": "Şanlıurfa in south-eastern Turkey",
+ "lead": "Edessa was a centre of Christians who spoke Syriac. Its bishop was the metropolitan of the province of Osrhoene.",
+ "entries": [
+  {
+   "record": "NIC-077",
+   "part": "took",
+   "text": "He built the great church of the city in these years.",
+   "person": "Aithallaha"
+  },
+  {
+   "record": "CON-039",
+   "part": "took",
+   "text": "The emperor Valens had driven him into exile for his faith when he was still a priest.",
+   "person": "St. Eulogius",
+   "source": "Theodoret, Church History 4.15, trans. Jackson, NPNF II.3",
+   "saint": "5 May"
+  },
+  {
+   "record": "EPH-197",
+   "part": "opposed",
+   "text": "He is in the lists of the party of John of Antioch. The translators of the acts doubt that he was there, and think his name may have been added.",
+   "at": "ephesus"
+  },
+  {
+   "record": "E449-148",
+   "part": "absent",
+   "text": "He was in prison at the time, and the council deposed him."
+  },
+  {
+   "record": "CHA-028",
+   "part": "took",
+   "text": "He had been put in the place of Ibas. Both men signed the definition."
+  },
+  {
+   "record": "CHA-081",
+   "part": "took",
+   "text": "The council gave him back his see, and he signed the definition.",
+   "same": "E449-148"
+  },
+  {
+   "record": "C553-110",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session. It condemned a letter that bore the name of Ibas."
+  }
+ ],
+ "missing": {
+  "quote": "And from that time down to the present the whole city of the Edessenes has been devoted to the name of Christ …",
+  "who": "Eusebius of Caesarea, in the early fourth century",
+  "source": "Church History 2.1.7, trans. McGiffert, NPNF II.1",
+  "after": "Eusebius is telling the old story that King Abgar of Edessa wrote to Jesus. Most historians take it as a legend. About 542 Jacob, for whom the Syriac Orthodox were once called Jacobites, was made bishop of Edessa for those who rejected Chalcedon."
+ },
+ "links": [
+  {
+   "text": "The Second Council of Ephesus in 449",
+   "href": "./ephesus-449.html"
+  },
+  {
+   "text": "Chalcedon in 451, where Ibas was heard",
+   "href": "./chalcedon-451-acts.html"
+  },
+  {
+   "text": "The Second Council of Constantinople in 553",
+   "href": "./constantinople-553.html"
+  }
+ ]
+}

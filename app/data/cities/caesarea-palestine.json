@@ -1,0 +1,85 @@
+{
+ "id": "caesarea-palestine",
+ "name": "Caesarea in Palestine",
+ "places": [
+  "pleiades:678401"
+ ],
+ "also": [],
+ "lon": 34.89245,
+ "lat": 32.50184,
+ "modern": "Ruins on the coast of Israel, between Tel Aviv and Haifa",
+ "lead": "Caesarea was the Roman capital of Palestine, and its bishop was over all the others there, Jerusalem included, until the fifth century.",
+ "entries": [
+  {
+   "record": "A268-005",
+   "part": "took",
+   "text": "He was among the bishops who sent out the letter of the council."
+  },
+  {
+   "record": "NIC-027",
+   "part": "took",
+   "text": "The historian of the early Church. He signed the creed and wrote home to explain in what sense he accepted it. Earlier that year a synod at Antioch had put him out of communion for a time.",
+   "person": "Eusebius"
+  },
+  {
+   "record": "A341-006",
+   "part": "took",
+   "text": "He followed Eusebius as bishop. Sozomen names him among the leading bishops present."
+  },
+  {
+   "record": "S343-055",
+   "part": "took",
+   "text": "The same man. He signed with the eastern bishops, who had left Serdica and met at Philippopolis. The western council deposed him.",
+   "same": "A341-006",
+   "at": "philippopolis"
+  },
+  {
+   "record": "SE359-013",
+   "part": "opposed",
+   "text": "The same man. He led the smaller party, whose creed called the Son “like” the Father and left out the word essence. The majority deposed him.",
+   "same": "A341-006"
+  },
+  {
+   "record": "CON-005",
+   "part": "took",
+   "text": "He was a nephew of St. Cyril of Jerusalem."
+  },
+  {
+   "record": "CHA-366",
+   "part": "took",
+   "text": "His name is only in the Latin list of Dionysius Exiguus."
+  },
+  {
+   "record": "C553-128",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  {
+   "record": "J1672-028",
+   "part": "took",
+   "text": "The steward of the church of Caesarea. He signed in Arabic.",
+   "person": "George, a priest",
+   "none": true
+  }
+ ],
+ "missing": {
+  "quote": "Theoctistus of Cæsarea in Palestine having died, Domnus received the episcopate there. He held it but a short time, and Theotecnus, our contemporary, succeeded him.",
+  "who": "Eusebius, who was bishop here himself",
+  "source": "Church History 7.14, trans. McGiffert, NPNF II.1",
+  "after": "This Theotecnus is the man at Antioch in 268. Eusebius became bishop of the same city about 313."
+ },
+ "links": [
+  {
+   "text": "The Council of Seleucia in 359, where Acacius led a party",
+   "href": "./seleucia-359.html"
+  },
+  {
+   "text": "The Council of Nicaea in 325",
+   "href": "./nicaea-325.html"
+  },
+  {
+   "text": "Jerusalem, which took its place",
+   "href": "./city-jerusalem.html"
+  }
+ ]
+}

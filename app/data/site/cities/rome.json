@@ -1,0 +1,311 @@
+{
+ "id": "rome",
+ "name": "Rome",
+ "lon": 12.49169,
+ "lat": 41.88987,
+ "modern": "The capital of Italy",
+ "lead": "The bishop of Rome is the pope. He seldom went to councils in the East himself, and sent legates to speak for him.",
+ "links": [
+  {
+   "text": "The Lateran Synod of 649, step by step",
+   "href": "./lateran-649-acts.html"
+  },
+  {
+   "text": "The Council of Arles in 314, which wrote to Pope St. Silvester",
+   "href": "./arles-314.html"
+  },
+  {
+   "text": "The map of St. Maximus the Confessor",
+   "href": "./atlas.html#map--maximus"
+  }
+ ],
+ "home": "rome",
+ "places": {
+  "arles": {
+   "name": "Arles",
+   "lon": 4.63,
+   "lat": 43.68
+  },
+  "carthage": {
+   "name": "Carthage",
+   "lon": 10.32306,
+   "lat": 36.85306
+  },
+  "constance": {
+   "name": "Constance",
+   "lon": 9.18,
+   "lat": 47.66
+  },
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "florence": {
+   "name": "Florence",
+   "lon": 11.26,
+   "lat": 43.77
+  },
+  "frankfurt": {
+   "name": "Frankfurt",
+   "lon": 8.68,
+   "lat": 50.11
+  },
+  "lyons": {
+   "name": "Lyons",
+   "lon": 4.82,
+   "lat": 45.76
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
+  "serdica": {
+   "name": "Serdica",
+   "lon": 23.34,
+   "lat": 42.72
+  },
+  "trent": {
+   "name": "Trent",
+   "lon": 11.12,
+   "lat": 46.07
+  }
+ },
+ "gaps": [
+  {
+   "after": 451,
+   "before": 649,
+   "text": "Pope Vigilius was in Constantinople during the council of 553 and refused to attend. Six months later he accepted its condemnation of the Three Chapters. The atlas holds 19 councils from these years, from Carthage in 484 to Clichy in 627. None of their lists in the atlas has a bishop of Rome."
+  },
+  {
+   "after": 681,
+   "before": 787,
+   "text": "A place was left for the pope’s signature at the Quinisext council of 691–692. It stayed blank. The 3 councils the atlas holds from these years met in Constantinople, Hieria and Baghdad. None of their lists in the atlas has a bishop of Rome."
+  },
+  {
+   "after": 879,
+   "before": 1215,
+   "text": "The atlas holds no council from these years."
+  },
+  {
+   "after": 1274,
+   "before": 1414,
+   "text": "The two councils the atlas holds from these years met in Constantinople. Neither of their lists has a bishop of Rome."
+  },
+  {
+   "after": 1439,
+   "before": 1545,
+   "text": "The atlas holds no council from these years."
+  }
+ ],
+ "missing": {
+  "quote": "The blessed apostles, then, having founded and built up the Church, committed into the hands of Linus the office of the episcopate.",
+  "who": "St. Irenaeus of Lyons, about 180",
+  "source": "Against Heresies 3.3.3, trans. Roberts and Rambaut, ANF 1",
+  "after": "St. Irenaeus goes on to name every bishop of Rome down to his own day. Pope Pius IX opened the First Vatican Council in 1869, but he is not among the bishops the atlas lists for it."
+ },
+ "men": 16,
+ "atLeast": false,
+ "councils": 19,
+ "entries": [
+  {
+   "council": "arles-314",
+   "person": "Pope St. Silvester I",
+   "source": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 5",
+   "record": "AR314-005",
+   "part": "sent",
+   "text": "Silvester did not come. He sent two priests, Claudianus and Vitus, and two deacons. The bishops sent him their decrees and asked him to make them known to all the churches.",
+   "at": "arles"
+  },
+  {
+   "council": "nicaea-325",
+   "person": "Pope St. Silvester I",
+   "source": "GHC p. lx nos. 2–3; Honigmann 1939, 44; Turner EOMIA I.1.1, 36; Eus. VC 3.7; Socr. HE 1.8",
+   "record": "NIC-002",
+   "part": "sent",
+   "text": "He was too old to make the journey. The priests Vitus and Vincentius came in his place.",
+   "same": "AR314-005",
+   "at": "nicaea"
+  },
+  {
+   "council": "serdica-343",
+   "person": "Pope St. Julius I",
+   "source": "Athanasius, Defence against the Arians 50, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 4 (names of those who signed); Letter of the council to the churches of the Mareotis, in the same volume",
+   "record": "S343-098",
+   "part": "sent",
+   "text": "He did not come, and sent two priests, Archidamus and Philoxenus. St. Athanasius names them right after Ossius among those who signed.",
+   "at": "serdica"
+  },
+  {
+   "council": "carthage-419",
+   "person": "Pope St. Boniface I",
+   "source": "Percival, NPNF 2nd series 14, pp. 441 and 503–504",
+   "record": "C419-019",
+   "part": "sent",
+   "text": "Faustinus, bishop of Potentia, came with the priests Philip and Asellus. They had first been sent by Pope Zosimus. Their instructions quoted canons of Serdica as canons of Nicaea.",
+   "at": "carthage"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Pope St. Celestine I",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): pp. 446 no. 155, 479 no. 2, and the sessions of 10-11 July (pp. 368-84)",
+   "record": "EPH-001",
+   "part": "sent",
+   "text": "The bishops Arcadius and Projectus and the priest Philip arrived for the session of 10 July. They had the pope’s letter read, and confirmed the sentence against Nestorius.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Pope St. Leo I",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 2; index of bishops; Hefele, A History of the Councils of the Church III (Edinburgh 1883), pp. 243–249",
+   "record": "E449-002",
+   "part": "sent",
+   "text": "He sent Julius of Puteoli, the deacon Hilary and a long letter on the two natures of Christ. They asked for the letter to be read, and it was not.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Pope St. Leo I",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 1; Dionysius Exiguus' Latin list (VI.9D), no. 1; Session I attendance (I.3), no. 1; index of bishops; Price and Gaddis 2005, vol. 1, pp. 45–46; vol. 3, pp. 67–68, 76",
+   "record": "CHA-001",
+   "part": "sent",
+   "text": "His legates, led by Paschasinus of Lilybaeum, pronounced the sentence on Dioscorus. They later protested against the decree on the rank of Constantinople.",
+   "same": "E449-002",
+   "at": "constantinople"
+  },
+  {
+   "council": "lateran-649",
+   "person": "Pope St. Martin I",
+   "source": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. 1",
+   "record": "L649-001",
+   "part": "took",
+   "text": "He called the synod at the Lateran, presided over it and signed first. It condemned the teaching that Christ has only one will.",
+   "link": {
+    "text": "The acts of the synod, step by step",
+    "href": "./lateran-649-acts.html"
+   },
+   "at": "rome"
+  },
+  {
+   "council": "rome-680",
+   "person": "Pope St. Agatho",
+   "source": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+   "record": "R680-001",
+   "part": "took",
+   "text": "He gathered the bishops at Easter and sent their letter to the emperor Constantine IV.",
+   "at": "rome"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "Pope St. Agatho",
+   "source": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, no. 1; Greek and Latin text checked against the edition",
+   "record": "C681-001",
+   "part": "sent",
+   "text": "The priests Theodore and George and the deacon John signed for him. Three Italian bishops signed for his synod of 680.",
+   "same": "R680-001",
+   "at": "constantinople"
+  },
+  {
+   "council": "nicaea-787",
+   "person": "Pope Hadrian I",
+   "source": "Subscriptions to the horos of session VII, ed. E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), head of the list; Latin version, Mansi XIII cols. 379-398, no. 1; trans. R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018), p. 566",
+   "record": "N787-001",
+   "part": "sent",
+   "text": "His legates were two men named Peter, the archpriest of the Roman church and the abbot of St. Sabas in Rome. Their names stand at the head of the list.",
+   "at": "nicaea"
+  },
+  {
+   "council": "frankfurt-794",
+   "person": "Pope Hadrian I",
+   "source": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060",
+   "record": "F794-001",
+   "part": "sent",
+   "text": "Theophylact and Stephen came for him to Charlemagne’s council at Frankfurt. The sources do not name their sees.",
+   "same": "N787-001",
+   "at": "frankfurt"
+  },
+  {
+   "council": "constantinople-869",
+   "person": "Pope Hadrian II",
+   "source": "Subscriptions and attendance lists of the Latin acts, Mansi XVI, no. 1; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C869-001",
+   "part": "sent",
+   "text": "Donatus of Ostia, Stephen of Nepi and the deacon Marinus were sent to preside over the council that condemned Photius.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-879",
+   "person": "Pope John VIII",
+   "source": "Attendance list of the first session, Mansi XVII, cols. 377-378, after the list; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C879-309",
+   "part": "sent",
+   "text": "The cardinal Peter entered after the list had been read, and two bishops joined him in later sessions. The legates accepted Photius as patriarch.",
+   "at": "constantinople"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "Pope Innocent III",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 1; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-001",
+   "part": "took",
+   "text": "He called the council to the Lateran and presided over it. The list gives fourteen cardinals of Roman churches after him.",
+   "at": "rome"
+  },
+  {
+   "council": "lyons-1274",
+   "person": "Pope Gregory X",
+   "source": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210",
+   "record": "L1274-001",
+   "part": "took",
+   "text": "He called the council to Lyons and presided over it. He published its constitutions on 1 November 1274.",
+   "at": "lyons"
+  },
+  {
+   "council": "constance-1414",
+   "person": "John XXIII, of the Pisan line",
+   "source": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4",
+   "record": "K1414-001",
+   "part": "took",
+   "text": "One of three men who then claimed to be pope. He opened the council, fled from it in March 1415, and was deposed in May.",
+   "at": "constance"
+  },
+  {
+   "council": "constance-1414",
+   "person": "Pope Martin V",
+   "source": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4",
+   "record": "K1414-009",
+   "part": "took",
+   "text": "Oddone Colonna came as a cardinal and was elected pope at the council on 11 November 1417. His election ended the long division between rival popes. Twenty other cardinals of Roman churches are on the map of the council.",
+   "at": "constance"
+  },
+  {
+   "council": "florence-1439",
+   "person": "Pope Eugene IV",
+   "source": "Signatures of the decree of union, Laetentur caeli (6 July 1439), Mansi XXXI; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "FLO-001",
+   "part": "took",
+   "text": "He presided, and signed first on the Latin copy of the union with the Greeks. Six cardinals of Roman churches are beside him.",
+   "at": "florence"
+  },
+  {
+   "council": "trent-1545",
+   "person": "Pope Pius IV",
+   "source": "Canones et decreta Concilii Tridentini (Leipzig, 1854), pp. 329–338",
+   "record": "T1545-003",
+   "part": "sent",
+   "text": "The list is a catalogue of 1562 and 1563. It opens with the five legates of that time. Cardinal Morone brought the council to its end.",
+   "at": "trent"
+  }
+ ]
+}

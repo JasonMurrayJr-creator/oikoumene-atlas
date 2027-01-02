@@ -1,0 +1,139 @@
+{
+ "id": "ephesus",
+ "name": "Ephesus",
+ "also": [
+  "FLO-084"
+ ],
+ "lon": 27.3424,
+ "lat": 37.9402,
+ "modern": "Beside Selçuk in western Turkey",
+ "lead": "The bishop of Ephesus was the metropolitan of the Roman province of Asia.",
+ "places": [
+  "pleiades:599612"
+ ],
+ "entries": [
+  {
+   "record": "NIC-146",
+   "part": "took",
+   "text": "He stood close to Eusebius of Nicomedia. The list of this council was put together from later copies, because the original signatures are lost."
+  },
+  {
+   "record": "S343-051",
+   "at": "philippopolis",
+   "part": "took",
+   "text": "The same man, eighteen years later. He signed with the eastern bishops, who had left Serdica and met at Philippopolis. The western bishops deposed him.",
+   "same": "NIC-146"
+  },
+  {
+   "record": "EPH-006",
+   "part": "took",
+   "text": "The council met in his own city, and he was the chief ally of St. Cyril there. The rival synod of John of Antioch deposed them both on 26 June."
+  },
+  {
+   "record": "E449-006",
+   "part": "took",
+   "text": "A second council in the city. Stephen signed the deposition of Flavian of Constantinople."
+  },
+  {
+   "record": "CHA-009",
+   "part": "took",
+   "text": "The same Stephen. He signed the council’s definition of faith. Days later the council removed both him and his rival Bassianus, because each had been installed against the canons.",
+   "same": "E449-006"
+  },
+  {
+   "record": "C553-042",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session."
+  },
+  {
+   "record": "C681-028",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session."
+  },
+  {
+   "record": "Q692-020",
+   "part": "took",
+   "text": "He signed the canons. This is a different Stephen. Mansi’s text reads “Caesarea” at this signature, and Ohme’s edition reads Ephesus."
+  },
+  {
+   "record": "H754-001",
+   "part": "took",
+   "text": "He presided over this council, which condemned icons. He was a son of the former emperor Tiberius III."
+  },
+  {
+   "record": "N787-094",
+   "part": "took",
+   "text": "He signed the decree that restored the icons."
+  },
+  {
+   "record": "C843-012",
+   "part": "absent",
+   "text": "He had already died. The Synodikon honours him as a confessor for the icons."
+  },
+  {
+   "record": "C869-008",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius."
+  },
+  {
+   "record": "C879-004",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch."
+  },
+  {
+   "record": "L1274-010",
+   "part": "absent",
+   "text": "He was not at Lyons. His see is named in a letter of Greek bishops in favour of the union, which gives their sees without their names.",
+   "person": "Name not recorded"
+  },
+  {
+   "record": "B1285-002",
+   "part": "took",
+   "text": "He signed. He had been a pupil of Patriarch Gregory II, but later led the opposition to him and was deposed."
+  },
+  {
+   "record": "PAL-036",
+   "part": "opposed",
+   "text": "He led the bishops who opposed St. Gregory Palamas, and the council deposed him.",
+   "link": {
+    "text": "Matthew on the map of St. Gregory Palamas",
+    "href": "./atlas.html#person-matthew-ephesus"
+   },
+   "source": "Russell 2020, p. 324"
+  },
+  {
+   "record": "FLO-084",
+   "part": "opposed",
+   "text": "He was at the council and refused to sign the union with Rome. He then led the opposition to it at home.",
+   "person": "St. Mark Eugenikos"
+  },
+  {
+   "record": "C1590-005",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  }
+ ],
+ "missing": {
+  "quote": "From Saint Timothy till now there have been twenty-seven bishops.",
+  "who": "Leontius, bishop of Magnesia, at Chalcedon on 29 October 451",
+  "source": "Session XI. 57, trans. Price and Gaddis, vol. 3, p. 16",
+  "after": "Up to that day the atlas can name four: Menophantus, Memnon, Stephen and his rival Bassianus, who is in the acts but on no list."
+ },
+ "links": [
+  {
+   "text": "The Council of Ephesus in 431, session by session",
+   "href": "./ephesus-431-acts.html"
+  },
+  {
+   "text": "The Second Council of Ephesus in 449",
+   "href": "./ephesus-449.html"
+  },
+  {
+   "text": "Chalcedon in 451, where the case of Stephen and Bassianus was heard",
+   "href": "./chalcedon-451-acts.html"
+  }
+ ],
+ "gapNotes": {
+  "343-431": "Ephesus is missing from the lists of Seleucia in 359 and Constantinople in 381. The first names only 47 of about 160 bishops, and the second has nobody from the province of Asia."
+ }
+}

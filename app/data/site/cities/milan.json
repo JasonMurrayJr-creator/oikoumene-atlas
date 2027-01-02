@@ -1,0 +1,160 @@
+{
+ "id": "milan",
+ "name": "Milan",
+ "lon": 9.18806,
+ "lat": 45.46375,
+ "modern": "Milan in northern Italy",
+ "lead": "Milan was a seat of the western emperors in the fourth century, and its bishop was the metropolitan of northern Italy.",
+ "links": [
+  {
+   "text": "The Council of Ariminum in 359",
+   "href": "./ariminum-359.html"
+  },
+  {
+   "text": "The synod of Rome in 680",
+   "href": "./rome-680.html"
+  },
+  {
+   "text": "The Council of Constance",
+   "href": "./constance-1414.html"
+  }
+ ],
+ "home": null,
+ "places": {
+  "ariminum": {
+   "name": "Ariminum",
+   "lon": 12.57,
+   "lat": 44.06
+  },
+  "arles": {
+   "name": "Arles",
+   "lon": 4.63,
+   "lat": 43.68
+  },
+  "constance": {
+   "name": "Constance",
+   "lon": 9.18,
+   "lat": 47.66
+  },
+  "frankfurt": {
+   "name": "Frankfurt",
+   "lon": 8.68,
+   "lat": 50.11
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
+  "serdica": {
+   "name": "Serdica",
+   "lon": 23.34,
+   "lat": 42.72
+  }
+ },
+ "gaps": [
+  {
+   "after": 359,
+   "before": 649,
+   "text": "St. Ambrose was bishop from 374 to 397. The atlas holds 29 councils from these years, from Laodicea in Phrygia in 364 to Clichy in 627. None of their lists in the atlas has a bishop of Milan."
+  },
+  {
+   "after": 680,
+   "before": 794,
+   "text": "The 5 councils the atlas holds from these years met in Constantinople, Hieria, Baghdad and Nicaea. None of their lists in the atlas has a bishop of Milan."
+  },
+  {
+   "after": 794,
+   "before": 1414,
+   "text": "The 7 councils the atlas holds from these years met in Constantinople, Rome and Lyons. None of their lists in the atlas has a bishop of Milan."
+  },
+  {
+   "after": 1414,
+   "before": 1869,
+   "text": "The 5 councils the atlas holds from these years met in Florence, Trent, Constantinople, Moscow and Bethlehem. None of their lists in the atlas has a bishop of Milan."
+  }
+ ],
+ "missing": {
+  "quote": "Ambrose was therefore ordained; and thus the inhabitants of Milan who were divided among themselves, were once more restored to unity.",
+  "who": "The historian Socrates, on the year 374",
+  "source": "Church History 4.30, trans. Zenos, NPNF II.2",
+  "after": "St. Ambrose, the best known of the bishops of Milan, is on none of these lists. He followed Auxentius."
+ },
+ "men": 8,
+ "atLeast": false,
+ "councils": 8,
+ "entries": [
+  {
+   "council": "arles-314",
+   "person": "St. Merocles",
+   "source": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio II (Florence 1759), cols. 476-477 (list of those present, after Sirmond), no. 6",
+   "record": "AR314-006",
+   "part": "took",
+   "text": "He came with his deacon Severus.",
+   "at": "arles"
+  },
+  {
+   "council": "serdica-343",
+   "person": "St. Protasius",
+   "source": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops), no. 51",
+   "record": "S343-042",
+   "part": "took",
+   "text": "He sat with the western bishops, who upheld St. Athanasius.",
+   "at": "serdica"
+  },
+  {
+   "council": "ariminum-359",
+   "person": "Auxentius",
+   "source": "Hefele, History of the Councils 2, pp. 251–261",
+   "record": "AR359-005",
+   "part": "opposed",
+   "text": "He had been put in the place of St. Dionysius of Milan in 355. He was one of the leaders against the creed of Nicaea. It is not certain that the council deposed him.",
+   "at": "ariminum"
+  },
+  {
+   "council": "lateran-649",
+   "person": "Joannes",
+   "source": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio X (Florence 1764), cols. 1162-1170 (subscriptions), checked against the list of those present, cols. 865-868, no. P1",
+   "record": "L649-101",
+   "part": "took",
+   "text": "He added his name after the synod had ended.",
+   "at": "rome"
+  },
+  {
+   "council": "rome-680",
+   "person": "St. Mansuetus",
+   "source": "Signatures of the synod of St. Agatho, Mansi XI, cols. 298–316",
+   "record": "R680-054",
+   "part": "took",
+   "text": "Metropolitan of the bishops of the Lombard kingdom. He had held a synod of his own at Milan before this one.",
+   "at": "rome"
+  },
+  {
+   "council": "frankfurt-794",
+   "person": "Peter",
+   "source": "MGH Concilia 2.1, pp. 110–171; Hefele and Leclercq, Histoire des conciles III.2, pp. 1045–1060",
+   "record": "F794-004",
+   "part": "took",
+   "text": "He is named with St. Paulinus of Aquileia at the head of the bishops of Italy.",
+   "at": "frankfurt"
+  },
+  {
+   "council": "constance-1414",
+   "person": "Bartolomeo",
+   "source": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4",
+   "record": "K1414-034",
+   "part": "took",
+   "text": "He read out the decree that laypeople receive communion in bread alone, and voted in the election of Pope Martin V.",
+   "at": "constance"
+  },
+  {
+   "council": "vatican-1869",
+   "person": "Luigi Nazari di Calabiana",
+   "source": "Acta et decreta Concilii Vaticani, Collectio Lacensis 7, cols. 488–496 and 994–995",
+   "record": "V1869-148",
+   "part": "opposed",
+   "text": "He signed the letter of 17 July 1870 against the decree on the pope, and left before the vote.",
+   "at": "rome"
+  }
+ ]
+}

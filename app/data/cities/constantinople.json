@@ -1,0 +1,201 @@
+{
+ "id": "constantinople",
+ "name": "Constantinople",
+ "places": [
+  "pleiades:520998",
+  "pleiades:520985"
+ ],
+ "also": [
+  "CON-063",
+  "CHA-003",
+  "LAT4-067"
+ ],
+ "lon": 28.9654,
+ "lat": 41.0072,
+ "modern": "Istanbul in Turkey",
+ "lead": "Constantine made the old city of Byzantium his capital in 330. Its bishop became the patriarch, second in honour after Rome.",
+ "entries": [
+  {
+   "record": "A341-014",
+   "part": "took",
+   "text": "He had moved here from Nicomedia. He was the leading man among the bishops who opposed St. Athanasius."
+  },
+  {
+   "record": "SE359-008",
+   "part": "took",
+   "text": "He excused himself from the first session as ill, and sided with the majority. A council at Constantinople deposed him the next year."
+  },
+  {
+   "record": "CON-063",
+   "part": "took",
+   "text": "He presided after the death of St. Meletius. Some bishops objected that he had been moved from another see, and he resigned and left before the end.",
+   "person": "St. Gregory of Nazianzus",
+   "saint": "25 January; 2 January in the Roman calendar"
+  },
+  {
+   "record": "CON-001",
+   "part": "took",
+   "text": "He was chosen during the council, while he was still an unbaptized layman. He presided over the rest of it.",
+   "person": "St. Nectarius",
+   "saint": "11 October"
+  },
+  {
+   "record": "EPH-008",
+   "part": "opposed",
+   "text": "He was in Ephesus but refused the summons to the session of 22 June, which deposed him in his absence."
+  },
+  {
+   "record": "E449-005",
+   "part": "opposed",
+   "text": "The council deposed him, and he died soon afterwards. Chalcedon honoured him as orthodox two years later.",
+   "person": "St. Flavian",
+   "saint": "18 February"
+  },
+  {
+   "record": "CHA-003",
+   "part": "took",
+   "text": "He signed the council’s definition of faith.",
+   "person": "St. Anatolius",
+   "saint": "3 July"
+  },
+  {
+   "record": "C553-001",
+   "part": "took",
+   "text": "He presided and signed first.",
+   "person": "St. Eutychius",
+   "saint": "6 April"
+  },
+  {
+   "record": "C681-009",
+   "part": "took",
+   "text": "He accepted the letter of Pope St. Agatho during the council, and signed the definition.",
+   "person": "St. George I",
+   "saint": "18 August"
+  },
+  {
+   "record": "Q692-001",
+   "part": "took",
+   "text": "He signed first after the emperor Justinian II, in the domed hall of the palace.",
+   "person": "St. Paul III",
+   "saint": "20 August"
+  },
+  {
+   "record": "N787-003",
+   "part": "took",
+   "text": "He presided, and signed first after the legates of the pope.",
+   "person": "St. Tarasius",
+   "saint": "25 February"
+  },
+  {
+   "record": "C843-008",
+   "part": "opposed",
+   "text": "He would not agree to restore the icons. He was removed and sent away from the city."
+  },
+  {
+   "record": "C843-001",
+   "part": "took",
+   "text": "A Sicilian monk who had been imprisoned for the icons. He was made patriarch in John’s place. The empress St. Theodora had called the bishops and monks together.",
+   "person": "St. Methodios I",
+   "with": [
+    "C843-002",
+    "C843-003",
+    "C843-004",
+    "C843-005",
+    "C843-006",
+    "C843-007"
+   ],
+   "saint": "14 June"
+  },
+  {
+   "record": "C869-004",
+   "part": "took",
+   "text": "The emperor Basil I had brought him back as patriarch in 867, when he removed Photius.",
+   "person": "St. Ignatius",
+   "saint": "23 October"
+  },
+  {
+   "record": "C879-001",
+   "part": "took",
+   "text": "He presided. He had become patriarch again after the death of St. Ignatius, and the council recognised him.",
+   "person": "St. Photius",
+   "saint": "6 February"
+  },
+  {
+   "record": "LAT4-067",
+   "part": "took",
+   "text": "Crusaders had held the city since 1204, and this is their patriarch. The list does not give his name.",
+   "person": "The Latin patriarch"
+  },
+  {
+   "record": "L1274-006",
+   "part": "took",
+   "text": "The city had been Greek again since 1261, so he was a patriarch in exile.",
+   "person": "Pantaleon, Latin patriarch"
+  },
+  {
+   "record": "L1274-008",
+   "part": "took",
+   "text": "He led the envoys of the emperor Michael VIII. He had been patriarch for a short time in 1265 and 1266.",
+   "person": "Germanos III, former patriarch"
+  },
+  {
+   "record": "B1285-001",
+   "part": "took",
+   "text": "He wrote the tomos of this council and signed it after the emperor."
+  },
+  {
+   "record": "PAL-038",
+   "part": "took",
+   "text": "He signed the Tome of the council of June 1341, which the atlas keeps on one page with that of 1351. He later turned against St. Gregory Palamas and was deposed in 1347."
+  },
+  {
+   "record": "PAL-001",
+   "part": "took",
+   "text": "He presided in 1351. Only the two emperors signed above him.",
+   "person": "St. Kallistos I",
+   "saint": "20 June"
+  },
+  {
+   "record": "K1414-030",
+   "part": "took",
+   "text": "A Latin title, held by a man who did not live in the city. He sat with the French and voted in the election of Pope Martin V.",
+   "person": "Jean de Rochetaillée, Latin patriarch"
+  },
+  {
+   "record": "C1590-001",
+   "part": "took",
+   "text": "He presided. He had installed Job as the first patriarch of Moscow in January 1589, and the council confirmed it."
+  },
+  {
+   "record": "V1869-341",
+   "part": "took",
+   "text": "Patriarch of the Armenian Catholics, who lived in the city. He voted for the decree on the pope.",
+   "person": "Antun Bedros IX Hassun, Armenian Catholic patriarch",
+   "none": true
+  }
+ ],
+ "gapNotes": {
+  "692-787": "There was no patriarch at the council of Hieria in 754. Theodosius of Ephesus presided.",
+  "1414-1590": "Patriarch Joseph II went to Florence and died there on 10 June 1439, before the union was signed."
+ },
+ "missing": {
+  "quote": "The Bishop of Constantinople, however, shall have the prerogative of honour after the Bishop of Rome; because Constantinople is New Rome.",
+  "who": "Canon 3 of the council of 381",
+  "source": "trans. Percival, NPNF II.14",
+  "after": "The patriarchs of the Greek church are the main line on this page. Latin patriarchs held the city from 1204 to 1261 and kept the title afterwards."
+ },
+ "links": [
+  {
+   "text": "The council of 381, which gave the city its rank",
+   "href": "./constantinople-381.html"
+  },
+  {
+   "text": "The Quinisext council of 692",
+   "href": "./quinisext-692.html"
+  },
+  {
+   "text": "The map of St. Gregory Palamas",
+   "href": "./atlas.html#map"
+  }
+ ]
+}

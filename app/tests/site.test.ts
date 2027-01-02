@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, test } from "vitest";
 // @ts-expect-error a plain script, without types
 import { methodData } from "../scripts/make_method_data.mjs";
+import { cityData, cityList, cities } from "../scripts/make_city_data.mjs";
 import { createCouncil, field, type CouncilConfig } from "../src/council-model";
 import { mercator } from "../src/ground";
 import { sources } from "../src/sources";
@@ -105,4 +106,25 @@ describe("the map of the patriarchates", () => {
     });
   });
   test("search finds a town by its modern name", () => expect(search("antakya")[0]?.name).toBe("Antioch"));
+});
+
+test.each(cities)("%s: the city page holds every council record of its bishops, as they are now", (id) => {
+  const made = cityData(id);
+  expect(json(`site/cities/${id}.json`)).toEqual(made);
+  const years = made.entries.map((e: { council: string }) => site.councils.find((c: { id: string }) => c.id === e.council)!.year);
+  expect(years).toEqual([...years].sort((a: number, b: number) => a - b));
+  const ids = made.entries.map((e) => e.record);
+  for (const e of made.entries) {
+    expect(made.places[e.at], e.record).toBeDefined();
+    for (const other of [e.same, e.maybe]) if (other) expect(ids.indexOf(other), e.record).toBeLessThan(ids.indexOf(e.record));
+  }
+  /* A note on a gap belongs between two councils that follow each other in the list. */
+  for (const g of made.gaps) expect(years[years.lastIndexOf(g.after) + 1], `${g.after}`).toBe(g.before);
+});
+
+test("the list of cities is as the cities are now", () => expect(json("site/cities.json")).toEqual(cityList()));
+
+test("the links of the city pages lead to pages that exist", () => {
+  const pages = new Set(readdirSync(new URL("..", import.meta.url)).filter((f) => f.endsWith(".html")));
+  for (const id of cities) for (const href of JSON.stringify(json(`site/cities/${id}.json`)).match(/\.\/[\w-]+\.html/g) ?? []) expect(pages, `${id} ${href}`).toContain(href.slice(2));
 });

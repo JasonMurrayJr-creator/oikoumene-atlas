@@ -1,0 +1,111 @@
+{
+ "id": "chalcedon",
+ "name": "Chalcedon",
+ "places": [
+  "pleiades:520988"
+ ],
+ "also": [],
+ "lon": 29.02269,
+ "lat": 40.9981,
+ "modern": "Kadıköy, on the Asian side of Istanbul",
+ "lead": "Chalcedon stood across the strait from Constantinople. The council of 451 met in its church of St. Euphemia.",
+ "home": "constantinople",
+ "homeLabel": "Chalcedon and Constantinople",
+ "entries": [
+  {
+   "record": "NIC-136",
+   "part": "took",
+   "text": "He was one of the bishops of Bithynia who sided with Eusebius of Nicomedia."
+  },
+  {
+   "record": "A341-013",
+   "part": "took",
+   "text": "The same man. Afterwards he was one of four bishops who took a new creed to the emperor Constans in Gaul.",
+   "same": "NIC-136"
+  },
+  {
+   "record": "S343-054",
+   "part": "took",
+   "text": "He signed with the eastern bishops, who had left Serdica and met at Philippopolis. The name is uncertain in the manuscript.",
+   "at": "philippopolis"
+  },
+  {
+   "record": "CON-137",
+   "part": "took",
+   "text": "He has the same name as the bishop of 343. The lists do not say whether he is the same man.",
+   "maybe": "S343-054"
+  },
+  {
+   "record": "CHA-018",
+   "part": "took",
+   "text": "The council met in his city. He signed its definition of faith."
+  },
+  {
+   "record": "C553-018",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  {
+   "record": "C681-098",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session."
+  },
+  {
+   "record": "Q692-125",
+   "part": "took",
+   "text": "He signed the canons. He may be the same John, eleven years later.",
+   "maybe": "C681-098"
+  },
+  {
+   "record": "N787-252",
+   "part": "took",
+   "text": "He signed the decree that restored the icons."
+  },
+  {
+   "record": "C869-011",
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius."
+  },
+  {
+   "record": "C879-013",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch."
+  },
+  {
+   "record": "L1274-012",
+   "part": "absent",
+   "text": "He was not at Lyons. His see is named in a letter of Greek bishops in favour of the union, which gives their sees without their names.",
+   "person": "Name not recorded"
+  },
+  {
+   "record": "PAL-006",
+   "part": "took",
+   "text": "He signed the Tome that confirmed the teaching of St. Gregory Palamas."
+  },
+  {
+   "record": "C1590-015",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  }
+ ],
+ "missing": {
+  "quote": "I thank God for bereaving me of my sight, that I might not behold the face of one who has fallen into such awful impiety.",
+  "who": "Maris of Chalcedon, old and blind, to the emperor Julian",
+  "source": "Socrates, Church History 3.12, trans. Zenos, NPNF II.2",
+  "after": "This is the Maris of 325 and 341, more than thirty-five years after Nicaea. Julian was emperor from 361 to 363."
+ },
+ "links": [
+  {
+   "text": "Chalcedon in 451, session by session",
+   "href": "./chalcedon-451-acts.html"
+  },
+  {
+   "text": "How Chalcedon was received",
+   "href": "./chalcedon-451.html#reception"
+  },
+  {
+   "text": "The council of 1351",
+   "href": "./constantinople-1351.html"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "alexandria",
+ "name": "Alexandria",
+ "places": [
+  "pleiades:727070"
+ ],
+ "also": [
+  "FLO-067",
+  "FLO-066"
+ ],
+ "lon": 29.90977,
+ "lat": 31.20144,
+ "modern": "Alexandria in Egypt",
+ "lead": "The bishop of Alexandria had authority over all the bishops of Egypt and Libya.",
+ "entries": [
+  {
+   "record": "A268-010",
+   "part": "absent",
+   "text": "He was invited to judge Paul of Samosata and sent a letter instead, pleading his age and his health. He died soon after.",
+   "person": "St. Dionysius",
+   "saint": "5 October; 17 November in the Roman calendar"
+  },
+  {
+   "record": "NIC-003",
+   "part": "took",
+   "text": "Arius was one of his own priests, and the council was called because of their quarrel. He brought his deacon, St. Athanasius.",
+   "person": "St. Alexander",
+   "saint": "29 May"
+  },
+  {
+   "record": "A341-009",
+   "part": "took",
+   "text": "A Cappadocian, put in the place of St. Athanasius. He may have been chosen at this council, or more likely at an earlier meeting in Antioch in 339."
+  },
+  {
+   "record": "S343-028",
+   "part": "took",
+   "text": "The western council upheld him as bishop. The eastern bishops, who had moved to Philippopolis, condemned him.",
+   "person": "St. Athanasius",
+   "link": {
+    "text": "The map of St. Athanasius",
+    "href": "./atlas.html#map--athanasius"
+   },
+   "saint": "18 January and 2 May"
+  },
+  {
+   "record": "SE359-012",
+   "part": "opposed",
+   "text": "Another bishop put in the place of St. Athanasius. He signed the creed of Acacius, and the majority deposed him."
+  },
+  {
+   "record": "CON-002",
+   "part": "took",
+   "text": "He came late with the Egyptian bishops. They objected to St. Gregory of Nazianzus as bishop of Constantinople.",
+   "person": "St. Timothy I",
+   "saint": "20 July"
+  },
+  {
+   "record": "EPH-005",
+   "part": "took",
+   "text": "He presided over the session that deposed Nestorius. The rival synod of John of Antioch then deposed him.",
+   "person": "St. Cyril",
+   "saint": "9 June and 18 January; 27 June in the Roman calendar"
+  },
+  {
+   "record": "E449-001",
+   "part": "took",
+   "text": "He presided by order of the emperor Theodosius II, and signed first."
+  },
+  {
+   "record": "CHA-327",
+   "part": "opposed",
+   "text": "The council deposed him on 13 October. He was sent into exile at Gangra. The Coptic Orthodox honour him as St. Dioscorus.",
+   "same": "E449-001"
+  },
+  {
+   "record": "C553-139",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  {
+   "record": "C681-010",
+   "part": "sent",
+   "text": "The city was under Arab rule. The priest Peter held the place of the see and signed.",
+   "person": "Peter, a priest, for the see",
+   "none": true
+  },
+  {
+   "record": "Q692-002",
+   "part": "took",
+   "text": "He signed the canons as patriarch. The list does not say whether he is the priest Peter of 681."
+  },
+  {
+   "record": "N787-005",
+   "part": "sent",
+   "text": "The monks John and Thomas came from the East for the patriarchs of Alexandria, Antioch and Jerusalem, whose cities were under Arab rule.",
+   "person": "Thomas, a monk, for the patriarch",
+   "none": true
+  },
+  {
+   "record": "C869-005",
+   "part": "sent",
+   "text": "The archdeacon Joseph came for him.",
+   "person": "Patriarch Michael"
+  },
+  {
+   "record": "FLO-067",
+   "part": "sent",
+   "text": "Gregory Mammas, a monk and the emperor’s confessor, signed the union for him. Antony of Heraclea signed as his vicar too.",
+   "person": "Patriarch Philotheus",
+   "with": [
+    "FLO-066"
+   ]
+  },
+  {
+   "record": "M1666-002",
+   "part": "took",
+   "text": "He reached Moscow in November 1666 with the patriarch of Antioch. They judged Patriarch Nikon, who was deposed."
+  }
+ ],
+ "missing": {
+  "quote": "Let the ancient customs in Egypt, Libya and Pentapolis prevail, that the Bishop of Alexandria have jurisdiction in all these …",
+  "who": "Canon 6 of Nicaea, 325",
+  "source": "trans. Percival, NPNF II.14",
+  "after": "Most Christians in Egypt would not accept Chalcedon, and the Copts came to have a patriarch of their own. From 553 onwards, this page follows the patriarchs who accepted it."
+ },
+ "links": [
+  {
+   "text": "The map of St. Athanasius",
+   "href": "./atlas.html#map--athanasius"
+  },
+  {
+   "text": "The Council of Nicaea in 325",
+   "href": "./nicaea-325.html"
+  },
+  {
+   "text": "How Chalcedon was received",
+   "href": "./chalcedon-451.html#reception"
+  }
+ ]
+}

@@ -87,6 +87,10 @@ Entries of different councils are joined into one man by `scripts/make_search_da
 4. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical`, `data/western`, `data/persian` or `data/byzantine`, or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
 5. The three pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`, which also chooses what stands beside the map: `seating` for the nave of Chalcedon, `accused` for the men on trial in 649, and otherwise the two councils of Ephesus.
 
+## City pages
+
+A city's words are in `data/cities/<id>.json`: one entry for each council, with the record it rests on, whether the bishop took part, sent someone, opposed the council or stayed away, and any other records it covers (`with`). `places` are the city's place ids, `also` adds single records filed under another place, and `skip` leaves a wrong record out and says why. `same` and `maybe` mark a man already listed, and `none` a person who was not the bishop. Where the councils met is in `data/city-places.json`. Run `node scripts/make_city_data.mjs` after a change: it writes the data, the HTML pages and the list on `cities.html`, and notes every gap of 80 years or more by itself (`gapNotes` adds a sentence). It stops if a record of the city has no words yet.
+
 ## Rules the data checks enforce
 
 A claim needs evidence. A source that was not opened directly must name the work it is cited through. A disputed date keeps all its alternatives, and only one can be preferred.

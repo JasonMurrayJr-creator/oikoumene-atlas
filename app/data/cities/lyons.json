@@ -1,0 +1,73 @@
+{
+ "id": "lyons",
+ "name": "Lyons",
+ "places": [
+  "pleiades:167717"
+ ],
+ "also": [],
+ "lon": 4.81948,
+ "lat": 45.75887,
+ "modern": "Lyon in France",
+ "lead": "The church of Lyons is known from the persecution of 177. Its bishop was a metropolitan, and the second council named after the city met there in 1274.",
+ "entries": [
+  {
+   "record": "AR314-017",
+   "part": "took",
+   "text": "He came with an exorcist named Petulinus."
+  },
+  {
+   "record": "S343-044",
+   "part": "took",
+   "text": "He is in the list of the western council, which upheld St. Athanasius."
+  },
+  {
+   "record": "E517-002",
+   "part": "took",
+   "text": "He and St. Avitus of Vienne called the bishops of the Burgundian kingdom together.",
+   "person": "St. Viventiolus",
+   "saint": "12 July"
+  },
+  {
+   "record": "O549-001",
+   "part": "took",
+   "text": "He signed first and gave the date, 28 October, in the thirty-eighth year of King Childebert.",
+   "person": "St. Sacerdos",
+   "saint": "12 September"
+  },
+  {
+   "record": "P614-001",
+   "part": "took",
+   "text": "He signed at Paris with the bishops of the newly united Frankish kingdom."
+  },
+  {
+   "record": "C627-001",
+   "part": "took",
+   "text": "He signed at Clichy, near Paris."
+  },
+  {
+   "record": "V1869-204",
+   "part": "opposed",
+   "text": "He signed the letter of 17 July 1870 against the decree on the pope, and left before the vote."
+  }
+ ],
+ "missing": {
+  "quote": "Pothinus having died with the other martyrs in Gaul at ninety years of age, Irenæus succeeded him in the episcopate of the church at Lyons.",
+  "who": "Eusebius of Caesarea, on the persecution of 177",
+  "source": "Church History 5.5.8, trans. McGiffert, NPNF II.1",
+  "after": "St. Irenaeus had heard St. Polycarp of Smyrna when he was young. The atlas has no name yet for the archbishop of Lyons at the council of 1274."
+ },
+ "links": [
+  {
+   "text": "The Second Council of Lyons, 1274",
+   "href": "./lyons-1274.html"
+  },
+  {
+   "text": "The Council of Epaone in 517",
+   "href": "./epaone-517.html"
+  },
+  {
+   "text": "Smyrna, where St. Irenaeus heard St. Polycarp",
+   "href": "./city-smyrna.html"
+  }
+ ]
+}

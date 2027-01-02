@@ -1,0 +1,83 @@
+{
+ "id": "milan",
+ "name": "Milan",
+ "places": [
+  "pleiades:383706"
+ ],
+ "also": [],
+ "lon": 9.18806,
+ "lat": 45.46375,
+ "modern": "Milan in northern Italy",
+ "lead": "Milan was a seat of the western emperors in the fourth century, and its bishop was the metropolitan of northern Italy.",
+ "entries": [
+  {
+   "record": "AR314-006",
+   "part": "took",
+   "text": "He came with his deacon Severus.",
+   "person": "St. Merocles",
+   "saint": "30 November"
+  },
+  {
+   "record": "S343-042",
+   "part": "took",
+   "text": "He sat with the western bishops, who upheld St. Athanasius.",
+   "person": "St. Protasius",
+   "saint": "24 November"
+  },
+  {
+   "record": "AR359-005",
+   "part": "opposed",
+   "text": "He had been put in the place of St. Dionysius of Milan in 355. He was one of the leaders against the creed of Nicaea. It is not certain that the council deposed him."
+  },
+  {
+   "record": "L649-101",
+   "part": "took",
+   "text": "He added his name after the synod had ended."
+  },
+  {
+   "record": "R680-054",
+   "part": "took",
+   "text": "Metropolitan of the bishops of the Lombard kingdom. He had held a synod of his own at Milan before this one.",
+   "person": "St. Mansuetus",
+   "saint": "19 February"
+  },
+  {
+   "record": "F794-004",
+   "part": "took",
+   "text": "He is named with St. Paulinus of Aquileia at the head of the bishops of Italy."
+  },
+  {
+   "record": "K1414-034",
+   "part": "took",
+   "text": "He read out the decree that laypeople receive communion in bread alone, and voted in the election of Pope Martin V."
+  },
+  {
+   "record": "V1869-148",
+   "part": "opposed",
+   "text": "He signed the letter of 17 July 1870 against the decree on the pope, and left before the vote."
+  }
+ ],
+ "gapNotes": {
+  "359-649": "St. Ambrose was bishop from 374 to 397."
+ },
+ "missing": {
+  "quote": "Ambrose was therefore ordained; and thus the inhabitants of Milan who were divided among themselves, were once more restored to unity.",
+  "who": "The historian Socrates, on the year 374",
+  "source": "Church History 4.30, trans. Zenos, NPNF II.2",
+  "after": "St. Ambrose, the best known of the bishops of Milan, is on none of these lists. He followed Auxentius."
+ },
+ "links": [
+  {
+   "text": "The Council of Ariminum in 359",
+   "href": "./ariminum-359.html"
+  },
+  {
+   "text": "The synod of Rome in 680",
+   "href": "./rome-680.html"
+  },
+  {
+   "text": "The Council of Constance",
+   "href": "./constance-1414.html"
+  }
+ ]
+}

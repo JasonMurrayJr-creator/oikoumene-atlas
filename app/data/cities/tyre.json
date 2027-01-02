@@ -1,0 +1,90 @@
+{
+ "id": "tyre",
+ "name": "Tyre",
+ "places": [
+  "pleiades:678437"
+ ],
+ "also": [
+  "C869-006"
+ ],
+ "lon": 35.20183,
+ "lat": 33.26934,
+ "modern": "Tyre in southern Lebanon",
+ "lead": "Tyre was the chief city of Roman Phoenicia, and its bishop was the metropolitan. St. Athanasius was tried at a council there in 335.",
+ "entries": [
+  {
+   "record": "NIC-041",
+   "part": "took",
+   "text": "He came after Paulinus, who had moved from Tyre to Antioch.",
+   "person": "Zeno"
+  },
+  {
+   "record": "S343-063",
+   "part": "took",
+   "text": "He signed with the eastern bishops, who had left Serdica and met at Philippopolis.",
+   "at": "philippopolis"
+  },
+  {
+   "record": "SE359-014",
+   "part": "opposed",
+   "text": "He signed the creed of Acacius, and the majority deposed him."
+  },
+  {
+   "record": "CON-013",
+   "part": "took",
+   "text": "He signed the council’s list. He is a later Zeno."
+  },
+  {
+   "record": "EPH-266",
+   "part": "opposed",
+   "text": "He sided with John of Antioch and signed the deposition of St. Cyril and of Memnon of Ephesus."
+  },
+  {
+   "record": "E449-023",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople. Irenaeus, the bishop before him, had been removed by the emperor in 448 and was condemned again here."
+  },
+  {
+   "record": "CHA-025",
+   "part": "took",
+   "text": "The same man. He signed the definition of faith.",
+   "same": "E449-023"
+  },
+  {
+   "record": "C553-127",
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  {
+   "record": "C869-006",
+   "part": "took",
+   "text": "He came as the vicar of the see of Antioch."
+  },
+  {
+   "record": "V1869-338",
+   "part": "took",
+   "text": "Archbishop of the Melkite Catholics. He voted for the decree on the pope.",
+   "person": "Athanasios Khawam, Melkite Catholic archbishop"
+  }
+ ],
+ "missing": {
+  "quote": "Tyrannion, bishop of the church of Tyre",
+  "who": "Eusebius of Caesarea, naming first the martyrs of Phoenicia under Diocletian",
+  "source": "Church History 8.13.3, trans. McGiffert, NPNF II.1",
+  "after": "Tyrannion died at Antioch. Eusebius preached at the opening of the new church that Paulinus built at Tyre when the persecution was over (10.4)."
+ },
+ "links": [
+  {
+   "text": "St. Athanasius, who was tried at Tyre, on the map",
+   "href": "./atlas.html#map--athanasius"
+  },
+  {
+   "text": "The Second Council of Ephesus in 449",
+   "href": "./ephesus-449.html"
+  },
+  {
+   "text": "The Council of Seleucia in 359",
+   "href": "./seleucia-359.html"
+  }
+ ]
+}

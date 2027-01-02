@@ -1,0 +1,264 @@
+{
+ "id": "caesarea-cappadocia",
+ "name": "Caesarea in Cappadocia",
+ "lon": 35.47436,
+ "lat": 38.7264,
+ "modern": "Kayseri in central Turkey",
+ "lead": "Caesarea was the chief city of Cappadocia. Its most famous bishop, St. Basil the Great, held the see from 370 and is on none of these lists.",
+ "links": [
+  {
+   "text": "The council of 381, soon after the death of St. Basil",
+   "href": "./constantinople-381.html"
+  },
+  {
+   "text": "The Second Council of Constantinople in 553",
+   "href": "./constantinople-553.html"
+  },
+  {
+   "text": "Caesarea in Palestine, a different city",
+   "href": "./city-caesarea-palestine.html"
+  }
+ ],
+ "home": null,
+ "places": {
+  "ancyra": {
+   "name": "Ancyra",
+   "lon": 32.86,
+   "lat": 39.94
+  },
+  "antioch": {
+   "name": "Antioch",
+   "lon": 36.17684,
+   "lat": 36.21589
+  },
+  "constantinople": {
+   "name": "Constantinople, Chalcedon and Hieria",
+   "lon": 28.97,
+   "lat": 41.01
+  },
+  "ephesus": {
+   "name": "Ephesus",
+   "lon": 27.3424,
+   "lat": 37.9402
+  },
+  "neocaesarea": {
+   "name": "Neocaesarea",
+   "lon": 37.02,
+   "lat": 40.59
+  },
+  "nicaea": {
+   "name": "Nicaea",
+   "lon": 29.72,
+   "lat": 40.43
+  },
+  "philippopolis": {
+   "name": "Philippopolis",
+   "lon": 24.75,
+   "lat": 42.15
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  }
+ },
+ "gaps": [
+  {
+   "after": 451,
+   "before": 553,
+   "text": "The 9 councils the atlas holds from these years met in Carthage, Seleucia-Ctesiphon, Dvin, Orléans, Epaone and Orange. None of their lists in the atlas has a bishop of Caesarea in Cappadocia."
+  },
+  {
+   "after": 553,
+   "before": 681,
+   "text": "The atlas holds 12 councils from these years, from Seleucia-Ctesiphon in 554 to Rome in 680. None of their lists in the atlas has a bishop of Caesarea in Cappadocia."
+  },
+  {
+   "after": 692,
+   "before": 787,
+   "text": "The two councils the atlas holds from these years met in Hieria and Baghdad. Neither of their lists has a bishop of Caesarea in Cappadocia."
+  },
+  {
+   "after": 787,
+   "before": 879,
+   "text": "The 3 councils the atlas holds from these years met in Frankfurt and Constantinople. None of their lists in the atlas has a bishop of Caesarea in Cappadocia."
+  },
+  {
+   "after": 879,
+   "before": 1590,
+   "text": "The 7 councils the atlas holds from these years met in Rome, Lyons, Constantinople, Constance, Florence and Trent. None of their lists in the atlas has a bishop of Caesarea in Cappadocia."
+  },
+  {
+   "after": 1590,
+   "before": 1869,
+   "text": "The two councils the atlas holds from these years met in Moscow and Bethlehem. Neither of their lists has a bishop of Caesarea in Cappadocia."
+  }
+ ],
+ "missing": {
+  "quote": "‘Why, perhaps,’ said Basil, ‘you have not met with a Bishop …’",
+  "who": "St. Basil’s answer to the prefect Modestus, who had said that no one ever spoke to him so boldly",
+  "source": "St. Gregory of Nazianzus, Oration 43.50, trans. Browne and Swallow, NPNF II.7",
+  "after": "St. Basil was bishop from 370 until his death, between two councils that the atlas holds."
+ },
+ "men": 14,
+ "atLeast": false,
+ "councils": 17,
+ "entries": [
+  {
+   "council": "antioch-268",
+   "person": "St. Firmilian",
+   "source": "Eusebius, Church History 7.27–30; Hefele, History of the Councils 1, pp. 118–126",
+   "record": "A268-008",
+   "part": "took",
+   "text": "He came to the earlier meetings about Paul of Samosata, and hoped that Paul would mend his teaching. He died at Tarsus on the way to the last one.",
+   "at": "antioch"
+  },
+  {
+   "council": "ancyra-314",
+   "person": "Agricolaus",
+   "source": "C. H. Turner, Ecclesiae Occidentalis Monumenta Iuris Antiquissima II.1 (Oxford 1907), p. 32 (subscriptions in the Prisca version), no. 3",
+   "record": "A314-003",
+   "part": "took",
+   "text": "He signed. The list says only “Caesarea”, and this is the usual reading.",
+   "at": "ancyra"
+  },
+  {
+   "council": "neocaesarea-315",
+   "person": "Leontius",
+   "source": "Mansi 2, col. 548; Percival, NPNF 2nd series 14, pp. 79–86",
+   "record": "N315-009",
+   "part": "took",
+   "text": "He is in the Latin list, which some scholars doubt.",
+   "at": "neocaesarea"
+  },
+  {
+   "council": "nicaea-325",
+   "person": "Leontius",
+   "source": "GHC p. lxi no. 88; Honigmann 1939, 45; Le Quien OC I, 370; TIB 2, 193–196; Philostorg. HE 2.14",
+   "record": "NIC-109",
+   "part": "took",
+   "text": "The same man. His priest Hermogenes is said to have written out the creed.",
+   "same": "N315-009",
+   "at": "nicaea"
+  },
+  {
+   "council": "antioch-341",
+   "person": "Dianius",
+   "source": "Socrates 2.8–10 and 2.18; Sozomen 3.5–6; Hefele, History of the Councils 2, pp. 56–80",
+   "record": "A341-010",
+   "part": "took",
+   "text": "The historian Sozomen names him among the leading bishops present.",
+   "at": "antioch"
+  },
+  {
+   "council": "serdica-343",
+   "person": "Dianius",
+   "source": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis), no. 17",
+   "record": "S343-062",
+   "part": "took",
+   "text": "The same man. He signed with the eastern bishops, who had left Serdica and met at Philippopolis.",
+   "same": "A341-010",
+   "at": "philippopolis"
+  },
+  {
+   "council": "constantinople-381",
+   "person": "Helladius",
+   "source": "Cowper 1861 (Syriac list, BL Add. 14528, AD 501), no. 58; CTh 16.1.3 (30 July 381)",
+   "record": "CON-058",
+   "part": "took",
+   "text": "He was the bishop after St. Basil. An imperial law of the same year named him among the bishops whose communion marked the true faith.",
+   "at": "constantinople"
+  },
+  {
+   "council": "ephesus-431",
+   "person": "Firmus",
+   "source": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): attendance list of the session of 22 June (doc. 39) [p. 223 no. 6]; spoke at the session of 22 June (doc. 39) [p. 232 no. 2, p. 250 no. 4]; attendance list of the \"session\" of 22 July (doc. 86) [p. 444 no. 5]; subscriptions of the \"session\" of 22 July (doc. 86) [p. 479 no. 6]; mandate of Cyril's council to its envoys, September (doc. 108) [p. 545]; index of bishops (p. 676-86)",
+   "record": "EPH-012",
+   "part": "took",
+   "text": "He sat with St. Cyril of Alexandria, and was among the envoys the council sent to the emperor.",
+   "at": "ephesus"
+  },
+  {
+   "council": "ephesus-449",
+   "person": "Thalassius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session I, attendance list of Ephesus II (I.68–78), no. 7; signatures to the deposition of Flavian and Eusebius (I.1067), no. 5; index of bishops",
+   "record": "E449-007",
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople.",
+   "at": "ephesus"
+  },
+  {
+   "council": "chalcedon-451",
+   "person": "Thalassius",
+   "source": "R. Price and M. Gaddis, The Acts of the Council of Chalcedon (Translated Texts for Historians 45, Liverpool 2005): Session VI.9 signatures, no. 8; Dionysius Exiguus' Latin list (VI.9D), no. 170; Session I attendance (I.3), no. 9; index of bishops",
+   "record": "CHA-008",
+   "part": "took",
+   "text": "The same man. He had helped Dioscorus to lead the council of 449. He signed the definition and kept his see.",
+   "same": "E449-007",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-553",
+   "person": "Theodore",
+   "source": "Subscriptions to the sentence of session VIII, ed. J. Straub, ACO IV.1 (1971) pp. 220-231, no. 8; trans. R. Price, The Acts of the Council of Constantinople of 553, TTH 51 (Liverpool 2009) II, p. 128",
+   "record": "C553-028",
+   "part": "took",
+   "text": "Theodore Askidas, a theologian at the court. He had urged Justinian to condemn the Three Chapters.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-681",
+   "person": "Philalethes",
+   "source": "Subscriptions to the definition of session XVIII, ed. R. Riedinger, ACO ser. 2 II.2 (1992) pp. 778-797, no. 16; Greek and Latin text checked against the edition",
+   "record": "C681-118",
+   "part": "took",
+   "text": "He signed the definition of faith in the last session.",
+   "at": "constantinople"
+  },
+  {
+   "council": "quinisext-692",
+   "person": "Cyriacus",
+   "source": "Subscriptions to the canons, ed. H. Ohme (1990), no. 6; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "Q692-147",
+   "part": "took",
+   "text": "He signed the canons.",
+   "at": "constantinople"
+  },
+  {
+   "council": "nicaea-787",
+   "person": "Agapius",
+   "source": "Subscriptions to the horos of session VII, ed. E. Lamberz, ACO ser. 2 III.3 (Berlin 2016), no. 1; trans. R. Price, The Acts of the Second Council of Nicaea (787), TTH 68 (Liverpool 2018), p. 567; Latin version, Mansi XIII cols. 379-398, no. 6",
+   "record": "N787-275",
+   "part": "took",
+   "text": "He signed the decree that restored the icons.",
+   "at": "nicaea"
+  },
+  {
+   "council": "constantinople-879",
+   "person": "Procopius",
+   "source": "Attendance list of the first session, Mansi XVII, no. 3; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C879-003",
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch.",
+   "at": "constantinople"
+  },
+  {
+   "council": "constantinople-1590",
+   "person": "Euthymius",
+   "source": "Signatures of the synodal deed of 1590, ed. W. Regel, Analecta Byzantino-Russica (1891); List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "C1590-004",
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow.",
+   "at": "constantinople"
+  },
+  {
+   "council": "vatican-1869",
+   "person": "Hovhannes Hagian, Armenian Catholic bishop",
+   "source": "Acta et decreta Concilii Vaticani, Collectio Lacensis 7, cols. 488–496 and 994–995",
+   "record": "V1869-342",
+   "part": "took",
+   "text": "Bishop of the Armenian Catholics of the city. He voted for the decree on the pope.",
+   "at": "rome"
+  }
+ ]
+}
