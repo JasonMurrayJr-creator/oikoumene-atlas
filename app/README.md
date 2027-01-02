@@ -71,8 +71,9 @@ After a change in `corrections.json`: `python3 scripts/make_downloads.py`, then 
 
 1. The records are in `data/attestations/councils/<id>.json`, and `data/councils/<id>.json` says how to show them: the facts, filters, colours, views and names on the map. The filters and colours name fields in the records, so no code changes. `src/council-model.ts` describes every field.
 2. Add the council to `data/site/added-councils.json`, run `python3 scripts/make_downloads.py` and `node scripts/make_home_data.mjs`, then run `node scripts/make_council_pages.mjs`, which writes the HTML files. A council that met where no bishop on the map had his see has `seat` in place of `host`. The build, the home page and the line of councils pick it up from there.
-3. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical`, `data/western`, `data/persian` or `data/byzantine`, or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
-4. The three pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`, which also chooses what stands beside the map: `seating` for the nave of Chalcedon, `accused` for the men on trial in 649, and otherwise the two councils of Ephesus.
+3. A mistake in one record is corrected in `data/attestations/corrections.json`. A wording used in many records, such as the name of a modern country, is settled in `data/attestations/wording-rules.json`. The pages and the downloads follow both.
+4. What a council decided goes in `council-acts.json` and `council-act-claims.json`, in `data/ecumenical`, `data/western`, `data/persian` or `data/byzantine`, or in the folder of the saint it belongs to. `story` in the council's file points to it. A council without one says on its page that its decisions are not written up yet.
+5. The three pages of acts read `../data/<id>_acts.json`. Their wording for the key and the notes is in `data/acts/<id>.json`, which also chooses what stands beside the map: `seating` for the nave of Chalcedon, `accused` for the men on trial in 649, and otherwise the two councils of Ephesus.
 
 ## Rules the data checks enforce
 

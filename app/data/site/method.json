@@ -973,7 +973,7 @@
    "id": "constantinople-1351",
    "name": "Palamite Councils of Constantinople",
    "year": 1351,
-   "basis": "Signatures of the Tome of 1351 (PG 151, 761-763) and of the copy of the Tome of 1341 (PG 151, 691), read by this atlas from the Migne text. Not yet checked against the critical edition (H. Hunger and O. Kresten, Das Register des Patriarchats von Konstantinopel). The 1341 list is partial: only the signatures in the copy are given. Pleiades Gazetteer and Barrington Atlas (Talbert 2000)."
+   "basis": "Signatures of the Tome of 1351 (PG 151, 761-763) and of the copy of the Tome of 1341 (PG 151, 691), read by this atlas from the Migne text. Not yet checked against a critical edition. The Tome of 1341 can be checked against H. Hunger, O. Kresten, E. Kislinger and C. Cupane, Das Register des Patriarchats von Konstantinopel 2 (Vienna, 1995), no. 132, pp. 205–256. For 1351, Russell 2020 translates the text in I. Karmiris (1968), pp. 374–407, and takes the signatures from PG 151, 761–763. The 1341 list is partial: only the signatures in the copy are given. Pleiades Gazetteer and Barrington Atlas (Talbert 2000)."
   },
   {
    "id": "constance-1414",
@@ -985,7 +985,7 @@
    "id": "florence-1439",
    "name": "Council of Ferrara-Florence",
    "year": 1439,
-   "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI, bishops only, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset."
+   "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI: the pope, cardinals, bishops and a few others with a see, without the abbots and most other clergy, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset."
   },
   {
    "id": "trent-1545",
@@ -1015,7 +1015,7 @@
    "id": "vatican-1869",
    "name": "First Vatican Council",
    "year": 1869,
-   "basis": "Acta et decreta sacrosancti oecumenici Concilii Vaticani, Collectio Lacensis 7 (Freiburg: Herder, 1892), cols. 488–496, for those at the fourth session, and cols. 994–995 for the letter of 17 July 1870. J. D. Mansi and others, Sacrorum conciliorum nova et amplissima collectio, vol. 53 (Arnhem and Leipzig, 1927), for what seven of the bishops did before and after the vote. The other short notes on a man’s life or on where he lived are background and do not come from these lists. The names are Latin in the source and are given here in the man’s own language where that is known. Mission bishops are shown at a chief town of their mission. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town. Modern towns are placed from GeoNames (CC BY 4.0)."
+   "basis": "Acta et decreta sacrosancti oecumenici Concilii Vaticani, Collectio Lacensis 7 (Freiburg: Herder, 1892), cols. 488–496, for those at the fourth session, and cols. 994–995 for the letter of 17 July 1870. T. Granderath, Histoire du Concile du Vatican, vol. 3, part 2, p. 143 (pp. 498–499 of the German), for the number present and the two who voted no. J. D. Mansi and others, Sacrorum conciliorum nova et amplissima collectio, vol. 53 (Arnhem and Leipzig, 1927), for what seven of the bishops did before and after the vote. The other short notes on a man’s life or on where he lived are background and do not come from these lists. The names are Latin in the source and are given here in the man’s own language where that is known. Mission bishops are shown at a chief town of their mission. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town. Modern towns are placed from GeoNames (CC BY 4.0)."
   }
  ],
  "corrections": [

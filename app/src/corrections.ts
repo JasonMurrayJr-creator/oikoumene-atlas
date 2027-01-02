@@ -1,3 +1,5 @@
+import rules from "../data/attestations/wording-rules.json";
+
 type Row = Record<string, unknown>;
 export interface Correction { record: string; why: string; source: string; locator: string; set: Row }
 
@@ -12,10 +14,21 @@ function merge(record: Row, set: Row): Row {
   return next;
 }
 
+/* One name for each modern country, and phrases that were wrong in a whole list. The first lists named some places in several ways.
+   scripts/make_downloads.py follows the same rules. */
+function inOneWording(record: Row): Row {
+  const { location, sources } = record as { location?: Row; sources?: Row };
+  const next = { ...record };
+  const country = (rules.countries as Record<string, string>)[location?.modern_country as string];
+  if (country) next.location = { ...location, modern_country: country };
+  if (typeof sources?.text === "string") next.sources = { ...sources, text: Object.entries(rules.phrases).reduce((t, [was, now]) => t.replace(was, now), sources.text) };
+  return next;
+}
+
 /* Returns new records with the corrected fields. The records passed in are not changed. */
 export function applyCorrections(records: readonly { id: string }[], corrections: readonly Correction[]): Row[] {
   const sets = new Map(corrections.map((c) => [c.record, c.set]));
-  return records.map((r) => merge(r as unknown as Row, sets.get(r.id) ?? {}));
+  return records.map((r) => inOneWording(merge(r as unknown as Row, sets.get(r.id) ?? {})));
 }
 
 /* A name in the lists whose see nobody can place. */

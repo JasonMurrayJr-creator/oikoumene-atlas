@@ -163,7 +163,7 @@ describe("the data in the repository", () => {
       expect(before, c.record).toBeDefined();
       expect(known, c.record).toContain(c.source);
       const [after] = applyCorrections([before], [c]);
-      expect(after, c.record).not.toEqual(before);
+      expect(after, c.record).not.toEqual(applyCorrections([before], [])[0]);
       expect(CorrectedRecord.safeParse(after).error?.issues, c.record).toBeUndefined();
     }
     const [half] = applyCorrections([records[0]], [{ ...rows[0]!, record: records[0].id, set: { location: { lat: null } } }]);

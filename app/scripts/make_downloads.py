@@ -23,6 +23,22 @@ def merge(record, changes):
     return out
 
 
+RULES = read(DATA / "attestations" / "wording-rules.json")
+
+
+def reworded(text):
+    for was, now in RULES["phrases"].items():
+        text = text.replace(was, now)
+    return text
+
+
+def in_one_wording(record):
+    """The same rule as inOneWording in src/corrections.ts."""
+    at, sources = record["location"], record["sources"]
+    record = {**record, "location": {**at, "modern_country": RULES["countries"].get(at["modern_country"], at["modern_country"])}}
+    return {**record, "sources": {**sources, "text": reworded(sources["text"])}} if sources["text"] else record
+
+
 def corrected(record, correction, fields, reference):
     """One feature. A corrected value replaces the old way of writing a blank."""
     if correction:
@@ -30,6 +46,7 @@ def corrected(record, correction, fields, reference):
         original = record.get("legacy_blanks", {})
         blanks = {f: v for f, v in original.items() if backward({**record, "legacy_blanks": {}}, [f])[f] is None}
         record = {**record, "legacy_blanks": blanks}
+    record = in_one_wording(record)
     at = record["location"]
     props = backward(record, fields)
     if correction:
@@ -62,6 +79,8 @@ def main(check):
         changed = [f["id"] for f in features if "correction" in f["properties"]]
         used.update(changed)
         header = dict(council["header"])
+        if "metadata" in header:
+            header["metadata"] = {k: reworded(v) if isinstance(v, str) else v for k, v in header["metadata"].items()}
         done = checks.get(path.name)
         if done:
             for f in features:

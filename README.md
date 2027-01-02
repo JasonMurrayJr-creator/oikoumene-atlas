@@ -28,7 +28,7 @@ node scripts/publish.mjs
 
 ## Theological Parties Layer
 
-Every council map after Nicaea except the Synod of Dadishoʿ has a **Theological Parties** switch in the layer controls. It is off by default. When on, it recolours the sees by party and swaps the legend; clicking a see shows the party, whether the assignment is *Documented* (an individual source) or *Group-level*, and the source behind it. Sees with no recorded individual stance are left unassigned rather than guessed. The same fields (`party`, `party_certainty`, `party_basis`) are in each GeoJSON file, and each file's `metadata` states its sources and what was not checked.
+Every council map after Nicaea except the Synod of Dadishoʿ can be coloured by where each bishop stood, from the **Colours** menu. Clicking a see shows the party, whether the assignment is *Documented* (an individual source) or *Group-level*, and the source behind it. Sees with no recorded individual stance are left unassigned rather than guessed. The same fields (`party`, `party_certainty`, `party_basis`) are in each GeoJSON file, and each file's `metadata` states its sources and what was not checked.
 
 ### Sources for Ephesus (431) and Chalcedon (451)
 
@@ -44,12 +44,7 @@ Every council map after Nicaea except the Synod of Dadishoʿ has a **Theological
 
 ## Adding Future Councils
 
-To add a new council map later:
-
-1. Place the new self-contained `<council-year>.html` file in the root folder and its `.geojson` file in `data/uncorrected/`.
-2. Add a matching link in the `<nav class="site-nav">` bar across the map pages.
-3. On `index.html`, add the council to the `COUNCILS` list in the script at the bottom, and regenerate `assets/atlas-data.js` so the journey includes its sees.
-4. Commit and push. GitHub Pages redeploys within a minute or two.
+New council pages are made in `app/`, never by editing the pages at the top of the repository. Follow "Adding or changing a council page" in [`app/README.md`](app/README.md), then the steps under "Publishing Updates" above.
 
 ## How to Cite
 

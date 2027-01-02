@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type MouseEvent } from "react";
-import { councils, pageOf, type CouncilEntry } from "./site";
+import { councils, pageOf, type CouncilEntry, withYear } from "./site";
 
 const FROM = 235;
 const TO = 1890;
@@ -50,7 +50,7 @@ export function CouncilStrip({ current, onPick, lives = [] }: Props) {
         <a key={l.id} className={share(l.from) > 0.6 && small ? "life-bar ends" : "life-bar"} href={l.href} style={{ top: small && i % 2 === 0 ? 18 : 0, left: `${share(l.from) * 100}%`, width: `${share(l.to) * 100 - share(l.from) * 100}%` }}><span>{l.name}</span></a>
       ))}
       {seats.map(({ c, row }) => {
-        const mark = { key: c.id, className: "council-mark", title: `${c.name}, ${c.year}`, "aria-label": `${c.name}, ${c.year}`, "aria-current": c.id === current ? ("true" as const) : undefined, style: { left: `${share(c.year) * 100}%`, bottom: 24 + row * step } };
+        const mark = { key: c.id, className: "council-mark", title: withYear(c), "aria-label": withYear(c), "aria-current": c.id === current ? ("true" as const) : undefined, style: { left: `${share(c.year) * 100}%`, bottom: 24 + row * step } };
         const { key, ...rest } = mark;
         return onPick ? <button key={key} type="button" {...rest} onClick={() => onPick(c)} /> : <a key={key} {...rest} href={pageOf(c.id)} />;
       })}

@@ -8,7 +8,7 @@ import { Edges } from "./Edges";
 import { CouncilStrip } from "./CouncilStrip";
 import { HowReceived, Proof, WhatItDid } from "./proof";
 import type { Claim } from "./schema";
-import { churchOf, councilById, councils, LIVE_SITE, pageOf } from "./site";
+import { churchOf, councilById, councils, LIVE_SITE, pageOf, withYear } from "./site";
 import { SiteBar } from "./SiteBar";
 import { useTheme } from "./use-theme";
 
@@ -366,8 +366,8 @@ function About({ council: { config, unplaced }, stories }: { council: CouncilMod
         <h3>Where to go next</h3>
         <ul className="onward">
           {config.links.map((l) => <li key={l.href}><a href={l.href}>{l.text}</a></li>)}
-          {before && <li>Before it: <a href={pageOf(before.id)}>{before.name}, {before.year}</a></li>}
-          {after && <li>After it: <a href={pageOf(after.id)}>{after.name}, {after.year}</a></li>}
+          {before && <li>Before it: <a href={pageOf(before.id)}>{withYear(before)}</a></li>}
+          {after && <li>After it: <a href={pageOf(after.id)}>{withYear(after)}</a></li>}
         </ul>
       </section>
       <p className="proof">Relief: Terrain Tiles on AWS (Mapzen and its data providers). Coasts and rivers: Natural Earth.</p>

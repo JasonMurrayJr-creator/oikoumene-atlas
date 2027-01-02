@@ -34,6 +34,7 @@ test("a download holds what the map shows, record by record", () => {
       const { lat, lon } = r.location;
       expect(f.geometry && f.geometry.coordinates, r.id).toEqual(lat === null ? null : [lon, lat]);
       const values = Object.values(f.properties);
+      if ("modern_country" in f.properties) expect(f.properties.modern_country || null, r.id).toBe(r.location.modern_country || null);
       for (const v of [r.see.name, r.location.tier_label, r.sources.text, r.notes, r.location.pleiades_id]) if (v) expect(values, r.id).toContain(v);
       if (f.properties.correction) corrected++;
     });

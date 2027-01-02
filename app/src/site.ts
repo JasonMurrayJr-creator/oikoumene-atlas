@@ -13,6 +13,10 @@ export function tally(c: CouncilEntry): string {
   return `${c.placed} ${c.placed === 1 ? "entry" : "entries"} on the map${rest ? `, ${rest} more not placed` : ""}`;
 }
 
+/* Some names end in the year ("Council of Paris, 614"), so that two councils of one city can be told apart. */
+export const nameOf = (c: Pick<CouncilEntry, "name" | "year">) => c.name.replace(new RegExp(`, ${c.year}$`), "");
+export const withYear = (c: Pick<CouncilEntry, "name" | "year">) => `${nameOf(c)}, ${c.year}`;
+
 export const pageOf = (id: string) => `./${id}.html`;
 
 const CHURCHES: Record<string, string> = { eo: "Eastern Orthodox", cath: "Catholic", oo: "Oriental Orthodox", coe: "Church of the East" };

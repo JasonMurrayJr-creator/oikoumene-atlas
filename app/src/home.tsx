@@ -17,7 +17,7 @@ import smallDark from "./relief/small-dark.webp";
 import smallLight from "./relief/small-light.webp";
 import smallWorldDark from "./relief/small-world-dark.webp";
 import smallWorldLight from "./relief/small-world-light.webp";
-import { churchOf, collections, councilById, councils, LIVE_SITE, pageOf, tally, tiers, type CouncilEntry } from "./site";
+import { churchOf, collections, councilById, councils, LIVE_SITE, pageOf, tally, tiers, type CouncilEntry, nameOf, withYear } from "./site";
 import { SiteBar } from "./SiteBar";
 
 const seesOf = (id: string) => (points as unknown as Record<string, [number, number][]>)[id]!;
@@ -99,7 +99,7 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
       </div>
       <article className="glass now-showing" aria-live={playing ? "off" : "polite"}>
         <p className="year">{current.year}</p>
-        <h3>{current.name}</h3>
+        <h3>{nameOf(current)}</h3>
         <p className="soft">{current.where}</p>
         <p>{tally(current)}</p>
         <p><a href={pageOf(current.id)}>Open this council</a></p>
@@ -154,7 +154,7 @@ function Ground({ council, shade }: { council: CouncilEntry; shade: "dark" | "li
   const all = far || groundOf(council) === WORLD;
   const marks = useMemo(() => seesOf(council.id).map(([lon, lat]) => ({ lon, lat })), [council]);
   return (
-    <div className="ground plate" ref={box} role="img" aria-label={`Map of the sees of the ${council.name}, ${council.year}`}>
+    <div className="ground plate" ref={box} role="img" aria-label={`Map of the sees of the ${withYear(council)}`}>
       {view && (
         <>
           {all && [-1, 0, 1].map((turn) => <Painting key={turn} view={{ ...view, left: view.left + turn * view.k }} tiles={WORLD} src={world[shade]} />)}
@@ -256,7 +256,7 @@ function Card({ council: c, small }: { council: CouncilEntry; small: readonly [s
           <path className="card-dots" d={dots} /><circle className="card-host" cx={host[0]} cy={host[1]} r={box[2]! / 52} />
         </svg>
         <b className="year">{c.year}</b>
-        <span className="name">{c.name}</span>
+        <span className="name">{nameOf(c)}</span>
       </a>
       <p className="soft">{c.where} · {tally(c)}</p>
       <p className="about">{c.text}</p>

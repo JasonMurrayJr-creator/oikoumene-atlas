@@ -10,7 +10,7 @@
  "presided": "Pope Eugene IV.",
  "represented": "86 people with a known see. Besides bishops, archbishops and metropolitans they include Pope Eugene IV, eight cardinals, two patriarchs, five bishops-elect, a former bishop and a protosyncellus. Of the 86, 83 signed the union on 6 July 1439. The other three are eastern bishops who refused. The council itself ran from 1438 to 1445, and this is not a list of everyone who took part.",
  "list": "The names come from an open dataset by I. Lazaridis. In December 2026 they were compared with Mansi XXXI, cols. 1033–1040. Abbots and most other clergy who signed are left out.",
- "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI, bishops only, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset.",
+ "basis": "Signatures of the decree of union Laetentur caeli (6 July 1439), Mansi XXXI: the pope, cardinals, bishops and a few others with a see, without the abbots and most other clergy, as transcribed and placed in the open dataset of I. Lazaridis (github.com/iosiflazaridis/ecumenical-councils, no licence stated). Compared with the edition in December 2026. Coordinates follow the dataset.",
  "numbers": [["List number", "list.number"]],
  "facts": [["Region", "see.region"], ["Copy of the decree", "see.province"], ["Language", "primary_language"]],
  "regions": {"label": "Region", "field": "see.region"},

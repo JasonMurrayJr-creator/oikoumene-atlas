@@ -5,7 +5,7 @@ import "./look.css";
 import "./method.css";
 import changes from "../data/site/changes.json";
 import method from "../data/site/method.json";
-import { councilById, councils, pageOf, tiers } from "./site";
+import { councilById, councils, pageOf, tiers, withYear } from "./site";
 import { SiteBar } from "./SiteBar";
 
 const REPO = "https://github.com/JasonMurrayJr-creator/oikoumene-atlas";
@@ -69,20 +69,20 @@ function Page() {
         <section id="lists">
           <h2>Where each council list comes from</h2>
           <p>Each list follows the edition named here. Some were read name by name, and others were taken from an open dataset and have not been checked against the printed edition.</p>
-          <details><summary>The {lists.length} lists <span>{lists.length}</span></summary><ul>{lists.map((l) => <li key={l.id}><a href={pageOf(l.id)}>{l.name}, {l.year}</a><p>{l.basis}</p></li>)}</ul></details>
+          <details><summary>The {lists.length} lists <span>{lists.length}</span></summary><ul>{lists.map((l) => <li key={l.id}><a href={pageOf(l.id)}>{withYear(l)}</a><p>{l.basis}</p></li>)}</ul></details>
         </section>
 
         <section id="corrections">
           <h2>Corrections</h2>
           <p>To report a mistake, open an <a href={`${REPO}/issues`}>issue on GitHub</a>. The <a href={`${REPO}/commits/main`}>history of the files</a> records every change.</p>
           <h3>What the pages said</h3>
-          <ul className="changes">{changes.map((c) => <li key={c.was}><p className="when">{day(c.date)}{c.council && <>, <a href={pageOf(c.council)}>{councilById.get(c.council)!.name}, {councilById.get(c.council)!.year}</a></>}</p><p>{c.was} {c.now}</p><p className="from">{c.source}</p></li>)}</ul>
+          <ul className="changes">{changes.map((c) => <li key={c.was}><p className="when">{day(c.date)}{c.council && <>, <a href={pageOf(c.council)}>{withYear(councilById.get(c.council)!)}</a></>}</p><p>{c.was} {c.now}</p><p className="from">{c.source}</p></li>)}</ul>
           <h3>Entries in the council lists</h3>
           <p>The maps and the downloads both hold these corrections. The lists as they were first transcribed are kept in the <a href={`${REPO}/tree/main/data/uncorrected`}>uncorrected folder</a>.</p>
           {[...new Set(corrections.map((c) => c.council))].map((id) => {
             const own = corrections.filter((c) => c.council === id);
             const council = councilById.get(id)!;
-            return <details key={id}><summary>{council.name}, {council.year} <span>{own.length}</span></summary><ul>{own.map((c) => <li key={c.record}><a href={`${pageOf(id)}#${c.record}`}>{c.person}, {c.see}</a><p>{c.why}</p><p className="from">{c.source}</p></li>)}</ul></details>;
+            return <details key={id}><summary>{withYear(council)} <span>{own.length}</span></summary><ul>{own.map((c) => <li key={c.record}><a href={`${pageOf(id)}#${c.record}`}>{c.person}, {c.see}</a><p>{c.why}</p><p className="from">{c.source}</p></li>)}</ul></details>;
           })}
         </section>
       </main>
