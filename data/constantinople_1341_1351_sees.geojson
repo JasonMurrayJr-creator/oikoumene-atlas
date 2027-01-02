@@ -30,6 +30,7 @@
    "PAL-015",
    "PAL-034",
    "PAL-036",
+   "PAL-037",
    "PAL-038",
    "PAL-040",
    "PAL-041",
@@ -1513,11 +1514,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/511415",
     "barrington_ref": "BAtlas 52 A3 Serreion Teichos/Ganos",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1351, PG 151, 731A; Pleiades 511415; BAtlas 52 A3 Serreion Teichos/Ganos",
-    "notes": "Joseph of Ganos sided with Matthew of Ephesus. He did not take part and is not among the signatures.",
+    "sources": "Tome of 1351, PG 151, 731A; Russell 2020, pp. 324, 342; Gregoras XVIII.5, Bonn II, p. 892; Pleiades 511415; BAtlas 52 A3 Serreion Teichos/Ganos",
+    "notes": "Joseph of Ganos stood with Matthew of Ephesus against Palamas at the council of 1351 and was deposed. He is not among the signatures.",
     "party": "opponent",
     "party_certainty": "Documented",
-    "party_basis": "Documented: condemned for following Barlaam and Akindynos; the Tome of 1351 recalls a Tome read for his deposition (PG 151, 731A)."
+    "party_basis": "Documented: condemned for following Barlaam and Akindynos; the Tome of 1351 recalls a Tome read for his deposition (PG 151, 731A).",
+    "correction": "The note said that he did not take part. Russell says that he opposed Palamas again at the council, and Gregoras names the bishop of Ganos among those who came that day. (Russell 2020, pp. 324, 342)"
    }
   },
   {

@@ -25,8 +25,8 @@
     "interpretation": "Two sources imply this year through intervals. Neither names it.",
     "status": "under_review",
     "evidence": [
-      { "source": "source:gregoras-history", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39" }, "says": "Says that Palamas died fifteen years after the Messalian affair on Mount Athos, which implies 1358.",
-        "reckoning": { "label": "Nikephoros Gregoras", "detail": "fifteen years after the Messalian affair", "from": 1343.87, "to": 1358.87, "year": 1358, "style": "interval" } },
+      { "source": "source:gregoras-history", "locator": "XXXVII, Bonn III, pp. 541, 549-552", "role": "supports", "access": "read", "says": "Gives no year in these passages. He says that a document against the Messalians had come from Mount Athos nearly fifteen years before, and a few pages later tells of the death of Palamas. Russell (p. 39) reports that 1358 has been worked out from this.",
+        "reckoning": { "label": "Nikephoros Gregoras", "detail": "nearly fifteen years after the Messalian affair", "from": 1343.87, "to": 1358.87, "year": 1358, "style": "interval" } },
       { "source": "source:philotheos-life", "locator": null, "role": "supports", "access": "cited_via", "via": { "source": "source:russell-2020", "locator": "p. 39" }, "says": "Dates the onset of the final illness to early September 1355 and the death four years later. Russell places that in the Byzantine year 6867, whose 14 November fell in 1358.",
         "reckoning": { "label": "Philotheos, on the illness", "detail": "four years by his count, from September 1355", "from": 1355.67, "to": 1358.87, "year": 1358, "style": "interval" } }
     ]

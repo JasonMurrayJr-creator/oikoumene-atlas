@@ -14,10 +14,10 @@
   }
  },
  "evidence": {
-  "total": 2976,
+  "total": 3003,
   "access": {
-   "read": 2952,
-   "cited_via": 21,
+   "read": 2980,
+   "cited_via": 20,
    "catalogue_only": 2,
    "legacy_unchecked": 1
   }
@@ -86,6 +86,10 @@
   {
    "kind": "scholarship",
    "citation": "Andrew Louth, 'Pope Martin I and Maximos the Confessor in their Struggle for Orthodoxy against the Empire', 19-27 (open-access PDF, University of Graz)."
+  },
+  {
+   "kind": "scholarship",
+   "citation": "Angela Constantinides Hero, \"Some Notes on the Letters of Gregory Akindynos,\" Dumbarton Oaks Papers 36 (1982), pp. 221-226."
   },
   {
    "kind": "scholarship",
@@ -433,6 +437,10 @@
   },
   {
    "kind": "primary",
+   "citation": "John VI Kantakouzenos, History, read in PG 153 for the councils of 1341 and the arrest of Palamas."
+  },
+  {
+   "kind": "primary",
    "citation": "Joint Commission of the Theological Dialogue between the Orthodox Church and the Oriental Orthodox Churches, First Agreed Statement (Anba Bishoy Monastery, 1989) and Second Agreed Statement and Recommendations to the Churches (Chambésy, 1990)."
   },
   {
@@ -501,7 +509,7 @@
   },
   {
    "kind": "primary",
-   "citation": "Nikephoros Gregoras, Roman History, read in PG 148 for the years 1350 and 1351, and otherwise as reported by Russell 2020."
+   "citation": "Nikephoros Gregoras, Roman History, read in the Bonn edition (3 vols., 1829-1855) and, for 1350 and 1351, in PG 148. Only the passages cited were compared with the Greek."
   },
   {
    "kind": "scholarship",
@@ -1058,6 +1066,14 @@
    "source": "Russell 2020, p. 324",
    "person": "Matthew",
    "see": "Ephesus"
+  },
+  {
+   "record": "PAL-037",
+   "council": "constantinople-1351",
+   "why": "The note said that he did not take part. Russell says that he opposed Palamas again at the council, and Gregoras names the bishop of Ganos among those who came that day.",
+   "source": "Russell 2020, pp. 324, 342",
+   "person": "Joseph",
+   "see": "Ganos"
   },
   {
    "record": "PAL-038",
