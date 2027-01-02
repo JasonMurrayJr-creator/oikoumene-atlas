@@ -18,7 +18,7 @@
    "earlier": 2,
    "letter": 1
   },
-  "primary_textual_basis": "Eusebius, Church History 7.27–30, trans. A. C. McGiffert, NPNF 2nd series, vol. 1 (1890), with C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 118–126. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "primary_textual_basis": "Eusebius, Church History 7.27–30, trans. A. C. McGiffert, NPNF 2nd series, vol. 1 (1890), with C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 118–126. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
   "party_method": "Each person by what Eusebius says of him.",
   "unmapped_entries": [
    {
@@ -85,7 +85,7 @@
     "name": "Athenodorus",
     "see_as_written": "a church in Pontus",
     "list_no": "first meeting",
-    "note": "Brother of St. Gregory the Wonderworker. His town is not given."
+    "note": "Brother of St. Gregory the Wonderworker. His city is not given."
    }
   ],
   "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."

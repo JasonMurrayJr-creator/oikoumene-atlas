@@ -19,9 +19,13 @@ function merge(record: Row, set: Row): Row {
 function inOneWording(record: Row): Row {
   const { location, sources } = record as { location?: Row; sources?: Row };
   const next = { ...record };
+  const reword = (text: string, phrases: Record<string, string>) => Object.entries(phrases).reduce((t, [was, now]) => t.replace(was, now), text);
+  const { notes, dispute } = record as { notes?: unknown; dispute?: Row };
+  if (typeof notes === "string") next.notes = reword(notes, rules.notes);
+  if (typeof dispute?.note === "string") next.dispute = { ...dispute, note: reword(dispute.note, rules.notes) };
   const country = (rules.countries as Record<string, string>)[location?.modern_country as string];
   if (country) next.location = { ...location, modern_country: country };
-  if (typeof sources?.text === "string") next.sources = { ...sources, text: Object.entries(rules.phrases).reduce((t, [was, now]) => t.replace(was, now), sources.text) };
+  if (typeof sources?.text === "string") next.sources = { ...sources, text: reword(sources.text, rules.phrases) };
   return next;
 }
 

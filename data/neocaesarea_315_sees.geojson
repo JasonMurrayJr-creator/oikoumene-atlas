@@ -15,32 +15,32 @@
    "both": 5,
    "later": 8
   },
-  "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (1759), col. 548, for the names. H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 79–86, and C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 222–230, for the canons and the date. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
-  "party_method": "Each bishop by whether his name and town also stand in the atlas lists of Ancyra, 314, and Nicaea, 325. Some stand in all three.",
+  "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (1759), col. 548, for the names. H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 79–86, and C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 222–230, for the canons and the date. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
+  "party_method": "Each bishop by whether his name and city also stand in the atlas lists of Ancyra, 314, and Nicaea, 325. Some stand in all three.",
   "unmapped_entries": [
    {
     "name": "Gregory",
     "see_as_written": "Cinna",
     "list_no": "3",
-    "note": "A town of Galatia. Its position is not fixed in the sources used here."
+    "note": "A city of Galatia. Its position is not fixed in the sources used here."
    },
    {
     "name": "Stephen",
     "see_as_written": "Cappadocia",
     "list_no": "",
-    "note": "A country bishop of Cappadocia. The list gives no town."
+    "note": "A country bishop of Cappadocia. The list gives no city."
    },
    {
     "name": "Rudus",
     "see_as_written": "Cappadocia",
     "list_no": "",
-    "note": "A country bishop of Cappadocia. The list gives no town."
+    "note": "A country bishop of Cappadocia. The list gives no city."
    },
    {
     "name": "Eretius",
     "see_as_written": "Plactanensis",
     "list_no": "",
-    "note": "The name of the town is damaged in the Latin list."
+    "note": "The name of the city is damaged in the Latin list."
    },
    {
     "name": "Leontius",

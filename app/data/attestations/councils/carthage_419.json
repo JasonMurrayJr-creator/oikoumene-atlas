@@ -20,32 +20,32 @@
     "case": 1,
     "roman": 3
    },
-   "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 437–510, with the list of deputies on pp. 503–504, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 462–481. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+   "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 437–510, with the list of deputies on pp. 503–504, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 462–481. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
    "party_method": "Each person by what the acts say of him.",
    "unmapped_entries": [
     {
      "name": "Valentine",
      "see_as_written": "none given",
      "list_no": "2",
-     "note": "Primate of Numidia. The acts do not name his town."
+     "note": "Primate of Numidia. The acts do not name his city."
     },
     {
      "name": "Marianus",
      "see_as_written": "Uzippari",
      "list_no": "",
-     "note": "A deputy of the Proconsular province. The town is not placed with any confidence."
+     "note": "A deputy of the Proconsular province. The city is not placed with any confidence."
     },
     {
      "name": "Adeodatus",
      "see_as_written": "Simidicca",
      "list_no": "",
-     "note": "A deputy of the Proconsular province. The town is not placed."
+     "note": "A deputy of the Proconsular province. The city is not placed."
     },
     {
      "name": "Quodvultdeus",
      "see_as_written": "Veri",
      "list_no": "",
-     "note": "A deputy of the Proconsular province. The town is not placed."
+     "note": "A deputy of the Proconsular province. The city is not placed."
     },
     {
      "name": "Candidus",
@@ -57,7 +57,7 @@
      "name": "Leo",
      "see_as_written": "Mocta",
      "list_no": "",
-     "note": "A deputy of Mauretania Sitifensis. The town is not placed."
+     "note": "A deputy of Mauretania Sitifensis. The city is not placed."
     },
     {
      "name": "The other bishops",

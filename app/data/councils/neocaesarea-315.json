@@ -13,9 +13,9 @@
  },
  "lead": "A small council in Pontus between the end of the persecutions and Nicaea. It left fifteen canons on marriage, ordination and baptism that both East and West took into their law.",
  "presided": "Not recorded. Vitalis of Antioch heads the list.",
- "represented": "13 bishops with a known town, from a Latin list whose worth is doubted. One late source gives 24 bishops.",
+ "represented": "13 bishops with a known city, from a Latin list whose worth is doubted. One late source gives 24 bishops.",
  "list": "The list survives only with one old Latin translation of the canons. The Greek manuscripts do not have it, and some scholars reject it. The names do agree well with the lists of Ancyra in 314 and Nicaea in 325.",
- "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (1759), col. 548, for the names. H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 79–86, and C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 222–230, for the canons and the date. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+ "basis": "J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, vol. 2 (1759), col. 548, for the names. H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 79–86, and C. J. Hefele, A History of the Christian Councils, vol. 1 (1894), pp. 222–230, for the canons and the date. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
  "numbers": [
   [
    "Number in this list",
@@ -47,7 +47,7 @@
    "both": "Also at Ancyra in 314",
    "later": "Also at Nicaea in 325, not at Ancyra"
   },
-  "method": "Each bishop by whether his name and town also stand in the atlas lists of Ancyra, 314, and Nicaea, 325. Some stand in all three."
+  "method": "Each bishop by whether his name and city also stand in the atlas lists of Ancyra, 314, and Nicaea, 325. Some stand in all three."
  },
  "badges": [],
  "filters": [

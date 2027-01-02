@@ -20,7 +20,7 @@
     "received": 4,
     "receivedabbot": 14
    },
-   "primary_textual_basis": "Bishop Ukhtanes of Sebastia, History of Armenia, part II, trans. Z. Arzoumanian (Fort Lauderdale 1985), pp. 77–84 and the notes on p. 151, with G. Garitte, La Narratio de rebus Armeniae (Louvain 1952), pp. 255–260. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+   "primary_textual_basis": "Bishop Ukhtanes of Sebastia, History of Armenia, part II, trans. Z. Arzoumanian (Fort Lauderdale 1985), pp. 77–84 and the notes on p. 151, with G. Garitte, La Narratio de rebus Armeniae (Louvain 1952), pp. 255–260. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
    "party_method": "Ukhtanes gives two lists. The first is of the bishops who signed the statement of faith. The second is of the bishops and abbots who later came to Abraham with a statement of their own.",
    "unmapped_entries": [
     {
@@ -51,7 +51,7 @@
      "name": "Theodore",
      "see_as_written": "the Sephakan regiment",
      "list_no": "Ukhtanes",
-     "note": "One of the bishops from the lands that had been under Byzantine rule. His title is not that of a town."
+     "note": "One of the bishops from the lands that had been under Byzantine rule. His title is not that of a city."
     },
     {
      "name": "Babylas",

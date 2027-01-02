@@ -94,7 +94,7 @@ function Hero({ shade }: { shade: "dark" | "light" }) {
       <Ground council={current} shade={shade} />
       <div className="opening">
         <h2 id="hero-title">Go through the councils yourself</h2>
-        <p>The map holds the names on the lists of fifty-eight councils and synods between 256 and 1870, each with the sources for the name and the town. Press play, or pick a council on the line.</p>
+        <p>The map holds the names on the lists of fifty-eight councils and synods between 256 and 1870, each with the sources for the name and the city. Press play, or pick a council on the line.</p>
         <p className="doors"><a className="door quiet" href="#maps">Find a council</a></p>
       </div>
       <article className="glass now-showing" aria-live={playing ? "off" : "polite"}>
@@ -215,7 +215,7 @@ function Councils({ shade }: { shade: "dark" | "light" }) {
   return (
     <section className="band deep" id="maps" aria-labelledby="maps-title">
       <h2 id="maps-title">Fifty-eight councils and synods</h2>
-      <p className="under">They are grouped by the churches whose history they belong to. Each opens on a map of its own, where you can look up any bishop and town.</p>
+      <p className="under">They are grouped by the churches whose history they belong to. Each opens on a map of its own, where you can look up any bishop and city.</p>
       <p className="jump">{collections.map((c) => <a key={c.id} href={`#${c.id}`}>{c.title}</a>)}</p>
       {collections.map((c) => (
         <section key={c.id} id={c.id} className="collection" aria-labelledby={`${c.id}-title`}>
@@ -286,7 +286,7 @@ function Certainty() {
           </li>
         ))}
       </ul>
-      <p className="fine">These add up to {total.toLocaleString("en")} entries from {councils.length} lists{undrawn > 0 && `, ${undrawn} of them kept off the map until its see is settled`}. An entry is one name in one list, so this is not a count of different bishops or towns: a bishop who came to two councils is counted at each, and a few names stand twice in the same list. Another {unplaced} names could not be placed. They are in the downloads and on the council pages.</p>
+      <p className="fine">These add up to {total.toLocaleString("en")} entries from {councils.length} lists{undrawn > 0 && `, ${undrawn} of them kept off the map until its see is settled`}. An entry is one name in one list, so this is not a count of different bishops or cities: a bishop who came to two councils is counted at each, and a few names stand twice in the same list. Another {unplaced} names could not be placed. They are in the downloads and on the council pages.</p>
     </section>
   );
 }

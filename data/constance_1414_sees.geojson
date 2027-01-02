@@ -22,14 +22,14 @@
    "accused": 2,
    "english": 10
   },
-  "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum collectio 27 (Venice 1784), cols. 818–822 for the oath of 4 February 1416 and cols. 1169–1170 for the electors. H. von der Hardt, Magnum oecumenicum Constantiense concilium 5, cols. 11–18, for those who came in 1414 and 1415. Checked against C. Eubel, Hierarchia catholica medii aevi 1 (Münster 1913), and the index of H. Finke, Acta concilii Constanciensis 4 (Münster 1928). Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum collectio 27 (Venice 1784), cols. 818–822 for the oath of 4 February 1416 and cols. 1169–1170 for the electors. H. von der Hardt, Magnum oecumenicum Constantiense concilium 5, cols. 11–18, for those who came in 1414 and 1415. Checked against C. Eubel, Hierarchia catholica medii aevi 1 (Münster 1913), and the index of H. Finke, Acta concilii Constanciensis 4 (Münster 1928). Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
   "party_method": "The council voted by nations. The nation is documented for the electors of 1417 and for those who spoke for a nation. For the others it follows from where their see lay. The German nation took in the Poles, and here also the Bohemians, Hungarians and Danes.",
   "unmapped_entries": [
    {
     "name": "Velasco Pérez",
     "see_as_written": "a doctor of both laws from Portugal",
     "list_no": "elector",
-    "note": "One of the Spanish deputies among the 53 electors. The list gives him no town."
+    "note": "One of the Spanish deputies among the 53 electors. The list gives him no city."
    },
    {
     "name": "Thomas, archbishop",
@@ -317,7 +317,7 @@
     "barrington_ref": "BAtlas 42 D4 Sabini",
     "confidence_tier": "Tier C - Unidentified / Regional Placement",
     "sources": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4; Pleiades 413291; BAtlas 42 D4 Sabini",
-    "notes": "One of the 53 electors. Sabina is a district near Rome and not a town.",
+    "notes": "One of the 53 electors. Sabina is a district near Rome and not a city.",
     "party": "cardinal",
     "party_certainty": "Documented",
     "party_basis": "Documented: cardinal."
@@ -2077,7 +2077,7 @@
     "barrington_ref": "",
     "confidence_tier": "Tier B - Probable Identification",
     "sources": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4",
-    "notes": "One of the Italian deputies among the 53 electors. The list of electors gives his office and not a town, so he is shown at Florence, his home.",
+    "notes": "One of the Italian deputies among the 53 electors. The list of electors gives his office and not a city, so he is shown at Florence, his home.",
     "party": "italian",
     "party_certainty": "Documented",
     "party_basis": "Documented: italian nation."
@@ -6517,7 +6517,7 @@
     "barrington_ref": "BAtlas 25 H4 Col. Barcino",
     "confidence_tier": "Tier B - Probable Identification",
     "sources": "Mansi XXVII, cols. 818–822 and 1169–1170; von der Hardt 5, cols. 11–18; Eubel, Hierarchia catholica 1; Finke, Acta concilii Constanciensis 2 and 4; Pleiades 246343; BAtlas 25 H4 Col. Barcino",
-    "notes": "One of the Spanish deputies among the 53 electors. The list of electors does not name his town, and he is shown at Barcelona.",
+    "notes": "One of the Spanish deputies among the 53 electors. The list of electors does not name his city, and he is shown at Barcelona.",
     "party": "spanish",
     "party_certainty": "Documented",
     "party_basis": "Documented: spanish nation."

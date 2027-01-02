@@ -24,7 +24,7 @@
     "portuguese": 3,
     "british": 4
    },
-   "primary_textual_basis": "Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig: Tauchnitz, 1854), catalogue on pp. 329–338, with C. J. Hefele and H. Leclercq, Histoire des conciles IX.1 and X.1, for the course of the council. The catalogue is in Latin. The names are given here in the man’s own language where that is known. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town. Modern towns are placed from GeoNames (CC BY 4.0).",
+   "primary_textual_basis": "Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig: Tauchnitz, 1854), catalogue on pp. 329–338, with C. J. Hefele and H. Leclercq, Histoire des conciles IX.1 and X.1, for the course of the council. The catalogue is in Latin. The names are given here in the man’s own language where that is known. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town. Modern towns are placed from GeoNames (CC BY 4.0).",
    "party_method": "Each man by the homeland the catalogue gives him, which is often not where his see was. Legates are shown apart.",
    "unmapped_entries": [
     {
@@ -9770,7 +9770,7 @@
    "sources": {
     "text": "Canones et decreta Concilii Tridentini (Leipzig, 1854), pp. 329–338"
    },
-   "notes": "The catalogue says he was from Burgundy. He was appointed under Pope Julius III. An Augustinian. The town belonged to the Spanish Netherlands.",
+   "notes": "The catalogue says he was from Burgundy. He was appointed under Pope Julius III. An Augustinian. The city belonged to the Spanish Netherlands.",
    "stance": {
     "party": "central",
     "certainty": "Documented",

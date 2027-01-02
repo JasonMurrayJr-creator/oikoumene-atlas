@@ -126,7 +126,7 @@ export function Journey({ shade }: { shade: "dark" | "light" }) {
         <article className={`${on(0.45, AT.life)} sheet vellum`}>
           <p className="when">Who came</p>
           <h2>{nicaea.count} sees</h2>
-          <p>The original signatures are lost, but later copies of the list name bishops from Spain to Persia. Each light on the map is one of their towns.</p>
+          <p>The original signatures are lost, but later copies of the list name bishops from Spain to Persia. Each light on the map is one of their cities.</p>
           <p><a href={pageOf(nicaea.id)}>See everyone who came to Nicaea</a></p>
         </article>
         <article className={`${on(AT.life, 1)} sheet vellum with-face`}>
@@ -181,7 +181,7 @@ export function Journey({ shade }: { shade: "dark" | "light" }) {
           <p><a href="./atlas.html#map">Follow his life on the map</a></p>
         </article>
         <div className={`${on(CLOSE + 0.12, TOTAL + 1)} closing-beat`}>
-          <p className="saying">Every light is a town on the list of one of {councils.length} councils and synods.</p>
+          <p className="saying">Every light is a city on the list of one of {councils.length} councils and synods.</p>
           <p className="ways-in"><a className="door" href="./atlas.html">Open the map</a><span className="cue">Or keep scrolling to find a council</span></p>
         </div>
         <nav className="rail" aria-label="Stops of the story">

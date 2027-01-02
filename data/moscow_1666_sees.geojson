@@ -18,7 +18,7 @@
    "eastern": 9,
    "deposed": 1
   },
-  "primary_textual_basis": "W. Palmer, The Patriarch and the Tsar, vol. 3 (London 1873), pp. 439–450, for those present, with the acts in N. Subbotin, Materialy dlya istorii raskola, vol. 2 (Moscow 1876). Coordinates of the Russian towns are those of the modern towns, and the others come from the Pleiades Gazetteer where it has them.",
+  "primary_textual_basis": "W. Palmer, The Patriarch and the Tsar, vol. 3 (London 1873), pp. 439–450, for those present, with the acts in N. Subbotin, Materialy dlya istorii raskola, vol. 2 (Moscow 1876). Coordinates of the Russian cities are those of the modern cities, and the others come from the Pleiades Gazetteer where it has them.",
   "party_method": "Each person by the list of those present in December 1666.",
   "unmapped_entries": [
    {
@@ -31,7 +31,7 @@
     "name": "Joachim Djaković",
     "see_as_written": "Serbo-Slavonia",
     "list_no": "lists of December 1666",
-    "note": "A Serbian bishop. The lists give no town."
+    "note": "A Serbian bishop. The lists give no city."
    }
   ],
   "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."

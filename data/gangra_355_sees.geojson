@@ -15,7 +15,7 @@
    "match": 5,
    "judged": 1
   },
-  "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The towns are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+  "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The cities are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
   "party_method": "Each person by what the council’s letter says.",
   "unmapped_entries": [
    {
@@ -88,7 +88,7 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Sent the council’s letter",
-    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "contested_or_dual_claim": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
     "see": "Sinope",
     "see_variants": "Prohaeresius",
     "province_or_country": "Paphlagonia",
@@ -107,7 +107,7 @@
     "notes": "A sender of the council’s letter. The letter gives no sees. A Prohaeresius of Sinope stands among the eastern bishops of 343.",
     "party": "match",
     "party_certainty": "Documented",
-    "party_basis": "Documented: sender of the letter, town uncertain."
+    "party_basis": "Documented: sender of the letter, city uncertain."
    }
   },
   {
@@ -147,7 +147,7 @@
     "notes": "A sender of the council’s letter. The letter gives no sees. The list of 343 has a Philetus of Cratia and another of Iuliopolis in Galatia, so either could be meant.",
     "party": "match",
     "party_certainty": "Documented",
-    "party_basis": "Documented: sender of the letter, town uncertain."
+    "party_basis": "Documented: sender of the letter, city uncertain."
    }
   },
   {
@@ -168,7 +168,7 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Sent the council’s letter",
-    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "contested_or_dual_claim": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
     "see": "Zela",
     "see_variants": "No variant recorded",
     "province_or_country": "Pontus",
@@ -187,7 +187,7 @@
     "notes": "A sender of the council’s letter. The letter gives no sees. A Bithynicus of Zela stands among the eastern bishops of 343, and the name is rare.",
     "party": "match",
     "party_certainty": "Documented",
-    "party_basis": "Documented: sender of the letter, town uncertain."
+    "party_basis": "Documented: sender of the letter, city uncertain."
    }
   },
   {
@@ -208,7 +208,7 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Sent the council’s letter",
-    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "contested_or_dual_claim": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
     "see": "Amasea",
     "see_variants": "Amaseia",
     "province_or_country": "Pontus",
@@ -227,7 +227,7 @@
     "notes": "A sender of the council’s letter. The letter gives no sees. A Eulalius of Amasea stands among the eastern bishops of 343.",
     "party": "match",
     "party_certainty": "Documented",
-    "party_basis": "Documented: sender of the letter, town uncertain."
+    "party_basis": "Documented: sender of the letter, city uncertain."
    }
   },
   {
@@ -248,7 +248,7 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Sent the council’s letter",
-    "contested_or_dual_claim": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
+    "contested_or_dual_claim": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas.",
     "see": "Ancyra",
     "see_variants": "No variant recorded",
     "province_or_country": "Galatia",
@@ -267,7 +267,7 @@
     "notes": "A sender of the council’s letter. The letter gives no sees. Basil of Ancyra was a leading bishop of the time, but the name is common.",
     "party": "match",
     "party_certainty": "Documented",
-    "party_basis": "Documented: sender of the letter, town uncertain."
+    "party_basis": "Documented: sender of the letter, city uncertain."
    }
   },
   {

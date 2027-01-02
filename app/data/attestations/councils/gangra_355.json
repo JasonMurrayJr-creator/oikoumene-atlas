@@ -18,7 +18,7 @@
     "match": 5,
     "judged": 1
    },
-   "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The towns are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+   "primary_textual_basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The cities are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
    "party_method": "Each person by what the council’s letter says.",
    "unmapped_entries": [
     {
@@ -120,7 +120,7 @@
    "rank": "Bishop",
    "council_role": "Sent the council’s letter",
    "dispute": {
-    "note": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
+    "note": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
    },
    "see": {
     "name": "Sinope",
@@ -147,7 +147,7 @@
    "stance": {
     "party": "match",
     "certainty": "Documented",
-    "basis": "Documented: sender of the letter, town uncertain."
+    "basis": "Documented: sender of the letter, city uncertain."
    },
    "legacy_blanks": {
     "name_original": "—",
@@ -195,7 +195,7 @@
    "stance": {
     "party": "match",
     "certainty": "Documented",
-    "basis": "Documented: sender of the letter, town uncertain."
+    "basis": "Documented: sender of the letter, city uncertain."
    },
    "legacy_blanks": {
     "name_original": "—",
@@ -217,7 +217,7 @@
    "rank": "Bishop",
    "council_role": "Sent the council’s letter",
    "dispute": {
-    "note": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
+    "note": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
    },
    "see": {
     "name": "Zela",
@@ -244,7 +244,7 @@
    "stance": {
     "party": "match",
     "certainty": "Documented",
-    "basis": "Documented: sender of the letter, town uncertain."
+    "basis": "Documented: sender of the letter, city uncertain."
    },
    "legacy_blanks": {
     "name_original": "—",
@@ -266,7 +266,7 @@
    "rank": "Bishop",
    "council_role": "Sent the council’s letter",
    "dispute": {
-    "note": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
+    "note": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
    },
    "see": {
     "name": "Amasea",
@@ -293,7 +293,7 @@
    "stance": {
     "party": "match",
     "certainty": "Documented",
-    "basis": "Documented: sender of the letter, town uncertain."
+    "basis": "Documented: sender of the letter, city uncertain."
    },
    "legacy_blanks": {
     "name_original": "—",
@@ -314,7 +314,7 @@
    "rank": "Bishop",
    "council_role": "Sent the council’s letter",
    "dispute": {
-    "note": "Identification: the town is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
+    "note": "Identification: the city is only a match by name with the list of the eastern bishops at Serdica in 343, made for this atlas."
    },
    "see": {
     "name": "Ancyra",
@@ -341,7 +341,7 @@
    "stance": {
     "party": "match",
     "certainty": "Documented",
-    "basis": "Documented: sender of the letter, town uncertain."
+    "basis": "Documented: sender of the letter, city uncertain."
    },
    "legacy_blanks": {
     "name_original": "—",

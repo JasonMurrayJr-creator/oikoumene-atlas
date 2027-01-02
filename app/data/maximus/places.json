@@ -132,7 +132,7 @@
     "lon": null,
     "tier": null,
     "pleiades": null,
-    "basis": "The text names the island and no town.",
+    "basis": "The text names the island and no city.",
     "region": {
       "lat": 35.23,
       "lon": 24.9,
@@ -147,7 +147,7 @@
     "lon": null,
     "tier": null,
     "pleiades": null,
-    "basis": "The sources read here name the island and no town.",
+    "basis": "The sources read here name the island and no city.",
     "region": {
       "lat": 35.05,
       "lon": 33.25,
@@ -162,7 +162,7 @@
     "lon": null,
     "tier": null,
     "pleiades": null,
-    "basis": "The text names the island and no town.",
+    "basis": "The text names the island and no city.",
     "region": {
       "lat": 37.55,
       "lon": 14.2,
@@ -177,7 +177,7 @@
     "lon": null,
     "tier": null,
     "pleiades": null,
-    "basis": "The sources read here name no town. The circle is drawn by eye.",
+    "basis": "The sources read here name no city. The circle is drawn by eye.",
     "region": {
       "lat": 36.0,
       "lon": 9.2,

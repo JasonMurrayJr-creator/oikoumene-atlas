@@ -26,8 +26,8 @@ def merge(record, changes):
 RULES = read(DATA / "attestations" / "wording-rules.json")
 
 
-def reworded(text):
-    for was, now in RULES["phrases"].items():
+def reworded(text, rule="phrases"):
+    for was, now in RULES[rule].items():
         text = text.replace(was, now)
     return text
 
@@ -36,6 +36,10 @@ def in_one_wording(record):
     """The same rule as inOneWording in src/corrections.ts."""
     at, sources = record["location"], record["sources"]
     record = {**record, "location": {**at, "modern_country": RULES["countries"].get(at["modern_country"], at["modern_country"])}}
+    if record.get("notes"):
+        record["notes"] = reworded(record["notes"], "notes")
+    if (record.get("dispute") or {}).get("note"):
+        record["dispute"] = {**record["dispute"], "note": reworded(record["dispute"]["note"], "notes")}
     return {**record, "sources": {**sources, "text": reworded(sources["text"])}} if sources["text"] else record
 
 

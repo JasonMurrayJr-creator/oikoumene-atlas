@@ -21,7 +21,7 @@
     "excom": 7,
     "acac": 21
    },
-   "primary_textual_basis": "St. Epiphanius, Panarion 73.26 (ed. Holl, GCS 37, pp. 299–301; trans. F. Williams), for the signers of the creed of Acacius. Socrates, Church History 2.39–42, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 261–271, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+   "primary_textual_basis": "St. Epiphanius, Panarion 73.26 (ed. Holl, GCS 37, pp. 299–301; trans. F. Williams), for the signers of the creed of Acacius. Socrates, Church History 2.39–42, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 261–271, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
    "party_method": "Each bishop by the creed he signed and by what the majority decided about him.",
    "unmapped_entries": [
     {
@@ -34,13 +34,13 @@
      "name": "Polydeuces",
      "see_as_written": "a see in Libya Secunda",
      "list_no": "signatures in Epiphanius",
-     "note": "Signed the creed of Acacius. His town is not given."
+     "note": "Signed the creed of Acacius. His city is not given."
     },
     {
      "name": "Philicadus",
      "see_as_written": "Augustada in Phrygia",
      "list_no": "signatures in Epiphanius",
-     "note": "Signed the creed of Acacius. The town is not identified."
+     "note": "Signed the creed of Acacius. The city is not identified."
     },
     {
      "name": "Barochius",
@@ -634,7 +634,7 @@
    "sources": {
     "text": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271; Pleiades 678378; BAtlas 69 C4 Scythopolis/Nysa"
    },
-   "notes": "He stayed near the town and said he was ill. The majority deposed him.",
+   "notes": "He stayed near the city and said he was ill. The majority deposed him.",
    "stance": {
     "party": "deposed",
     "certainty": "Documented",
@@ -1681,7 +1681,7 @@
    "sources": {
     "text": "Epiphanius, Panarion 73.26; Socrates 2.39–42; Hefele, History of the Councils 2, pp. 261–271"
    },
-   "notes": "Signed the creed of Acacius. The majority suspended him from communion. The town has not been placed with certainty and stands here within Lydia.",
+   "notes": "Signed the creed of Acacius. The majority suspended him from communion. The city has not been placed with certainty and stands here within Lydia.",
    "stance": {
     "party": "excom",
     "certainty": "Documented",

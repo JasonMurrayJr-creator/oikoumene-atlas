@@ -18,8 +18,8 @@
  "lead": "Thirteen bishops met at Gangra to judge a movement of ascetics who looked down on marriage, on ordinary clothes and on the Church’s own services. The council defended marriage and praised asceticism that is humble.",
  "presided": "Not recorded. Eusebius stands first in the letter.",
  "represented": "Five of the thirteen bishops, placed only by a guess, and Eustathius, whose followers were condemned.",
- "list": "The council’s letter gives thirteen names and no towns. The five towns shown are a match by name, made for this atlas, with the list of eastern bishops of 343. They are possible and not proved. The star marks Gangra itself.",
- "basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The towns are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+ "list": "The council’s letter gives thirteen names and no cities. The five cities shown are a match by name, made for this atlas, with the list of eastern bishops of 343. They are possible and not proved. The star marks Gangra itself.",
+ "basis": "H. R. Percival, The Seven Ecumenical Councils, NPNF 2nd series, vol. 14 (1900), pp. 89–101, and C. J. Hefele, A History of the Councils of the Church, vol. 2 (1896), pp. 325–339. The cities are matched with the atlas list of Serdica, 343. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
  "numbers": [
   [
    "Number in this list",
@@ -48,7 +48,7 @@
  "party": {
   "label": "Part in the council",
   "names": {
-   "match": "Sender of the letter, town uncertain",
+   "match": "Sender of the letter, city uncertain",
    "judged": "His followers were condemned"
   },
   "method": "Each person by what the council’s letter says."
@@ -57,7 +57,7 @@
  "filters": [
   {
    "id": "match",
-   "label": "Sender of the letter, town uncertain",
+   "label": "Sender of the letter, city uncertain",
    "when": {
     "field": "stance.party",
     "is": "match"
@@ -78,7 +78,7 @@
    "label": "Part in the council",
    "groups": [
     {
-     "label": "Sender of the letter, town uncertain",
+     "label": "Sender of the letter, city uncertain",
      "dark": "#f0c05a",
      "light": "#a8660a",
      "when": {

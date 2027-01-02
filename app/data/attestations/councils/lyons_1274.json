@@ -21,7 +21,7 @@
     "envoy": 2,
     "letter": 32
    },
-   "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum collectio 24 (Venice 1780), cols. 74–76, for the letter of the Greek bishops. C. J. Hefele and H. Leclercq, Histoire des conciles VI.1 (Paris 1914), pp. 167–210, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the town, and otherwise from the position of the modern town.",
+   "primary_textual_basis": "J. D. Mansi, Sacrorum conciliorum collectio 24 (Venice 1780), cols. 74–76, for the letter of the Greek bishops. C. J. Hefele and H. Leclercq, Histoire des conciles VI.1 (Paris 1914), pp. 167–210, for the others. Places come from the Pleiades Gazetteer and the Barrington Atlas where they have the city, and otherwise from the position of the modern town.",
    "party_method": "Those present by the accounts of the council. The Greek bishops by the letter that Michael VIII’s envoys brought.",
    "unmapped_entries": [
     {
@@ -100,7 +100,7 @@
      "name": "Metropolitan",
      "see_as_written": "Alania",
      "list_no": "letter of the Greek bishops",
-     "note": "A people of the northern Caucasus, with no single town given."
+     "note": "A people of the northern Caucasus, with no single city given."
     },
     {
      "name": "Archbishop",
@@ -1138,7 +1138,7 @@
    "sources": {
     "text": "Mansi XXIV, cols. 74–76; Hefele and Leclercq, Histoire des conciles VI.1, pp. 167–210; Pleiades 599821; BAtlas 61 A3 Naxos"
    },
-   "notes": "The letter calls him exarch of the islands of the Cyclades and names no town. The mark stands at Naxos within them.",
+   "notes": "The letter calls him exarch of the islands of the Cyclades and names no city. The mark stands at Naxos within them.",
    "stance": {
     "party": "letter",
     "certainty": "Documented",
