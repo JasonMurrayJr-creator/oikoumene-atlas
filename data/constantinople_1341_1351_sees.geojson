@@ -29,6 +29,7 @@
    "PAL-013",
    "PAL-015",
    "PAL-034",
+   "PAL-036",
    "PAL-038",
    "PAL-040",
    "PAL-041",
@@ -1471,11 +1472,12 @@
     "pleiades_uri": "https://pleiades.stoa.org/places/599612",
     "barrington_ref": "BAtlas 61 E2 Ephesus/Arsinoe(ia)",
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "Tome of 1351, PG 151, 731A; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
-    "notes": "Matthew of Ephesus led the bishops opposed to Palamas. He did not take part and is not among the signatures.",
+    "sources": "Tome of 1351, PG 151, 731A; Russell 2020, p. 324; Pleiades 599612; BAtlas 61 E2 Ephesus/Arsinoe(ia)",
+    "notes": "Matthew of Ephesus led the opposition to Palamas at the council of 1351, together with Joseph of Ganos, and was deposed. He is not among the signatures.",
     "party": "opponent",
     "party_certainty": "Documented",
-    "party_basis": "Documented: condemned for following Barlaam and Akindynos; the Tome of 1351 recalls a Tome read for his deposition (PG 151, 731A)."
+    "party_basis": "Documented: condemned for following Barlaam and Akindynos; the Tome of 1351 recalls a Tome read for his deposition (PG 151, 731A).",
+    "correction": "The note said that he did not take part. Russell says that he led the opposition at the council. (Russell 2020, p. 324)"
    }
   },
   {
