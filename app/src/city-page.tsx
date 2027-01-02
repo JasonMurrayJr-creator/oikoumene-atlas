@@ -19,7 +19,7 @@ export interface City {
   places: Record<string, { name: string; lon: number; lat: number }>;
   entries: CityEntry[];
   gaps: { after: number; before: number; text: string }[];
-  missing: { quote: string; who: string; source: string; after: string };
+  missing?: { quote: string; who: string; source: string; after: string };
   links: { text: string; href: string }[];
 }
 
@@ -76,15 +76,14 @@ export function CityPage({ city }: { city: City }) {
             <section>
               <h2>What the gaps mean</h2>
               <p>A gap here is a gap in the lists that survive, or in the councils the atlas has added so far. It does not mean that {city.name} had no bishop.</p>
-              <blockquote><p>“{city.missing.quote}”</p><footer>{city.missing.who}. <span>{city.missing.source}</span></footer></blockquote>
-              <p>{city.missing.after}</p>
+              {city.missing && <><blockquote><p>“{city.missing.quote}”</p><footer>{city.missing.who}. <span>{city.missing.source}</span></footer></blockquote><p>{city.missing.after}</p></>}
             </section>
             <section>
               <h2>Where to go next</h2>
               <ul className="onward">{city.links.map((l) => <li key={l.href}><a href={l.href}>{l.text}</a></li>)}</ul>
             </section>
             <p><a href="./cities.html">All the cities</a></p>
-            <p className="soft">This page is drawn from the council lists of the atlas. No specialist has reviewed it. <a href="./method.html">How the lists were made</a></p>
+            <p className="soft">This page is drawn from the council lists of the atlas. No specialist has reviewed it.{!city.missing && " The opening lines are general background and are not taken from the lists."} <a href="./method.html">How the lists were made</a></p>
           </aside>
         </div>
       </main>

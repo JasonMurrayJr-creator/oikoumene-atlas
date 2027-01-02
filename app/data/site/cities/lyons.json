@@ -60,8 +60,13 @@
   },
   {
    "after": 627,
+   "before": 1215,
+   "text": "The atlas holds 12 councils from these years, from Rome in 649 to Constantinople in 879. None of their lists in the atlas has a bishop of Lyons."
+  },
+  {
+   "after": 1215,
    "before": 1869,
-   "text": "The atlas holds 22 councils from these years, from Rome in 649 to Bethlehem in 1672. None of their lists in the atlas has a bishop of Lyons."
+   "text": "The atlas holds 9 councils from these years, from Lyons in 1274 to Bethlehem in 1672. None of their lists in the atlas has a bishop of Lyons."
   }
  ],
  "missing": {
@@ -70,9 +75,9 @@
   "source": "Church History 5.5.8, trans. McGiffert, NPNF II.1",
   "after": "St. Irenaeus had heard St. Polycarp of Smyrna when he was young. The atlas has no name yet for the archbishop of Lyons at the council of 1274."
  },
- "men": 7,
+ "men": 8,
  "atLeast": false,
- "councils": 7,
+ "councils": 8,
  "entries": [
   {
    "council": "arles-314",
@@ -127,6 +132,15 @@
    "part": "took",
    "text": "He signed at Clichy, near Paris.",
    "at": "paris"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "Name not recorded",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 114; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-113",
+   "part": "took",
+   "text": "The list gives his see and not his name.",
+   "at": "rome"
   },
   {
    "council": "vatican-1869",

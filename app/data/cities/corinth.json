@@ -4,7 +4,9 @@
  "places": [
   "pleiades:570182"
  ],
- "also": [],
+ "also": [
+  "LAT4-075"
+ ],
  "lon": 22.87861,
  "lat": 37.90564,
  "modern": "Beside modern Corinth in southern Greece",
@@ -68,5 +70,10 @@
    "text": "The Quinisext council, where Corinth’s place stayed blank",
    "href": "./quinisext-692.html"
   }
- ]
+ ],
+ "more": {
+  "LAT4-075": {
+   "person": "Name not recorded"
+  }
+ }
 }

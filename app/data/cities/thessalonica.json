@@ -6,7 +6,8 @@
  ],
  "also": [
   "E449-013",
-  "C553-149"
+  "C553-149",
+  "LAT4-069"
  ],
  "lon": 22.95289,
  "lat": 40.62834,
@@ -108,5 +109,10 @@
    "text": "The council of 381",
    "href": "./constantinople-381.html"
   }
- ]
+ ],
+ "more": {
+  "LAT4-069": {
+   "person": "Name not recorded"
+  }
+ }
 }

@@ -4,7 +4,9 @@
  "places": [
   "pleiades:383706"
  ],
- "also": [],
+ "also": [
+  "LAT4-284"
+ ],
  "lon": 9.18806,
  "lat": 45.46375,
  "modern": "Milan in northern Italy",
@@ -79,5 +81,11 @@
    "text": "The Council of Constance",
    "href": "./constance-1414.html"
   }
- ]
+ ],
+ "more": {
+  "LAT4-284": {
+   "person": "Name not recorded",
+   "add": "He had been elected and not yet consecrated."
+  }
+ }
 }

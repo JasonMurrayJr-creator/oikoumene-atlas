@@ -36,6 +36,11 @@
    "lon": 29.72,
    "lat": 40.43
   },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
+  },
   "serdica": {
    "name": "Serdica",
    "lon": 23.34,
@@ -65,8 +70,8 @@
   },
   {
    "after": 879,
-   "before": 1285,
-   "text": "The two councils the atlas holds from these years met in Rome and Lyons. Neither of their lists has a bishop of Thessalonica."
+   "before": 1215,
+   "text": "The atlas holds no council from these years."
   },
   {
    "after": 1351,
@@ -80,9 +85,9 @@
   "source": "Church History 5.6, trans. Zenos, NPNF II.2",
   "after": "Socrates says that Ascholius also came to the council of 381 (5.8). The surviving list of that council does not have him."
  },
- "men": 10,
+ "men": 11,
  "atLeast": true,
- "councils": 11,
+ "councils": 12,
  "entries": [
   {
    "council": "nicaea-325",
@@ -166,6 +171,15 @@
    "text": "He was at the first session of the council that recognised Photius as patriarch. He may be the same Theodore as ten years before.",
    "maybe": "C869-018",
    "at": "constantinople"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "Name not recorded",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 69; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-069",
+   "part": "took",
+   "text": "He was a Latin bishop, set up after the crusades. The list gives his see and not his name.",
+   "at": "rome"
   },
   {
    "council": "blachernae-1285",

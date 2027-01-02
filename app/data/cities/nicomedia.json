@@ -4,7 +4,9 @@
  "places": [
   "pleiades:511337"
  ],
- "also": [],
+ "also": [
+  "FLO-073"
+ ],
  "lon": 29.91989,
  "lat": 40.76519,
  "modern": "İzmit in north-western Turkey",

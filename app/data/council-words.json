@@ -1,0 +1,678 @@
+{
+ "carthage-256": {
+  "*": {
+   "part": "took",
+   "text": "He gave his opinion at the council, which held that heretics must be baptized again."
+  }
+ },
+ "antioch-268": {
+  "|sender": {
+   "part": "took",
+   "text": "He was among the bishops who sent out the letter of the council, which deposed Paul of Samosata."
+  },
+  "|earlier": {
+   "part": "took",
+   "text": "He came to an earlier meeting about Paul of Samosata, and not to the last one."
+  }
+ },
+ "ancyra-314": {
+  "*": {
+   "part": "took",
+   "text": "His name stands in the list of those who signed."
+  }
+ },
+ "arles-314": {
+  "|bishop": {
+   "part": "took",
+   "text": "He came in person to the council that judged the dispute of the Donatists."
+  },
+  "|cleric": {
+   "part": "sent",
+   "text": "The list names a cleric for this church, and no bishop.",
+   "none": true
+  }
+ },
+ "neocaesarea-315": {
+  "*": {
+   "part": "took",
+   "text": "He is in the Latin list, which some scholars doubt."
+  }
+ },
+ "nicaea-325": {
+  "*": {
+   "part": "took",
+   "text": "He is in the list of Nicaea. It was put together from later copies, because the original signatures are lost."
+  }
+ },
+ "antioch-341": {
+  "|named": {
+   "part": "took",
+   "text": "He is named among the bishops present."
+  },
+  "|envoy": {
+   "part": "took",
+   "text": "He was one of four bishops who took a new creed to the emperor Constans in Gaul."
+  }
+ },
+ "serdica-343": {
+  "|east": {
+   "part": "took",
+   "text": "He signed with the eastern bishops, who had left Serdica and met at Philippopolis."
+  },
+  "|west": {
+   "part": "took",
+   "text": "He sat with the western bishops, who upheld St. Athanasius."
+  }
+ },
+ "gangra-355": {
+  "|match": {
+   "part": "took",
+   "text": "The senders of the council’s letter are named without their cities, so this is only the likeliest man."
+  },
+  "|judged": {
+   "part": "absent",
+   "text": "The council was called because of his followers, and condemned them."
+  }
+ },
+ "ariminum-359": {
+  "|nicene": {
+   "part": "took",
+   "text": "He held to the creed of Nicaea."
+  }
+ },
+ "seleucia-359": {
+  "|homo": {
+   "part": "took",
+   "text": "He sided with the majority, who held the Son to be of like essence with the Father."
+  },
+  "|acac": {
+   "part": "opposed",
+   "text": "He signed the creed of Acacius, which the majority would not accept."
+  },
+  "|deposed": {
+   "part": "opposed",
+   "text": "He was of the party of Acacius, and the majority deposed him."
+  },
+  "|excom": {
+   "part": "opposed",
+   "text": "He was of the party of Acacius, and the majority suspended him from communion."
+  },
+  "|named": {
+   "part": "took",
+   "text": "He was bishop of the city where the council met."
+  }
+ },
+ "laodicea-364": {
+  "|guess": {
+   "part": "took",
+   "text": "That he was at this council is only a guess."
+  }
+ },
+ "constantinople-381": {
+  "*": {
+   "part": "took",
+   "text": "He signed with the council that confirmed the faith of Nicaea."
+  },
+  "Signed by a presbyter of the see": {
+   "part": "sent",
+   "text": "A presbyter signed for this church, and the list names no bishop.",
+   "none": true
+  },
+  "Signed through a proxy": {
+   "part": "sent",
+   "text": "He did not sign himself."
+  },
+  "|macedonian": {
+   "part": "opposed",
+   "text": "He would not accept the faith of Nicaea, and left before the council’s decisions."
+  }
+ },
+ "isaac-410": {
+  "*": {
+   "part": "took",
+   "text": "He signed the acts of the council that accepted the creed of Nicaea for the Church of the East."
+  }
+ },
+ "carthage-411": {
+  "|catholic": {
+   "part": "took",
+   "text": "He answered the roll call on the Catholic side."
+  },
+  "|donatist": {
+   "part": "took",
+   "text": "He answered the roll call on the Donatist side."
+  }
+ },
+ "carthage-419": {
+  "|legate": {
+   "part": "took",
+   "text": "He came as a deputy of his province."
+  }
+ },
+ "yahbalaha-420": {
+  "|signed": {
+   "part": "took",
+   "text": "He signed the act by which the synod took over canons made in the Roman empire."
+  },
+  "|envoy": {
+   "part": "took",
+   "text": "He came as envoy of the Roman emperor, and confirmed the act of the synod."
+  }
+ },
+ "dadisho-424": {
+  "*": {
+   "part": "took",
+   "text": "He was at the synod that asked the catholicos Dadisho not to resign."
+  }
+ },
+ "ephesus-431": {
+  "|cyril": {
+   "part": "took",
+   "text": "He took part in the council of St. Cyril, which deposed Nestorius."
+  },
+  "Represented by a proxy": {
+   "part": "sent",
+   "text": "Another signed the deposition of Nestorius for him."
+  },
+  "|became": {
+   "part": "took",
+   "text": "He signed the protest of 21 June against opening the council, and then joined the side of St. Cyril."
+  },
+  "|orient": {
+   "part": "opposed",
+   "text": "He sided with John of Antioch against St. Cyril’s council."
+  }
+ },
+ "ephesus-449": {
+  "|signed": {
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople."
+  },
+  "|addsig": {
+   "part": "took",
+   "text": "He signed the deposition of Flavian of Constantinople, though he is not in the list of those present."
+  },
+  "|nosign": {
+   "part": "took",
+   "text": "He is in the list of those present, and not among those who signed the deposition of Flavian."
+  },
+  "|proxy": {
+   "part": "sent",
+   "text": "He was not there. Someone else sat for him and signed."
+  },
+  "|accused": {
+   "part": "opposed",
+   "text": "A later session, held without him, deposed him."
+  },
+  "|deposed": {
+   "part": "opposed",
+   "text": "The council deposed him together with Flavian."
+  }
+ },
+ "chalcedon-451": {
+  "*": {
+   "part": "took",
+   "text": "He signed the council’s definition of faith."
+  },
+  "|victim449": {
+   "part": "took",
+   "text": "The council gave him back his see, and he signed the definition of faith."
+  },
+  "|crossed": {
+   "part": "took",
+   "text": "At the first session he crossed the floor from the side of Dioscorus. He signed the definition of faith."
+  },
+  "Signed through a proxy": {
+   "part": "sent",
+   "text": "Someone else signed the definition of faith for him."
+  },
+  "Absent; named by his metropolitan": {
+   "part": "absent",
+   "text": "He was not at the council. His metropolitan signed the definition of faith for him."
+  }
+ },
+ "carthage-484": {
+  "|corsica": {
+   "part": "took",
+   "text": "He was called to Carthage by the Vandal king Huneric. A mark in the list says that he was sent to Corsica."
+  },
+  "|none": {
+   "part": "took",
+   "text": "He was called to Carthage by the Vandal king Huneric. The list has no mark to say what became of him."
+  }
+ },
+ "acacius-486": {
+  "*": {
+   "part": "took",
+   "text": "He signed the acts of the council."
+  },
+  "|proxy": {
+   "part": "sent",
+   "text": "A cleric signed the acts for him."
+  }
+ },
+ "babai-497": {
+  "*": {
+   "part": "took",
+   "text": "He signed the acts of the council."
+  },
+  "|proxy": {
+   "part": "sent",
+   "text": "A cleric signed the acts for him."
+  },
+  "|letter": {
+   "part": "sent",
+   "text": "He was not there, and agreed in writing."
+  }
+ },
+ "dvin-506": {
+  "|persia": {
+   "part": "took",
+   "text": "He was one of the Christians from Persia who asked the Armenian bishops for their judgement."
+  }
+ },
+ "orleans-511": {
+  "*": {
+   "part": "took",
+   "text": "He signed the canons of the first council of the Frankish kingdom, which Clovis had called."
+  }
+ },
+ "epaone-517": {
+  "*": {
+   "part": "took",
+   "text": "He signed with the bishops of the Burgundian kingdom."
+  }
+ },
+ "orange-529": {
+  "|president": {
+   "part": "took",
+   "text": "He presided over the council on grace and free will."
+  },
+  "|bishop": {
+   "part": "took",
+   "text": "He signed the council’s statement on grace and free will."
+  },
+  "|lay": {
+   "part": "took",
+   "text": "He signed as a layman.",
+   "none": true
+  }
+ },
+ "aba-544": {
+  "|signed": {
+   "part": "took",
+   "text": "He signed one or more of the letters of Mar Aba that make up this council."
+  },
+  "|agreed": {
+   "part": "took",
+   "text": "He agreed to one of the letters of Mar Aba that make up this council."
+  },
+  "|earlier": {
+   "part": "took",
+   "text": "He signed the sentence that Mar Aba gave at Beth Lapat in October 540."
+  },
+  "|removed": {
+   "part": "opposed",
+   "text": "The letters of Mar Aba say that he was removed or gave up the office."
+  }
+ },
+ "orleans-549": {
+  "*": {
+   "part": "took",
+   "text": "He signed the canons."
+  },
+  "|deputy": {
+   "part": "sent",
+   "text": "He did not come himself, and a cleric signed the canons for him."
+  }
+ },
+ "constantinople-553": {
+  "*": {
+   "part": "took",
+   "text": "He signed the sentence of the eighth session, which condemned the Three Chapters."
+  },
+  "Attended; name missing from the subscription list": {
+   "part": "took",
+   "text": "He is in the list of those present, and not among those who signed."
+  }
+ },
+ "joseph-554": {
+  "|present": {
+   "part": "took",
+   "text": "He is named among the bishops at the council."
+  },
+  "|letter": {
+   "part": "sent",
+   "text": "He was not there, and agreed in writing."
+  },
+  "|later": {
+   "part": "sent",
+   "text": "He was not there, and his agreement came after the council had ended."
+  }
+ },
+ "ezekiel-576": {
+  "*": {
+   "part": "took",
+   "text": "He is named among the bishops at the council."
+  }
+ },
+ "ishoyahb-585": {
+  "*": {
+   "part": "took",
+   "text": "He signed the acts of the council."
+  },
+  "|letter": {
+   "part": "sent",
+   "text": "He was not there, and agreed in writing."
+  },
+  "|proxy": {
+   "part": "sent",
+   "text": "A cleric signed the acts for him."
+  }
+ },
+ "toledo-589": {
+  "|convert": {
+   "part": "took",
+   "text": "He had been an Arian, and became a Catholic at this council."
+  }
+ },
+ "sabrisho-596": {
+  "|pact": {
+   "part": "took",
+   "text": "His seal is under a promise made by the monks of Bar-Qaiti in March 598, which the atlas keeps with this council."
+  }
+ },
+ "gregory-605": {
+  "*": {
+   "part": "took",
+   "text": "He signed the acts of the council."
+  }
+ },
+ "paris-614": {
+  "*": {
+   "part": "took",
+   "text": "He signed at Paris with the bishops of the newly united Frankish kingdom."
+  }
+ },
+ "clichy-627": {
+  "*": {
+   "part": "took",
+   "text": "He signed at Clichy, near Paris."
+  },
+  "|cleric": {
+   "part": "sent",
+   "text": "The list names him for the city. It does not say whether he stood in for the bishop.",
+   "none": true
+  }
+ },
+ "lateran-649": {
+  "|bishop": {
+   "part": "took",
+   "text": "He signed against the teaching that Christ has only one will."
+  },
+  "|later": {
+   "part": "took",
+   "text": "He added his name after the synod had ended."
+  },
+  "|proxy": {
+   "part": "sent",
+   "text": "He did not come himself, and a presbyter signed for him."
+  }
+ },
+ "rome-680": {
+  "*": {
+   "part": "took",
+   "text": "He signed the letter of Pope St. Agatho’s synod to the emperor."
+  },
+  "|envoy": {
+   "part": "took",
+   "text": "He signed the letter of Pope St. Agatho’s synod, and was one of three bishops sent with it to Constantinople."
+  },
+  "|legate": {
+   "part": "took",
+   "text": "He signed as legate of the bishops of Gaul."
+  }
+ },
+ "constantinople-681": {
+  "|signed": {
+   "part": "took",
+   "text": "He signed the definition of the two wills of Christ."
+  },
+  "|rome": {
+   "part": "took",
+   "text": "He came as a legate of the Roman synod of 680, and signed the definition of the two wills of Christ."
+  },
+  "Signed for the archbishop of Ravenna": {
+   "part": "sent",
+   "text": "A presbyter signed for him."
+  },
+  "Signed through": {
+   "part": "sent",
+   "text": "Someone else signed the definition of the two wills of Christ for him."
+  }
+ },
+ "quinisext-692": {
+  "*": {
+   "part": "took",
+   "text": "He signed the canons."
+  },
+  "|ohme": {
+   "part": "took",
+   "text": "He signed the canons. Ohme’s edition has his name, and the older print does not."
+  },
+  "|proxy": {
+   "part": "sent",
+   "text": "A deacon signed the canons for him."
+  }
+ },
+ "hieria-754": {
+  "|named": {
+   "part": "took",
+   "text": "He was among the leaders of this council, which condemned icons."
+  },
+  "|elected": {
+   "part": "took",
+   "text": "The emperor named him patriarch of Constantinople at the end of this council, which condemned icons."
+  },
+  "|returned": {
+   "part": "took",
+   "text": "He was at this council, which condemned icons, and took it back in 787."
+  }
+ },
+ "henanisho-775": {
+  "|opposed": {
+   "part": "opposed",
+   "text": "He was left out when the bishops chose the catholicos."
+  }
+ },
+ "nicaea-787": {
+  "*": {
+   "part": "took",
+   "text": "He signed the decree that restored the icons."
+  },
+  "|iconoclast": {
+   "part": "took",
+   "text": "He had been against the icons. The council received him back, and he signed the decree that restored them."
+  },
+  "Signed through a deacon": {
+   "part": "sent",
+   "text": "A deacon signed the decree on the icons for him."
+  },
+  "Signed through a presbyter": {
+   "part": "sent",
+   "text": "A presbyter signed the decree on the icons for him."
+  }
+ },
+ "frankfurt-794": {
+  "*": {
+   "part": "took",
+   "text": "He is named in the acts of Charlemagne’s council."
+  },
+  "|legate": {
+   "part": "took",
+   "text": "He came to Charlemagne’s council as a legate of Pope Hadrian I."
+  },
+  "|proxy": {
+   "part": "sent",
+   "text": "He did not speak himself. An advocate spoke for him."
+  }
+ },
+ "constantinople-843": {
+  "|took": {
+   "part": "took",
+   "text": "He is named among those who worked to restore the icons."
+  },
+  "|remembered": {
+   "part": "absent",
+   "text": "He had already died. The Synodikon honours him."
+  }
+ },
+ "constantinople-869": {
+  "*": {
+   "part": "took",
+   "text": "He signed the acts of the council that condemned Photius."
+  },
+  "|rome": {
+   "part": "took",
+   "text": "He was one of the legates who presided for Pope Hadrian II over the council that condemned Photius."
+  }
+ },
+ "constantinople-879": {
+  "*": {
+   "part": "took",
+   "text": "He was at the first session of the council that recognised Photius as patriarch."
+  }
+ },
+ "lateran-1215": {
+  "*": {
+   "part": "took",
+   "text": "The list gives his see and not his name."
+  },
+  "|curia": {
+   "part": "took",
+   "text": "The list gives his see and not his name. He stands among the cardinals, right after the pope."
+  },
+  "|east": {
+   "part": "took",
+   "text": "He was a Latin bishop, set up after the crusades. The list gives his see and not his name."
+  }
+ },
+ "lyons-1274": {
+  "|cardinal": {
+   "part": "took",
+   "text": "He was at the council as a cardinal bishop."
+  },
+  "|letter": {
+   "part": "absent",
+   "text": "He was not at Lyons. His see is named in a letter of Greek bishops in favour of the union, which gives their sees without their names."
+  }
+ },
+ "blachernae-1285": {
+  "*": {
+   "part": "took",
+   "text": "He signed the tomos of Patriarch Gregory II on the procession of the Holy Spirit."
+  }
+ },
+ "constantinople-1351": {
+  "*": {
+   "part": "took",
+   "text": "He signed the Tome that confirmed the teaching of St. Gregory Palamas."
+  },
+  "|vote": {
+   "part": "took",
+   "text": "He gave his vote for the Tome that confirmed the teaching of St. Gregory Palamas, and did not sign it then."
+  },
+  "|signed1341": {
+   "part": "took",
+   "text": "He signed the Tome of the council of June 1341, which the atlas keeps on one page with that of 1351."
+  }
+ },
+ "constance-1414": {
+  "|cardinal": {
+   "part": "took",
+   "text": "He was at the council as a cardinal."
+  },
+  "|french": {
+   "part": "took",
+   "text": "He sat with the French nation."
+  },
+  "|german": {
+   "part": "took",
+   "text": "He sat with the German nation."
+  },
+  "|italian": {
+   "part": "took",
+   "text": "He sat with the Italian nation."
+  },
+  "|spanish": {
+   "part": "took",
+   "text": "He sat with the Spanish nation."
+  }
+ },
+ "florence-1439": {
+  "|latin": {
+   "part": "took",
+   "text": "He signed the Latin copy of the union with the Greeks."
+  },
+  "|greek": {
+   "part": "took",
+   "text": "He signed the Greek copy of the union with Rome."
+  },
+  "|refused": {
+   "part": "opposed",
+   "text": "He was at the council and left Florence before the union was signed."
+  }
+ },
+ "trent-1545": {
+  "*": {
+   "part": "took",
+   "text": "He is in the catalogue of those at Trent in 1562 and 1563."
+  },
+  "|legate": {
+   "part": "took",
+   "text": "He was a legate of the pope at Trent."
+  }
+ },
+ "constantinople-1590": {
+  "*": {
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow."
+  },
+  "|former": {
+   "part": "took",
+   "text": "He signed the deed that recognised the patriarchate of Moscow as a former bishop of the city."
+  }
+ },
+ "moscow-1666": {
+  "*": {
+   "part": "took",
+   "text": "He was one of the Greek bishops at the council that deposed Patriarch Nikon."
+  }
+ },
+ "jerusalem-1672": {
+  "|bishop": {
+   "part": "took",
+   "text": "He signed the confession of Patriarch Dositheus."
+  },
+  "|clergy": {
+   "part": "took",
+   "text": "He signed the confession of Patriarch Dositheus.",
+   "none": true
+  },
+  "|visitor": {
+   "part": "took",
+   "text": "He signed the confession of Patriarch Dositheus.",
+   "none": true
+  }
+ },
+ "vatican-1869": {
+  "|placet": {
+   "part": "took",
+   "text": "He voted for the decree on the pope."
+  },
+  "|left": {
+   "part": "opposed",
+   "text": "He signed the letter of 17 July 1870 against the decree on the pope, and left before the vote."
+  }
+ }
+}

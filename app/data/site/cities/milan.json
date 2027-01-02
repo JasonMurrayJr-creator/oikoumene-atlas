@@ -65,8 +65,13 @@
   },
   {
    "after": 794,
+   "before": 1215,
+   "text": "The 3 councils the atlas holds from these years all met in Constantinople. None of their lists in the atlas has a bishop of Milan."
+  },
+  {
+   "after": 1215,
    "before": 1414,
-   "text": "The 7 councils the atlas holds from these years met in Constantinople, Rome and Lyons. None of their lists in the atlas has a bishop of Milan."
+   "text": "The 3 councils the atlas holds from these years met in Lyons and Constantinople. None of their lists in the atlas has a bishop of Milan."
   },
   {
    "after": 1414,
@@ -80,9 +85,9 @@
   "source": "Church History 4.30, trans. Zenos, NPNF II.2",
   "after": "St. Ambrose, the best known of the bishops of Milan, is on none of these lists. He followed Auxentius."
  },
- "men": 8,
+ "men": 9,
  "atLeast": false,
- "councils": 8,
+ "councils": 9,
  "entries": [
   {
    "council": "arles-314",
@@ -137,6 +142,15 @@
    "part": "took",
    "text": "He is named with St. Paulinus of Aquileia at the head of the bishops of Italy.",
    "at": "frankfurt"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "Name not recorded",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 285; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-284",
+   "part": "took",
+   "text": "The list gives his see and not his name. He had been elected and not yet consecrated.",
+   "at": "rome"
   },
   {
    "council": "constance-1414",

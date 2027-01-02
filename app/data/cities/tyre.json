@@ -5,7 +5,8 @@
   "pleiades:678437"
  ],
  "also": [
-  "C869-006"
+  "C869-006",
+  "LAT4-088"
  ],
  "lon": 35.20183,
  "lat": 33.26934,
@@ -86,5 +87,10 @@
    "text": "The Council of Seleucia in 359",
    "href": "./seleucia-359.html"
   }
- ]
+ ],
+ "more": {
+  "LAT4-088": {
+   "person": "Name not recorded"
+  }
+ }
 }

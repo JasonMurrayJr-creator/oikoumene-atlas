@@ -30,6 +30,11 @@
    "name": "Ephesus",
    "lon": 27.3424,
    "lat": 37.9402
+  },
+  "rome": {
+   "name": "Rome",
+   "lon": 12.49169,
+   "lat": 41.88987
   }
  },
  "gaps": [
@@ -45,8 +50,13 @@
   },
   {
    "after": 879,
+   "before": 1215,
+   "text": "The atlas holds no council from these years."
+  },
+  {
+   "after": 1215,
    "before": 1590,
-   "text": "The 7 councils the atlas holds from these years met in Rome, Lyons, Constantinople, Constance, Florence and Trent. None of their lists in the atlas has a bishop of Corinth."
+   "text": "The 6 councils the atlas holds from these years met in Lyons, Constantinople, Constance, Florence and Trent. None of their lists in the atlas has a bishop of Corinth."
   }
  ],
  "missing": {
@@ -55,9 +65,9 @@
   "source": "Quoted by Eusebius, Church History 4.22, trans. McGiffert, NPNF II.1",
   "after": "Corinth is missing from the lists of Nicaea and of Constantinople in 381, though it was the chief city of its province. Eusebius also writes of its bishop Dionysius, whose letters were read in many churches (4.23)."
  },
- "men": 7,
+ "men": 8,
  "atLeast": false,
- "councils": 7,
+ "councils": 8,
  "entries": [
   {
    "council": "ephesus-431",
@@ -112,6 +122,15 @@
    "part": "took",
    "text": "He was at the first session of the council that recognised Photius as patriarch.",
    "at": "constantinople"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "Name not recorded",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 75; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-075",
+   "part": "took",
+   "text": "He was a Latin bishop, set up after the crusades. The list gives his see and not his name.",
+   "at": "rome"
   },
   {
    "council": "constantinople-1590",

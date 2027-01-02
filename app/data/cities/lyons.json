@@ -4,7 +4,9 @@
  "places": [
   "pleiades:167717"
  ],
- "also": [],
+ "also": [
+  "LAT4-113"
+ ],
  "lon": 4.81948,
  "lat": 45.75887,
  "modern": "Lyon in France",
@@ -69,5 +71,10 @@
    "text": "Smyrna, where St. Irenaeus heard St. Polycarp",
    "href": "./city-smyrna.html"
   }
- ]
+ ],
+ "more": {
+  "LAT4-113": {
+   "person": "Name not recorded"
+  }
+ }
 }

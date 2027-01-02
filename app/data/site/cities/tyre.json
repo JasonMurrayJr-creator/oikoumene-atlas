@@ -65,8 +65,13 @@
   },
   {
    "after": 869,
+   "before": 1215,
+   "text": "The atlas holds one council from these years, which met in Constantinople in 879. It has no bishop of Tyre there."
+  },
+  {
+   "after": 1215,
    "before": 1869,
-   "text": "The atlas holds 11 councils from these years, from Constantinople in 879 to Bethlehem in 1672. None of their lists in the atlas has a bishop of Tyre."
+   "text": "The atlas holds 9 councils from these years, from Lyons in 1274 to Bethlehem in 1672. None of their lists in the atlas has a bishop of Tyre."
   }
  ],
  "missing": {
@@ -75,9 +80,9 @@
   "source": "Church History 8.13.3, trans. McGiffert, NPNF II.1",
   "after": "Tyrannion died at Antioch. Eusebius preached at the opening of the new church that Paulinus built at Tyre when the persecution was over (10.4)."
  },
- "men": 9,
+ "men": 10,
  "atLeast": false,
- "councils": 10,
+ "councils": 11,
  "entries": [
   {
    "council": "nicaea-325",
@@ -160,6 +165,15 @@
    "part": "took",
    "text": "He came as the vicar of the see of Antioch.",
    "at": "constantinople"
+  },
+  {
+   "council": "lateran-1215",
+   "person": "Name not recorded",
+   "source": "Attendance list ed. J. Werner, Neues Archiv 31 (1906), no. 89; List as transcribed and mapped in the open dataset of I. Lazaridis, github.com/iosiflazaridis/ecumenical-councils (no licence stated); not yet checked against the edition",
+   "record": "LAT4-088",
+   "part": "took",
+   "text": "He was a Latin bishop, set up after the crusades. The list gives his see and not his name.",
+   "at": "rome"
   },
   {
    "council": "vatican-1869",
