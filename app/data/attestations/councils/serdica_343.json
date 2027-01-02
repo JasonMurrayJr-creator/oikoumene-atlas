@@ -5006,6 +5006,104 @@
     "modern_locality": ""
    },
    "place": "pleiades:197389"
+  },
+  {
+   "id": "S343-098",
+   "list": {
+    "number": "Athanasius, 2nd name"
+   },
+   "person": {
+    "name": "Archidamus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Priest",
+   "council_role": "Legate of Pope St. Julius I",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rome",
+    "variants": "Roma",
+    "province": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.88987,
+    "lon": 12.49169,
+    "pleiades_id": "423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Athanasius, Defence against the Arians 50, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 4 (names of those who signed); Letter of the council to the churches of the Mareotis, in the same volume; Pleiades 423025; BAtlas 43 B2 Roma"
+   },
+   "notes": "A priest of Rome, sent with Philoxenus by Pope St. Julius I, who did not come. St. Athanasius names them second among those who signed, after Ossius. The list that St. Hilary copied does not have them. They also signed the council’s letter to the churches of the Mareotis, with the deacon Leo.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named by St. Athanasius among those who signed for the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:423025"
+  },
+  {
+   "id": "S343-099",
+   "list": {
+    "number": "Athanasius, 2nd name"
+   },
+   "person": {
+    "name": "Philoxenus",
+    "name_original": null
+   },
+   "delegate_count": 1,
+   "rank": "Priest",
+   "council_role": "Legate of Pope St. Julius I",
+   "dispute": {
+    "note": null
+   },
+   "see": {
+    "name": "Rome",
+    "variants": "Roma",
+    "province": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West"
+   },
+   "primary_language": "Latin",
+   "location": {
+    "modern_locality": null,
+    "modern_country": "Italy",
+    "lat": 41.88987,
+    "lon": 12.49169,
+    "pleiades_id": "423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "tier_label": "Tier A - Firmly Localized",
+    "tier": "A"
+   },
+   "sources": {
+    "text": "Athanasius, Defence against the Arians 50, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 4 (names of those who signed); Letter of the council to the churches of the Mareotis, in the same volume; Pleiades 423025; BAtlas 43 B2 Roma"
+   },
+   "notes": "A priest of Rome, sent with Archidamus by Pope St. Julius I. The list that St. Hilary copied does not have them.",
+   "stance": {
+    "party": "west",
+    "certainty": "Documented",
+    "basis": "Documented: named by St. Athanasius among those who signed for the western council at Serdica."
+   },
+   "legacy_blanks": {
+    "name_original": "—",
+    "contested_or_dual_claim": "",
+    "modern_locality": ""
+   },
+   "place": "pleiades:423025"
   }
  ]
 }

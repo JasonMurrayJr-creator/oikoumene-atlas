@@ -68,6 +68,7 @@ def main(check):
     checks = read(DATA / "attestations" / "edition-checks.json")
     corrections = {c["record"]: c for c in read(DATA / "attestations" / "corrections.json")}
     sources = {s["id"]: s["short"] for f in [*DATA.glob("**/sources.json"), DATA / "council-sources.json"] for s in read(f)}
+    added = read(DATA / "attestations" / "added-records.json")
     stale, used = [], set()
     for path in sorted((DATA / "attestations" / "councils").glob("*.json")):
         council = read(path)
@@ -76,6 +77,11 @@ def main(check):
         for r in council["records"]:
             c = corrections.get(r["id"])
             features.append(corrected(r, c, layout["fields"], f'{sources[c["source"]]}, {c["locator"]}' if c else None))
+        extra = added.get(path.name)
+        if extra:
+            for f in features:
+                if f["id"] in extra["records"]:
+                    f["properties"]["addition"] = f'{extra["why"]} ({sources[extra["source"]]}, {extra["locator"]})'
         changed = [f["id"] for f in features if "correction" in f["properties"]]
         used.update(changed)
         header = dict(council["header"])
@@ -94,7 +100,7 @@ def main(check):
                     entries[u["entry"]].update(u["set"])
                 meta["unmapped_entries"] = entries
             header["metadata"] = meta
-        if changed:
+        if changed or extra:
             meta = dict(header["metadata"])
             tiers = collections.Counter(f["properties"]["confidence_tier"] for f in features)
             if "tier_breakdown" in meta:
@@ -102,8 +108,18 @@ def main(check):
                 assert sum(meta["tier_breakdown"].values()) == len(features), path.name
             if "pleiades_verified" in meta:
                 meta["pleiades_verified"] = sum(bool(f["properties"].get("pleiades_id")) for f in features)
+            if extra:
+                for key in ("total_features", "total_representatives"):
+                    meta[key] = len(features)
+                if "party_counts" in meta:
+                    parties = collections.Counter(f["properties"]["party"] for f in features)
+                    meta["party_counts"] = {k: parties[k] for k in meta["party_counts"]}
+                meta["added_records"] = extra["records"]
+                meta["additions_note"] = "These records are not in the list as first transcribed. Each gives the reason and the source under addition."
+        if changed:
             meta["corrected_records"] = changed
             meta["corrections_note"] = "These records differ from the list as first transcribed. Each gives the reason and the source under correction. The earlier values are in data/uncorrected."
+        if changed or extra:
             header["metadata"] = meta
         text = dump({**header, "features": features}, layout)
         target = APP.parent / "data" / council["source_file"]

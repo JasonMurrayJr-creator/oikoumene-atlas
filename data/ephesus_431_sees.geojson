@@ -6,9 +6,9 @@
   "total_sees_features": 269,
   "total_clerical_representatives": 269,
   "tier_breakdown": {
-   "Tier A - Firmly Localized": 212,
+   "Tier A - Firmly Localized": 211,
    "Tier B - Probable Identification": 29,
-   "Tier C - Unidentified / Regional Placement": 28
+   "Tier C - Unidentified / Regional Placement": 29
   },
   "pleiades_verified_sees": 234,
   "party_counts": {
@@ -18,7 +18,12 @@
    "became": 30
   },
   "primary_textual_basis": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): the attendance and subscription lists of the sessions of 22 June and 22 July, the mandates of September, the protest of 21 June, Nestorius' report, the Easterners' session of 26 June and their later letters, read through the translators' index of bishops (pp. 676-86). Pleiades Gazetteer and Barrington Atlas (Talbert 2000). Earlier build (Guillén Pérez de Ploch 2001; Hefele) used only for coordinates already checked.",
-  "party_method": "Each bishop is placed by the lists he signed (Price and Graumann 2020, Appendix 1): Cyrillian lists only = Cyril's council; the protest of 21 June or Nestorius' report and later Cyrillian lists only = came over to Cyril; any later anti-Cyrillian list = John of Antioch's side. Three bishops listed on both sides are flagged as contested."
+  "party_method": "Each bishop is placed by the lists he signed (Price and Graumann 2020, Appendix 1): Cyrillian lists only = Cyril's council; the protest of 21 June or Nestorius' report and later Cyrillian lists only = came over to Cyril; any later anti-Cyrillian list = John of Antioch's side. Three bishops listed on both sides are flagged as contested.",
+  "corrected_records": [
+   "EPH-166",
+   "EPH-178"
+  ],
+  "corrections_note": "These records differ from the list as first transcribed. Each gives the reason and the source under correction. The earlier values are in data/uncorrected."
  },
  "features": [
   {
@@ -6792,8 +6797,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     36.17684,
-     36.21589
+     31.19135,
+     38.30409
     ]
    },
    "properties": {
@@ -6802,29 +6807,30 @@
     "bishop_name_english": "Tranquillinus",
     "bishop_name_original": "—",
     "delegate_count": 1,
-    "rank": "Bishop of a Major See",
+    "rank": "Provincial Metropolitan",
     "council_role": "Sided with John of Antioch",
     "contested_or_dual_claim": "",
-    "ancient_see": "Antioch",
+    "ancient_see": "Antioch in Pisidia",
     "see_variants": "Province in Price and Graumann: metropolis of Pisidia",
-    "roman_province_431": "Syria I",
-    "civil_diocese_431": "Oriens",
+    "roman_province_431": "Pisidia",
+    "civil_diocese_431": "Asiana",
     "region_macro": "East",
-    "primary_language": "Greek/Syriac",
+    "primary_language": "Greek",
     "modern_locality": "",
     "modern_country": "Turkey",
-    "latitude": 36.21589,
-    "longitude": 36.17684,
-    "pleiades_id": "658381",
-    "pleiades_uri": "https://pleiades.stoa.org/places/658381",
-    "barrington_ref": "BAtlas 67 C4 Antiochia/Theoupolis",
+    "latitude": 38.30409,
+    "longitude": 31.19135,
+    "pleiades_id": "588333103",
+    "pleiades_uri": "https://pleiades.stoa.org/places/588333103",
+    "barrington_ref": null,
     "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): protest of 21 June against opening the council (doc. 37) [p. 211 no. 1]; later lists of John's party (docs 61-63) [p. 350 no. 3]; Cyrillian council's list of those it had written against, 1 July (doc. 66) [p. 362 no. 32]; Cyrillian council's condemnations of 16-17 July and encyclical (docs 73-74) [p. 399 no. Lat 32]; letter of the Easterners still at Ephesus, mid-September (doc. 114) [p. 558 no. 1]; index of bishops (p. 676-86); Pleiades 658381; BAtlas 67 C4 Antiochia/Theoupolis",
+    "sources": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): protest of 21 June against opening the council (doc. 37) [p. 211 no. 1]; later lists of John's party (docs 61-63) [p. 350 no. 3]; Cyrillian council's list of those it had written against, 1 July (doc. 66) [p. 362 no. 32]; Cyrillian council's condemnations of 16-17 July and encyclical (docs 73-74) [p. 399 no. Lat 32]; letter of the Easterners still at Ephesus, mid-September (doc. 114) [p. 558 no. 1]; index of bishops (p. 676-86); Pleiades 588333103",
     "notes": "",
     "party": "orient",
     "party_certainty": "Documented",
     "party_basis": "Documented: on the anti-Cyrillian side in protest of 21 June against opening the council (doc. 37); later lists of John's party (docs 61-63); Cyrillian council's list of those it had written against, 1 July (doc. 66); Cyrillian council's condemnations of 16-17 July and encyclical (docs 73-74); letter of the Easterners still at Ephesus, mid-September (doc. 114).",
-    "roman_delegation": false
+    "roman_delegation": false,
+    "correction": "He was metropolitan of Antioch in Pisidia. He had been placed at Antioch in Syria, whose bishop was John. (Price and Graumann 2020, p. 211 no. 1; index of bishops, pp. 676–686)"
    }
   },
   {
@@ -7281,13 +7287,7 @@
   {
    "type": "Feature",
    "id": "EPH-178",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     35.47436,
-     38.7264
-    ]
-   },
+   "geometry": null,
    "properties": {
     "id": "EPH-178",
     "list_number": "Doc. 37 63",
@@ -7296,27 +7296,28 @@
     "delegate_count": 1,
     "rank": "Bishop",
     "council_role": "Sided with John of Antioch",
-    "contested_or_dual_claim": "",
+    "contested_or_dual_claim": "Identification: several towns were called Caesarea, and the list does not say which one is meant.",
     "ancient_see": "Caesarea",
     "see_variants": "No variant recorded",
-    "roman_province_431": "Cappadocia I",
-    "civil_diocese_431": "Pontica",
+    "roman_province_431": "Not known",
+    "civil_diocese_431": "Not known",
     "region_macro": "East",
     "primary_language": "Greek",
     "modern_locality": "",
-    "modern_country": "Turkey",
-    "latitude": 38.7264,
-    "longitude": 35.47436,
-    "pleiades_id": "629035",
-    "pleiades_uri": "https://pleiades.stoa.org/places/629035",
-    "barrington_ref": "BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
-    "confidence_tier": "Tier A - Firmly Localized",
-    "sources": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): protest of 21 June against opening the council (doc. 37) [p. 213 no. 63]; Easterners' session of 26 June deposing Cyril and Memnon (doc. 53) [p. 330 no. 26]; letter of the Easterners still at Ephesus, mid-September (doc. 114) [p. 559 no. 42]; index of bishops (p. 676-86); Pleiades 629035; BAtlas 64 A3 Mazaka/Eusebeia/Caesarea",
-    "notes": "",
+    "modern_country": null,
+    "latitude": null,
+    "longitude": null,
+    "pleiades_id": null,
+    "pleiades_uri": null,
+    "barrington_ref": null,
+    "confidence_tier": "Tier C - Unidentified / Regional Placement",
+    "sources": "R. Price and T. Graumann, The Council of Ephesus of 431: Documents and Proceedings (Translated Texts for Historians 72, Liverpool 2020): protest of 21 June against opening the council (doc. 37) [p. 213 no. 63]; Easterners' session of 26 June deposing Cyril and Memnon (doc. 53) [p. 330 no. 26]; letter of the Easterners still at Ephesus, mid-September (doc. 114) [p. 559 no. 42]; index of bishops (p. 676-86)",
+    "notes": "Firmus, the bishop of Caesarea in Cappadocia, sat at the same council on the other side, so Theoctistus probably came from another town of that name. He is off the map until the town is known.",
     "party": "orient",
     "party_certainty": "Documented",
     "party_basis": "Documented: on the anti-Cyrillian side in protest of 21 June against opening the council (doc. 37); Easterners' session of 26 June deposing Cyril and Memnon (doc. 53); letter of the Easterners still at Ephesus, mid-September (doc. 114).",
-    "roman_delegation": false
+    "roman_delegation": false,
+    "correction": "The source says only “Caesarea”. He had been placed in Cappadocia, where Firmus was bishop, on St. Cyril’s side. (Price and Graumann 2020, pp. 213 no. 63, 330 no. 26, 559 no. 42)"
    }
   },
   {

@@ -3,17 +3,17 @@
  "metadata": {
   "title": "Bishops at the Council of Serdica (AD 343), both sides",
   "crs": "WGS 84 (EPSG:4326)",
-  "total_features": 97,
-  "total_representatives": 97,
+  "total_features": 99,
+  "total_representatives": 99,
   "tier_breakdown": {
-   "Tier A - Firmly Localized": 65,
+   "Tier A - Firmly Localized": 67,
    "Tier B - Probable Identification": 28,
    "Tier C - Unidentified / Regional Placement": 4
   },
-  "pleiades_verified": 97,
+  "pleiades_verified": 99,
   "party_counts": {
    "presided": 1,
-   "west": 47,
+   "west": 49,
    "east": 49
   },
   "primary_textual_basis": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops); and Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis); read name by name by this atlas, with the corrections of corrupt names in Migne's notes, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas.",
@@ -230,7 +230,12 @@
     "note": "The see as the manuscript gives it cannot be identified with confidence."
    }
   ],
-  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map."
+  "note": "Entries whose see cannot be identified are listed under unmapped_entries and are not drawn on the map.",
+  "added_records": [
+   "S343-098",
+   "S343-099"
+  ],
+  "additions_note": "These records are not in the list as first transcribed. Each gives the reason and the source under addition."
  },
  "features": [
   {
@@ -4111,6 +4116,88 @@
     "party": "east",
     "party_certainty": "Documented",
     "party_basis": "Documented: signed the letter of the eastern bishops, who left Serdica and met at Philippopolis."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S343-098",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49169,
+     41.88987
+    ]
+   },
+   "properties": {
+    "id": "S343-098",
+    "list_number": "Athanasius, 2nd name",
+    "name_english": "Archidamus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Legate of Pope St. Julius I",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "Roma",
+    "province_or_country": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88987,
+    "longitude": 12.49169,
+    "pleiades_id": "423025",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Athanasius, Defence against the Arians 50, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 4 (names of those who signed); Letter of the council to the churches of the Mareotis, in the same volume; Pleiades 423025; BAtlas 43 B2 Roma",
+    "notes": "A priest of Rome, sent with Philoxenus by Pope St. Julius I, who did not come. St. Athanasius names them second among those who signed, after Ossius. The list that St. Hilary copied does not have them. They also signed the council’s letter to the churches of the Mareotis, with the deacon Leo.",
+    "party": "west",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named by St. Athanasius among those who signed for the western council at Serdica.",
+    "addition": "The pope’s legates are not in the list that Hilary copied. Athanasius names them among those who signed. (Athanasius, Defence against the Arians, 50)"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "S343-099",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49169,
+     41.88987
+    ]
+   },
+   "properties": {
+    "id": "S343-099",
+    "list_number": "Athanasius, 2nd name",
+    "name_english": "Philoxenus",
+    "name_original": "—",
+    "delegate_count": 1,
+    "rank": "Priest",
+    "council_role": "Legate of Pope St. Julius I",
+    "contested_or_dual_claim": "",
+    "see": "Rome",
+    "see_variants": "Roma",
+    "province_or_country": "Suburbicaria",
+    "region": "Italy",
+    "region_macro": "West",
+    "primary_language": "Latin",
+    "modern_locality": "",
+    "modern_country": "Italy",
+    "latitude": 41.88987,
+    "longitude": 12.49169,
+    "pleiades_id": "423025",
+    "pleiades_uri": "https://pleiades.stoa.org/places/423025",
+    "barrington_ref": "BAtlas 43 B2 Roma",
+    "confidence_tier": "Tier A - Firmly Localized",
+    "sources": "Athanasius, Defence against the Arians 50, in A Select Library of Nicene and Post-Nicene Fathers, 2nd series, vol. 4 (names of those who signed); Letter of the council to the churches of the Mareotis, in the same volume; Pleiades 423025; BAtlas 43 B2 Roma",
+    "notes": "A priest of Rome, sent with Archidamus by Pope St. Julius I. The list that St. Hilary copied does not have them.",
+    "party": "west",
+    "party_certainty": "Documented",
+    "party_basis": "Documented: named by St. Athanasius among those who signed for the western council at Serdica.",
+    "addition": "The pope’s legates are not in the list that Hilary copied. Athanasius names them among those who signed. (Athanasius, Defence against the Arians, 50)"
    }
   }
  ]

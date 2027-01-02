@@ -30,8 +30,9 @@ These need `npm run build`, then `npm run preview -- --port 4173` in a second te
 
 | Folder | Contents |
 | --- | --- |
-| `data/attestations/councils` | All 58 council files (5,807 records). The first 36 were converted from `../data/uncorrected`: do not edit those by hand. The 22 added in December 2026 were made here from the sources each one names. |
+| `data/attestations/councils` | All 58 council files (5,809 records). The first 36 were converted from `../data/uncorrected`: do not edit those by hand. The 22 added in December 2026 were made here from the sources each one names. |
 | `data/attestations/corrections.json` | What has been found wrong in those records since, with the reason, source and page. The pages apply it on top of the converted files, and `scripts/make_downloads.py` writes the same result to the public files in `../data` |
+| `data/attestations/added-records.json` | Records put into a converted file afterwards, because the list on the first site left them out. Each has its reason, source and page |
 | `data/attestations/edition-checks.json` | The lists that have been compared with their printed edition, and what that changed in the names that cannot be placed. It also turns “not yet checked against the edition” into the date of the check |
 | `data/councils` | How a council page is shown: filters, colours, views, names on the map |
 | `data/site` | What the home page and the line of councils need: `councils.json`, `points.json` and, for the opening scroll, `sides.json`. Written by `node scripts/make_home_data.mjs`; do not edit by hand. `wording.json` is the exception: it holds the words of the home page that have been corrected since the first site, and the script applies it |

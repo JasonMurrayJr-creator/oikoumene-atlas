@@ -21,7 +21,7 @@
     "ref": "doc. 37",
     "n": 68,
     "kind": "protest",
-    "mapped": 69
+    "mapped": 68
    },
    "diag": {
     "c": null,
@@ -324,7 +324,7 @@
     "ref": "doc. 53.16",
     "n": 54,
     "kind": "esubs",
-    "mapped": 54
+    "mapped": 53
    },
    "diag": {
     "c": "S22J",
@@ -1125,7 +1125,7 @@
     "ref": "doc. 114",
     "n": 42,
     "kind": "letter",
-    "mapped": 42
+    "mapped": 41
    },
    "diag": {
     "c": "M108",
@@ -4530,11 +4530,11 @@
   },
   {
    "id": "EPH-166",
-   "see": "Antioch",
+   "see": "Antioch in Pisidia",
    "bishop": "Tranquillinus",
-   "province": "Syria I",
-   "diocese": "Oriens",
-   "rank": "Bishop of a Major See",
+   "province": "Pisidia",
+   "diocese": "Asiana",
+   "rank": "Provincial Metropolitan",
    "tier": "A",
    "allegiance": "Nestorius' supporters and John of Antioch's council",
    "lists": [
@@ -4544,8 +4544,8 @@
     "C397",
     "E114"
    ],
-   "longitude": 36.1768,
-   "latitude": 36.2159
+   "longitude": 31.1914,
+   "latitude": 38.3041
   },
   {
    "id": "EPH-167",
@@ -4757,18 +4757,18 @@
    "id": "EPH-178",
    "see": "Caesarea",
    "bishop": "Theoctistus",
-   "province": "Cappadocia I",
-   "diocese": "Pontica",
+   "province": "Not known",
+   "diocese": "Not known",
    "rank": "Bishop",
-   "tier": "A",
+   "tier": "C",
    "allegiance": "Nestorius' supporters and John of Antioch's council",
    "lists": [
     "P37",
     "E53",
     "E114"
    ],
-   "longitude": 35.4744,
-   "latitude": 38.7264
+   "longitude": null,
+   "latitude": null
   },
   {
    "id": "EPH-179",

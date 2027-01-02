@@ -7,7 +7,7 @@
  "host": "S343-015",
  "story": {"study": "athanasius", "events": ["event:serdica-343", "event:philippopolis-343"]},
  "presided": "Ossius of Córdoba at Serdica. The sources read for this map do not name who presided at Philippopolis.",
- "represented": "97 bishops with a known see, from 59 western and 73 eastern names.",
+ "represented": "97 bishops with a known see, from 59 western and 73 eastern names, and the two priests who came for Pope St. Julius I.",
  "list": "Each side kept its own list, and both survive only because Hilary of Poitiers copied them.",
  "basis": "Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) B II.4, in PL 10, cols. 641-644 (names of the western bishops); and Hilary of Poitiers, Collectanea antiariana Parisina (Fragmenta historica) A IV.3, in PL 10, cols. 676-678 (signatures of the eastern bishops at Philippopolis); read name by name by this atlas, with the corrections of corrupt names in Migne's notes, which are marked. Places from the Pleiades Gazetteer and the Barrington Atlas.",
  "numbers": [["List (W/E) and number", "list.number"]],

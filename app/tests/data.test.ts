@@ -67,10 +67,10 @@ describe("the data in the repository", () => {
     expect(configs).toHaveLength(58);
     for (const c of configs) for (const e of c.story?.events ?? [null]) expect(written, c.id).toContain(e);
   });
-  test("holds 5,807 council records with unique ids", () => {
+  test("holds 5,809 council records with unique ids", () => {
     expect(councils).toHaveLength(58);
-    expect(records).toHaveLength(5807);
-    expect(new Set(records.map((r) => r.id)).size).toBe(5807);
+    expect(records).toHaveLength(5809);
+    expect(new Set(records.map((r) => r.id)).size).toBe(5809);
   });
   test("gives every person on the map a card, a place and a sourced link", () => {
     const d = data() as unknown as Record<string, Row[]>;
@@ -156,7 +156,7 @@ describe("the data in the repository", () => {
   });
   test("corrects council records only with a reason, a source and a page", () => {
     const rows = Correction.array().parse(json("attestations/corrections.json"));
-    const known = json("sources.json").map((s: Row) => s.id);
+    const known = [...json("sources.json"), ...json("ecumenical/sources.json")].map((s: Row) => s.id);
     expect(new Set(rows.map((c) => c.record)).size).toBe(rows.length);
     for (const c of rows) {
       const before = records.find((r) => r.id === c.record);
@@ -309,7 +309,7 @@ describe("St. Athanasius", () => {
   });
   test("holds the people, the councils, the writings and the five exiles", () => {
     expect([athanasius.people, athanasius.councils, athanasius.works, athanasius.exiles].map((x) => x.length)).toEqual([37, 14, 19, 5]);
-    expect(athanasius.councils.filter((c) => c.signers.length).map((c) => [c.short, c.signers.length])).toEqual([["Nicaea 325", 206], ["Serdica 343", 48], ["Philippopolis 343", 49]]);
+    expect(athanasius.councils.filter((c) => c.signers.length).map((c) => [c.short, c.signers.length])).toEqual([["Nicaea 325", 206], ["Serdica 343", 50], ["Philippopolis 343", 49]]);
   });
   test("keeps all twelve disputes open: every reading on show, and no more than one preferred", () => {
     expect(athanasius.questions).toHaveLength(12);

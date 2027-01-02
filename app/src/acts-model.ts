@@ -1,7 +1,9 @@
 /* The acts of a council told step by step: sessions, the moments in each, and what the map shows at each moment. */
 export type Tone = "blue" | "orange" | "teal" | "gold" | "red" | "violet" | "ember" | "cream" | "grey";
 export interface ActsSee {
-  id: string; see: string; bishop: string; province: string; diocese: string; rank: string; lists: string[]; longitude: number; latitude: number;
+  id: string; see: string; bishop: string; province: string; diocese: string; rank: string; lists: string[];
+  /* Null where nobody can say which town is meant. Such a see is left off the map. */
+  longitude: number | null; latitude: number | null;
   allegiance?: string; side_at_session_I?: string; absent_signed_by_metropolitan?: boolean;
 }
 export interface Mark { ids: string[]; c: string; g?: string; label?: string; x?: boolean; ring?: boolean; show?: boolean }
@@ -34,7 +36,8 @@ const keys = (k?: string | string[] | null) => (k ? [k].flat() : []);
 export const onList = (s: ActsSee, k?: string | string[] | null) => keys(k).some((x) => s.lists.includes(x));
 
 /* How a see is drawn at a moment. */
-export interface Drawn { see: ActsSee; how: "lit" | "ghost" | "hollow"; tone: Tone; marks: Mark[] }
+export type PlacedSee = ActsSee & { longitude: number; latitude: number };
+export interface Drawn { see: PlacedSee; how: "lit" | "ghost" | "hollow"; tone: Tone; marks: Mark[] }
 
 const SIDES: [start: string, before: Tone, label: string][] = [
   ["Cyril", "blue", "Cyril's council from the start"], ["Came over", "teal", "Came over to Cyril during the council"],
@@ -44,7 +47,8 @@ const SIDES: [start: string, before: Tone, label: string][] = [
 const CROSSINGS = ["X284", "X287", "X290", "X298"];
 
 export function createActs(file: ActsFile, guide: Guide) {
-  const byId = new Map(file.sees.map((s) => [s.id, s]));
+  const placed = file.sees.filter((s): s is PlacedSee => s.longitude !== null);
+  const byId = new Map(placed.map((s) => [s.id, s]));
   const side = (s: ActsSee) => SIDES.find(([start]) => s.allegiance?.startsWith(start));
   const partyTone = (s: ActsSee, cameOver: boolean): Tone => {
     const tone = side(s)?.[1] ?? "grey";
@@ -56,7 +60,7 @@ export function createActs(file: ActsFile, guide: Guide) {
     return new Set(groups.flatMap((g) => file.groups[g]!));
   }
   const linksOf = (m: Scene) => (m.links ? [m.links].flat() : []);
-  const linked = (l: Link) => file.sees.filter((s) => s.id !== l.to && s.lists.length > 0 && !s.absent_signed_by_metropolitan && (!l.prov || l.prov.includes(s.province)) && (!l.dio || l.dio.includes(s.diocese)) && (!l.rank || s.rank === l.rank) && (!l.list || s.lists.includes(l.list)));
+  const linked = (l: Link) => placed.filter((s) => s.id !== l.to && s.lists.length > 0 && !s.absent_signed_by_metropolitan && (!l.prov || l.prov.includes(s.province)) && (!l.dio || l.dio.includes(s.diocese)) && (!l.rank || s.rank === l.rank) && (!l.list || s.lists.includes(l.list)));
 
   function draw(step: Step): Drawn[] {
     const m = file.sessions[step[0]]!.beats[step[1]]!.map;
@@ -64,7 +68,7 @@ export function createActs(file: ActsFile, guide: Guide) {
     const sideTone = (s: ActsSee): Tone => (over.has(s.id) ? "teal" : s.side_at_session_I === "R" ? "orange" : s.side_at_session_I === "L" ? "blue" : "grey");
     const links = new Map(linksOf(m).flatMap((l) => [...linked(l).map((s) => s.id), l.to].map((id) => [id, toneOf(l.c)] as const)));
     const moving = m.move ? new Set((m.move === "X284" ? ["X284"] : CROSSINGS.slice(1)).flatMap((g) => file.groups[g]!)) : null;
-    return file.sees.flatMap((see): Drawn[] => {
+    return placed.flatMap((see): Drawn[] => {
       const marks = (m.hl ?? []).filter((h) => h.ids.includes(see.id));
       if (moving?.has(see.id)) marks.push({ ids: [], c: "teal" });
       const lit = onList(see, m.lit);
