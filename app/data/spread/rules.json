@@ -1,0 +1,1369 @@
+{
+ "churches": [
+  {
+   "id": "rome",
+   "name": "Rome",
+   "short": "Rome",
+   "seat": {
+    "name": "Rome",
+    "lat": 41.8933,
+    "lon": 12.4831
+   },
+   "dark": "#d85f7c",
+   "light": "#a83a58",
+   "from": 325,
+   "about": "The bishop of Rome governed southern Italy and the islands himself. The rest of the Latin West belonged with Rome but had its own metropolitans and councils, so this map gives it a paler shade. Greece and the western Balkans also looked to Rome, through the bishop of Thessalonica.",
+   "evidence": [
+    "claim:act-nicaea-325-canon-6",
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 30",
+     "says": "Duchesne calls the pope the only real metropolitan of the Italian peninsula and its islands."
+    },
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 44",
+     "says": "On questions of dogma or general discipline between East and West, the pope was understood to speak for all the western churches. Duchesne sees no sign of central government over them at the end of the sixth century."
+    }
+   ]
+  },
+  {
+   "id": "west",
+   "name": "The rest of the Latin West",
+   "short": "Latin West",
+   "under": "rome",
+   "dark": "#b9909b",
+   "light": "#b98390",
+   "from": 325,
+   "about": "Northern Italy, Gaul, Spain, Britain and the upper Danube stood in the Roman patriarchate. Their own metropolitans and councils ran their affairs.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 31",
+     "says": "Milan, Aquileia and Ravenna were the metropolitan sees of northern Italy."
+    },
+    {
+     "source": "source:duchesne-1910",
+     "locator": "pp. 38–39",
+     "says": "In 417 Pope Zosimus gave the bishop of Arles powers over all the bishops of Gaul. The attempt failed and the powers were soon withdrawn."
+    },
+    {
+     "source": "source:duchesne-1910",
+     "locator": "pp. 40–41",
+     "says": "Under the Franks and the Visigoths each kingdom became a centre for itself, with councils called by the king."
+    },
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 44",
+     "says": "The pope was understood to speak for all the western churches on dogma and general discipline."
+    }
+   ],
+   "label": {
+    "text": "LATIN WEST",
+    "lon": 1.6,
+    "lat": 47.2
+   }
+  },
+  {
+   "id": "africa",
+   "name": "Africa, under the primate of Carthage",
+   "short": "Africa",
+   "under": "rome",
+   "seat": {
+    "name": "Carthage",
+    "lat": 36.8528,
+    "lon": 10.3233
+   },
+   "dark": "#b56ab0",
+   "light": "#8a4288",
+   "from": 325,
+   "about": "Africa was part of the Latin West and looked to Rome. The bishop of Carthage called its general councils and presided over them, and those councils guarded their right to settle African cases in Africa.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 16 and note",
+     "says": "Duchesne says the bishop of Carthage had become a primate by the beginning of the third century. He adds that in Africa this local authority was felt less than the higher authority of the Roman Church, as the writings of Tertullian show."
+    },
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 30",
+     "says": "The general councils of Africa were convoked and presided over by the bishop of Carthage. No other group of churches was more clearly set apart."
+    },
+    "claim:act-carthage-419-2",
+    "claim:act-carthage-419-38",
+    "claim:act-carthage-419-116"
+   ],
+   "label": {
+    "text": "AFRICA",
+    "lon": 3.5,
+    "lat": 34.2
+   }
+  },
+  {
+   "id": "constantinople",
+   "name": "Constantinople",
+   "short": "Constantinople",
+   "seat": {
+    "name": "Constantinople",
+    "lat": 41.0072,
+    "lon": 28.9654
+   },
+   "dark": "#3f97c9",
+   "light": "#1f6f9e",
+   "from": 381,
+   "about": "The bishop of the new capital received honour after Rome in 381. In 451 he received the right to ordain the metropolitans of Pontus, Asia and Thrace. Rome protested against that canon.",
+   "evidence": [
+    "claim:act-constantinople-381-11",
+    "claim:act-chalcedon-451-36",
+    "claim:act-quinisext-692-43"
+   ]
+  },
+  {
+   "id": "alexandria",
+   "name": "Alexandria",
+   "short": "Alexandria",
+   "seat": {
+    "name": "Alexandria",
+    "lat": 31.1979,
+    "lon": 29.9072,
+    "left": true
+   },
+   "dark": "#e0a93a",
+   "light": "#b57f10",
+   "from": 325,
+   "about": "Nicaea confirmed the old authority of Alexandria over Egypt, Libya and the Pentapolis. Ethiopia and later Nubia received their bishops from it. From the sixth century there were two lines of patriarchs, one that accepted Chalcedon and one that refused it.",
+   "evidence": [
+    "claim:act-nicaea-325-canon-6",
+    "claim:act-constantinople-381-10",
+    {
+     "source": "source:duchesne-1907",
+     "locator": "p. 196",
+     "says": "St. Athanasius consecrated Frumentius as bishop for the kingdom of Aksum."
+    },
+    {
+     "source": "source:duchesne-1907",
+     "locator": "p. 190",
+     "says": "The bishops of Nubia were subject to the patriarch of Alexandria who rejected Chalcedon."
+    },
+    "claim:act-chalcedon-451-reception-21"
+   ]
+  },
+  {
+   "id": "antioch",
+   "name": "Antioch",
+   "short": "Antioch",
+   "seat": {
+    "name": "Antioch",
+    "lat": 36.2021,
+    "lon": 36.1604
+   },
+   "dark": "#4fae6a",
+   "light": "#35854c",
+   "from": 325,
+   "about": "Antioch led the churches of the Roman East, from Cilicia to Arabia. It lost Cyprus in 431 and the three Palestines in 451. From the sixth century it also had two lines of patriarchs.",
+   "evidence": [
+    "claim:act-nicaea-325-canon-6",
+    "claim:act-constantinople-381-10",
+    "claim:act-chalcedon-451-5",
+    "claim:act-chalcedon-451-reception-20",
+    "claim:act-chalcedon-451-reception-23"
+   ]
+  },
+  {
+   "id": "jerusalem",
+   "name": "Jerusalem",
+   "short": "Jerusalem",
+   "seat": {
+    "name": "Jerusalem",
+    "lat": 31.7784,
+    "lon": 35.2297
+   },
+   "dark": "#efe6c8",
+   "light": "#40382c",
+   "from": 451,
+   "about": "Nicaea gave the bishop of Jerusalem honour but left the metropolitan, at Caesarea, his rights. In 451 Jerusalem received the three Palestines.",
+   "evidence": [
+    "claim:act-nicaea-325-canon-7",
+    "claim:act-chalcedon-451-5",
+    "claim:act-quinisext-692-43"
+   ]
+  },
+  {
+   "id": "cyprus",
+   "name": "Cyprus, self-governing",
+   "short": "Cyprus",
+   "seat": {
+    "name": "Constantia",
+    "lat": 35.1847,
+    "lon": 33.9017,
+    "left": true
+   },
+   "dark": "#f2b8e6",
+   "light": "#b457b2",
+   "from": 431,
+   "about": "Antioch claimed the right to ordain the bishop of Cyprus. The Council of Ephesus in 431 let the Cypriot bishops ordain their own, and the independence of the island was confirmed after a new dispute in the 480s.",
+   "evidence": [
+    "claim:act-ephesus-431-17",
+    {
+     "source": "source:duchesne-1910",
+     "locator": "pp. 26–27",
+     "says": "Pope Innocent had favoured Antioch in the dispute. It opened again under Peter the Fuller, and in 488 the discovery of the tomb of St. Barnabas helped the Cypriots to win it."
+    },
+    "claim:act-quinisext-692-46"
+   ]
+  },
+  {
+   "id": "armenia",
+   "name": "The Church of Armenia",
+   "short": "Armenia",
+   "seat": {
+    "name": "Dvin",
+    "lat": 40.0047,
+    "lon": 44.5783,
+    "from": 506
+   },
+   "dark": "#9a7357",
+   "light": "#6b4a33",
+   "from": 325,
+   "about": "Armenia had its own head, the catholicos. Until late in the fourth century he was consecrated at Caesarea in Cappadocia. The Armenian bishops rejected the Council of Chalcedon in the sixth century.",
+   "evidence": [
+    {
+     "source": "source:harnack-1908",
+     "locator": "pp. 201–202",
+     "says": "St. Gregory the Illuminator was consecrated at Caesarea, and that city remained a kind of metropolis for Armenia down to the last quarter of the fourth century."
+    },
+    {
+     "source": "source:duchesne-1907",
+     "locator": "pp. 18–19",
+     "says": "When the Armenian kingdom was divided, its bishops joined neither Constantinople nor Seleucia and stayed with their own primate."
+    },
+    "claim:act-dvin-506-3",
+    "claim:act-dvin-506-5",
+    "claim:act-dvin-607-5"
+   ],
+   "label": {
+    "text": "ARMENIA",
+    "lon": 42.6,
+    "lat": 41.6
+   }
+  },
+  {
+   "id": "seleucia",
+   "name": "The Church of the East",
+   "short": "Church of the East",
+   "seat": {
+    "name": "Seleucia-Ctesiphon",
+    "lat": 33.0936,
+    "lon": 44.5247
+   },
+   "dark": "#f0713f",
+   "light": "#c9470f",
+   "from": 410,
+   "about": "The Christians of the Persian Empire were led by the bishop of Seleucia-Ctesiphon, called the catholicos. A synod of 424 ruled that no one could appeal from him to the patriarchs of the West.",
+   "evidence": [
+    "claim:act-isaac-410-5",
+    "claim:act-isaac-410-28",
+    "claim:act-dadisho-424-5"
+   ]
+  }
+ ],
+ "rules": {
+  "egypt": [
+   {
+    "from": 325,
+    "who": "alexandria",
+    "text": "Nicaea confirmed the authority of Alexandria over Egypt, Libya and the Pentapolis.",
+    "evidence": [
+     "claim:act-nicaea-325-canon-6"
+    ]
+   },
+   {
+    "from": 543,
+    "who": "alexandria",
+    "text": "From the sixth century two bishops claimed this patriarchate, one who accepted Chalcedon and one who did not. The lists used here do not say which line most towns followed, so the map does not divide them.",
+    "evidence": [
+     "claim:act-chalcedon-451-reception-21",
+     "claim:act-chalcedon-451-reception-23"
+    ],
+    "rival": true
+   }
+  ],
+  "ethiopia": [
+   {
+    "from": 325,
+    "who": "alexandria",
+    "text": "Its first known bishop was consecrated by St. Athanasius of Alexandria.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 196–197",
+      "says": "St. Athanasius consecrated Frumentius either shortly before 340 or shortly after 346."
+     }
+    ]
+   }
+  ],
+  "nubia": [
+   {
+    "from": 543,
+    "who": "alexandria",
+    "text": "The bishops of Nubia were subject to the patriarch of Alexandria who rejected Chalcedon.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 186–190",
+      "says": "Theodosius of Alexandria chose Longinus for the Nubian mission shortly before his death in 567."
+     }
+    ],
+    "rival": true
+   }
+  ],
+  "east": [
+   {
+    "from": 325,
+    "who": "antioch",
+    "text": "Nicaea confirmed the rights of Antioch. In 381 the churches of the East were told to look after the East only.",
+    "evidence": [
+     "claim:act-nicaea-325-canon-6",
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 543,
+    "who": "antioch",
+    "text": "From the sixth century two bishops claimed this patriarchate, one who accepted Chalcedon and one who did not. The lists used here do not say which line most towns followed, so the map does not divide them.",
+    "evidence": [
+     "claim:act-chalcedon-451-reception-20",
+     "claim:act-chalcedon-451-reception-23"
+    ],
+    "rival": true
+   }
+  ],
+  "isauria": [
+   {
+    "from": 325,
+    "who": "antioch",
+    "text": "Isauria belonged to the East, and so to Antioch.",
+    "evidence": [
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 733,
+    "who": "antioch",
+    "text": "Isauria was also taken from Antioch and given to Constantinople, because Antioch now lay under the caliph. The year is not known. The map marks it together with Illyricum.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 144, 155",
+      "says": "The Greek lists of sees say that Seleucia and Isauria were detached from Antioch for the same kind of reason as Illyricum from Rome."
+     }
+    ],
+    "also": "constantinople",
+    "disputed": true
+   }
+  ],
+  "palestine": [
+   {
+    "from": 325,
+    "who": "antioch",
+    "text": "Jerusalem had honour from Nicaea, but Palestine still counted with Antioch.",
+    "evidence": [
+     "claim:act-nicaea-325-canon-7",
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 451,
+    "who": "jerusalem",
+    "text": "The Council of Chalcedon gave Jerusalem the three Palestines.",
+    "evidence": [
+     "claim:act-chalcedon-451-5"
+    ]
+   }
+  ],
+  "cyprus": [
+   {
+    "from": 325,
+    "who": "antioch",
+    "text": "Antioch claimed Cyprus, and the Cypriot bishops resisted.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "p. 26",
+      "says": "The bishops of Antioch claimed Cyprus early in the fifth century, and Pope Innocent took their side."
+     }
+    ],
+    "also": "cyprus",
+    "disputed": true
+   },
+   {
+    "from": 431,
+    "who": "cyprus",
+    "text": "The Council of Ephesus let the bishops of Cyprus ordain their own bishops.",
+    "evidence": [
+     "claim:act-ephesus-431-17"
+    ]
+   }
+  ],
+  "asia": [
+   {
+    "from": 325,
+    "who": null,
+    "text": "At this date the town stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
+    "evidence": [
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 451,
+    "who": "constantinople",
+    "text": "Canon 28 of Chalcedon let the bishop of Constantinople ordain the metropolitans of this region. Rome protested.",
+    "evidence": [
+     "claim:act-chalcedon-451-36"
+    ]
+   }
+  ],
+  "pontus": [
+   {
+    "from": 325,
+    "who": null,
+    "text": "At this date the town stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
+    "evidence": [
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 451,
+    "who": "constantinople",
+    "text": "Canon 28 of Chalcedon let the bishop of Constantinople ordain the metropolitans of this region. Rome protested.",
+    "evidence": [
+     "claim:act-chalcedon-451-36"
+    ]
+   }
+  ],
+  "thrace": [
+   {
+    "from": 325,
+    "who": null,
+    "text": "At this date the town stood under its own metropolitan and the councils of its region. No patriarch had authority here.",
+    "evidence": [
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 451,
+    "who": "constantinople",
+    "text": "Canon 28 of Chalcedon let the bishop of Constantinople ordain the metropolitans of this region. Rome protested.",
+    "evidence": [
+     "claim:act-chalcedon-451-36"
+    ]
+   }
+  ],
+  "constantinople": [
+   {
+    "from": 325,
+    "who": null,
+    "text": "Byzantium was not yet the capital. Its bishop stood in the region of Thrace.",
+    "evidence": [
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 381,
+    "who": "constantinople",
+    "text": "The bishop of Constantinople received honour after the bishop of Rome.",
+    "evidence": [
+     "claim:act-constantinople-381-11"
+    ]
+   }
+  ],
+  "crimea": [
+   {
+    "from": 325,
+    "who": null,
+    "text": "No ruling read for this map says to whom the bishops of this coast answered.",
+    "evidence": []
+   },
+   {
+    "from": 692,
+    "who": "constantinople",
+    "text": "Bishops from this coast sat with the bishops of Constantinople in 692 and 787. Counting them under Constantinople is our inference.",
+    "evidence": []
+   }
+  ],
+  "macedonia": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "This region belonged to the Latin West before the popes appointed a vicar at Thessalonica.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "p. 41",
+      "says": "The countries from Philippi and Sardica westward were counted as the West. The line followed the border of the eastern Empire under Licinius."
+     }
+    ]
+   },
+   {
+    "from": 385,
+    "who": "rome",
+    "text": "From the time of Pope Siricius (384 to 399) the bishop of Thessalonica acted here for the pope.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "p. 170",
+      "says": "Siricius gave the bishop of Thessalonica superiority over the bishops of these provinces. The arrangement lasted until the break of 484."
+     }
+    ]
+   },
+   {
+    "from": 484,
+    "who": "rome",
+    "text": "The office at Thessalonica lapsed in 484 when Rome and Constantinople broke. The region was still counted as Roman but was left largely to itself.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 170–171",
+      "says": "The bishops of Thessalonica lost communion with the pope between 484 and 519, and Illyricum was left to itself."
+     },
+     {
+      "source": "source:duchesne-1907",
+      "locator": "p. 178",
+      "says": "Until the middle of the eighth century the provinces of eastern Illyricum were considered part of the Roman patriarchate."
+     }
+    ]
+   },
+   {
+    "from": 545,
+    "who": "rome",
+    "text": "Under Justinian the pope again had vicars here, at Justiniana Prima for the north and at Thessalonica. The title was mostly one of honour, and the pope dealt with the bishops directly.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 177–179",
+      "says": "The matter of Justiniana Prima was settled by Pope Vigilius about 545. Duchesne describes both vicariates and says the title was practically honorary."
+     }
+    ]
+   },
+   {
+    "from": 733,
+    "who": "rome",
+    "text": "The emperor took this region from Rome and gave it to Constantinople. The map marks it from 733, but the date is disputed.",
+    "evidence": [
+     {
+      "source": "source:anastos-2001",
+      "locator": "ch. 12",
+      "says": "Anastos holds that Leo III made the transfer in 732–733, during the quarrel over images."
+     },
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 144–145, 178",
+      "says": "Duchesne connects it with the passing of Rome from the Empire to the Franks. He puts the end of Roman rule here in the middle of the eighth century, and says the measure was provisional until about 900."
+     }
+    ],
+    "also": "constantinople",
+    "disputed": true
+   }
+  ],
+  "dacia": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "This region belonged to the Latin West before the popes appointed a vicar at Thessalonica.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "p. 41",
+      "says": "The countries from Philippi and Sardica westward were counted as the West. The line followed the border of the eastern Empire under Licinius."
+     }
+    ]
+   },
+   {
+    "from": 385,
+    "who": "rome",
+    "text": "From the time of Pope Siricius (384 to 399) the bishop of Thessalonica acted here for the pope.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "p. 170",
+      "says": "Siricius gave the bishop of Thessalonica superiority over the bishops of these provinces. The arrangement lasted until the break of 484."
+     }
+    ]
+   },
+   {
+    "from": 484,
+    "who": "rome",
+    "text": "The office at Thessalonica lapsed in 484 when Rome and Constantinople broke. The region was still counted as Roman but was left largely to itself.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 170–171",
+      "says": "The bishops of Thessalonica lost communion with the pope between 484 and 519, and Illyricum was left to itself."
+     },
+     {
+      "source": "source:duchesne-1907",
+      "locator": "p. 178",
+      "says": "Until the middle of the eighth century the provinces of eastern Illyricum were considered part of the Roman patriarchate."
+     }
+    ]
+   },
+   {
+    "from": 545,
+    "who": "rome",
+    "text": "Under Justinian the pope again had vicars here, at Justiniana Prima for the north and at Thessalonica. The title was mostly one of honour, and the pope dealt with the bishops directly.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 177–179",
+      "says": "The matter of Justiniana Prima was settled by Pope Vigilius about 545. Duchesne describes both vicariates and says the title was practically honorary."
+     }
+    ]
+   },
+   {
+    "from": 733,
+    "who": "rome",
+    "text": "The emperor took this region from Rome and gave it to Constantinople. The map marks it from 733, but the date is disputed.",
+    "evidence": [
+     {
+      "source": "source:anastos-2001",
+      "locator": "ch. 12",
+      "says": "Anastos holds that Leo III made the transfer in 732–733, during the quarrel over images."
+     },
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 144–145, 178",
+      "says": "Duchesne connects it with the passing of Rome from the Empire to the Franks. He puts the end of Roman rule here in the middle of the eighth century, and says the measure was provisional until about 900."
+     }
+    ],
+    "also": "constantinople",
+    "disputed": true
+   }
+  ],
+  "south": [
+   {
+    "from": 325,
+    "who": "rome",
+    "text": "The pope governed southern Italy and Sicily himself.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "p. 30",
+      "says": "The pope was the only real metropolitan of the Italian peninsula and its islands."
+     }
+    ]
+   },
+   {
+    "from": 733,
+    "who": "rome",
+    "text": "The emperor took this region from Rome and gave it to Constantinople. The map marks it from 733, but the date is disputed.",
+    "evidence": [
+     {
+      "source": "source:anastos-2001",
+      "locator": "ch. 12",
+      "says": "Anastos holds that Leo III made the transfer in 732–733, during the quarrel over images."
+     },
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 144–145, 178",
+      "says": "Duchesne connects it with the passing of Rome from the Empire to the Franks. He puts the end of Roman rule here in the middle of the eighth century, and says the measure was provisional until about 900."
+     }
+    ],
+    "also": "constantinople",
+    "disputed": true
+   }
+  ],
+  "italy": [
+   {
+    "from": 325,
+    "who": "rome",
+    "text": "The pope governed this part of Italy himself.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "p. 30",
+      "says": "The pope was the only real metropolitan of the Italian peninsula and its islands."
+     }
+    ]
+   }
+  ],
+  "northitaly": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "Northern Italy belonged to the Latin West. Its metropolitans sat at Milan, Aquileia and Ravenna.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "p. 31",
+      "says": "Milan, Aquileia and Ravenna were the metropolitan sees of northern Italy."
+     }
+    ]
+   }
+  ],
+  "danube": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "This region belonged to the Latin West, under metropolitans such as those of Salona and Aquileia.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "pp. 31, 41",
+      "says": "Duchesne describes the province of Aquileia toward the Danube, and Dalmatia under the metropolitan of Salona."
+     }
+    ]
+   }
+  ],
+  "gaul": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "Gaul belonged to the Latin West. Its own metropolitans and councils ran its affairs.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "pp. 38–41",
+      "says": "The vicariate of Arles never became an effective institution, and the Frankish kingdoms had their own councils."
+     }
+    ]
+   }
+  ],
+  "spain": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "Spain belonged to the Latin West. Its own metropolitans and councils ran its affairs.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "pp. 40–41",
+      "says": "The Visigothic kingdom had a national church of its own."
+     }
+    ]
+   }
+  ],
+  "britain": [
+   {
+    "from": 325,
+    "who": "west",
+    "text": "Britain belonged to the Latin West. From 597 the mission in Kent was directed from Rome.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "p. 45",
+      "says": "The Roman missions of St. Augustine (597) and Theodore (668), with the Irish between them, converted England."
+     }
+    ]
+   }
+  ],
+  "africa": [
+   {
+    "from": 325,
+    "who": "africa",
+    "text": "Africa belonged to the Latin West. The bishop of Carthage called and led its general councils.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1910",
+      "locator": "pp. 16, 30",
+      "says": "Duchesne describes the primacy of Carthage, and says the higher authority of Rome was felt more strongly there at first."
+     },
+     "claim:act-carthage-419-38"
+    ]
+   }
+  ],
+  "persia": [
+   {
+    "from": 325,
+    "who": null,
+    "text": "Persian Christians were not yet gathered under one head that a council had recognised.",
+    "evidence": [
+     {
+      "source": "source:duchesne-1907",
+      "locator": "pp. 15–16",
+      "says": "Numerous bishops governed the churches of Persia from the beginning of the fourth century. The provinces under a catholicos came a little later."
+     }
+    ]
+   },
+   {
+    "from": 410,
+    "who": "seleucia",
+    "text": "A synod recognised the bishop of Seleucia-Ctesiphon as head of all the bishops of the East.",
+    "evidence": [
+     "claim:act-isaac-410-5"
+    ]
+   },
+   {
+    "from": 424,
+    "who": "seleucia",
+    "text": "A synod ruled that no one could appeal from the catholicos to the patriarchs of the West.",
+    "evidence": [
+     "claim:act-dadisho-424-5"
+    ]
+   }
+  ],
+  "nisibis": [
+   {
+    "from": 325,
+    "who": "antioch",
+    "text": "Nisibis was still a Roman city and is counted here with the East and Antioch.",
+    "evidence": [
+     "claim:act-constantinople-381-10"
+    ]
+   },
+   {
+    "from": 410,
+    "who": "seleucia",
+    "text": "Nisibis was now Persian, and its bishop ranked among the metropolitans of the Church of the East.",
+    "evidence": [
+     "claim:act-isaac-410-28"
+    ]
+   }
+  ],
+  "armenia": [
+   {
+    "from": 325,
+    "who": "armenia",
+    "text": "Armenia had its own catholicos, who was consecrated at Caesarea until late in the fourth century.",
+    "evidence": [
+     {
+      "source": "source:harnack-1908",
+      "locator": "pp. 201–202",
+      "says": "Caesarea remained a kind of metropolis for Armenia down to the last quarter of the fourth century."
+     }
+    ]
+   },
+   {
+    "from": 506,
+    "who": "armenia",
+    "text": "Armenia kept its own catholicos. Its bishops rejected Chalcedon, by name from about 508.",
+    "evidence": [
+     "claim:act-dvin-506-3",
+     "claim:act-dvin-506-5"
+    ]
+   }
+  ]
+ },
+ "moments": [
+  {
+   "year": 33,
+   "title": "Jerusalem",
+   "text": "The first community gathers in Jerusalem.",
+   "evidence": [
+    {
+     "source": "source:harnack-1908",
+     "locator": "p. 91",
+     "says": "Harnack’s list of places with Christians before the reign of Trajan opens with Jerusalem."
+    }
+   ]
+  },
+  {
+   "year": 62,
+   "title": "The journeys of St. Paul",
+   "text": "Acts and the letters of St. Paul name communities from Syria to Rome. Acts ends about the year 62, so all of them appear by then.",
+   "evidence": [
+    {
+     "source": "source:harnack-1908",
+     "locator": "pp. 91–93",
+     "says": "Harnack lists the places named in Acts and in Paul’s letters."
+    }
+   ]
+  },
+  {
+   "year": 98,
+   "title": "The end of the first century",
+   "text": "The Apocalypse adds more towns of Asia Minor. Christians now live in about forty known towns, and most of these lie in the Greek East.",
+   "evidence": [
+    {
+     "source": "source:harnack-1908",
+     "locator": "pp. 91–94",
+     "says": "Harnack’s first list covers every place with Christians before Trajan became emperor in 98."
+    }
+   ]
+  },
+  {
+   "year": 180,
+   "title": "Before the year 180",
+   "text": "Christians are now known at Lyons, in Africa and at Edessa. Many more places must have had them than have left a record.",
+   "evidence": [
+    {
+     "source": "source:harnack-1908",
+     "locator": "pp. 94–96",
+     "says": "Harnack’s second list covers the places added before 180."
+    }
+   ]
+  },
+  {
+   "year": 256,
+   "title": "Cyprian’s council at Carthage",
+   "text": "This is the oldest list of bishops in the atlas. It makes Africa look suddenly full because it happens to survive.",
+   "evidence": [
+    "claim:act-carthage-256-1"
+   ],
+   "council": "carthage-256"
+  },
+  {
+   "year": 325,
+   "title": "Nicaea",
+   "text": "The council confirms what Alexandria, Rome and Antioch already held. From this year the map colours towns by the see they looked to. Asia, Pontus and Thrace still have no patriarch.",
+   "evidence": [
+    "claim:act-nicaea-325-canon-6",
+    "claim:act-nicaea-325-canon-7"
+   ],
+   "council": "nicaea-325"
+  },
+  {
+   "year": 381,
+   "title": "Constantinople",
+   "text": "The bishop of the new capital receives honour after the bishop of Rome. He receives no territory yet.",
+   "evidence": [
+    "claim:act-constantinople-381-10",
+    "claim:act-constantinople-381-11"
+   ],
+   "council": "constantinople-381"
+  },
+  {
+   "year": 424,
+   "title": "The Church of the East",
+   "text": "The bishops of Persia had recognised one head in 410. In 424 they rule that no one may appeal from him to the patriarchs of the West.",
+   "evidence": [
+    "claim:act-isaac-410-5",
+    "claim:act-dadisho-424-5"
+   ],
+   "council": "dadisho-424"
+  },
+  {
+   "year": 431,
+   "title": "Ephesus and Cyprus",
+   "text": "Cyprus is allowed to ordain its own bishops without Antioch.",
+   "evidence": [
+    "claim:act-ephesus-431-17"
+   ],
+   "council": "ephesus-431"
+  },
+  {
+   "year": 451,
+   "title": "Chalcedon",
+   "text": "Constantinople receives Pontus, Asia and Thrace. Jerusalem receives the three Palestines from Antioch. This makes the five patriarchates of the later lists.",
+   "evidence": [
+    "claim:act-chalcedon-451-36",
+    "claim:act-chalcedon-451-5"
+   ],
+   "council": "chalcedon-451"
+  },
+  {
+   "year": 484,
+   "title": "Rome and Constantinople break",
+   "text": "Pope Felix III breaks with Acacius of Constantinople over the emperor’s formula of union. Communion is restored in 519.",
+   "evidence": [
+    "claim:act-chalcedon-451-reception-16",
+    {
+     "source": "source:duchesne-1907",
+     "locator": "pp. 170–171",
+     "says": "The break lasted from 484 to 519 and ended the pope’s vicariate at Thessalonica."
+    }
+   ]
+  },
+  {
+   "year": 543,
+   "title": "Two lines of bishops",
+   "text": "Jacob is made bishop of Edessa in 542 or 543 for those who reject Chalcedon. Antioch and Alexandria come to have two rival lines of patriarchs.",
+   "evidence": [
+    "claim:act-chalcedon-451-reception-20",
+    "claim:act-chalcedon-451-reception-23"
+   ]
+  },
+  {
+   "year": 607,
+   "title": "Armenia and Georgia part",
+   "text": "The Armenian bishops reject Chalcedon again at Dvin. Communion with the Georgian catholicos Kyrion, who kept it, is broken in 608 or 609.",
+   "evidence": [
+    "claim:act-dvin-607-5",
+    "claim:act-dvin-607-4"
+   ],
+   "council": "dvin-607"
+  },
+  {
+   "year": 692,
+   "title": "The five in order",
+   "text": "The council in Trullo ranks Rome, Constantinople, Alexandria, Antioch and Jerusalem. Pope Sergius refused to sign.",
+   "evidence": [
+    "claim:act-quinisext-692-43",
+    "claim:act-quinisext-692-2"
+   ],
+   "council": "quinisext-692"
+  },
+  {
+   "year": 733,
+   "title": "Illyricum, Sicily and Calabria",
+   "text": "The emperor moves these regions from Rome to Constantinople. They are striped because the date is disputed.",
+   "evidence": [
+    {
+     "source": "source:anastos-2001",
+     "locator": "ch. 12",
+     "says": "Anastos holds that Leo III made the transfer in 732–733."
+    },
+    {
+     "source": "source:duchesne-1907",
+     "locator": "pp. 144–145, 178",
+     "says": "Duchesne connects it with the passing of Rome from the Empire to the Franks, in the middle of the eighth century."
+    }
+   ]
+  },
+  {
+   "year": 787,
+   "title": "The second council of Nicaea",
+   "text": "The letters of Pope Hadrian are read at the council, which overturns the ruling of 754 against images. The map ends here.",
+   "evidence": [
+    "claim:act-nicaea-787-2"
+   ],
+   "council": "nicaea-787"
+  }
+ ],
+ "ties": [
+  {
+   "between": [
+    "rome",
+    "africa"
+   ],
+   "from": 325,
+   "to": 697,
+   "kind": "leads",
+   "title": "Rome and Carthage",
+   "text": "Africa belonged with Rome in the Latin West, but its councils refused to let clergy appeal overseas.",
+   "evidence": [
+    "claim:act-carthage-419-2",
+    "claim:act-carthage-419-38",
+    "claim:act-carthage-419-116"
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    {
+     "name": "Thessalonica",
+     "lat": 40.6283,
+     "lon": 22.9529
+    }
+   ],
+   "from": 385,
+   "to": 484,
+   "kind": "leads",
+   "title": "Rome and Thessalonica",
+   "text": "The bishop of Thessalonica acted for the pope in Greece and the western Balkans.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1907",
+     "locator": "p. 170",
+     "says": "Pope Siricius gave him superiority over the bishops of these provinces."
+    }
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    {
+     "name": "Thessalonica",
+     "lat": 40.6283,
+     "lon": 22.9529
+    }
+   ],
+   "from": 545,
+   "to": 733,
+   "kind": "leads",
+   "title": "Rome and Thessalonica",
+   "text": "The bishop of Thessalonica again had the title of vicar of the pope.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1907",
+     "locator": "pp. 177–178",
+     "says": "He signs as vicar at the sixth ecumenical council."
+    }
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    {
+     "name": "Justiniana Prima",
+     "lat": 42.0,
+     "lon": 21.43
+    }
+   ],
+   "from": 545,
+   "to": 604,
+   "kind": "leads",
+   "title": "Rome and Justiniana Prima",
+   "text": "Justinian’s new city had a vicar of the pope for the northern Balkans. No bishop is heard of after St. Gregory the Great. Duchesne places the city at Skopje, which is where this map puts it, but the place is debated.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1907",
+     "locator": "p. 177",
+     "says": "The office was settled by Pope Vigilius about 545."
+    }
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    {
+     "name": "Canterbury",
+     "lat": 51.28,
+     "lon": 1.08
+    }
+   ],
+   "from": 597,
+   "to": 787,
+   "kind": "leads",
+   "title": "Rome and the English",
+   "text": "The mission to Kent was sent from Rome, and the English Church kept that tie.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 45",
+     "says": "The Roman mission in Kent retained the direction of the English Church."
+    }
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    {
+     "name": "Aquileia",
+     "lat": 45.77,
+     "lon": 13.37
+    }
+   ],
+   "from": 553,
+   "to": 697,
+   "kind": "apart",
+   "title": "Rome and Aquileia",
+   "text": "Aquileia broke with Rome because it would not accept the fifth ecumenical council. Duchesne says this lasted “a considerable time”. The map ends it about 700, which still has to be checked.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 41",
+     "says": "The metropolitan of Aquileia became a schismatic after the fifth ecumenical council and held out within Lombard territory."
+    }
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    "constantinople"
+   ],
+   "from": 484,
+   "to": 519,
+   "kind": "apart",
+   "title": "Rome and Constantinople",
+   "text": "Rome broke with Constantinople over the Henotikon, which passed over Leo’s Tome.",
+   "evidence": [
+    "claim:act-chalcedon-451-reception-16",
+    {
+     "source": "source:duchesne-1907",
+     "locator": "p. 170",
+     "says": "The break lasted from 484 to 519."
+    }
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    "constantinople"
+   ],
+   "from": 649,
+   "to": 681,
+   "kind": "apart",
+   "title": "Rome and Constantinople",
+   "text": "The Lateran council condemned three patriarchs of Constantinople. The sixth ecumenical council settled the dispute in 681.",
+   "evidence": [
+    "claim:act-lateran-649-4"
+   ]
+  },
+  {
+   "between": [
+    "rome",
+    "constantinople"
+   ],
+   "from": 754,
+   "to": 787,
+   "kind": "apart",
+   "title": "Rome and Constantinople",
+   "text": "The council of Hieria condemned images without Rome or the other patriarchs. The second council of Nicaea overturned it in 787.",
+   "evidence": [
+    "claim:act-hieria-754-1",
+    "claim:act-nicaea-787-3"
+   ]
+  },
+  {
+   "between": [
+    "antioch",
+    "cyprus"
+   ],
+   "from": 400,
+   "to": 431,
+   "kind": "disputed",
+   "title": "Antioch and Cyprus",
+   "text": "Antioch claimed the right to ordain the bishop of Cyprus.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1910",
+     "locator": "p. 26",
+     "says": "Pope Innocent took the side of Antioch."
+    }
+   ]
+  },
+  {
+   "between": [
+    "antioch",
+    "jerusalem"
+   ],
+   "from": 449,
+   "to": 451,
+   "kind": "disputed",
+   "title": "Antioch and Jerusalem",
+   "text": "The council of 449 gave Jerusalem the two Phoenicias and Arabia as well as Palestine. Chalcedon gave them back to Antioch.",
+   "evidence": [
+    "claim:act-chalcedon-451-5"
+   ]
+  },
+  {
+   "between": [
+    "antioch",
+    "seleucia"
+   ],
+   "from": 424,
+   "to": 787,
+   "kind": "apart",
+   "title": "Antioch and Seleucia",
+   "text": "The Church of the East allowed no appeal to the patriarchs of the West.",
+   "evidence": [
+    "claim:act-dadisho-424-5"
+   ]
+  },
+  {
+   "between": [
+    {
+     "name": "Caesarea",
+     "lat": 38.7205,
+     "lon": 35.4826
+    },
+    "armenia"
+   ],
+   "from": 325,
+   "to": 375,
+   "kind": "leads",
+   "title": "Caesarea and Armenia",
+   "text": "The head of the Armenian Church was consecrated at Caesarea in Cappadocia.",
+   "evidence": [
+    {
+     "source": "source:harnack-1908",
+     "locator": "p. 202",
+     "says": "This lasted until the last quarter of the fourth century."
+    }
+   ]
+  },
+  {
+   "between": [
+    "constantinople",
+    "armenia"
+   ],
+   "from": 508,
+   "to": 787,
+   "kind": "apart",
+   "title": "Constantinople and Armenia",
+   "text": "The Armenian bishops rejected Chalcedon. Scholars differ on whether the formal break came about 508 or in 554 or 555.",
+   "evidence": [
+    "claim:act-dvin-506-3",
+    "claim:act-dvin-506-5",
+    "claim:act-dvin-607-5"
+   ]
+  },
+  {
+   "between": [
+    "alexandria",
+    {
+     "name": "Aksum",
+     "lat": 14.13,
+     "lon": 38.72
+    }
+   ],
+   "from": 346,
+   "to": 787,
+   "kind": "leads",
+   "title": "Alexandria and Aksum",
+   "text": "Ethiopia received its bishop from Alexandria.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1907",
+     "locator": "pp. 196–197",
+     "says": "St. Athanasius consecrated Frumentius either shortly before 340 or shortly after 346."
+    }
+   ]
+  },
+  {
+   "between": [
+    "alexandria",
+    {
+     "name": "the Nobades",
+     "lat": 22.2,
+     "lon": 31.5
+    }
+   ],
+   "from": 567,
+   "to": 787,
+   "kind": "leads",
+   "title": "Alexandria and Nubia",
+   "text": "The Nubian bishops were subject to the patriarch of Alexandria who rejected Chalcedon.",
+   "evidence": [
+    {
+     "source": "source:duchesne-1907",
+     "locator": "pp. 186, 190",
+     "says": "Longinus was sent to Nubia by Theodosius of Alexandria."
+    }
+   ]
+  }
+ ],
+ "ranks": [
+  {
+   "from": 325,
+   "order": [
+    "rome",
+    "alexandria",
+    "antioch"
+   ],
+   "text": "Nicaea names these three. It does not number them.",
+   "evidence": [
+    "claim:act-nicaea-325-canon-6"
+   ]
+  },
+  {
+   "from": 381,
+   "order": [
+    "rome",
+    "constantinople",
+    "alexandria",
+    "antioch"
+   ],
+   "text": "The council of 381 puts Constantinople after Rome in honour.",
+   "evidence": [
+    "claim:act-constantinople-381-11"
+   ]
+  },
+  {
+   "from": 451,
+   "order": [
+    "rome",
+    "constantinople",
+    "alexandria",
+    "antioch",
+    "jerusalem"
+   ],
+   "text": "This is the order that the council in Trullo wrote down in 692. Rome protested against the second place of Constantinople in 451, and Pope Sergius refused to sign in 692.",
+   "evidence": [
+    "claim:act-quinisext-692-43",
+    "claim:act-quinisext-692-2",
+    "claim:act-chalcedon-451-36"
+   ]
+  }
+ ]
+}

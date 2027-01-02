@@ -1,0 +1,95 @@
+/* The map of the patriarchates and the spread of Christianity. Most of its look comes from atlas.css and council-page.css. */
+.plate > .shading { position: absolute; left: 0; top: 0; transform-origin: 0 0; opacity: 0.42; }
+:root[data-theme="light"] .plate > .shading { opacity: 0.36; }
+.spread-map { --bar: 132px; --none: #9aa3ab; }
+:root[data-theme="light"] .spread-map { --none: #7d7668; }
+.spread-map .towns path { pointer-events: auto; cursor: pointer; stroke: var(--halo); stroke-width: 1; }
+.spread-map .towns .open { fill: var(--halo); stroke-width: 1.8; }
+.spread-map .towns .second { fill: none; stroke-width: 1.8; pointer-events: none; }
+.spread-map .towns .dim { opacity: 0.16; }
+.spread-map .seats path { stroke: var(--halo); stroke-width: 1.4; pointer-events: auto; cursor: pointer; }
+.plate .seats text { font: 700 16px var(--serif); }
+.plate .church-names text { text-anchor: middle; font: 600 14px var(--serif); letter-spacing: 0.17em; fill: var(--ink); opacity: 0.85; }
+.church-ties path { fill: none; stroke: var(--gold); stroke-width: 2.2; }
+.church-ties .apart path { stroke: var(--opponent); stroke-dasharray: 8 6; }
+.church-ties .disputed path { stroke: var(--parchment); stroke-dasharray: 2 5; stroke-linecap: round; }
+.church-ties circle { fill: var(--halo); stroke: var(--gold); stroke-width: 2; }
+.tie-key { display: grid; gap: 3px; color: var(--soft); }
+.tie-key span { display: flex; align-items: center; gap: 8px; }
+.tie-key svg path { fill: none; stroke: var(--gold); stroke-width: 2.2; }
+.tie-key .apart { stroke: var(--opponent); stroke-dasharray: 6 4; }
+.tie-key .disputed { stroke: var(--parchment); stroke-dasharray: 2 4; stroke-linecap: round; }
+
+.spread-map .which { font: inherit; grid-template-columns: 1fr 1fr; }
+.spread-map .which button { min-height: 36px; }
+.spread-map .church-list { gap: 1px; margin-inline: -6px; }
+.church-list button { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; width: 100%; min-height: 28px; padding: 3px 6px; border: 0; text-align: left; line-height: 1.25; }
+.church-list button:hover { background: var(--line); }
+.church-list button[aria-pressed="true"] { background: color-mix(in srgb, var(--gold) 22%, transparent); color: inherit; box-shadow: inset 2px 0 var(--gold); }
+.church-list .under { padding-left: 22px; }
+.church-list .later { opacity: 0.5; }
+.church-list i, .church-name i, .rows i { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.church-list span { font-variant-numeric: tabular-nums; color: var(--soft); }
+.ramp li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; }
+.ramp i { width: 12px; height: 12px; border-radius: 50%; }
+
+.spread-map .timeline { grid-template-columns: auto minmax(0, 1fr) auto; max-width: none; row-gap: 4px; }
+.spread-map .now-year { display: flex; align-items: baseline; gap: 12px; min-width: 0; }
+.now-year b { font: 600 27px/1 var(--serif); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.now-year span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--soft); }
+.spread-map .steps-bar { display: flex; gap: 6px; }
+.spread-map .years { height: 54px; }
+.spread-map .ticks { inset: 36px 0 auto; }
+.spread-map .mark { top: 13px; }
+.spread-map .mark[aria-current] { background: var(--ink); scale: 1.2; }
+.spread-map .years input { z-index: 1; pointer-events: none; }
+.spread-map .years input::-webkit-slider-thumb { pointer-events: auto; }
+.spread-map .years input::-moz-range-thumb { pointer-events: auto; }
+.spread-map .years .mark { z-index: 2; }
+.spread-map .years .mark[aria-current] { z-index: 0; }
+.spread-map .track { position: absolute; inset: 6px 0 auto; height: 26px; cursor: pointer; }
+
+.church-name { display: flex; align-items: center; gap: 9px; }
+.standing { counter-reset: place; display: grid; gap: 4px; margin: 6px 0; }
+.standing li { counter-increment: place; display: flex; gap: 9px; align-items: baseline; }
+.standing li::before { content: counter(place); width: 1ch; color: var(--soft); font-variant-numeric: tabular-nums; }
+.standing.unranked li::before { content: none; }
+.tie { border-top: 1px solid var(--line); }
+.tie summary { cursor: pointer; padding: 8px 0; font-weight: 600; }
+.tie summary span { display: block; font-weight: 400; font-size: 14px; color: var(--soft); }
+.tie[open] { padding-bottom: 12px; }
+.tie[open] > * + * { margin-top: 6px; }
+.in-lists { display: grid; gap: 3px; }
+.spread-map .rule-now { border-left: 4px solid var(--ring); padding-left: 12px; display: grid; gap: 6px; }
+
+.spread-map .graph { padding: 16px 20px 20px; }
+.graph h2 { font-size: 24px; }
+.graph > p { color: var(--soft); max-width: 72ch; margin-top: 4px; }
+.rows { margin-top: 14px; display: grid; gap: 2px; }
+.rows .row { display: grid; grid-template-columns: 168px 1fr 44px; gap: 12px; align-items: end; }
+.rows .row > button { display: flex; align-items: center; gap: 9px; border: 0; padding: 4px 0; text-align: left; line-height: 1.2; min-height: 30px; }
+.rows .row > button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.rows output { text-align: right; font-variant-numeric: tabular-nums; padding-bottom: 3px; }
+.rows svg { display: block; width: 100%; cursor: pointer; overflow: visible; }
+.rows .base { stroke: var(--line); stroke-width: 1; }
+.rows .line { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.rows .moment-line { stroke: var(--line); vector-effect: non-scaling-stroke; }
+.rows .year-line { stroke: var(--gold); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.rows .axis { position: relative; height: 20px; font-size: 13px; color: var(--soft); }
+.rows .axis span { position: absolute; transform: translateX(-50%); }
+
+@media (max-width: 860px) {
+  .spread-map { --bar: 150px; }
+  .spread-map .timeline { grid-template-columns: auto minmax(0, 1fr); right: 10px; }
+  .spread-map .steps-bar { grid-column: 1 / -1; }
+  .spread-map .steps-bar button { flex: 1; padding: 4px 6px; font-size: 14px; }
+  .spread-map .years { grid-column: 1 / -1; }
+  .now-year { flex-wrap: wrap; gap: 2px 10px !important; }
+  .now-year b { font-size: 23px; }
+  .ticks .few { display: none; }
+  .church-list button { min-height: 44px; }
+  .spread-map .graph { top: 68px; bottom: 212px; padding: 12px; }
+  .rows .row { grid-template-columns: 106px 1fr 34px; gap: 8px; font-size: 13px; }
+  .rows .row > button { font-size: 13px; min-height: 40px; gap: 6px; }
+  .spread-map .reopen { top: 68px; }
+}

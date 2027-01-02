@@ -1,8 +1,11 @@
 import { readFileSync, readdirSync } from "node:fs";
-import { expect, test } from "vitest";
+import { describe, expect, test } from "vitest";
 // @ts-expect-error a plain script, without types
 import { methodData } from "../scripts/make_method_data.mjs";
 import { createCouncil, field, type CouncilConfig } from "../src/council-model";
+import { mercator } from "../src/ground";
+import { sources } from "../src/sources";
+import { cellsOf, churchById, churches, LAST, moments, proofs, ranks, RULED, ruleOf, rules, search, ties, towns } from "../src/spread-model";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../data/${path}`, import.meta.url), "utf8"));
 const site = json("site/councils.json");
@@ -60,3 +63,38 @@ for (const id of ["nicaea-325", ...json("site/added-councils.json").map((c: { id
     for (const f of config.filters) expect(council.records.some((r) => council.groupOf(r, { id: "", label: "", groups: [{ ...f, dark: "", light: "" }] })), f.id).toBe(true);
   });
 }
+
+describe("the map of the patriarchates", () => {
+  const all = [...Object.values(rules).flat(), ...churches, ...moments, ...ties, ...ranks].flatMap((x) => x.evidence);
+  test("every statement has a source the site knows", () => {
+    for (const c of proofs(all)) for (const e of c.evidence) expect(sources.has(e.source), e.source).toBe(true);
+    for (const t of towns) if (t.early) expect(sources.has(t.early.source), t.name).toBe(true);
+  });
+  test("every town has a rule for every year from 325", () => {
+    for (const t of towns) for (const y of [Math.max(RULED, t.first), LAST]) expect(ruleOf(t, y), `${t.name} ${y}`).not.toBeNull();
+    for (const r of Object.values(rules)) expect(r.map((x) => x.from)).toEqual(r.map((x) => x.from).sort((a, b) => a - b));
+  });
+  test("the boundaries move when the councils move them", () => {
+    const who = (name: string, year: number) => { const r = ruleOf(towns.find((t) => t.name === name && t.lists.length > 1)!, year); return r && [r.who, r.also].filter(Boolean).join("+"); };
+    expect(who("Ephesus", 300)).toBeNull();
+    expect(who("Ephesus", 431)).toBe("");
+    expect(who("Ephesus", 451)).toBe("constantinople");
+    expect(who("Jerusalem", 450)).toBe("antioch");
+    expect(who("Jerusalem", 451)).toBe("jerusalem");
+    expect(who("Thessalonica", 700)).toBe("rome");
+    expect(who("Thessalonica", 733)).toBe("rome+constantinople");
+    expect(who("Carthage", 500)).toBe("africa");
+    expect(churchById.get("africa")!.under).toBe("rome");
+  });
+  test("the shading stays close to its town and does not overlap", () => {
+    const few = towns.filter((t) => t.tier !== "C" && t.first <= 325);
+    const cells = cellsOf(few);
+    const inside = (p: number[], c: number[][]) => c.every((a, i) => { const b = c[(i + 1) % c.length]!; return (b[0]! - a[0]!) * (p[1]! - a[1]!) - (b[1]! - a[1]!) * (p[0]! - a[0]!) >= -1e-12; });
+    few.forEach((t, i) => {
+      const p = mercator(t.lon, t.lat);
+      expect(inside(p, cells[i]!), t.name).toBe(true);
+      expect(cells.filter((c) => inside(p, c)).length, t.name).toBe(few.filter((o) => o.lat === t.lat && o.lon === t.lon).length);
+    });
+  });
+  test("search finds a town by its modern name", () => expect(search("antakya")[0]?.name).toBe("Antioch"));
+});

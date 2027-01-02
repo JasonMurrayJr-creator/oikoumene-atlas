@@ -18,7 +18,7 @@ export function setTheme(theme: Theme) {
 }
 
 /* The same bar on every page. */
-export function SiteBar({ page }: { page?: "home" | "atlas" | "councils" | "method" }) {
+export function SiteBar({ page }: { page?: "home" | "atlas" | "patriarchates" | "councils" | "method" }) {
   const [theme, set] = useState<Theme>(current);
   const next = theme === "dark" ? "light" : "dark";
   return (
@@ -28,6 +28,7 @@ export function SiteBar({ page }: { page?: "home" | "atlas" | "councils" | "meth
       </a>
       <nav aria-label="Site">
         <a href="./atlas.html" aria-current={page === "atlas" ? "page" : undefined}>The map</a>
+        <a href="./patriarchates.html" aria-current={page === "patriarchates" ? "page" : undefined}>Patriarchates</a>
         <details className="all-councils" onKeyDown={(e) => { if (e.key === "Escape") e.currentTarget.open = false; }}>
           <summary aria-current={page === "councils" ? "true" : undefined}>Councils</summary>
           <div className="council-menu">
